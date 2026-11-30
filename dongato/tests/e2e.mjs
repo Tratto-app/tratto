@@ -4,6 +4,14 @@
 import { createRequire } from 'module';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
+const fs = require('fs');
+const path = require('path');
+const AQUI = path.dirname(new URL(import.meta.url).pathname);
+const LIB = require(path.join(AQUI, '../api/_lib.js'));
+const FIXTURE = JSON.parse(fs.readFileSync(path.join(AQUI, 'catalogo-prueba.json'), 'utf8'));
+const FOTO = fs.readFileSync(path.join(AQUI, '../fotos/portada.webp'));
+// REAL=1 usa la planilla de verdad (para probar el sitio publicado); si no, datos guardados.
+const REAL = process.env.REAL === '1';
 
 const BASE = process.env.BASE || 'http://localhost:8765/index.html';
 const TZ = 'America/Argentina/Buenos_Aires';
@@ -15,33 +23,42 @@ function check(cond, nombre, extra = '') {
 }
 const textoWA = url => new URL(url).searchParams.get('text');
 
-// Precios de prueba (la página real los tiene en null hasta que Don Gato pase la lista)
+// Precios de prueba (la planilla real los tiene vacíos hasta que Don Gato pase la lista)
 const PRECIOS = { 'rc-mini': [45000, 52000], 'collares-hund': [8500, null], 'fuente-agua': [23990, null] };
-function conPrecios(html) {
+function conPrecios(d) {
   for (const [id, [precio, anterior]] of Object.entries(PRECIOS)) {
-    const re = new RegExp(`(id: '${id}'[^\\n]*?)precio: null, precioAnterior: null`);
-    if (!re.test(html)) throw new Error('No encontré el producto ' + id);
-    html = html.replace(re, `$1precio: ${precio}, precioAnterior: ${anterior}`);
+    const p = d.productos.find(x => x.i === id);
+    if (!p) throw new Error('No encontré el producto ' + id);
+    p.$ = precio; if (anterior) p.a = anterior;
   }
-  return html;
+  return d;
 }
 
-async function contexto(browser, { ancho = 375, alto = 812, movil = true, precios = false, zona = TZ, sinLogo = false } = {}) {
+async function contexto(browser, { ancho = 375, alto = 812, movil = true, precios = false, zona = TZ, sinLogo = false, catalogo = null, apiFalla = false, cambiar = null } = {}) {
   const ctx = await browser.newContext({ viewport: { width: ancho, height: alto }, isMobile: movil, hasTouch: movil, timezoneId: zona, locale: 'es-AR' });
   const wa = [];
   await ctx.route('https://wa.me/**', r => { wa.push(r.request().url()); r.fulfill({ contentType: 'text/html', body: '<p>whatsapp</p>' }); });
   await ctx.route(/google\.com\/maps/, r => r.fulfill({ contentType: 'text/html', body: '<p>mapa</p>' }));
   if (sinLogo) await ctx.route(/logo\.png$/, r => r.abort());
-  if (precios) {
-    await ctx.route(BASE, async r => {
-      const resp = await r.fetch();
-      r.fulfill({ response: resp, body: conPrecios(await resp.text()) });
+  if (!REAL || precios || catalogo || apiFalla || cambiar) {
+    await ctx.route(/\/api\/catalogo/, async r => {
+      if (apiFalla) return r.fulfill({ status: 502, contentType: 'application/json', body: '{"error":"caída"}' });
+      let d = catalogo ? JSON.parse(JSON.stringify(catalogo)) : (REAL ? await (await r.fetch()).json() : JSON.parse(JSON.stringify(FIXTURE)));
+      if (precios) d = conPrecios(d);
+      if (cambiar) cambiar(d);
+      r.fulfill({ contentType: 'application/json', body: JSON.stringify(d) });
     });
   }
+  if (!REAL) await ctx.route(/\/api\/foto/, r => r.fulfill({ contentType: 'image/webp', body: FOTO }));
   const page = await ctx.newPage();
   const errores = [];
   page.on('pageerror', e => errores.push(e.message));
   return { ctx, page, wa, errores };
+}
+
+async function ir(page, url = BASE) {
+  await page.goto(url, { waitUntil: 'load' });
+  await page.waitForSelector('#grilla .card[data-id]', { timeout: 20000 });
 }
 
 const browser = await chromium.launch();
@@ -50,7 +67,7 @@ const browser = await chromium.launch();
 console.log('\n1. Carga, datos para Google y sin scroll horizontal');
 {
   const { ctx, page, errores } = await contexto(browser);
-  await page.goto(BASE, { waitUntil: 'load' });
+  await ir(page);
   check(errores.length === 0, 'sin errores de JavaScript', errores.join(' | '));
   const ld = await page.$eval('script[type="application/ld+json"]', s => JSON.parse(s.textContent));
   check(ld['@type'].includes('VeterinaryCare') && ld['@type'].includes('PetStore'), 'JSON-LD con VeterinaryCare y PetStore');
@@ -65,7 +82,7 @@ console.log('\n1. Carga, datos para Google y sin scroll horizontal');
 
   for (const ancho of [320, 360, 375, 390, 430, 768, 1024, 1280, 1440]) {
     const { ctx, page } = await contexto(browser, { ancho, movil: ancho < 768 });
-    await page.goto(BASE, { waitUntil: 'load' });
+    await ir(page);
     // abrir todo lo que puede ensanchar: ver más, preguntas
     await page.click('#ver-mas');
     const res = await page.evaluate(() => {
@@ -87,7 +104,7 @@ console.log('\n1. Carga, datos para Google y sin scroll horizontal');
 console.log('\n2. Carrito: suma, se guarda, mensaje de pedido y repetir último pedido');
 {
   const { ctx, page, wa, errores } = await contexto(browser, { precios: true });
-  await page.goto(BASE, { waitUntil: 'load' });
+  await ir(page);
   const card = id => page.locator(`.card[data-id="${id}"]`);
   check(await card('rc-mini').locator('.badge--oferta').count() === 1, 'producto con precio anterior muestra la etiqueta Oferta');
   check((await card('rc-mini').locator('.precio').innerText()).includes('$45.000'), 'precio grande con formato $45.000');
@@ -147,7 +164,7 @@ console.log('\n2. Carrito: suma, se guarda, mensaje de pedido y repetir último 
   console.log('\n' + textoWA(wa[0]).split('\n').map(l => '      ' + l).join('\n') + '\n');
 
   // volver (como cuando la persona vuelve de WhatsApp)
-  await page.goto(BASE, { waitUntil: 'load' });
+  await ir(page);
   check(await page.locator('#burbuja').innerText() === '0', 'después de mandar el pedido el carrito queda vacío');
   check(await page.locator('#repetir').isVisible(), 'aparece "Repetir mi último pedido" arriba del catálogo');
   await page.click('#repetir-boton');
@@ -162,7 +179,7 @@ console.log('\n2. Carrito: suma, se guarda, mensaje de pedido y repetir último 
 console.log('\n3. Pedido con precios a confirmar y botones de consulta');
 {
   const { ctx, page, wa } = await contexto(browser);
-  await page.goto(BASE, { waitUntil: 'load' });
+  await ir(page);
   check(await page.locator('.card[data-id="rc-mini"] .sin-precio').innerText() === 'Precio a confirmar', 'sin precio cargado dice "Precio a confirmar"');
   const consultar = await page.locator('.card[data-id="rc-mini"] .btn-consultar').getAttribute('href');
   check(textoWA(consultar) === 'Hola Don Gato! Quería consultar por: Royal Canin Alimento seco línea Mini (Bolsas de 3 kg en adelante)', 'botón Consultar con el mensaje del producto', textoWA(consultar));
@@ -187,7 +204,7 @@ console.log('\n4. Turnos por WhatsApp');
 {
   const { ctx, page, wa } = await contexto(browser);
   await page.clock.setFixedTime(new Date('2026-11-25T10:00:00-03:00'));
-  await page.goto(BASE, { waitUntil: 'load' });
+  await ir(page);
   await page.click('.portada a[href="#turnos"]');
   await page.click('#form-turno button[type="submit"]');
   check(await page.locator('#t-nombre').getAttribute('aria-invalid') === 'true' && wa.length === 0, 'el turno pide los datos obligatorios');
@@ -238,7 +255,7 @@ console.log('\n5. Abierto ahora / Cerrado ahora');
   for (const [fecha, zona, abierto, texto, nombre] of casos) {
     const { ctx, page } = await contexto(browser, { zona });
     await page.clock.setFixedTime(new Date(fecha));
-    await page.goto(BASE, { waitUntil: 'load' });
+    await ir(page);
     const t = await page.locator('#estado-portada .estado__texto').innerText();
     const clase = await page.locator('#estado-portada').evaluate(e => e.classList.contains('abierto'));
     check(t === texto && clase === abierto, `${nombre} → "${texto}"`, t);
@@ -250,7 +267,7 @@ console.log('\n5. Abierto ahora / Cerrado ahora');
 console.log('\n6. Filtros, buscador y "Ver más"');
 {
   const { ctx, page, errores } = await contexto(browser);
-  await page.goto(BASE, { waitUntil: 'load' });
+  await ir(page);
   check(await page.locator('#grilla .card').count() === 12, 'arranca mostrando 12 productos');
   await page.click('#ver-mas');
   check(await page.locator('#grilla .card').count() === 24, '"Ver más" suma 12 productos');
@@ -280,8 +297,8 @@ console.log('\n6. Filtros, buscador y "Ver más"');
   await page.click('#chips-especie [data-especie="aves"]');
   check(await page.locator('#grilla .badge--ejemplo').count() === 3, 'aves muestra 3 productos marcados EJEMPLO');
   await page.click('#chips-especie [data-especie="todas"]');
-  await page.click('#promo-ver');
-  check(await page.locator('#grilla .card').count() === 3 && await page.inputValue('#buscar') === 'Royal Canin', '"Ver alimentos de la promo" muestra los Royal Canin');
+  await page.click('[data-promo-buscar]');
+  check(await page.locator('#grilla .card').count() === 3 && await page.inputValue('#buscar') === 'Royal Canin', '"Ver alimentos de la promo" muestra los Royal Canin (sale de la planilla)');
   check(errores.length === 0, 'sin errores de JavaScript', errores.join(' | '));
   await ctx.close();
 }
@@ -290,7 +307,7 @@ console.log('\n6. Filtros, buscador y "Ver más"');
 console.log('\n7. Teclado y accesibilidad');
 {
   const { ctx, page } = await contexto(browser, { ancho: 1280, alto: 900, movil: false });
-  await page.goto(BASE, { waitUntil: 'load' });
+  await ir(page);
   await page.locator('.card[data-id="rc-mini"]').getByRole('button', { name: /Agregar/ }).focus();
   await page.keyboard.press('Enter');
   check(await page.locator('.card[data-id="rc-mini"] output').innerText() === '1', 'se agrega con Enter');
@@ -317,7 +334,7 @@ console.log('\n7. Teclado y accesibilidad');
   check(parseInt(panel) <= 470, 'en la compu el carrito es un panel lateral', panel);
   // tamaños táctiles en el celular
   const { ctx: c2, page: p2 } = await contexto(browser);
-  await p2.goto(BASE, { waitUntil: 'load' });
+  await ir(p2);
   await p2.locator('.card[data-id="rc-mini"]').getByRole('button', { name: /Agregar/ }).click();
   const chicos = await p2.evaluate(() => {
     const sel = 'button, a.btn, .chip, .btn-consultar, .especie, .buscador input, .campo input, .campo select, .opcion span, summary, .pie__links a, .wa-flotante, .btn-carrito';
@@ -342,9 +359,89 @@ console.log('\n7. Teclado y accesibilidad');
 console.log('\n8. Logo de respaldo');
 {
   const { ctx, page } = await contexto(browser, { sinLogo: true });
-  await page.goto(BASE, { waitUntil: 'load' });
+  await ir(page);
   await page.waitForTimeout(300);
   check(await page.locator('.logo .logo-texto').isVisible() && (await page.locator('.logo .logo-texto').innerText()).includes('DON GATO'), 'si logo.png no carga aparece "DON GATO" en texto');
+  await ctx.close();
+}
+
+// ---------------------------------------------------------------------------
+console.log('\n9. Con 3.500 productos');
+{
+  const filas = ['Código,Nombre,Marca,Especie,Categoría,Presentación,Precio'];
+  const nombres = ['Alimento perro adulto', 'Piedras sanitarias', 'Pelota de goma', 'Collar regulable', 'Snack dental', 'Alpiste canario', 'Cama moisés'];
+  for (let i = 0; i < 3500; i++) filas.push(`A${i},${nombres[i % 7]} ${i},Marca ${i % 40},,,${(i % 20) + 1} kg,"$ ${(1000 + i * 7).toLocaleString('es-AR')}"`);
+  const grande = LIB.armarCatalogo({ productos: filas.join('\n') });
+  grande.negocio = FIXTURE.negocio; grande.portada = FIXTURE.portada; grande.promos = FIXTURE.promos; grande.servicios = FIXTURE.servicios;
+  const { ctx, page, errores } = await contexto(browser, { catalogo: grande });
+  const t0 = Date.now();
+  await ir(page);
+  const carga = Date.now() - t0;
+  check((await page.locator('#conteo').innerText()).includes('3.500'), 'muestra "3.500 productos"', await page.locator('#conteo').innerText());
+  check(await page.locator('#grilla .card').count() === 12, 'dibuja de a 12 (no los 3.500 juntos)');
+  const t1 = Date.now();
+  await page.fill('#buscar', 'piedras 99');
+  await page.waitForFunction(() => document.querySelectorAll('#grilla .card').length > 0 && document.querySelectorAll('#grilla .card').length < 12);
+  const busqueda = Date.now() - t1;
+  check(busqueda < 1500, `buscar entre 3.500 tarda poco (${busqueda} ms incluyendo la espera del teclado)`);
+  const precio = await page.locator('#grilla .card .precio').first().innerText();
+  check(/^\$\d/.test(precio.replace(/\s/g, '').replace('Precio:', '')), 'los precios de la planilla se ven en las tarjetas', precio);
+  check(carga < 8000, `la página con 3.500 productos carga en ${carga} ms`);
+  const sw = await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth);
+  check(sw, 'sin scroll horizontal con 3.500 productos');
+  check(errores.length === 0, 'sin errores de JavaScript', errores.join(' | '));
+  await ctx.close();
+}
+
+// ---------------------------------------------------------------------------
+console.log('\n10. Si la planilla no responde');
+{
+  const { ctx, page } = await contexto(browser, { apiFalla: true });
+  await page.goto(BASE, { waitUntil: 'load' });
+  await page.waitForSelector('#reintentar', { timeout: 20000 });
+  check((await page.locator('#vacio').innerText()).includes('No pudimos cargar los productos'), 'sin datos guardados avisa que no cargó');
+  check(textoWA(await page.locator('#vacio a').getAttribute('href')) === 'Hola Don Gato! Quiero hacer un pedido', 'ofrece pedir por WhatsApp');
+  await ctx.close();
+  // con datos guardados de una visita anterior
+  const c2 = await contexto(browser);
+  await ir(c2.page);
+  await c2.ctx.unroute(/\/api\/catalogo/);
+  await c2.ctx.route(/\/api\/catalogo/, r => r.fulfill({ status: 502, body: '{}' }));
+  await ir(c2.page);
+  check(await c2.page.locator('#grilla .card[data-id]').count() === 12, 'con la planilla caída muestra lo último que vio');
+  await c2.ctx.close();
+}
+
+// ---------------------------------------------------------------------------
+console.log('\n11. Lo que se cambia en la planilla se ve en la página');
+{
+  const cambiar = d => {
+    d.portada = { titulo: 'Semana del gato', subtitulo: 'Todo para tu michi', fondo: '#FFE11A', imagen: '/api/foto?id=1iXtNpQA4TvD6O4JhAXOS-KHvvNqrpl6H&w=1200', globo: '' };
+    d.promos = [
+      { titulo: 'Comedero de regalo', texto: 'Con Royal Canin', detalle: ['Línea Mini'], buscar: 'Royal Canin', boton: 'Ver Royal Canin', hasta: '2026-12-31' },
+      { titulo: '2x1 en piedras', texto: 'Llevando dos bolsas', buscar: 'litera' }
+    ];
+    d.negocio.whatsapp = '5491100000000';
+    d.negocio.pagos = ['Efectivo', 'Mercado Pago'];
+    d.negocio.horarios[0] = [['10:00', '13:00']];
+    d.servicios = [{ nombre: 'Peluquería', icono: '✂️', texto: 'Baño y corte' }];
+  };
+  const { ctx, page, errores } = await contexto(browser, { cambiar });
+  await ir(page);
+  check(await page.locator('#portada-titulo').innerText() === 'SEMANA DEL GATO' || (await page.locator('#portada-titulo').textContent()) === 'Semana del gato', 'cambia el título de la portada');
+  check(await page.locator('#inicio').evaluate(e => e.classList.contains('portada--clara') && getComputedStyle(e).backgroundColor === 'rgb(255, 225, 26)'), 'fondo amarillo con textos oscuros');
+  check((await page.locator('#portada-img').getAttribute('src')).includes('/api/foto?id='), 'la foto de portada sale de Drive');
+  check(await page.locator('#portada-globo').isHidden(), 'sin texto sobre la foto, no muestra el cartel');
+  check(await page.locator('#promos .promo__tarjeta').count() === 2, 'muestra las 2 promos de la planilla');
+  check((await page.locator('#promos').innerText()).includes('Válida hasta el 31/12'), 'muestra hasta cuándo vale la promo');
+  await page.click('[data-promo-buscar="litera"]');
+  const ids = await page.$$eval('#grilla .card', cs => cs.map(c => c.dataset.id));
+  check(ids.length > 0 && ids.every(id => /litera|bano|alfombra/.test(id)), 'el botón de la promo muestra sus productos', ids.join(','));
+  check((await page.locator('#wa-flotante').getAttribute('href')).includes('wa.me/5491100000000'), 'si cambia el WhatsApp, cambian todos los botones');
+  check(await page.locator('#p-pago input').count() === 2 && await page.locator('#p-pago input[value="Mercado Pago"]').count() === 1, 'formas de pago de la planilla en el pedido');
+  check((await page.locator('#tabla-horarios').innerText()).includes('10 a 13'), 'horarios de la planilla');
+  check((await page.locator('#servicios').innerText()).includes('Peluquería'), 'servicios de la planilla');
+  check(errores.length === 0, 'sin errores de JavaScript', errores.join(' | '));
   await ctx.close();
 }
 

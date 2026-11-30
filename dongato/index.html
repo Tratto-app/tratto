@@ -68,9 +68,11 @@
 
 <script>
 /* =====================================================================
-   1) DATOS DEL NEGOCIO: todo lo que se cambia seguido está acá arriba.
-   Lo marcado [COMPLETAR] falta confirmarlo con Don Gato. Mientras esté
-   en null, la página no lo muestra (no inventa nada).
+   DATOS BASE
+   Los productos, precios, promos, portada, horarios y servicios se cargan
+   solos desde la planilla de Google Sheets "Don Gato · Catálogo de la página"
+   (ver /api/catalogo.js). Lo de acá abajo se usa solo mientras carga o si
+   la planilla no responde.
    ===================================================================== */
 const CONFIG = {
   nombre: 'Don Gato Veterinaria & Pet Shop',
@@ -86,9 +88,10 @@ const CONFIG = {
   instagram: 'dongatobegui',
   instagramUrl: 'https://www.instagram.com/dongatobegui',
   zonaHoraria: 'America/Argentina/Buenos_Aires',
+  sitio: 'https://dongatobegui.vercel.app', // para abrir la página como archivo suelto
+  api: '/api/catalogo',
 
-  // Horario de atención. 0 = domingo, 1 = lunes … 6 = sábado.
-  // Sale de su historia destacada "Nuestros horarios" (Instagram, 5/11).
+  // 0 = domingo, 1 = lunes … 6 = sábado. Se pisa con la pestaña Negocio.
   horarios: {
     0: [],
     1: [['09:00', '13:00'], ['16:00', '19:00']],
@@ -98,53 +101,16 @@ const CONFIG = {
     5: [['09:00', '13:00'], ['16:00', '19:00']],
     6: [['09:00', '13:00']]
   },
-
-  envio: {
-    sinCargo: true,
-    zona: null,     // [COMPLETAR] por ejemplo 'Berazategui y alrededores'
-    minimo: null,   // [COMPLETAR] monto mínimo para el envío gratis (número, por ejemplo 15000). En null no se muestra nada.
-    demora: 'Te lo entregamos en el día.' // De su historia "¿Sabías que podés hacer tu pedido por WhatsApp?". [CONFIRMAR] hasta qué hora se toman pedidos para el mismo día.
-  },
-
-  // [COMPLETAR] formas de pago, por ejemplo ['Efectivo', 'Transferencia', 'Mercado Pago', 'Tarjeta de débito'].
-  // Mientras sea null, el formulario del pedido ofrece efectivo, transferencia u otro.
+  envio: { sinCargo: true, zona: null, minimo: null, demora: 'Te lo entregamos en el día.' },
   pagos: null,
-
-  // [COMPLETAR] si atienden urgencias y con qué número. Ejemplo: { texto: 'Urgencias las 24 h', telefono: '+54 9 11 ...' }
   urgencias: null,
-
-  // Promo del mes (sale de su publicación "Promo del mes" de Royal Canin). Para sacarla: activa: false.
-  promo: {
-    activa: true,
-    titulo: 'Comedero de acero de regalo',
-    texto: 'Llevate un comedero de acero Royal Canin de regalo con la compra de alimentos seleccionados.',
-    detalle: [
-      'Línea perros Mini, de 3 kg en adelante',
-      'Línea Veterinaria perros Small',
-      'Línea gatos, de 1,5 kg en adelante',
-      'Línea Veterinaria gatos'
-    ],
-    letraChica: 'Hasta agotar stock.', // [COMPLETAR] vigencia exacta (por ejemplo "Válida durante noviembre").
-    buscar: 'Royal Canin',            // qué muestra el catálogo al tocar "Ver alimentos de la promo"
-    mensaje: 'Hola Don Gato! Quería consultar por la promo del comedero de acero de regalo.'
-  },
-
-  // Servicios de la veterinaria. Solo se muestran los que tienen confirmado: true.
+  promos: [],
   servicios: [
-    { nombre: 'Consultas', icono: '🩺', texto: 'Para perros y gatos, y también aves, conejos, hámsters y otros compañeros.', confirmado: true },
-    { nombre: 'Vacunación', icono: '💉', texto: 'Traé su libreta y la dejamos al día.', confirmado: true },
-    { nombre: 'Desparasitación', icono: '💊', texto: 'Te decimos cada cuánto le toca según su edad y su peso.', confirmado: true },
-    // [COMPLETAR] Confirmar cuáles hacen. Al confirmar, pasar confirmado a true y revisar el texto.
-    { nombre: 'Cirugías', icono: '🏥', texto: '', confirmado: false },          // En Instagram tienen una destacada "Cirugía" con productos posquirúrgicos.
-    { nombre: 'Castraciones', icono: '✂️', texto: '', confirmado: false },
-    { nombre: 'Peluquería', icono: '✂️', texto: '', confirmado: false },
-    { nombre: 'Baño', icono: '🛁', texto: '', confirmado: false },
-    { nombre: 'Análisis', icono: '🧪', texto: '', confirmado: false },
-    { nombre: 'Urgencias', icono: '🚑', texto: '', confirmado: false },
-    { nombre: 'Visitas a domicilio', icono: '🏠', texto: '', confirmado: false }
+    { nombre: 'Consultas', icono: '🩺', texto: 'Para perros y gatos, y también aves, conejos, hámsters y otros compañeros.' },
+    { nombre: 'Vacunación', icono: '💉', texto: 'Traé su libreta y la dejamos al día.' },
+    { nombre: 'Desparasitación', icono: '💊', texto: 'Te decimos cada cuánto le toca según su edad y su peso.' }
   ],
-
-  dominio: 'dongatobegui.vercel.app' // [COMPLETAR] dominio propio si lo compran; ver comentario en el <head>
+  dominio: 'dongatobegui.vercel.app'
 };
 
 const ESPECIES = [
@@ -156,6 +122,7 @@ const ESPECIES = [
   { id: 'otros', nombre: 'Otros', emoji: '🦔' }
 ];
 
+// Los id tienen que coincidir con api/_lib.js
 const CATEGORIAS = [
   { id: 'alimento', nombre: 'Alimento', icono: '🥣', buscar: 'comida balanceado' },
   { id: 'snacks', nombre: 'Snacks y premios', icono: '🦴', buscar: 'premio golosina' },
@@ -166,124 +133,13 @@ const CATEGORIAS = [
   { id: 'higiene', nombre: 'Higiene', icono: '🧼', buscar: 'limpieza' },
   { id: 'ropa', nombre: 'Ropa', icono: '👕', buscar: 'abrigo remera' },
   { id: 'comederos', nombre: 'Comederos y bebederos', icono: '💧', buscar: 'plato' },
-  // [COMPLETAR] Confirmar qué venden de farmacia. Por Instagram se sabe que tienen pipetas Spotmax y artículos posquirúrgicos.
   { id: 'farmacia', nombre: 'Farmacia y recuperación', icono: '💊', buscar: 'remedio medicamento cirugia' },
-  { id: 'habitat', nombre: 'Jaulas y peceras', icono: '🏠', buscar: 'jaula pecera acuario' }
+  { id: 'habitat', nombre: 'Jaulas y peceras', icono: '🏠', buscar: 'jaula pecera acuario' },
+  { id: 'varios', nombre: 'Varios', icono: '🐾', buscar: '' }
 ];
 
-/* =====================================================================
-   2) PRODUCTOS
-   Campos: id (único, sin espacios), nombre, marca, especie ('perro', 'gato',
-   'aves', 'roedores', 'peces', 'otros', o una lista: ['perro','gato']),
-   categoria (id de CATEGORIAS), presentacion, precio (número sin puntos,
-   por ejemplo 18500), precioAnterior (opcional: muestra la oferta), foto,
-   etiqueta ('Promo del mes', 'Nuevo', 'Más vendido' o ''), destacado.
-   Opcionales: ejemplo (true = producto de muestra), buscar (palabras extra).
-
-   [COMPLETAR] precio: está en null en todos hasta tener la lista de precios.
-   Con precio null la tarjeta dice "Precio a confirmar" y el pedido igual se
-   puede mandar.
-
-   Fotos: las de los productos reales salen de sus historias destacadas de
-   Instagram. Las de los productos EJEMPLO son de Pexels (uso libre):
-   reemplazarlas por fotos propias. foto: '' muestra un recuadro con ícono.
-   ===================================================================== */
-const PRODUCTOS = [
-  // ---------- Alimento ----------
-  { id: 'rc-mini', nombre: 'Alimento seco línea Mini', marca: 'Royal Canin', especie: 'perro', categoria: 'alimento', presentacion: 'Bolsas de 3 kg en adelante', precio: null, precioAnterior: null, foto: '', etiqueta: 'Promo del mes', destacado: true },
-  { id: 'rc-gatos', nombre: 'Alimento seco para gatos', marca: 'Royal Canin', especie: 'gato', categoria: 'alimento', presentacion: 'Bolsas de 1,5 kg en adelante', precio: null, precioAnterior: null, foto: '', etiqueta: 'Promo del mes', destacado: true },
-  { id: 'rc-sobres', nombre: 'Alimento húmedo en sobre', marca: 'Royal Canin', especie: 'perro', categoria: 'alimento', presentacion: 'Puppy Mini, Mini Adult, Medium Adult y Maxi Adult', precio: null, precioAnterior: null, foto: 'fotos/rc-sobres.webp', etiqueta: '', destacado: false },
-  { id: 'eukanuba-lata', nombre: 'Alimento húmedo Adult 1+ con pollo', marca: 'Eukanuba', especie: 'perro', categoria: 'alimento', presentacion: 'Lata', precio: null, precioAnterior: null, foto: 'fotos/eukanuba-lata.webp', etiqueta: '', destacado: false },
-  { id: 'optimum-sobres', nombre: 'Alimento húmedo en sobre', marca: 'Optimum', especie: 'perro', categoria: 'alimento', presentacion: 'Cachorros, adultos y razas pequeñas, sabor pollo', precio: null, precioAnterior: null, foto: 'fotos/optimum-sobres.webp', etiqueta: '', destacado: false },
-  { id: 'vitalcan-premium', nombre: 'Premium en sobre', marca: 'Vitalcan', especie: 'perro', categoria: 'alimento', presentacion: 'Cachorro carne en salsa o adulto pollo en salsa', precio: null, precioAnterior: null, foto: 'fotos/vitalcan-premium.webp', etiqueta: '', destacado: false },
-  { id: 'pedigree-sobres', nombre: 'Alimento húmedo en sobre', marca: 'Pedigree', especie: 'perro', categoria: 'alimento', presentacion: 'Adulto pollo en salsa o senior carne en salsa', precio: null, precioAnterior: null, foto: 'fotos/pedigree-sobres.webp', etiqueta: '', destacado: false },
-  { id: 'balanced-lata', nombre: 'Balanced soufflé de carne', marca: 'Vitalcan', especie: 'perro', categoria: 'alimento', presentacion: 'Lata 340 g', precio: null, precioAnterior: null, foto: 'fotos/balanced-lata.webp', etiqueta: '', destacado: false },
-  { id: 'balanced-natural', nombre: 'Balanced Natural Recipe grain free', marca: 'Vitalcan', especie: 'perro', categoria: 'alimento', presentacion: 'Puppy y Adult Dog', precio: null, precioAnterior: null, foto: 'fotos/balanced-natural.webp', etiqueta: '', destacado: false },
-
-  // ---------- Snacks y premios ----------
-  { id: 'monami-cat-bites', nombre: 'Cat Bites', marca: 'Mon Ami', especie: 'gato', categoria: 'snacks', presentacion: '50 g · pollo o carne', precio: null, precioAnterior: null, foto: 'fotos/monami-cat-bites.webp', etiqueta: 'Nuevo', destacado: true },
-  { id: 'golocan-higado', nombre: 'Hígado crunchy vacuno', marca: 'Golocan', especie: 'gato', categoria: 'snacks', presentacion: 'Snack natural · 40 g', precio: null, precioAnterior: null, foto: 'fotos/golocan-higado.webp', etiqueta: '', destacado: false },
-  { id: 'monami-pollo', nombre: 'Dog Treat sabor pollo grillé', marca: 'Mon Ami', especie: 'perro', categoria: 'snacks', presentacion: '75 g', precio: null, precioAnterior: null, foto: 'fotos/monami-pollo.webp', etiqueta: '', destacado: false },
-  { id: 'monami-churrasquito', nombre: 'Dog Treat sabor churrasquito', marca: 'Mon Ami', especie: 'perro', categoria: 'snacks', presentacion: '75 g', precio: null, precioAnterior: null, foto: 'fotos/monami-churrasquito.webp', etiqueta: '', destacado: false },
-  { id: 'monami-dental', nombre: 'Dental Milky', marca: 'Mon Ami', especie: 'perro', categoria: 'snacks', presentacion: 'Palitos dentales · 75 g · sabor leche', precio: null, precioAnterior: null, foto: 'fotos/monami-dental.webp', etiqueta: '', destacado: false },
-  { id: 'golocan-traquea', nombre: 'Tráquea vacuna', marca: 'Golocan', especie: 'perro', categoria: 'snacks', presentacion: 'Snack natural · 4 unidades', precio: null, precioAnterior: null, foto: 'fotos/golocan-traquea.webp', etiqueta: '', destacado: false },
-  { id: 'eukanuba-treats', nombre: 'Treats Reward Bones', marca: 'Eukanuba', especie: 'perro', categoria: 'snacks', presentacion: 'Bolsa 100 g', precio: null, precioAnterior: null, foto: 'fotos/eukanuba-treats.webp', etiqueta: '', destacado: false },
-  { id: 'pedigree-tasty-bites', nombre: 'Tasty Bites', marca: 'Pedigree', especie: 'perro', categoria: 'snacks', presentacion: '80 g · carne, pollo o salmón', precio: null, precioAnterior: null, foto: 'fotos/pedigree-tasty-bites.webp', etiqueta: '', destacado: false },
-
-  // ---------- Juguetes ----------
-  { id: 'varitas-gato', nombre: 'Varitas con plumas y pompones', marca: '', especie: 'gato', categoria: 'juguetes', presentacion: 'Un montón de modelos', precio: null, precioAnterior: null, foto: 'fotos/varitas-gato.webp', etiqueta: 'Nuevo', destacado: true },
-  { id: 'mordedores', nombre: 'Mordedores de goma', marca: '', especie: 'perro', categoria: 'juguetes', presentacion: 'Varios modelos y colores', precio: null, precioAnterior: null, foto: 'fotos/mordedores.webp', etiqueta: 'Nuevo', destacado: false },
-  { id: 'juguete-soga', nombre: 'Juguetes de soga', marca: '', especie: 'perro', categoria: 'juguetes', presentacion: 'Para morder y tironear · varios modelos', precio: null, precioAnterior: null, foto: 'fotos/juguete-soga.webp', etiqueta: '', destacado: false },
-  { id: 'pelota-soga', nombre: 'Pelota de soga trenzada', marca: '', especie: 'perro', categoria: 'juguetes', presentacion: 'Cuerda reforzada', precio: null, precioAnterior: null, foto: 'fotos/pelota-soga.webp', etiqueta: '', destacado: false },
-  { id: 'pelota-dental', nombre: 'Pelota dental', marca: '', especie: 'perro', categoria: 'juguetes', presentacion: 'Masajea las encías mientras juega', precio: null, precioAnterior: null, foto: 'fotos/pelota-dental.webp', etiqueta: '', destacado: false },
-  { id: 'peluches', nombre: 'Peluches para perros', marca: '', especie: 'perro', categoria: 'juguetes', presentacion: 'Pez, jirafa, zorro y más modelos', precio: null, precioAnterior: null, foto: 'fotos/peluches.webp', etiqueta: '', destacado: false },
-  { id: 'lanza-pelotas', nombre: 'Lanza pelotas', marca: '', especie: 'perro', categoria: 'juguetes', presentacion: 'Llega súper lejos', precio: null, precioAnterior: null, foto: 'fotos/lanza-pelotas.webp', etiqueta: '', destacado: false },
-  { id: 'lanzador-automatico', nombre: 'Lanzador automático de pelotas', marca: '', especie: 'perro', categoria: 'juguetes', presentacion: 'Incluye 2 pelotas de tenis', precio: null, precioAnterior: null, foto: 'fotos/lanzador-automatico.webp', etiqueta: '', destacado: false },
-
-  // ---------- Rascadores ----------
-  { id: 'rascador-doble-uso', nombre: 'Rascador doble uso 2 en 1', marca: '', especie: 'gato', categoria: 'rascadores', presentacion: 'Cama + cucha, se usan juntos o separados', precio: null, precioAnterior: null, foto: 'fotos/rascador-doble-uso.webp', etiqueta: '', destacado: true },
-  { id: 'rascador-palmera', nombre: 'Rascador palmera', marca: '', especie: 'gato', categoria: 'rascadores', presentacion: 'Con pompón colgante', precio: null, precioAnterior: null, foto: 'fotos/rascador-palmera.webp', etiqueta: '', destacado: false },
-  { id: 'rascador-circuito', nombre: 'Rascador con circuito de pelotitas', marca: '', especie: 'gato', categoria: 'rascadores', presentacion: 'Rascador + juego, todo en uno', precio: null, precioAnterior: null, foto: 'fotos/rascador-circuito.webp', etiqueta: '', destacado: false },
-  { id: 'rascador-carton', nombre: 'Rascador de cartón', marca: '', especie: 'gato', categoria: 'rascadores', presentacion: 'Con pelotita adentro', precio: null, precioAnterior: null, foto: 'fotos/rascador-carton.webp', etiqueta: '', destacado: false },
-
-  // ---------- Camas y transportadoras ----------
-  { id: 'cama-cueva', nombre: 'Cama cueva', marca: '', especie: 'gato', categoria: 'camas', presentacion: 'Plush y corderito · desmontable y lavable', precio: null, precioAnterior: null, foto: 'fotos/cama-cueva.webp', etiqueta: '', destacado: false },
-  { id: 'camas-moises', nombre: 'Camas moisés', marca: 'Coco', especie: 'perro', categoria: 'camas', presentacion: 'Para perros chicos, medianos y grandes', precio: null, precioAnterior: null, foto: 'fotos/camas-moises.webp', etiqueta: '', destacado: false },
-  { id: 'colchoneta', nombre: 'Colchoneta', marca: 'Coco', especie: 'perro', categoria: 'camas', presentacion: 'Fácil de limpiar · ideal para perros grandes', precio: null, precioAnterior: null, foto: 'fotos/colchoneta.webp', etiqueta: '', destacado: false },
-  { id: 'bolso-extensible', nombre: 'Bolso transportador extensible', marca: '', especie: 'gato', categoria: 'camas', presentacion: 'Se extiende para que viaje más cómodo', precio: null, precioAnterior: null, foto: 'fotos/bolso-extensible.webp', etiqueta: '', destacado: false },
-  { id: 'bolso-ventilado', nombre: 'Bolso transportador compacto', marca: '', especie: 'gato', categoria: 'camas', presentacion: 'Con aberturas de ventilación', precio: null, precioAnterior: null, foto: 'fotos/bolso-ventilado.webp', etiqueta: '', destacado: false },
-
-  // ---------- Paseo ----------
-  { id: 'collares-hund', nombre: 'Collares', marca: 'Hund', especie: 'perro', categoria: 'paseo', presentacion: 'Lisos, coloridos y estampados', precio: null, precioAnterior: null, foto: 'fotos/collares-hund.webp', etiqueta: 'Nuevo', destacado: true },
-  { id: 'pretales', nombre: 'Pretales', marca: '', especie: 'perro', categoria: 'paseo', presentacion: 'Talles chicos, medianos y grandes · varios colores', precio: null, precioAnterior: null, foto: 'fotos/pretales.webp', etiqueta: '', destacado: true, buscar: 'arnes' },
-  { id: 'pretal-acolchado', nombre: 'Pretal acolchado', marca: '', especie: 'perro', categoria: 'paseo', presentacion: 'Con manija para sostenerlo', precio: null, precioAnterior: null, foto: 'fotos/pretal-acolchado.webp', etiqueta: '', destacado: false, buscar: 'arnes' },
-  { id: 'correa-airtag', nombre: 'Correa con lugar para AirTag', marca: '', especie: 'perro', categoria: 'paseo', presentacion: 'Para pasear más tranquilo', precio: null, precioAnterior: null, foto: 'fotos/correa-airtag.webp', etiqueta: '', destacado: false },
-  { id: 'funda-airtag', nombre: 'Funda porta AirTag para collar', marca: '', especie: ['perro', 'gato'], categoria: 'paseo', presentacion: 'Rosa, celeste o violeta', precio: null, precioAnterior: null, foto: 'fotos/funda-airtag.webp', etiqueta: '', destacado: false },
-  { id: 'bozal', nombre: 'Bozal canasto', marca: '', especie: 'perro', categoria: 'paseo', presentacion: 'Resistente y firme', precio: null, precioAnterior: null, foto: 'fotos/bozal.webp', etiqueta: '', destacado: false },
-
-  // ---------- Higiene ----------
-  { id: 'pano-pet', nombre: 'Paños sanitarios', marca: 'Paño Pet', especie: 'perro', categoria: 'higiene', presentacion: 'Mini 45 × 55 cm o Max 60 × 90 cm', precio: null, precioAnterior: null, foto: 'fotos/pano-pet.webp', etiqueta: '', destacado: true, buscar: 'pis pañal alfombra' },
-  { id: 'toallitas', nombre: 'Toallitas húmedas', marca: 'Paño Pet', especie: ['perro', 'gato'], categoria: 'higiene', presentacion: 'Con aloe vera · pH neutro', precio: null, precioAnterior: null, foto: 'fotos/toallitas.webp', etiqueta: '', destacado: false },
-  { id: 'litera-bandeja', nombre: 'Litera', marca: '', especie: 'gato', categoria: 'higiene', presentacion: 'Bandeja sanitaria con pala', precio: null, precioAnterior: null, foto: 'fotos/litera-bandeja.webp', etiqueta: '', destacado: false, buscar: 'piedras arena bandeja sanitaria' },
-  { id: 'litera-bordes-altos', nombre: 'Litera con bordes altos', marca: '', especie: 'gato', categoria: 'higiene', presentacion: 'Evita que salgan las piedras', precio: null, precioAnterior: null, foto: 'fotos/litera-bordes-altos.webp', etiqueta: '', destacado: false, buscar: 'piedras arena bandeja sanitaria' },
-  { id: 'bano-cerrado', nombre: 'Baño sanitario cerrado', marca: '', especie: 'gato', categoria: 'higiene', presentacion: 'Con puerta · reduce olores', precio: null, precioAnterior: null, foto: 'fotos/bano-cerrado.webp', etiqueta: '', destacado: false, buscar: 'piedras arena litera' },
-  { id: 'alfombra-arena', nombre: 'Alfombra atrapa arena', marca: '', especie: 'gato', categoria: 'higiene', presentacion: 'Se vacía en segundos', precio: null, precioAnterior: null, foto: 'fotos/alfombra-arena.webp', etiqueta: '', destacado: false, buscar: 'piedras litera' },
-  { id: 'recogedor', nombre: 'Pala recogedora', marca: '', especie: 'perro', categoria: 'higiene', presentacion: 'Para juntar en el patio sin agacharte', precio: null, precioAnterior: null, foto: 'fotos/recogedor.webp', etiqueta: '', destacado: false, buscar: 'caca patio' },
-  { id: 'osspret', nombre: 'Shampoos', marca: 'Osspret', especie: 'perro', categoria: 'higiene', presentacion: 'Con clorhexidina, perfumados, para pelaje negro y más', precio: null, precioAnterior: null, foto: 'fotos/osspret.webp', etiqueta: '', destacado: false, buscar: 'baño' },
-  { id: 'dermosedan', nombre: 'Shampoos dermatológicos', marca: 'DermoSedan', especie: ['perro', 'gato'], categoria: 'higiene', presentacion: 'Uso frecuente, piel sensible y cuidados específicos', precio: null, precioAnterior: null, foto: 'fotos/dermosedan.webp', etiqueta: '', destacado: false, buscar: 'baño piel' },
-  { id: 'limpieza-seco', nombre: 'Espumas de limpieza en seco', marca: '', especie: ['perro', 'gato'], categoria: 'higiene', presentacion: 'Fauna Quick Foam, Silatox dip o Espuma Seca Pauldip', precio: null, precioAnterior: null, foto: 'fotos/limpieza-seco.webp', etiqueta: '', destacado: false, buscar: 'shampoo seco baño' },
-  { id: 'bio-clin', nombre: 'Bio Clin enjuague bucal', marca: 'Holliday', especie: ['perro', 'gato'], categoria: 'higiene', presentacion: '250 ml · para el mal aliento', precio: null, precioAnterior: null, foto: 'fotos/bio-clin.webp', etiqueta: '', destacado: false },
-  { id: 'cepillos', nombre: 'Cepillos de goma', marca: '', especie: 'perro', categoria: 'higiene', presentacion: 'Dos modelos · suaves y masajeadores', precio: null, precioAnterior: null, foto: 'fotos/cepillos.webp', etiqueta: '', destacado: false },
-  { id: 'guante', nombre: 'Guante de cepillado', marca: '', especie: ['perro', 'gato'], categoria: 'higiene', presentacion: 'Saca el pelo suelto mientras lo acariciás', precio: null, precioAnterior: null, foto: 'fotos/guante.webp', etiqueta: '', destacado: false },
-  { id: 'a-otra-parte', nombre: 'Modificador de conducta', marca: 'A Otra Parte', especie: ['perro', 'gato'], categoria: 'higiene', presentacion: 'Concentrado, listo para usar o granulado', precio: null, precioAnterior: null, foto: 'fotos/a-otra-parte.webp', etiqueta: '', destacado: false, buscar: 'repelente' },
-  { id: 'dog-out', nombre: 'Repelente para perros y gatos', marca: 'Dog Out', especie: ['perro', 'gato'], categoria: 'higiene', presentacion: 'Aerosol o concentrado', precio: null, precioAnterior: null, foto: 'fotos/dog-out.webp', etiqueta: '', destacado: false },
-
-  // ---------- Ropa ----------
-  { id: 'remera-playa', nombre: 'Remera con filtro UV', marca: '', especie: 'perro', categoria: 'ropa', presentacion: 'Para los días de playa', precio: null, precioAnterior: null, foto: 'fotos/remera-playa.webp', etiqueta: '', destacado: false },
-  { id: 'camiseta-seleccion', nombre: 'Camiseta de la Selección', marca: '', especie: 'perro', categoria: 'ropa', presentacion: 'Para alentar juntos', precio: null, precioAnterior: null, foto: 'fotos/camiseta-seleccion.webp', etiqueta: '', destacado: false },
-  { id: 'medias', nombre: 'Medias antideslizantes', marca: '', especie: 'perro', categoria: 'ropa', presentacion: 'Suaves y con agarre', precio: null, precioAnterior: null, foto: 'fotos/medias.webp', etiqueta: '', destacado: false },
-  { id: 'crocs', nombre: 'Crocs para perros', marca: '', especie: 'perro', categoria: 'ropa', presentacion: 'Protegen las patitas del frío y del calor', precio: null, precioAnterior: null, foto: 'fotos/crocs.webp', etiqueta: '', destacado: false },
-
-  // ---------- Comederos y bebederos ----------
-  { id: 'fuente-agua', nombre: 'Fuente de agua', marca: '', especie: 'gato', categoria: 'comederos', presentacion: 'Silenciosa · mantiene el agua en movimiento', precio: null, precioAnterior: null, foto: 'fotos/fuente-agua.webp', etiqueta: '', destacado: true },
-  { id: 'comedero-acero', nombre: 'Comedero de acero', marca: '', especie: ['perro', 'gato'], categoria: 'comederos', presentacion: 'Acero inoxidable', precio: null, precioAnterior: null, foto: '', etiqueta: '', destacado: false }, // [COMPLETAR] foto y tamaños
-
-  // ---------- Farmacia y recuperación ----------
-  { id: 'spotmax', nombre: 'Pipeta antiparasitaria', marca: 'Spotmax', especie: 'perro', categoria: 'farmacia', presentacion: 'De 10 a 20, de 20 a 40 o de 40 a 60 kg', precio: null, precioAnterior: null, foto: 'fotos/spotmax.webp', etiqueta: '', destacado: false, buscar: 'pulgas garrapatas' },
-  { id: 'malla-posquirurgica', nombre: 'Malla posquirúrgica Ag+', marca: 'Elastikan', especie: ['perro', 'gato'], categoria: 'farmacia', presentacion: 'Evita que se lama o se toque la zona', precio: null, precioAnterior: null, foto: 'fotos/malla-posquirurgica.webp', etiqueta: '', destacado: false },
-  { id: 'body-posquirurgico', nombre: 'Body posquirúrgico', marca: 'Rascals', especie: 'perro', categoria: 'farmacia', presentacion: 'Más comodidad durante la recuperación', precio: null, precioAnterior: null, foto: 'fotos/body-posquirurgico.webp', etiqueta: '', destacado: false },
-  { id: 'cuello-inflable', nombre: 'Cuello inflable', marca: '', especie: ['perro', 'gato'], categoria: 'farmacia', presentacion: 'Liviano, no le tapa la vista', precio: null, precioAnterior: null, foto: '', etiqueta: '', destacado: false, buscar: 'isabelino' }, // [COMPLETAR] foto
-
-  // ---------- EJEMPLOS (aves, roedores y peces): reemplazar por productos reales ----------
-  { id: 'ej-alpiste', nombre: 'Alpiste y mezcla de semillas', marca: '', especie: 'aves', categoria: 'alimento', presentacion: 'Por kilo', precio: null, precioAnterior: null, foto: 'fotos/ej-alpiste.webp', etiqueta: '', destacado: false, ejemplo: true },
-  { id: 'ej-periquito', nombre: 'Mezcla para periquitos', marca: '', especie: 'aves', categoria: 'alimento', presentacion: 'Bolsa', precio: null, precioAnterior: null, foto: 'fotos/ej-periquito.webp', etiqueta: '', destacado: false, ejemplo: true },
-  { id: 'ej-jaula', nombre: 'Jaula para canarios y periquitos', marca: '', especie: 'aves', categoria: 'habitat', presentacion: 'Con comederos', precio: null, precioAnterior: null, foto: 'fotos/ej-jaula.webp', etiqueta: '', destacado: false, ejemplo: true },
-  { id: 'ej-viruta', nombre: 'Viruta para jaulas', marca: '', especie: 'roedores', categoria: 'higiene', presentacion: 'Bolsa', precio: null, precioAnterior: null, foto: 'fotos/ej-viruta.webp', etiqueta: '', destacado: false, ejemplo: true },
-  { id: 'ej-conejo', nombre: 'Alimento para conejos', marca: '', especie: 'roedores', categoria: 'alimento', presentacion: 'Bolsa', precio: null, precioAnterior: null, foto: 'fotos/ej-conejo.webp', etiqueta: '', destacado: false, ejemplo: true },
-  { id: 'ej-hamster', nombre: 'Mezcla de semillas para hámsters', marca: '', especie: 'roedores', categoria: 'alimento', presentacion: 'Bolsa', precio: null, precioAnterior: null, foto: 'fotos/ej-hamster.webp', etiqueta: '', destacado: false, ejemplo: true },
-  { id: 'ej-escamas', nombre: 'Alimento en escamas', marca: '', especie: 'peces', categoria: 'alimento', presentacion: 'Frasco', precio: null, precioAnterior: null, foto: 'fotos/ej-peces-escamas.webp', etiqueta: '', destacado: false, ejemplo: true },
-  { id: 'ej-pecera', nombre: 'Pecera de vidrio', marca: '', especie: 'peces', categoria: 'habitat', presentacion: 'Varios tamaños', precio: null, precioAnterior: null, foto: 'fotos/ej-pecera.webp', etiqueta: '', destacado: false, ejemplo: true }
-];
+// Se llena con la pestaña Productos de la planilla.
+let PRODUCTOS = [];
 </script>
 
 <style>
@@ -531,7 +387,7 @@ section[id], [id].ancla { scroll-margin-top: calc(var(--alto-cabecera) + 8px); }
   display: grid; place-items: center; font-size: 2.4rem;
   background: var(--amarillo); border: 3px solid var(--negro);
 }
-.promo h2 { font-size: clamp(1.6rem, 6.5vw, 2.3rem); }
+.promo .titulo { font-size: clamp(1.6rem, 6.5vw, 2.3rem); }
 .promo__texto { font-size: 1.08rem; font-weight: 600; }
 .promo__lista { display: grid; gap: 6px; }
 .promo__lista li { display: flex; gap: 8px; align-items: flex-start; font-weight: 700; }
@@ -542,6 +398,20 @@ section[id], [id].ancla { scroll-margin-top: calc(var(--alto-cabecera) + 8px); }
   .promo__tarjeta { grid-template-columns: 1fr auto; align-items: end; padding: 36px 32px 28px; }
   .promo__botones { grid-column: 2; grid-row: 1 / span 4; align-self: center; }
 }
+
+.promos { display: grid; gap: 34px; }
+.promo__banner { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px; border: 3px solid var(--negro); background: var(--violeta-osc); }
+@media (min-width: 900px) {
+  .promos--varias { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  .promos--varias .promo__tarjeta { grid-template-columns: 1fr; align-items: start; }
+  .promos--varias .promo__botones { grid-column: auto; grid-row: auto; }
+}
+
+/* Portada con color claro o con foto de fondo (se elige en la planilla) */
+.portada--clara { color: var(--negro); }
+.portada--clara .titulo--marca { color: var(--violeta); }
+.portada--clara .estado { background: rgba(255, 255, 255, .7); border-color: rgba(23, 18, 28, .25); }
+.portada--foto { background-size: cover; background-position: center; }
 
 /* ===================== Catálogo ===================== */
 .repetir {
@@ -631,6 +501,16 @@ section[id], [id].ancla { scroll-margin-top: calc(var(--alto-cabecera) + 8px); }
 
 .vacio { text-align: center; padding: 28px 18px; background: var(--violeta-claro); border-radius: var(--radio); border: 2px dashed var(--violeta); display: grid; gap: 12px; justify-items: center; }
 .vacio__emoji { font-size: 2.6rem; }
+.card--esqueleto { min-height: 300px; box-shadow: none; }
+.card--esqueleto .card__foto, .card--esqueleto .card__info span {
+  background: linear-gradient(90deg, var(--violeta-claro) 25%, #fff 50%, var(--violeta-claro) 75%);
+  background-size: 200% 100%; animation: brillo 1.2s infinite linear;
+}
+.card--esqueleto .card__info { gap: 10px; padding: 14px 12px; }
+.card--esqueleto .card__info span { display: block; height: 12px; border-radius: 6px; width: 85%; }
+.card--esqueleto .card__info span:first-child { width: 40%; }
+.card--esqueleto .card__info span:last-child { width: 55%; height: 24px; }
+@keyframes brillo { to { background-position: -200% 0; } }
 .ver-mas { display: flex; justify-content: center; margin-top: 22px; }
 
 /* ===================== Veterinaria ===================== */
@@ -858,8 +738,8 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     <div class="contenedor portada__grid">
       <div>
         <p class="estado" id="estado-portada" aria-live="polite"><span class="estado__punto" aria-hidden="true"></span><span class="estado__texto">Veterinaria y pet shop</span></p>
-        <h1 class="titulo titulo--marca">Todo para tu mascota, en Berazategui</h1>
-        <p class="portada__sub">Veterinaria y pet shop. Pedí por WhatsApp y te lo llevamos sin cargo.</p>
+        <h1 class="titulo titulo--marca" id="portada-titulo">Todo para tu mascota, en Berazategui</h1>
+        <p class="portada__sub" id="portada-sub">Veterinaria y pet shop. Pedí por WhatsApp y te lo llevamos sin cargo.</p>
         <div class="portada__botones">
           <a class="btn btn--amarillo btn--grande" href="#tienda">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a2 2 0 0 1-2 1.9H8.2a2 2 0 0 1-2-1.9Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
@@ -872,8 +752,8 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
         </div>
       </div>
       <figure class="portada__foto">
-        <img src="fotos/portada.webp" alt="Un perro y un gato durmiendo abrazados" width="900" height="538" fetchpriority="high" decoding="async">
-        <figcaption class="portada__globo">Te lo llevamos sin cargo 🐾</figcaption>
+        <img id="portada-img" src="fotos/portada.webp" alt="Un perro y un gato durmiendo abrazados" width="900" height="538" fetchpriority="high" decoding="async">
+        <figcaption class="portada__globo" id="portada-globo">Te lo llevamos sin cargo 🐾</figcaption>
       </figure>
     </div>
   </section>
@@ -898,23 +778,11 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     </div>
   </section>
 
-  <!-- ============ PROMO DEL MES ============ -->
-  <section class="seccion seccion--clara promo" id="promo" aria-labelledby="titulo-promo" hidden>
+  <!-- ============ PROMOS (salen de la pestaña Promos de la planilla) ============ -->
+  <section class="seccion seccion--clara promo" id="promo" aria-labelledby="titulo-promos" hidden>
     <div class="contenedor">
-      <div class="promo__tarjeta sobre-oscuro">
-        <span class="promo__cinta">Promo del mes</span>
-        <div class="promo__cabeza">
-          <span class="promo__icono" aria-hidden="true">🎁</span>
-          <h2 class="titulo titulo--marca" id="titulo-promo"></h2>
-        </div>
-        <p class="promo__texto" id="promo-texto"></p>
-        <ul class="promo__lista" id="promo-lista" aria-label="Alimentos que entran en la promo"></ul>
-        <p class="promo__letra" id="promo-letra"></p>
-        <div class="promo__botones">
-          <button class="btn btn--amarillo" type="button" id="promo-ver">Ver alimentos de la promo</button>
-          <a class="btn btn--violeta" id="promo-consultar" href="https://wa.me/5491142165130" target="_blank" rel="noopener">Consultar por WhatsApp</a>
-        </div>
-      </div>
+      <h2 class="sr-only" id="titulo-promos">Promociones</h2>
+      <div class="promos" id="promos"></div>
     </div>
   </section>
 
@@ -1116,7 +984,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
         <div class="pie__marca">
           <img src="logo.png" alt="" width="84" height="84" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
           <span class="logo-texto" hidden>DON GATO</span>
-          <p><strong>Don Gato Veterinaria &amp; Pet Shop</strong><br>En Don Gato encontrás todo lo que necesitás para tus mascotas.</p>
+          <p><strong>Don Gato Veterinaria &amp; Pet Shop</strong><br><span data-frase>En Don Gato encontrás todo lo que necesitás para tus mascotas.</span></p>
         </div>
       </div>
       <div>
@@ -1130,7 +998,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
       <div>
         <h2>Escribinos</h2>
         <ul class="pie__links">
-          <li><a href="https://wa.me/5491142165130?text=Hola%20Don%20Gato!%20Tengo%20una%20consulta" target="_blank" rel="noopener">WhatsApp +54 9 11 4216-5130</a></li>
+          <li><a href="https://wa.me/5491142165130?text=Hola%20Don%20Gato!%20Tengo%20una%20consulta" target="_blank" rel="noopener" data-whatsapp-visible>WhatsApp +54 9 11 4216-5130</a></li>
           <li><a href="https://www.instagram.com/dongatobegui" target="_blank" rel="noopener">Instagram @dongatobegui</a></li>
         </ul>
       </div>
@@ -1223,7 +1091,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
 <script>
 'use strict';
 /* =====================================================================
-   3) FUNCIONAMIENTO. No hace falta tocar nada de acá para cambiar datos.
+   FUNCIONAMIENTO. Los datos vienen de la planilla (ver CONFIG.api).
    ===================================================================== */
 (function () {
   const $ = (s, el = document) => el.querySelector(s);
@@ -1234,18 +1102,23 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
   const waLink = texto => 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(texto);
   const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
   const plural = d => DIAS[d].endsWith('s') ? DIAS[d] : DIAS[d] + 's';
-  const CLAVES = { carrito: 'dongato.carrito.v1', ultimo: 'dongato.ultimo-pedido.v1', datos: 'dongato.datos.v1' };
+  const CLAVES = { carrito: 'dongato.carrito.v1', ultimo: 'dongato.ultimo-pedido.v1', datos: 'dongato.datos.v1', catalogo: 'dongato.catalogo.v1' };
   const ICONO_WA = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>';
   const ICONO_MAS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
   const ICONO_MENOS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>';
   const POR_PAGINA = 12;
+  const esArchivo = location.protocol === 'file:';
+  // Rutas de fotos: en el sitio son relativas; abriendo el archivo suelto, van al sitio publicado.
+  const url = u => !u ? '' : (/^(https?:|data:)/i.test(u) || !esArchivo ? u : CONFIG.sitio + '/' + String(u).replace(/^\//, ''));
 
   const guardado = {
     leer(clave, porDefecto) { try { const v = localStorage.getItem(clave); return v ? JSON.parse(v) : porDefecto; } catch (e) { return porDefecto; } },
-    escribir(clave, valor) { try { localStorage.setItem(clave, JSON.stringify(valor)); } catch (e) { /* modo privado: sigue andando sin guardar */ } }
+    escribir(clave, valor) { try { localStorage.setItem(clave, JSON.stringify(valor)); return true; } catch (e) { return false; } }
   };
 
-  const porId = new Map(PRODUCTOS.map(p => [p.id, p]));
+  let porId = new Map();
+  let indice = new Map();
+  let cargado = false;
   const especiesDe = p => Array.isArray(p.especie) ? p.especie : [p.especie];
   const especie = id => ESPECIES.find(e => e.id === id);
   const categoria = id => CATEGORIAS.find(c => c.id === id);
@@ -1253,13 +1126,13 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
   const tienePrecio = p => typeof p.precio === 'number' && p.precio > 0;
 
   /* ---------- Abrir WhatsApp (sin window.open en el celu: los navegadores de Instagram lo bloquean) ---------- */
-  function abrirWhatsApp(url) {
+  function abrirWhatsApp(destino) {
     const tactil = window.matchMedia('(pointer: coarse)').matches || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
     if (!tactil) {
-      const ventana = window.open(url, '_blank');
+      const ventana = window.open(destino, '_blank');
       if (ventana) { try { ventana.opener = null; } catch (e) {} return; }
     }
-    window.location.href = url;
+    window.location.href = destino;
   }
 
   /* ---------- Avisos ---------- */
@@ -1340,13 +1213,15 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     const grupos = gruposHorario();
     $('#tabla-horarios tbody').innerHTML = grupos.map(g => `<tr data-dias="${g.dias.join(',')}"><td>${esc(g.nombre)}</td><td>${esc(g.texto)}</td></tr>`).join('');
     $('#pie-horarios').textContent = grupos.filter(g => g.texto !== 'Cerrado').map(g => `${g.nombre}: ${g.texto}`).join(' · ');
+    $('#t-dia-ayuda').textContent = grupos.map(g => `${g.nombre}: ${g.texto.toLowerCase()}`).join(' · ');
   }
 
   /* =================== CARRITO (se guarda en el navegador) =================== */
-  let carrito = new Map((guardado.leer(CLAVES.carrito, []) || []).filter(x => porId.has(x.id) && x.cant > 0).map(x => [x.id, Math.min(99, x.cant)]));
+  // Hasta que llega el catálogo se respeta lo guardado tal cual; después se descartan productos que ya no están.
+  let carrito = new Map((guardado.leer(CLAVES.carrito, []) || []).filter(x => x && x.id && x.cant > 0).map(x => [x.id, Math.min(99, x.cant)]));
   const guardarCarrito = () => guardado.escribir(CLAVES.carrito, Array.from(carrito, ([id, cant]) => ({ id, cant })));
-  const unidades = () => Array.from(carrito.values()).reduce((a, b) => a + b, 0);
-  const lineas = () => Array.from(carrito, ([id, cant]) => ({ p: porId.get(id), cant }));
+  const lineas = () => Array.from(carrito, ([id, cant]) => ({ p: porId.get(id), cant })).filter(x => x.p);
+  const unidades = () => lineas().reduce((a, x) => a + x.cant, 0);
 
   function totales() {
     let suma = 0, sinPrecio = 0;
@@ -1381,23 +1256,22 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
 
   function textoBusqueda(p) {
     const c = categoria(p.categoria);
-    return norm([p.nombre, p.marca, p.presentacion, c && c.nombre, c && c.buscar, especiesDe(p).map(e => (especie(e) || {}).nombre).join(' '), p.buscar, p.etiqueta].join(' '));
+    return norm([p.nombre, p.marca, p.presentacion, c && c.nombre, c && c.buscar, especiesDe(p).map(e => (especie(e) || {}).nombre).join(' '), p.buscar, p.etiqueta, p.id].join(' '));
   }
-  const indice = new Map(PRODUCTOS.map(p => [p.id, textoBusqueda(p)]));
 
   function filtrados({ ignorarCategoria = false } = {}) {
     const palabras = norm(estado.busqueda).split(/\s+/).filter(Boolean);
     const lista = PRODUCTOS.filter(p => {
       if (estado.especie !== 'todas' && !especiesDe(p).includes(estado.especie)) return false;
       if (!ignorarCategoria && estado.categoria !== 'todas' && p.categoria !== estado.categoria) return false;
-      if (palabras.length) { const h = indice.get(p.id); return palabras.every(w => h.includes(w) || (w.length > 3 && w.endsWith('s') && h.includes(w.slice(0, -1)))); }
+      if (palabras.length) { const h = indice.get(p.id) || ''; return palabras.every(w => h.includes(w) || (w.length > 3 && w.endsWith('s') && h.includes(w.slice(0, -1)))); }
       return true;
     });
     return lista.map((p, i) => ({ p, i })).sort((a, b) => (b.p.destacado ? 1 : 0) - (a.p.destacado ? 1 : 0) || a.i - b.i).map(x => x.p);
   }
 
   function htmlFoto(p) {
-    if (p.foto) return `<img src="${esc(p.foto)}" alt="${esc(titulo(p))}" width="480" height="480" loading="lazy" decoding="async">`;
+    if (p.foto) return `<img src="${esc(url(p.foto))}" alt="${esc(titulo(p))}" width="480" height="480" loading="lazy" decoding="async" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'card__ph',innerHTML:'<span class=card__ph-emoji>🐾</span>'}))">`;
     const c = categoria(p.categoria);
     return `<div class="card__ph" role="img" aria-label="${esc(titulo(p))} (foto a cargar)"><span class="card__ph-emoji" aria-hidden="true">${c ? c.icono : '🐾'}</span><span class="card__ph-marca" aria-hidden="true">${esc(p.marca || CONFIG.nombreCorto)}</span></div>`;
   }
@@ -1421,7 +1295,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
   function htmlTarjeta(p) {
     const badges = [];
     if (typeof p.precioAnterior === 'number' && tienePrecio(p) && p.precioAnterior > p.precio) badges.push('<span class="badge badge--oferta">Oferta</span>');
-    if (p.etiqueta) badges.push(`<span class="badge${p.etiqueta === 'Promo del mes' ? ' badge--promo' : ''}">${esc(p.etiqueta)}</span>`);
+    if (p.etiqueta) badges.push(`<span class="badge${/promo/i.test(p.etiqueta) ? ' badge--promo' : ''}">${esc(p.etiqueta)}</span>`);
     if (p.ejemplo) badges.push('<span class="badge badge--ejemplo">Ejemplo</span>');
     return `<article class="card" data-id="${esc(p.id)}">
       <div class="card__foto">${htmlFoto(p)}${badges.length ? `<div class="card__badges">${badges.join('')}</div>` : ''}</div>
@@ -1447,28 +1321,37 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     control.innerHTML = htmlControl(porId.get(id));
     if (habiaFoco) (control.querySelector(`[data-accion="${accion}"]`) || control.querySelector('button')).focus();
   }
+  const actualizarTarjetas = () => $$('#grilla .card').forEach(c => actualizarTarjeta(c.dataset.id));
 
   function pintarChips() {
     const base = filtrados({ ignorarCategoria: true });
     const esp = [{ id: 'todas', nombre: 'Todas', emoji: '🐾' }, ...ESPECIES];
     $('#chips-especie').innerHTML = esp.map(e => `<button class="chip" type="button" data-especie="${e.id}" aria-pressed="${estado.especie === e.id}"><span aria-hidden="true">${e.emoji}</span> ${esc(e.nombre)}</button>`).join('');
-    const conteo = id => base.filter(p => p.categoria === id).length;
-    const cats = CATEGORIAS.filter(c => conteo(c.id) > 0 || estado.categoria === c.id);
+    const cuenta = {};
+    for (const p of base) cuenta[p.categoria] = (cuenta[p.categoria] || 0) + 1;
+    const cats = CATEGORIAS.filter(c => cuenta[c.id] > 0 || estado.categoria === c.id);
     $('#chips-categoria').innerHTML = [`<button class="chip" type="button" data-categoria="todas" aria-pressed="${estado.categoria === 'todas'}">Todo <span class="chip__n">${base.length}</span></button>`]
-      .concat(cats.map(c => `<button class="chip" type="button" data-categoria="${c.id}" aria-pressed="${estado.categoria === c.id}"><span aria-hidden="true">${c.icono}</span> ${esc(c.nombre)} <span class="chip__n">${conteo(c.id)}</span></button>`)).join('');
+      .concat(cats.map(c => `<button class="chip" type="button" data-categoria="${c.id}" aria-pressed="${estado.categoria === c.id}"><span aria-hidden="true">${c.icono}</span> ${esc(c.nombre)} <span class="chip__n">${cuenta[c.id] || 0}</span></button>`)).join('');
     $$('#especies-botones .especie').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.especie === estado.especie)));
   }
 
+  function pintarEsqueleto() {
+    $('#grilla').innerHTML = Array.from({ length: 6 }, () => '<div class="card card--esqueleto" aria-hidden="true"><div class="card__foto"></div><div class="card__info"><span></span><span></span><span></span></div></div>').join('');
+    $('#conteo').textContent = 'Cargando productos…';
+    $('#ver-mas').hidden = true;
+  }
+
   function pintarCatalogo() {
+    if (!cargado) return;
     const lista = filtrados();
     const mostrar = lista.slice(0, estado.visibles);
     $('#grilla').innerHTML = mostrar.map(htmlTarjeta).join('');
     const hayFiltro = estado.especie !== 'todas' || estado.categoria !== 'todas' || estado.busqueda.trim();
     $('#limpiar').hidden = !hayFiltro;
-    $('#conteo').textContent = lista.length ? (lista.length === 1 ? '1 producto' : `${mostrar.length < lista.length ? `Mostrando ${mostrar.length} de ` : ''}${lista.length} productos`) : '';
+    $('#conteo').textContent = lista.length ? (lista.length === 1 ? '1 producto' : `${mostrar.length < lista.length ? `Mostrando ${mostrar.length} de ` : ''}${lista.length.toLocaleString('es-AR')} productos`) : '';
     const resto = lista.length - mostrar.length;
     $('#ver-mas').hidden = resto <= 0;
-    $('#ver-mas').textContent = `Ver más productos (${resto})`;
+    $('#ver-mas').textContent = `Ver más productos (${resto.toLocaleString('es-AR')})`;
     const vacio = $('#vacio');
     vacio.hidden = lista.length > 0;
     if (!lista.length) {
@@ -1482,6 +1365,18 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     pintarChips();
   }
 
+  function pintarErrorCatalogo() {
+    $('#grilla').innerHTML = '';
+    $('#conteo').textContent = '';
+    $('#ver-mas').hidden = true;
+    const vacio = $('#vacio');
+    vacio.hidden = false;
+    vacio.innerHTML = `<span class="vacio__emoji" aria-hidden="true">📡</span><p><strong>No pudimos cargar los productos.</strong><br>Revisá la conexión y probá de nuevo, o pedinos directo por WhatsApp.</p>
+      <button class="btn btn--amarillo" type="button" id="reintentar">Probar de nuevo</button>
+      <a class="btn btn--borde" href="${esc(waLink('Hola Don Gato! Quiero hacer un pedido'))}" target="_blank" rel="noopener">${ICONO_WA} Pedir por WhatsApp</a>`;
+    $('#reintentar').addEventListener('click', () => { pintarEsqueleto(); vacio.hidden = true; cargarCatalogo({ forzar: true }); });
+  }
+
   function filtrar(cambios, { scroll = false } = {}) {
     Object.assign(estado, cambios, { visibles: POR_PAGINA });
     pintarCatalogo();
@@ -1490,27 +1385,28 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
 
   /* =================== PANEL DEL CARRITO =================== */
   function pintarCarrito() {
-    const n = unidades();
+    const ls = lineas();
+    const n = ls.reduce((a, x) => a + x.cant, 0);
     $('#burbuja').textContent = n;
     $('#abrir-carrito').setAttribute('aria-label', `Ver mi pedido: ${n} ${n === 1 ? 'producto' : 'productos'}`);
     const barra = $('#barra-pedido');
     const panelAbierto = !$('#carrito').hidden;
     barra.hidden = n === 0 || panelAbierto;
     document.body.classList.toggle('con-barra', !barra.hidden);
+    const { suma, sinPrecio } = totales();
     $('#barra-texto').textContent = `Ver mi pedido (${n})`;
-    $('#barra-total').textContent = totales().sinPrecio && !totales().suma ? 'Precio a confirmar' : plata(totales().suma) + (totales().sinPrecio ? ' +' : '');
+    $('#barra-total').textContent = sinPrecio && !suma ? 'Precio a confirmar' : plata(suma) + (sinPrecio ? ' +' : '');
 
-    const ls = lineas();
     const listo = !$('#carrito-listo').hidden;
-    const enFoco = document.activeElement;
-    const claveFoco = enFoco && enFoco.closest && enFoco.closest('#carrito-lista') ? [enFoco.dataset.id, enFoco.dataset.accion] : null;
     $('#carrito-vacio').hidden = ls.length > 0 || listo;
     $('#carrito-contenido').hidden = ls.length === 0;
     $('#carrito-pie').hidden = ls.length === 0;
 
+    const enFoco = document.activeElement;
+    const claveFoco = enFoco && enFoco.closest && enFoco.closest('#carrito-lista') ? [enFoco.dataset.id, enFoco.dataset.accion] : null;
     $('#carrito-lista').innerHTML = ls.map(({ p, cant }) => `
       <li class="item">
-        ${p.foto ? `<img class="item__foto" src="${esc(p.foto)}" alt="" width="60" height="60" loading="lazy">` : `<span class="item__foto" aria-hidden="true">${(categoria(p.categoria) || {}).icono || '🐾'}</span>`}
+        ${p.foto ? `<img class="item__foto" src="${esc(url(p.foto))}" alt="" width="60" height="60" loading="lazy">` : `<span class="item__foto" aria-hidden="true">${(categoria(p.categoria) || {}).icono || '🐾'}</span>`}
         <div>
           <p class="item__nombre">${esc(titulo(p))}</p>
           ${p.presentacion ? `<p class="item__pres">${esc(p.presentacion)}</p>` : ''}
@@ -1529,14 +1425,13 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
       if (mismo) mismo.focus(); else $('#carrito-panel').focus();
     }
 
-    const { suma, sinPrecio } = totales();
     $('#carrito-resumen').innerHTML = `
       <div><span>Productos</span><span>${n}</span></div>
       <div><span>Envío a domicilio</span><span><strong>Sin cargo</strong></span></div>
       <div class="resumen__total"><span>Total</span><span>${sinPrecio && !suma ? 'A confirmar' : plata(suma)}</span></div>
-      ${sinPrecio ? `<p class="resumen__nota">${sinPrecio === n || sinPrecio === ls.length ? 'Te confirmamos el precio por WhatsApp.' : `Falta sumar ${sinPrecio === 1 ? '1 producto' : sinPrecio + ' productos'} con precio a confirmar.`}</p>` : ''}`;
+      ${sinPrecio ? `<p class="resumen__nota">${sinPrecio === ls.length ? 'Te confirmamos el precio por WhatsApp.' : `Falta sumar ${sinPrecio === 1 ? '1 producto' : sinPrecio + ' productos'} con precio a confirmar.`}</p>` : ''}`;
 
-    // Mínimo para el envío gratis: solo si está cargado en CONFIG.envio.minimo
+    // Mínimo para el envío gratis: solo si está cargado en la pestaña Negocio.
     const minimo = $('#carrito-minimo');
     const m = Number(CONFIG.envio.minimo);
     if (m > 0 && ls.length) {
@@ -1573,7 +1468,9 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
   /* ---------- Formulario del pedido ---------- */
   function opcionesPago() {
     const lista = Array.isArray(CONFIG.pagos) && CONFIG.pagos.length ? CONFIG.pagos : ['Efectivo', 'Transferencia', 'Otro'];
-    $('#p-pago').insertAdjacentHTML('beforeend', lista.map((x, i) => `<label class="opcion"><input type="radio" name="pago" value="${esc(x)}"${i === 0 ? ' required' : ''}><span>${esc(x)}</span></label>`).join(''));
+    const marcado = ($('#p-pago input:checked') || {}).value;
+    $$('#p-pago .opcion').forEach(x => x.remove());
+    $('#p-pago').insertAdjacentHTML('beforeend', lista.map((x, i) => `<label class="opcion"><input type="radio" name="pago" value="${esc(x)}"${i === 0 ? ' required' : ''}${x === marcado ? ' checked' : ''}><span>${esc(x)}</span></label>`).join(''));
   }
 
   function marcarError(campo, mensaje) {
@@ -1594,8 +1491,6 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     $$('[aria-invalid]', form).forEach(el => el.removeAttribute('aria-invalid'));
     $$('.campo__error', form).forEach(el => { el.hidden = true; el.textContent = ''; });
   }
-  // Los errores de los fieldsets viven afuera del form en el turno
-  function limpiarErroresTurno() { limpiarErrores($('#turnos')); }
 
   function enviarPedido(ev) {
     ev.preventDefault();
@@ -1616,25 +1511,22 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
       avisar('Revisá los datos marcados');
       return;
     }
-    const mensaje = armarMensajePedido(datos);
-    const url = waLink(mensaje);
-    // Guardar último pedido y datos de entrega para la próxima
-    guardado.escribir(CLAVES.ultimo, { fecha: new Date().toISOString(), items: Array.from(carrito, ([id, cant]) => ({ id, cant })) });
+    const destino = waLink(armarMensajePedido(datos));
+    guardado.escribir(CLAVES.ultimo, { fecha: new Date().toISOString(), items: lineas().map(({ p, cant }) => ({ id: p.id, cant })) });
     guardado.escribir(CLAVES.datos, { nombre: datos.nombre, direccion: datos.direccion, entre: datos.entre, barrio: datos.barrio, pago: datos.pago });
     carrito.clear(); guardarCarrito();
-    $('#carrito-listo-link').href = url;
+    $('#carrito-listo-link').href = destino;
     $('#carrito-listo').hidden = false;
     $('#p-comentario').value = '';
-    PRODUCTOS.forEach(p => actualizarTarjeta(p.id));
+    actualizarTarjetas();
     pintarCarrito(); pintarRepetir();
     $('#carrito-listo-link').focus();
-    abrirWhatsApp(url);
+    abrirWhatsApp(destino);
   }
 
   function armarMensajePedido(datos) {
-    const ls = lineas();
     const filas = ['Hola Don Gato! Quiero hacer este pedido 🐾'];
-    for (const { p, cant } of ls) filas.push(`• ${cant} x ${titulo(p)}${p.presentacion ? ` (${p.presentacion})` : ''} — ${tienePrecio(p) ? plata(p.precio * cant) : 'precio a confirmar'}`);
+    for (const { p, cant } of lineas()) filas.push(`• ${cant} x ${titulo(p)}${p.presentacion ? ` (${p.presentacion})` : ''} — ${tienePrecio(p) ? plata(p.precio * cant) : 'precio a confirmar'}`);
     filas.push(`Total: ${textoTotal()}`);
     filas.push(`Nombre: ${datos.nombre}`);
     const entre = datos.entre ? datos.entre.replace(/^entre\s+/i, '') : '';
@@ -1662,7 +1554,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     return items.length ? { fecha: u.fecha, items } : null;
   }
   function pintarRepetir() {
-    const u = ultimoPedido();
+    const u = cargado ? ultimoPedido() : null;
     $('#repetir').hidden = !u;
     if (!u) return;
     const n = u.items.reduce((a, x) => a + x.cant, 0);
@@ -1675,7 +1567,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     const u = ultimoPedido(); if (!u) return;
     carrito = new Map(u.items.map(x => [x.id, x.cant]));
     guardarCarrito();
-    PRODUCTOS.forEach(p => actualizarTarjeta(p.id));
+    actualizarTarjetas();
     abrirCarrito();
     avisar('Cargamos tu último pedido');
   }
@@ -1688,7 +1580,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
   function enviarTurno(ev) {
     ev.preventDefault();
     const form = $('#form-turno');
-    limpiarErroresTurno();
+    limpiarErrores($('#turnos'));
     const datos = Object.fromEntries(new FormData(form).entries());
     for (const k of Object.keys(datos)) datos[k] = String(datos[k]).trim();
     const errores = [];
@@ -1728,26 +1620,65 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     return filas.join('\n');
   }
 
-  /* =================== Secciones armadas desde CONFIG =================== */
+  /* =================== Secciones que salen de la planilla =================== */
   function pintarEspecies() {
     $('#especies-botones').innerHTML = ESPECIES.map(e => `<button class="especie" type="button" data-especie="${e.id}" aria-pressed="false"><span class="especie__emoji" aria-hidden="true">${e.emoji}</span>${esc(e.nombre)}</button>`).join('');
   }
-  function pintarPromo() {
-    const pr = CONFIG.promo;
-    if (!pr || !pr.activa) return;
-    $('#promo').hidden = false;
-    $('#titulo-promo').textContent = pr.titulo;
-    $('#promo-texto').textContent = pr.texto;
-    $('#promo-lista').innerHTML = (pr.detalle || []).map(x => `<li>${esc(x)}</li>`).join('');
-    $('#promo-letra').textContent = pr.letraChica || '';
-    $('#promo-consultar').href = waLink(pr.mensaje);
+
+  function pintarPortada(po) {
+    if (!po) return;
+    const sec = $('#inicio');
+    if (po.titulo) $('#portada-titulo').textContent = po.titulo;
+    if (po.subtitulo) $('#portada-sub').textContent = po.subtitulo;
+    if (po.imagen) { const img = $('#portada-img'); if (img.getAttribute('src') !== url(po.imagen)) img.src = url(po.imagen); }
+    const globo = $('#portada-globo');
+    if ('globo' in po || po.titulo) { globo.textContent = po.globo || ''; globo.hidden = !po.globo; }
+    const fondo = po.fondo || '#78489A';
+    sec.style.backgroundColor = fondo;
+    const [r, g, b] = [1, 3, 5].map(i => parseInt(fondo.slice(i, i + 2), 16) / 255);
+    const luz = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    sec.classList.toggle('portada--clara', !po.imagenFondo && luz > 0.55);
+    sec.classList.toggle('sobre-oscuro', !sec.classList.contains('portada--clara'));
+    if (po.imagenFondo) sec.style.backgroundImage = `linear-gradient(rgba(23,18,28,.55), rgba(23,18,28,.55)), url("${url(po.imagenFondo)}")`;
+    else if (po.huellitas === false) sec.style.backgroundImage = 'none';
+    else sec.style.backgroundImage = '';
+    sec.classList.toggle('portada--foto', !!po.imagenFondo);
   }
+
+  function fechaCorta(iso) { if (!iso) return ''; const [y, m, d] = iso.split('-'); return `${Number(d)}/${Number(m)}`; }
+
+  function pintarPromos() {
+    const promos = Array.isArray(CONFIG.promos) ? CONFIG.promos : [];
+    $('#promo').hidden = !promos.length;
+    $('#promos').classList.toggle('promos--varias', promos.length > 1);
+    $('#promos').innerHTML = promos.map((pr, i) => {
+      const letra = [pr.letraChica, pr.hasta ? `Válida hasta el ${fechaCorta(pr.hasta)}.` : ''].filter(Boolean).join(' ');
+      return `<article class="promo__tarjeta sobre-oscuro" aria-labelledby="promo-titulo-${i}">
+        <span class="promo__cinta">${promos.length === 1 ? 'Promo del mes' : 'Promo'}</span>
+        ${pr.imagen ? `<img class="promo__banner" src="${esc(url(pr.imagen))}" alt="" loading="lazy" decoding="async">` : ''}
+        <div class="promo__cabeza">
+          ${pr.imagen ? '' : '<span class="promo__icono" aria-hidden="true">🎁</span>'}
+          <h3 class="titulo titulo--marca" id="promo-titulo-${i}">${esc(pr.titulo)}</h3>
+        </div>
+        ${pr.texto ? `<p class="promo__texto">${esc(pr.texto)}</p>` : ''}
+        ${pr.detalle && pr.detalle.length ? `<ul class="promo__lista">${pr.detalle.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+        ${letra ? `<p class="promo__letra">${esc(letra)}</p>` : ''}
+        <div class="promo__botones">
+          ${pr.buscar ? `<button class="btn btn--amarillo" type="button" data-promo-buscar="${esc(pr.buscar)}">${esc(pr.boton || 'Ver productos de la promo')}</button>` : ''}
+          <a class="btn btn--violeta" href="${esc(waLink('Hola Don Gato! Quería consultar por la promo: ' + pr.titulo))}" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+        </div>
+      </article>`;
+    }).join('');
+  }
+
   function pintarServicios() {
-    $('#servicios').innerHTML = CONFIG.servicios.filter(s => s.confirmado).map(s => `
-      <article class="servicio"><span class="servicio__icono" aria-hidden="true">${s.icono}</span><div><h3>${esc(s.nombre)}</h3>${s.texto ? `<p>${esc(s.texto)}</p>` : ''}</div></article>`).join('');
+    $('#servicios').innerHTML = (CONFIG.servicios || []).filter(s => s.confirmado !== false).map(s => `
+      <article class="servicio"><span class="servicio__icono" aria-hidden="true">${esc(s.icono || '🩺')}</span><div><h3>${esc(s.nombre)}</h3>${s.texto ? `<p>${esc(s.texto)}</p>` : ''}</div></article>`).join('');
     const u = CONFIG.urgencias;
-    if (u && u.texto) { $('#urgencias').hidden = false; $('#urgencias').innerHTML = `<span aria-hidden="true">🚑</span> ${esc(u.texto)}${u.telefono ? `: <a href="tel:${esc(u.telefono.replace(/[^\d+]/g, ''))}">${esc(u.telefono)}</a>` : ''}`; }
+    $('#urgencias').hidden = !(u && u.texto);
+    if (u && u.texto) $('#urgencias').innerHTML = `<span aria-hidden="true">🚑</span> ${esc(u.texto)}${u.telefono ? `: <a href="tel:${esc(String(u.telefono).replace(/[^\d+]/g, ''))}">${esc(u.telefono)}</a>` : ''}`;
   }
+
   function pintarFAQ() {
     const env = CONFIG.envio;
     const pagos = Array.isArray(CONFIG.pagos) && CONFIG.pagos.length ? CONFIG.pagos : null;
@@ -1756,29 +1687,86 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
       ['¿Cuánto tarda el envío?', env.demora ? `${env.demora} Hacé el pedido por WhatsApp y coordinamos el horario.` : 'Te lo confirmamos por WhatsApp cuando hacés el pedido.'],
       ['¿Cómo pago?', pagos ? `Podés pagar con ${pagos.slice(0, -1).join(', ').toLowerCase()}${pagos.length > 1 ? ' o ' : ''}${pagos[pagos.length - 1].toLowerCase()}.` : 'Cuando nos mandás el pedido te contamos las formas de pago y lo coordinamos por WhatsApp.'],
       ['¿Cómo pido turno?', 'Desde el formulario de turnos de esta página o escribiéndonos por WhatsApp. Te confirmamos el día y el horario por ahí.'],
-      CONFIG.urgencias && CONFIG.urgencias.texto ? ['¿Atienden urgencias?', CONFIG.urgencias.texto + (CONFIG.urgencias.telefono ? `. Número: ${CONFIG.urgencias.telefono}.` : '.')] : null, // [COMPLETAR] en CONFIG.urgencias
+      CONFIG.urgencias && CONFIG.urgencias.texto ? ['¿Atienden urgencias?', CONFIG.urgencias.texto + (CONFIG.urgencias.telefono ? `. Número: ${CONFIG.urgencias.telefono}.` : '.')] : null,
       ['¿Atienden aves, conejos y otros animales?', 'Sí, también trabajamos con aves, roedores, peces y más. Perros, gatos, gallinas, conejos, loros, erizos, hámsters y peces: 🐕🐈🐓🐇🦜🦔🐀🐠']
     ].filter(Boolean);
-    $('#faq').innerHTML = lista.map(([q, a]) => `<details><summary>${esc(q)}</summary><p class="respuesta">${esc(a)}</p></details>`).join('');
+    const abiertas = $$('#faq details[open] summary').map(s => s.textContent);
+    $('#faq').innerHTML = lista.map(([q, a]) => `<details${abiertas.includes(q) ? ' open' : ''}><summary>${esc(q)}</summary><p class="respuesta">${esc(a)}</p></details>`).join('');
     $('#paso-envio').textContent = env.demora ? `${env.demora} Sin costo de envío.` : 'Lo coordinamos por WhatsApp y te lo llevamos a tu casa.';
+  }
+
+  // Si cambian el WhatsApp en la planilla, se actualizan todos los botones fijos.
+  function actualizarLinksWhatsApp() {
+    $$('a[href^="https://wa.me/"]').forEach(a => { a.href = a.href.replace(/wa\.me\/\d+/, 'wa.me/' + CONFIG.whatsapp); });
+    $$('[data-whatsapp-visible]').forEach(el => { el.textContent = 'WhatsApp ' + CONFIG.whatsappVisible; });
+    if (CONFIG.frase) $$('[data-frase]').forEach(el => { el.textContent = CONFIG.frase; });
+  }
+
+  /* =================== Carga del catálogo =================== */
+  function aplicarDatos(d) {
+    if (!d || !Array.isArray(d.productos)) return false;
+    const neg = d.negocio || {};
+    if (neg.whatsapp) CONFIG.whatsapp = neg.whatsapp;
+    if (neg.whatsappVisible) CONFIG.whatsappVisible = neg.whatsappVisible;
+    if (neg.frase) CONFIG.frase = neg.frase;
+    if (neg.horarios) CONFIG.horarios = neg.horarios;
+    if (neg.envio) CONFIG.envio = Object.assign({ sinCargo: true }, neg.envio);
+    if ('pagos' in neg) CONFIG.pagos = neg.pagos;
+    if ('urgencias' in neg) CONFIG.urgencias = neg.urgencias;
+    CONFIG.promos = Array.isArray(d.promos) ? d.promos : [];
+    if (Array.isArray(d.servicios)) CONFIG.servicios = d.servicios;
+
+    PRODUCTOS = d.productos.map(p => ({
+      id: String(p.i), nombre: p.n, marca: p.m || '', especie: p.e && p.e.length ? p.e : ['perro', 'gato'],
+      categoria: categoria(p.c) ? p.c : 'varios', presentacion: p.p || '', precio: typeof p.$ === 'number' ? p.$ : null,
+      precioAnterior: typeof p.a === 'number' ? p.a : null, foto: p.f || '', etiqueta: p.t || '', destacado: !!p.d,
+      buscar: p.k || '', ejemplo: !!p.x
+    }));
+    porId = new Map(PRODUCTOS.map(p => [p.id, p]));
+    indice = new Map(PRODUCTOS.map(p => [p.id, textoBusqueda(p)]));
+    // Del carrito guardado quedan solo los productos que siguen en el catálogo.
+    const antes = carrito.size;
+    carrito = new Map(Array.from(carrito).filter(([id]) => porId.has(id)));
+    if (carrito.size !== antes) guardarCarrito();
+    cargado = true;
+
+    pintarPortada(d.portada);
+    pintarHorarios(); pintarEstado();
+    pintarPromos(); pintarServicios(); pintarFAQ();
+    opcionesPago(); completarDatosGuardados();
+    actualizarLinksWhatsApp();
+    pintarCatalogo(); pintarCarrito(); pintarRepetir();
+    return true;
+  }
+
+  async function cargarCatalogo({ forzar = false } = {}) {
+    const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    const corte = ctrl ? setTimeout(() => ctrl.abort(), 15000) : null;
+    try {
+      const r = await fetch((esArchivo ? CONFIG.sitio : '') + CONFIG.api + (forzar ? '?t=' + Date.now() : ''), { signal: ctrl ? ctrl.signal : undefined, headers: { Accept: 'application/json' } });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const d = await r.json();
+      if (!aplicarDatos(d)) throw new Error('Respuesta sin productos');
+      guardado.escribir(CLAVES.catalogo, { guardado: Date.now(), datos: d });
+    } catch (e) {
+      if (!cargado) pintarErrorCatalogo();
+    } finally { if (corte) clearTimeout(corte); }
   }
 
   /* =================== Eventos =================== */
   function eventos() {
-    // Altura real de la cabecera (para que los saltos no queden tapados)
     const cab = $('#cabecera');
     const medir = () => document.documentElement.style.setProperty('--alto-cabecera', cab.offsetHeight + 'px');
     medir();
     if ('ResizeObserver' in window) new ResizeObserver(medir).observe(cab); else window.addEventListener('resize', medir);
 
-    // Sumar / restar (tarjetas y carrito)
     document.addEventListener('click', ev => {
       const b = ev.target.closest('[data-accion]');
-      if (!b) return;
-      cambiarCantidad(b.dataset.id, b.dataset.accion === 'sumar' ? 1 : -1, { silencio: !!b.closest('#carrito') && b.dataset.accion === 'sumar' });
+      if (b) { cambiarCantidad(b.dataset.id, b.dataset.accion === 'sumar' ? 1 : -1, { silencio: !!b.closest('#carrito') && b.dataset.accion === 'sumar' }); return; }
+      const promo = ev.target.closest('[data-promo-buscar]');
+      if (promo) { $('#buscar').value = promo.dataset.promoBuscar; filtrar({ especie: 'todas', categoria: 'todas', busqueda: promo.dataset.promoBuscar }, { scroll: true }); }
     });
 
-    // Filtros
     $('#chips-especie').addEventListener('click', ev => { const b = ev.target.closest('[data-especie]'); if (b) filtrar({ especie: b.dataset.especie, categoria: 'todas' }); });
     $('#chips-categoria').addEventListener('click', ev => { const b = ev.target.closest('[data-categoria]'); if (b) filtrar({ categoria: b.dataset.categoria }); });
     $('#especies-botones').addEventListener('click', ev => { const b = ev.target.closest('[data-especie]'); if (!b) return; $('#buscar').value = ''; filtrar({ especie: b.dataset.especie, categoria: 'todas', busqueda: '' }, { scroll: true }); });
@@ -1790,7 +1778,6 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
       if (nueva) { const b = $('button, a', nueva); if (b) b.focus({ preventScroll: true }); }
     });
 
-    // Buscador de la cabecera
     let timer, yaBajo = false;
     $('#buscar').addEventListener('input', ev => {
       clearTimeout(timer);
@@ -1807,10 +1794,6 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
       $('#buscar').blur();
     });
 
-    // Promo
-    $('#promo-ver').addEventListener('click', () => { $('#buscar').value = CONFIG.promo.buscar || ''; filtrar({ especie: 'todas', categoria: 'todas', busqueda: CONFIG.promo.buscar || '' }, { scroll: true }); });
-
-    // Carrito
     $('#abrir-carrito').addEventListener('click', abrirCarrito);
     $('#barra-pedido').addEventListener('click', abrirCarrito);
     $('#carrito').addEventListener('click', ev => { if (ev.target.closest('[data-cerrar]')) cerrarCarrito(); if (ev.target.closest('[data-ir-tienda]')) { cerrarCarrito(); $('#tienda').scrollIntoView(); } });
@@ -1824,20 +1807,18 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
         else if (!ev.shiftKey && document.activeElement === ultimo) { ev.preventDefault(); primero.focus(); }
       }
     });
-    $('#vaciar').addEventListener('click', () => { carrito.clear(); guardarCarrito(); PRODUCTOS.forEach(p => actualizarTarjeta(p.id)); pintarCarrito(); avisar('Vaciaste el pedido'); $('#carrito-panel').focus(); });
+    $('#vaciar').addEventListener('click', () => { carrito.clear(); guardarCarrito(); actualizarTarjetas(); pintarCarrito(); avisar('Vaciaste el pedido'); $('#carrito-panel').focus(); });
     $('#form-pedido').addEventListener('submit', enviarPedido);
     $('#repetir-boton').addEventListener('click', repetirPedido);
 
-    // Turnos
     $('#form-turno').addEventListener('submit', enviarTurno);
     ['#t-nombre', '#t-mascota', '#t-especie', '#t-dia', '#p-nombre', '#p-direccion', '#p-barrio'].forEach(s => $(s).addEventListener('input', ev => { ev.target.removeAttribute('aria-invalid'); const e = ev.target.parentElement.querySelector('.campo__error'); if (e) e.hidden = true; }));
     $$('fieldset.opciones').forEach(fs => fs.addEventListener('change', () => { fs.removeAttribute('aria-invalid'); const e = document.getElementById(fs.getAttribute('aria-describedby')); if (e) e.hidden = true; }));
 
-    // Si el carrito cambia en otra pestaña
     window.addEventListener('storage', ev => {
-      if (ev.key !== CLAVES.carrito) return;
+      if (ev.key !== CLAVES.carrito || !cargado) return;
       carrito = new Map((guardado.leer(CLAVES.carrito, []) || []).filter(x => porId.has(x.id)).map(x => [x.id, x.cant]));
-      PRODUCTOS.forEach(p => actualizarTarjeta(p.id)); pintarCarrito();
+      actualizarTarjetas(); pintarCarrito();
     });
   }
 
@@ -1847,23 +1828,22 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     pintarEstado();
     setInterval(pintarEstado, 60 * 1000);
     pintarEspecies();
-    pintarPromo();
     pintarServicios();
     pintarFAQ();
     opcionesPago();
     completarDatosGuardados();
-    pintarCatalogo();
     pintarCarrito();
-    pintarRepetir();
     const hoy = new Date();
     $('#t-dia').min = fechaISO(hoy);
-    $('#t-dia-ayuda').textContent = gruposHorario().map(g => `${g.nombre}: ${g.texto.toLowerCase()}`).join(' · ');
     $('#anio').textContent = hoy.getFullYear();
-    // Mapa y "Cómo llegar" salen de CONFIG.direccionMapa
     $('#como-llegar').href = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(CONFIG.direccionMapa);
     const mapa = $('.mapa iframe');
     try { if (new URL(mapa.src).searchParams.get('q') !== CONFIG.direccionMapa) mapa.src = 'https://www.google.com/maps?q=' + encodeURIComponent(CONFIG.direccionMapa) + '&z=16&output=embed'; } catch (e) {}
     eventos();
+    // Primero lo último que se vio (abre al instante), después lo nuevo de la planilla.
+    const previo = guardado.leer(CLAVES.catalogo, null);
+    if (!(previo && aplicarDatos(previo.datos))) pintarEsqueleto();
+    cargarCatalogo();
   }
   iniciar();
 })();

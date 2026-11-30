@@ -16,34 +16,44 @@ dongato/
 └── tests/e2e.mjs         89 chequeos con Playwright
 ```
 
-## Dónde se cambia cada cosa
+## Dónde se cambia cada cosa: la planilla
 
-Todo está al principio de `index.html`, en el primer `<script>`:
+Don Gato edita todo en Google Sheets, sin tocar código:
+**Don Gato · Catálogo de la página**
+https://docs.google.com/spreadsheets/d/1BUxUclA6LWQ9ZOf9JwRdwXOTVpNbp9-7ZGWlQTTuH7k/edit
+(carpeta de Drive «Don Gato · Página web», cuenta trattoapp1, compartida «cualquiera con
+el link puede ver»; para que Don Gato edite hay que compartirla con su Gmail como editor).
 
-- `CONFIG`: WhatsApp, dirección, horarios, envío, pagos, urgencias, promo del mes
-  y servicios de la veterinaria (solo se ven los que tienen `confirmado: true`).
-- `CATEGORIAS` y `ESPECIES`.
-- `PRODUCTOS`: un renglón por producto. `precio: null` muestra "Precio a
-  confirmar"; con número (`18500`) suma en el carrito. `precioAnterior` mayor al
-  precio muestra la etiqueta "Oferta". `ejemplo: true` = producto de muestra.
+| Pestaña | Qué cambia en la página |
+|---|---|
+| Productos | El catálogo (código, nombre, marca, especie, categoría, presentación, precio, precio anterior, foto, etiqueta, destacado, visible). |
+| Precios | Pegan código + precio de su sistema y pisa el precio de Productos. |
+| Promos | Una promo por renglón, con fechas Desde/Hasta. |
+| Portada | Título, subtítulo, foto, color o foto de fondo. |
+| Negocio | WhatsApp, horarios, envío, formas de pago, urgencias. |
+| Servicios | Servicios de la veterinaria (Mostrar Sí/No). |
 
-El bloque JSON-LD del `<head>` (lo que lee Google) repite dirección, teléfono y
-horarios: si cambian, actualizarlo también.
+Cómo llega a la página: `api/catalogo.js` (función de Vercel) baja las pestañas como CSV,
+`api/_lib.js` las convierte (precios con formato argentino, links de Drive, especie y
+categoría adivinadas por el nombre si vienen vacías) y Vercel guarda la respuesta 60 s.
+La página guarda el último catálogo en el navegador: abre al instante y, si Google no
+responde, muestra lo último que vio. Las fotos de Drive pasan por `api/foto.js`.
 
-## Cómo funciona
+`/revisar` lista los renglones con problemas (sin nombre, precio raro, código repetido).
 
-- Carrito guardado en el navegador; el pedido sale por `wa.me/5491142165130`
-  con el mensaje armado. Después de mandarlo aparece "Repetir mi último pedido".
-- Turnos: formulario corto que valida domingos (cerrado) y sábados (solo mañana).
-- "Abierto ahora / Cerrado ahora" con la hora de Argentina y `CONFIG.horarios`.
-- Los botones de WhatsApp no usan `window.open` en el celular (el navegador de
-  Instagram lo bloquea).
+Si se recrea la planilla: cambiar `PLANILLA` y los `gid` en `api/catalogo.js`
+(o la variable de entorno `PLANILLA_ID`). `tools/armar-planilla.py` arma el Excel inicial.
+
+El bloque JSON-LD del `<head>` (lo que lee Google) repite dirección, teléfono y horarios:
+si cambian, actualizarlo también.
 
 ## Probar
 
 ```bash
 cd dongato && python3 -m http.server 8765        # en una terminal
-node dongato/tests/e2e.mjs                       # en otra, desde la raíz del repo
+node dongato/tests/lib.test.js                   # funciones que leen la planilla
+node dongato/tests/e2e.mjs                       # página (con datos guardados de la planilla)
+REAL=1 BASE=https://dongatobegui.vercel.app/ node dongato/tests/e2e.mjs   # sitio publicado
 python3 dongato/tools/archivo-unico.py           # rearma dongato-muestra.html
 ```
 

@@ -1,0 +1,1266 @@
+{
+ "CONFIG": {
+  "nombre": "Don Gato Veterinaria & Pet Shop",
+  "nombreCorto": "Don Gato",
+  "frase": "En Don Gato encontrás todo lo que necesitás para tus mascotas.",
+  "whatsapp": "5491142165130",
+  "whatsappVisible": "+54 9 11 4216-5130",
+  "direccion": "Calle 12 N° 4842",
+  "localidad": "Berazategui, Buenos Aires",
+  "codigoPostal": null,
+  "direccionMapa": "Don Gato Veterinaria Pet Shop, Calle 12 4842, Berazategui",
+  "instagram": "dongatobegui",
+  "instagramUrl": "https://www.instagram.com/dongatobegui",
+  "zonaHoraria": "America/Argentina/Buenos_Aires",
+  "horarios": {
+   "0": [],
+   "1": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "2": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "3": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "4": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "5": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "6": [
+    [
+     "09:00",
+     "13:00"
+    ]
+   ]
+  },
+  "envio": {
+   "sinCargo": true,
+   "zona": null,
+   "minimo": null,
+   "demora": "Te lo entregamos en el día."
+  },
+  "pagos": null,
+  "urgencias": null,
+  "promo": {
+   "activa": true,
+   "titulo": "Comedero de acero de regalo",
+   "texto": "Llevate un comedero de acero Royal Canin de regalo con la compra de alimentos seleccionados.",
+   "detalle": [
+    "Línea perros Mini, de 3 kg en adelante",
+    "Línea Veterinaria perros Small",
+    "Línea gatos, de 1,5 kg en adelante",
+    "Línea Veterinaria gatos"
+   ],
+   "letraChica": "Hasta agotar stock.",
+   "buscar": "Royal Canin",
+   "mensaje": "Hola Don Gato! Quería consultar por la promo del comedero de acero de regalo."
+  },
+  "servicios": [
+   {
+    "nombre": "Consultas",
+    "icono": "🩺",
+    "texto": "Para perros y gatos, y también aves, conejos, hámsters y otros compañeros.",
+    "confirmado": true
+   },
+   {
+    "nombre": "Vacunación",
+    "icono": "💉",
+    "texto": "Traé su libreta y la dejamos al día.",
+    "confirmado": true
+   },
+   {
+    "nombre": "Desparasitación",
+    "icono": "💊",
+    "texto": "Te decimos cada cuánto le toca según su edad y su peso.",
+    "confirmado": true
+   },
+   {
+    "nombre": "Cirugías",
+    "icono": "🏥",
+    "texto": "",
+    "confirmado": false
+   },
+   {
+    "nombre": "Castraciones",
+    "icono": "✂️",
+    "texto": "",
+    "confirmado": false
+   },
+   {
+    "nombre": "Peluquería",
+    "icono": "✂️",
+    "texto": "",
+    "confirmado": false
+   },
+   {
+    "nombre": "Baño",
+    "icono": "🛁",
+    "texto": "",
+    "confirmado": false
+   },
+   {
+    "nombre": "Análisis",
+    "icono": "🧪",
+    "texto": "",
+    "confirmado": false
+   },
+   {
+    "nombre": "Urgencias",
+    "icono": "🚑",
+    "texto": "",
+    "confirmado": false
+   },
+   {
+    "nombre": "Visitas a domicilio",
+    "icono": "🏠",
+    "texto": "",
+    "confirmado": false
+   }
+  ],
+  "dominio": "dongatobegui.vercel.app"
+ },
+ "ESPECIES": [
+  {
+   "id": "perro",
+   "nombre": "Perros",
+   "emoji": "🐕"
+  },
+  {
+   "id": "gato",
+   "nombre": "Gatos",
+   "emoji": "🐈"
+  },
+  {
+   "id": "aves",
+   "nombre": "Aves",
+   "emoji": "🦜"
+  },
+  {
+   "id": "roedores",
+   "nombre": "Roedores",
+   "emoji": "🐹"
+  },
+  {
+   "id": "peces",
+   "nombre": "Peces",
+   "emoji": "🐠"
+  },
+  {
+   "id": "otros",
+   "nombre": "Otros",
+   "emoji": "🦔"
+  }
+ ],
+ "CATEGORIAS": [
+  {
+   "id": "alimento",
+   "nombre": "Alimento",
+   "icono": "🥣",
+   "buscar": "comida balanceado"
+  },
+  {
+   "id": "snacks",
+   "nombre": "Snacks y premios",
+   "icono": "🦴",
+   "buscar": "premio golosina"
+  },
+  {
+   "id": "juguetes",
+   "nombre": "Juguetes",
+   "icono": "🧸",
+   "buscar": "juego jugar"
+  },
+  {
+   "id": "rascadores",
+   "nombre": "Rascadores",
+   "icono": "🐾",
+   "buscar": "rascador"
+  },
+  {
+   "id": "camas",
+   "nombre": "Camas y transportadoras",
+   "icono": "🛏️",
+   "buscar": "cucha transportadora"
+  },
+  {
+   "id": "paseo",
+   "nombre": "Paseo",
+   "icono": "🦮",
+   "buscar": "pasear"
+  },
+  {
+   "id": "higiene",
+   "nombre": "Higiene",
+   "icono": "🧼",
+   "buscar": "limpieza"
+  },
+  {
+   "id": "ropa",
+   "nombre": "Ropa",
+   "icono": "👕",
+   "buscar": "abrigo remera"
+  },
+  {
+   "id": "comederos",
+   "nombre": "Comederos y bebederos",
+   "icono": "💧",
+   "buscar": "plato"
+  },
+  {
+   "id": "farmacia",
+   "nombre": "Farmacia y recuperación",
+   "icono": "💊",
+   "buscar": "remedio medicamento cirugia"
+  },
+  {
+   "id": "habitat",
+   "nombre": "Jaulas y peceras",
+   "icono": "🏠",
+   "buscar": "jaula pecera acuario"
+  }
+ ],
+ "PRODUCTOS": [
+  {
+   "id": "rc-mini",
+   "nombre": "Alimento seco línea Mini",
+   "marca": "Royal Canin",
+   "especie": "perro",
+   "categoria": "alimento",
+   "presentacion": "Bolsas de 3 kg en adelante",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "",
+   "etiqueta": "Promo del mes",
+   "destacado": true
+  },
+  {
+   "id": "rc-gatos",
+   "nombre": "Alimento seco para gatos",
+   "marca": "Royal Canin",
+   "especie": "gato",
+   "categoria": "alimento",
+   "presentacion": "Bolsas de 1,5 kg en adelante",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "",
+   "etiqueta": "Promo del mes",
+   "destacado": true
+  },
+  {
+   "id": "rc-sobres",
+   "nombre": "Alimento húmedo en sobre",
+   "marca": "Royal Canin",
+   "especie": "perro",
+   "categoria": "alimento",
+   "presentacion": "Puppy Mini, Mini Adult, Medium Adult y Maxi Adult",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/rc-sobres.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "eukanuba-lata",
+   "nombre": "Alimento húmedo Adult 1+ con pollo",
+   "marca": "Eukanuba",
+   "especie": "perro",
+   "categoria": "alimento",
+   "presentacion": "Lata",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/eukanuba-lata.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "optimum-sobres",
+   "nombre": "Alimento húmedo en sobre",
+   "marca": "Optimum",
+   "especie": "perro",
+   "categoria": "alimento",
+   "presentacion": "Cachorros, adultos y razas pequeñas, sabor pollo",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/optimum-sobres.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "vitalcan-premium",
+   "nombre": "Premium en sobre",
+   "marca": "Vitalcan",
+   "especie": "perro",
+   "categoria": "alimento",
+   "presentacion": "Cachorro carne en salsa o adulto pollo en salsa",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/vitalcan-premium.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "pedigree-sobres",
+   "nombre": "Alimento húmedo en sobre",
+   "marca": "Pedigree",
+   "especie": "perro",
+   "categoria": "alimento",
+   "presentacion": "Adulto pollo en salsa o senior carne en salsa",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/pedigree-sobres.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "balanced-lata",
+   "nombre": "Balanced soufflé de carne",
+   "marca": "Vitalcan",
+   "especie": "perro",
+   "categoria": "alimento",
+   "presentacion": "Lata 340 g",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/balanced-lata.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "balanced-natural",
+   "nombre": "Balanced Natural Recipe grain free",
+   "marca": "Vitalcan",
+   "especie": "perro",
+   "categoria": "alimento",
+   "presentacion": "Puppy y Adult Dog",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/balanced-natural.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "monami-cat-bites",
+   "nombre": "Cat Bites",
+   "marca": "Mon Ami",
+   "especie": "gato",
+   "categoria": "snacks",
+   "presentacion": "50 g · pollo o carne",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/monami-cat-bites.webp",
+   "etiqueta": "Nuevo",
+   "destacado": true
+  },
+  {
+   "id": "golocan-higado",
+   "nombre": "Hígado crunchy vacuno",
+   "marca": "Golocan",
+   "especie": "gato",
+   "categoria": "snacks",
+   "presentacion": "Snack natural · 40 g",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/golocan-higado.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "monami-pollo",
+   "nombre": "Dog Treat sabor pollo grillé",
+   "marca": "Mon Ami",
+   "especie": "perro",
+   "categoria": "snacks",
+   "presentacion": "75 g",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/monami-pollo.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "monami-churrasquito",
+   "nombre": "Dog Treat sabor churrasquito",
+   "marca": "Mon Ami",
+   "especie": "perro",
+   "categoria": "snacks",
+   "presentacion": "75 g",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/monami-churrasquito.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "monami-dental",
+   "nombre": "Dental Milky",
+   "marca": "Mon Ami",
+   "especie": "perro",
+   "categoria": "snacks",
+   "presentacion": "Palitos dentales · 75 g · sabor leche",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/monami-dental.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "golocan-traquea",
+   "nombre": "Tráquea vacuna",
+   "marca": "Golocan",
+   "especie": "perro",
+   "categoria": "snacks",
+   "presentacion": "Snack natural · 4 unidades",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/golocan-traquea.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "eukanuba-treats",
+   "nombre": "Treats Reward Bones",
+   "marca": "Eukanuba",
+   "especie": "perro",
+   "categoria": "snacks",
+   "presentacion": "Bolsa 100 g",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/eukanuba-treats.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "pedigree-tasty-bites",
+   "nombre": "Tasty Bites",
+   "marca": "Pedigree",
+   "especie": "perro",
+   "categoria": "snacks",
+   "presentacion": "80 g · carne, pollo o salmón",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/pedigree-tasty-bites.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "varitas-gato",
+   "nombre": "Varitas con plumas y pompones",
+   "marca": "",
+   "especie": "gato",
+   "categoria": "juguetes",
+   "presentacion": "Un montón de modelos",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/varitas-gato.webp",
+   "etiqueta": "Nuevo",
+   "destacado": true
+  },
+  {
+   "id": "mordedores",
+   "nombre": "Mordedores de goma",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "juguetes",
+   "presentacion": "Varios modelos y colores",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/mordedores.webp",
+   "etiqueta": "Nuevo",
+   "destacado": false
+  },
+  {
+   "id": "juguete-soga",
+   "nombre": "Juguetes de soga",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "juguetes",
+   "presentacion": "Para morder y tironear · varios modelos",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/juguete-soga.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "pelota-soga",
+   "nombre": "Pelota de soga trenzada",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "juguetes",
+   "presentacion": "Cuerda reforzada",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/pelota-soga.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "pelota-dental",
+   "nombre": "Pelota dental",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "juguetes",
+   "presentacion": "Masajea las encías mientras juega",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/pelota-dental.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "peluches",
+   "nombre": "Peluches para perros",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "juguetes",
+   "presentacion": "Pez, jirafa, zorro y más modelos",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/peluches.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "lanza-pelotas",
+   "nombre": "Lanza pelotas",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "juguetes",
+   "presentacion": "Llega súper lejos",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/lanza-pelotas.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "lanzador-automatico",
+   "nombre": "Lanzador automático de pelotas",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "juguetes",
+   "presentacion": "Incluye 2 pelotas de tenis",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/lanzador-automatico.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "rascador-doble-uso",
+   "nombre": "Rascador doble uso 2 en 1",
+   "marca": "",
+   "especie": "gato",
+   "categoria": "rascadores",
+   "presentacion": "Cama + cucha, se usan juntos o separados",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/rascador-doble-uso.webp",
+   "etiqueta": "",
+   "destacado": true
+  },
+  {
+   "id": "rascador-palmera",
+   "nombre": "Rascador palmera",
+   "marca": "",
+   "especie": "gato",
+   "categoria": "rascadores",
+   "presentacion": "Con pompón colgante",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/rascador-palmera.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "rascador-circuito",
+   "nombre": "Rascador con circuito de pelotitas",
+   "marca": "",
+   "especie": "gato",
+   "categoria": "rascadores",
+   "presentacion": "Rascador + juego, todo en uno",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/rascador-circuito.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "rascador-carton",
+   "nombre": "Rascador de cartón",
+   "marca": "",
+   "especie": "gato",
+   "categoria": "rascadores",
+   "presentacion": "Con pelotita adentro",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/rascador-carton.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "cama-cueva",
+   "nombre": "Cama cueva",
+   "marca": "",
+   "especie": "gato",
+   "categoria": "camas",
+   "presentacion": "Plush y corderito · desmontable y lavable",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/cama-cueva.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "camas-moises",
+   "nombre": "Camas moisés",
+   "marca": "Coco",
+   "especie": "perro",
+   "categoria": "camas",
+   "presentacion": "Para perros chicos, medianos y grandes",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/camas-moises.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "colchoneta",
+   "nombre": "Colchoneta",
+   "marca": "Coco",
+   "especie": "perro",
+   "categoria": "camas",
+   "presentacion": "Fácil de limpiar · ideal para perros grandes",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/colchoneta.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "bolso-extensible",
+   "nombre": "Bolso transportador extensible",
+   "marca": "",
+   "especie": "gato",
+   "categoria": "camas",
+   "presentacion": "Se extiende para que viaje más cómodo",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/bolso-extensible.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "bolso-ventilado",
+   "nombre": "Bolso transportador compacto",
+   "marca": "",
+   "especie": "gato",
+   "categoria": "camas",
+   "presentacion": "Con aberturas de ventilación",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/bolso-ventilado.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "collares-hund",
+   "nombre": "Collares",
+   "marca": "Hund",
+   "especie": "perro",
+   "categoria": "paseo",
+   "presentacion": "Lisos, coloridos y estampados",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/collares-hund.webp",
+   "etiqueta": "Nuevo",
+   "destacado": true
+  },
+  {
+   "id": "pretales",
+   "nombre": "Pretales",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "paseo",
+   "presentacion": "Talles chicos, medianos y grandes · varios colores",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/pretales.webp",
+   "etiqueta": "",
+   "destacado": true,
+   "buscar": "arnes"
+  },
+  {
+   "id": "pretal-acolchado",
+   "nombre": "Pretal acolchado",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "paseo",
+   "presentacion": "Con manija para sostenerlo",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/pretal-acolchado.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "buscar": "arnes"
+  },
+  {
+   "id": "correa-airtag",
+   "nombre": "Correa con lugar para AirTag",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "paseo",
+   "presentacion": "Para pasear más tranquilo",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/correa-airtag.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "funda-airtag",
+   "nombre": "Funda porta AirTag para collar",
+   "marca": "",
+   "especie": [
+    "perro",
+    "gato"
+   ],
+   "categoria": "paseo",
+   "presentacion": "Rosa, celeste o violeta",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/funda-airtag.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "bozal",
+   "nombre": "Bozal canasto",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "paseo",
+   "presentacion": "Resistente y firme",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/bozal.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "pano-pet",
+   "nombre": "Paños sanitarios",
+   "marca": "Paño Pet",
+   "especie": "perro",
+   "categoria": "higiene",
+   "presentacion": "Mini 45 × 55 cm o Max 60 × 90 cm",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/pano-pet.webp",
+   "etiqueta": "",
+   "destacado": true,
+   "buscar": "pis pañal alfombra"
+  },
+  {
+   "id": "toallitas",
+   "nombre": "Toallitas húmedas",
+   "marca": "Paño Pet",
+   "especie": [
+    "perro",
+    "gato"
+   ],
+   "categoria": "higiene",
+   "presentacion": "Con aloe vera · pH neutro",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/toallitas.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "litera-bandeja",
+   "nombre": "Litera",
+   "marca": "",
+   "especie": "gato",
+   "categoria": "higiene",
+   "presentacion": "Bandeja sanitaria con pala",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/litera-bandeja.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "buscar": "piedras arena bandeja sanitaria"
+  },
+  {
+   "id": "litera-bordes-altos",
+   "nombre": "Litera con bordes altos",
+   "marca": "",
+   "especie": "gato",
+   "categoria": "higiene",
+   "presentacion": "Evita que salgan las piedras",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/litera-bordes-altos.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "buscar": "piedras arena bandeja sanitaria"
+  },
+  {
+   "id": "bano-cerrado",
+   "nombre": "Baño sanitario cerrado",
+   "marca": "",
+   "especie": "gato",
+   "categoria": "higiene",
+   "presentacion": "Con puerta · reduce olores",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/bano-cerrado.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "buscar": "piedras arena litera"
+  },
+  {
+   "id": "alfombra-arena",
+   "nombre": "Alfombra atrapa arena",
+   "marca": "",
+   "especie": "gato",
+   "categoria": "higiene",
+   "presentacion": "Se vacía en segundos",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/alfombra-arena.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "buscar": "piedras litera"
+  },
+  {
+   "id": "recogedor",
+   "nombre": "Pala recogedora",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "higiene",
+   "presentacion": "Para juntar en el patio sin agacharte",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/recogedor.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "buscar": "caca patio"
+  },
+  {
+   "id": "osspret",
+   "nombre": "Shampoos",
+   "marca": "Osspret",
+   "especie": "perro",
+   "categoria": "higiene",
+   "presentacion": "Con clorhexidina, perfumados, para pelaje negro y más",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/osspret.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "buscar": "baño"
+  },
+  {
+   "id": "dermosedan",
+   "nombre": "Shampoos dermatológicos",
+   "marca": "DermoSedan",
+   "especie": [
+    "perro",
+    "gato"
+   ],
+   "categoria": "higiene",
+   "presentacion": "Uso frecuente, piel sensible y cuidados específicos",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/dermosedan.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "buscar": "baño piel"
+  },
+  {
+   "id": "limpieza-seco",
+   "nombre": "Espumas de limpieza en seco",
+   "marca": "",
+   "especie": [
+    "perro",
+    "gato"
+   ],
+   "categoria": "higiene",
+   "presentacion": "Fauna Quick Foam, Silatox dip o Espuma Seca Pauldip",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/limpieza-seco.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "buscar": "shampoo seco baño"
+  },
+  {
+   "id": "bio-clin",
+   "nombre": "Bio Clin enjuague bucal",
+   "marca": "Holliday",
+   "especie": [
+    "perro",
+    "gato"
+   ],
+   "categoria": "higiene",
+   "presentacion": "250 ml · para el mal aliento",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/bio-clin.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "cepillos",
+   "nombre": "Cepillos de goma",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "higiene",
+   "presentacion": "Dos modelos · suaves y masajeadores",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/cepillos.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "guante",
+   "nombre": "Guante de cepillado",
+   "marca": "",
+   "especie": [
+    "perro",
+    "gato"
+   ],
+   "categoria": "higiene",
+   "presentacion": "Saca el pelo suelto mientras lo acariciás",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/guante.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "a-otra-parte",
+   "nombre": "Modificador de conducta",
+   "marca": "A Otra Parte",
+   "especie": [
+    "perro",
+    "gato"
+   ],
+   "categoria": "higiene",
+   "presentacion": "Concentrado, listo para usar o granulado",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/a-otra-parte.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "buscar": "repelente"
+  },
+  {
+   "id": "dog-out",
+   "nombre": "Repelente para perros y gatos",
+   "marca": "Dog Out",
+   "especie": [
+    "perro",
+    "gato"
+   ],
+   "categoria": "higiene",
+   "presentacion": "Aerosol o concentrado",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/dog-out.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "remera-playa",
+   "nombre": "Remera con filtro UV",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "ropa",
+   "presentacion": "Para los días de playa",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/remera-playa.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "camiseta-seleccion",
+   "nombre": "Camiseta de la Selección",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "ropa",
+   "presentacion": "Para alentar juntos",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/camiseta-seleccion.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "medias",
+   "nombre": "Medias antideslizantes",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "ropa",
+   "presentacion": "Suaves y con agarre",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/medias.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "crocs",
+   "nombre": "Crocs para perros",
+   "marca": "",
+   "especie": "perro",
+   "categoria": "ropa",
+   "presentacion": "Protegen las patitas del frío y del calor",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/crocs.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "fuente-agua",
+   "nombre": "Fuente de agua",
+   "marca": "",
+   "especie": "gato",
+   "categoria": "comederos",
+   "presentacion": "Silenciosa · mantiene el agua en movimiento",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/fuente-agua.webp",
+   "etiqueta": "",
+   "destacado": true
+  },
+  {
+   "id": "comedero-acero",
+   "nombre": "Comedero de acero",
+   "marca": "",
+   "especie": [
+    "perro",
+    "gato"
+   ],
+   "categoria": "comederos",
+   "presentacion": "Acero inoxidable",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "spotmax",
+   "nombre": "Pipeta antiparasitaria",
+   "marca": "Spotmax",
+   "especie": "perro",
+   "categoria": "farmacia",
+   "presentacion": "De 10 a 20, de 20 a 40 o de 40 a 60 kg",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/spotmax.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "buscar": "pulgas garrapatas"
+  },
+  {
+   "id": "malla-posquirurgica",
+   "nombre": "Malla posquirúrgica Ag+",
+   "marca": "Elastikan",
+   "especie": [
+    "perro",
+    "gato"
+   ],
+   "categoria": "farmacia",
+   "presentacion": "Evita que se lama o se toque la zona",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/malla-posquirurgica.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "body-posquirurgico",
+   "nombre": "Body posquirúrgico",
+   "marca": "Rascals",
+   "especie": "perro",
+   "categoria": "farmacia",
+   "presentacion": "Más comodidad durante la recuperación",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/body-posquirurgico.webp",
+   "etiqueta": "",
+   "destacado": false
+  },
+  {
+   "id": "cuello-inflable",
+   "nombre": "Cuello inflable",
+   "marca": "",
+   "especie": [
+    "perro",
+    "gato"
+   ],
+   "categoria": "farmacia",
+   "presentacion": "Liviano, no le tapa la vista",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "",
+   "etiqueta": "",
+   "destacado": false,
+   "buscar": "isabelino"
+  },
+  {
+   "id": "ej-alpiste",
+   "nombre": "Alpiste y mezcla de semillas",
+   "marca": "",
+   "especie": "aves",
+   "categoria": "alimento",
+   "presentacion": "Por kilo",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/ej-alpiste.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "ejemplo": true
+  },
+  {
+   "id": "ej-periquito",
+   "nombre": "Mezcla para periquitos",
+   "marca": "",
+   "especie": "aves",
+   "categoria": "alimento",
+   "presentacion": "Bolsa",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/ej-periquito.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "ejemplo": true
+  },
+  {
+   "id": "ej-jaula",
+   "nombre": "Jaula para canarios y periquitos",
+   "marca": "",
+   "especie": "aves",
+   "categoria": "habitat",
+   "presentacion": "Con comederos",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/ej-jaula.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "ejemplo": true
+  },
+  {
+   "id": "ej-viruta",
+   "nombre": "Viruta para jaulas",
+   "marca": "",
+   "especie": "roedores",
+   "categoria": "higiene",
+   "presentacion": "Bolsa",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/ej-viruta.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "ejemplo": true
+  },
+  {
+   "id": "ej-conejo",
+   "nombre": "Alimento para conejos",
+   "marca": "",
+   "especie": "roedores",
+   "categoria": "alimento",
+   "presentacion": "Bolsa",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/ej-conejo.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "ejemplo": true
+  },
+  {
+   "id": "ej-hamster",
+   "nombre": "Mezcla de semillas para hámsters",
+   "marca": "",
+   "especie": "roedores",
+   "categoria": "alimento",
+   "presentacion": "Bolsa",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/ej-hamster.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "ejemplo": true
+  },
+  {
+   "id": "ej-escamas",
+   "nombre": "Alimento en escamas",
+   "marca": "",
+   "especie": "peces",
+   "categoria": "alimento",
+   "presentacion": "Frasco",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/ej-peces-escamas.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "ejemplo": true
+  },
+  {
+   "id": "ej-pecera",
+   "nombre": "Pecera de vidrio",
+   "marca": "",
+   "especie": "peces",
+   "categoria": "habitat",
+   "presentacion": "Varios tamaños",
+   "precio": null,
+   "precioAnterior": null,
+   "foto": "fotos/ej-pecera.webp",
+   "etiqueta": "",
+   "destacado": false,
+   "ejemplo": true
+  }
+ ]
+}
