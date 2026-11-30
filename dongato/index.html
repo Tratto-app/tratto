@@ -830,12 +830,12 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
 
       <div class="turno ancla" id="turnos">
         <h3>Pedí tu turno</h3>
-        <p class="turno__bajada">Completalo en 30 segundos y nos llega por WhatsApp.</p>
+        <p class="turno__bajada">Completalo y nos llega por WhatsApp. Te respondemos con los días y horarios disponibles.</p>
         <form id="form-turno" novalidate>
           <div class="campos">
             <div class="campos campos--2">
               <div class="campo">
-                <label for="t-nombre">Tu nombre</label>
+                <label for="t-nombre">Nombre y apellido</label>
                 <input id="t-nombre" name="nombre" autocomplete="name" required>
               </div>
               <div class="campo">
@@ -866,21 +866,6 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
               <label class="opcion"><input type="radio" name="motivo" value="Otro"><span>Otro</span></label>
             </fieldset>
             <p class="campo__error" id="t-motivo-error" hidden></p>
-            <div class="campos campos--2">
-              <div class="campo">
-                <label for="t-dia">Día preferido</label>
-                <input id="t-dia" name="dia" type="date" required aria-describedby="t-dia-ayuda">
-                <p class="campo__ayuda" id="t-dia-ayuda"></p>
-              </div>
-              <div>
-                <fieldset class="opciones" id="t-franja" aria-describedby="t-franja-error">
-                  <legend>Turno</legend>
-                  <label class="opcion"><input type="radio" name="franja" value="mañana" required><span>Mañana</span></label>
-                  <label class="opcion"><input type="radio" name="franja" value="tarde"><span>Tarde</span></label>
-                </fieldset>
-                <p class="campo__error" id="t-franja-error" hidden></p>
-              </div>
-            </div>
             <div class="campo">
               <label for="t-comentario">Comentario <span class="opcional">(opcional)</span></label>
               <textarea id="t-comentario" name="comentario" rows="3" placeholder="Por ejemplo: le toca la antirrábica, o anda rascándose mucho"></textarea>
@@ -891,7 +876,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
             </button>
           </div>
         </form>
-        <p class="aclaracion"><span aria-hidden="true">🐾</span> Te confirmamos el turno por WhatsApp.</p>
+        <p class="aclaracion"><span aria-hidden="true">🐾</span> Te pasamos por WhatsApp los días y horarios disponibles.</p>
         <p class="aclaracion" id="urgencias" hidden></p>
       </div>
     </div>
@@ -1213,7 +1198,6 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     const grupos = gruposHorario();
     $('#tabla-horarios tbody').innerHTML = grupos.map(g => `<tr data-dias="${g.dias.join(',')}"><td>${esc(g.nombre)}</td><td>${esc(g.texto)}</td></tr>`).join('');
     $('#pie-horarios').textContent = grupos.filter(g => g.texto !== 'Cerrado').map(g => `${g.nombre}: ${g.texto}`).join(' · ');
-    $('#t-dia-ayuda').textContent = grupos.map(g => `${g.nombre}: ${g.texto.toLowerCase()}`).join(' · ');
   }
 
   /* =================== CARRITO (se guarda en el navegador) =================== */
@@ -1573,9 +1557,6 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
   }
 
   /* =================== TURNOS =================== */
-  const fechaISO = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-  const desdeISO = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
-  const atiende = (dia, franja) => franjasDe(dia).some(([a, b]) => franja === 'mañana' ? a < 14 * 60 : b > 14 * 60);
 
   function enviarTurno(ev) {
     ev.preventDefault();
@@ -1584,19 +1565,10 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     const datos = Object.fromEntries(new FormData(form).entries());
     for (const k of Object.keys(datos)) datos[k] = String(datos[k]).trim();
     const errores = [];
-    if (!datos.nombre) errores.push([$('#t-nombre'), 'Poné tu nombre.']);
+    if (!datos.nombre) errores.push([$('#t-nombre'), 'Poné tu nombre y apellido.']);
     if (!datos.mascota) errores.push([$('#t-mascota'), '¿Cómo se llama tu mascota?']);
     if (!datos.especie) errores.push([$('#t-especie'), 'Elegí la especie.']);
     if (!datos.motivo) errores.push([$('#t-motivo'), 'Elegí el motivo.']);
-    if (!datos.dia) errores.push([$('#t-dia'), 'Elegí un día.']);
-    else {
-      const f = desdeISO(datos.dia);
-      const hoy = desdeISO(fechaISO(new Date()));
-      if (f < hoy) errores.push([$('#t-dia'), 'Elegí un día de hoy en adelante.']);
-      else if (!franjasDe(f.getDay()).length) errores.push([$('#t-dia'), `Los ${plural(f.getDay())} está cerrado. Elegí otro día.`]);
-      else if (datos.franja && !atiende(f.getDay(), datos.franja)) errores.push([$('#t-franja'), `Los ${plural(f.getDay())} atendemos solo a la ${datos.franja === 'tarde' ? 'mañana' : 'tarde'}.`]);
-    }
-    if (!datos.franja) errores.push([$('#t-franja'), 'Elegí mañana o tarde.']);
     if (errores.length) {
       errores.forEach(([c, m]) => marcarError(c, m));
       const primero = errores[0][0];
@@ -1607,16 +1579,14 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
   }
 
   function armarMensajeTurno(d) {
-    const f = desdeISO(d.dia);
-    const dia = `${DIAS[f.getDay()]} ${f.getDate()}/${f.getMonth() + 1}`;
     const filas = [
       'Hola Don Gato! Quiero pedir un turno 🐾',
       `Nombre: ${d.nombre}`,
       `Mascota: ${d.mascota} (especie: ${d.especie.toLowerCase()})`,
-      `Motivo: ${d.motivo}`,
-      `Día preferido: ${dia} – turno ${d.franja}`
+      `Motivo: ${d.motivo}`
     ];
     if (d.comentario) filas.push(`Comentario: ${d.comentario}`);
+    filas.push('¿Qué días y horarios tienen?');
     return filas.join('\n');
   }
 
@@ -1686,7 +1656,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
       ['¿El envío tiene costo?', 'No, el envío a domicilio es sin cargo.' + (env.zona ? ` Llegamos a ${env.zona}.` : ' Pasanos tu dirección y te confirmamos si llegamos.') + (Number(env.minimo) > 0 ? ` Es para compras desde ${plata(Number(env.minimo))}.` : '')],
       ['¿Cuánto tarda el envío?', env.demora ? `${env.demora} Hacé el pedido por WhatsApp y coordinamos el horario.` : 'Te lo confirmamos por WhatsApp cuando hacés el pedido.'],
       ['¿Cómo pago?', pagos ? `Podés pagar con ${pagos.slice(0, -1).join(', ').toLowerCase()}${pagos.length > 1 ? ' o ' : ''}${pagos[pagos.length - 1].toLowerCase()}.` : 'Cuando nos mandás el pedido te contamos las formas de pago y lo coordinamos por WhatsApp.'],
-      ['¿Cómo pido turno?', 'Desde el formulario de turnos de esta página o escribiéndonos por WhatsApp. Te confirmamos el día y el horario por ahí.'],
+      ['¿Cómo pido turno?', 'Desde el formulario de turnos de esta página o escribiéndonos por WhatsApp. Te pasamos los días y horarios disponibles por ahí.'],
       CONFIG.urgencias && CONFIG.urgencias.texto ? ['¿Atienden urgencias?', CONFIG.urgencias.texto + (CONFIG.urgencias.telefono ? `. Número: ${CONFIG.urgencias.telefono}.` : '.')] : null,
       ['¿Atienden aves, conejos y otros animales?', 'Sí, también trabajamos con aves, roedores, peces y más. Perros, gatos, gallinas, conejos, loros, erizos, hámsters y peces: 🐕🐈🐓🐇🦜🦔🐀🐠']
     ].filter(Boolean);
@@ -1812,7 +1782,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     $('#repetir-boton').addEventListener('click', repetirPedido);
 
     $('#form-turno').addEventListener('submit', enviarTurno);
-    ['#t-nombre', '#t-mascota', '#t-especie', '#t-dia', '#p-nombre', '#p-direccion', '#p-barrio'].forEach(s => $(s).addEventListener('input', ev => { ev.target.removeAttribute('aria-invalid'); const e = ev.target.parentElement.querySelector('.campo__error'); if (e) e.hidden = true; }));
+    ['#t-nombre', '#t-mascota', '#t-especie', '#p-nombre', '#p-direccion', '#p-barrio'].forEach(s => $(s).addEventListener('input', ev => { ev.target.removeAttribute('aria-invalid'); const e = ev.target.parentElement.querySelector('.campo__error'); if (e) e.hidden = true; }));
     $$('fieldset.opciones').forEach(fs => fs.addEventListener('change', () => { fs.removeAttribute('aria-invalid'); const e = document.getElementById(fs.getAttribute('aria-describedby')); if (e) e.hidden = true; }));
 
     window.addEventListener('storage', ev => {
@@ -1834,7 +1804,6 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     completarDatosGuardados();
     pintarCarrito();
     const hoy = new Date();
-    $('#t-dia').min = fechaISO(hoy);
     $('#anio').textContent = hoy.getFullYear();
     $('#como-llegar').href = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(CONFIG.direccionMapa);
     const mapa = $('.mapa iframe');

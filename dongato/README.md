@@ -39,6 +39,22 @@ categoría adivinadas por el nombre si vienen vacías) y Vercel guarda la respue
 La página guarda el último catálogo en el navegador: abre al instante y, si Google no
 responde, muestra lo último que vio. Las fotos de Drive pasan por `api/foto.js`.
 
+## Excel base de Don Gato (`/subir`)
+
+Don Gato maneja un Excel base (Código, Rubro, Descripción, Marca, Costo, Precio, y la
+columna Especie que suman) que también cargan en su sistema. Para la página lo suben en
+**dongatobegui.vercel.app/subir** con la clave (variable `SUBIR_CLAVE` en Vercel):
+
+- El archivo se lee en el navegador (SheetJS). **La columna Costo no sale de la compu.**
+- Muestra un resumen antes de publicar: productos, precios que cambian, nuevos, los que salen,
+  códigos repetidos; si el archivo trae muchos menos productos que lo publicado, pide confirmar.
+- `api/subir.js` lo guarda en el Blob privado `dongato-catalogo` (`catalogo/base.json`) y
+  guarda la versión anterior (`catalogo/anterior.json`) para el botón «Volver a la versión anterior».
+- `api/catalogo.js` combina: productos y precios del Excel + lo de la pestaña Productos de la
+  planilla con el mismo código (foto, destacado, etiqueta, especie o categoría corregidas,
+  Visible = No para ocultar). Productos que están solo en la planilla también se muestran.
+- Especie: «Perro», «Gato», «Perro, Gato», «Todas»… Vacía = se adivina por la descripción.
+
 `/revisar` lista los renglones con problemas (sin nombre, precio raro, código repetido).
 
 Si se recrea la planilla: cambiar `PLANILLA` y los `gid` en `api/catalogo.js`

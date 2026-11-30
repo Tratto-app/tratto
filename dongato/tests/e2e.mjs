@@ -203,34 +203,26 @@ console.log('\n3. Pedido con precios a confirmar y botones de consulta');
 console.log('\n4. Turnos por WhatsApp');
 {
   const { ctx, page, wa } = await contexto(browser);
-  await page.clock.setFixedTime(new Date('2026-11-25T10:00:00-03:00'));
   await ir(page);
   await page.click('.portada a[href="#turnos"]');
+  check(await page.locator('#t-dia').count() === 0, 'sin día ni horario: las opciones las pasa Don Gato por WhatsApp');
+  check((await page.locator('label[for="t-nombre"]').innerText()) === 'Nombre y apellido', 'pide nombre y apellido');
   await page.click('#form-turno button[type="submit"]');
   check(await page.locator('#t-nombre').getAttribute('aria-invalid') === 'true' && wa.length === 0, 'el turno pide los datos obligatorios');
   check(await page.evaluate(() => document.activeElement.id) === 't-nombre', 'el foco va al primer dato que falta');
-  await page.fill('#t-nombre', 'Ana');
+  await page.fill('#t-nombre', 'Ana Gómez');
   await page.fill('#t-mascota', 'Lola');
   await page.selectOption('#t-especie', 'Perro');
   await page.check('input[name="motivo"][value="Vacuna"]');
-  await page.fill('#t-dia', '2026-11-29');
-  await page.check('input[name="franja"][value="mañana"]');
-  await page.click('#form-turno button[type="submit"]');
-  check((await page.locator('#t-dia-error').innerText()).includes('domingos está cerrado'), 'avisa que los domingos está cerrado');
-  await page.fill('#t-dia', '2026-11-28');
-  await page.check('input[name="franja"][value="tarde"]');
-  await page.click('#form-turno button[type="submit"]');
-  check((await page.locator('#t-franja-error').innerText()).includes('sábados atendemos solo a la mañana'), 'avisa que los sábados es solo a la mañana');
-  await page.fill('#t-dia', '2026-11-27');
   await page.fill('#t-comentario', 'le toca la antirrábica');
   await Promise.all([page.waitForURL(/wa\.me/), page.click('#form-turno button[type="submit"]')]);
   const esperado = [
     'Hola Don Gato! Quiero pedir un turno 🐾',
-    'Nombre: Ana',
+    'Nombre: Ana Gómez',
     'Mascota: Lola (especie: perro)',
     'Motivo: Vacuna',
-    'Día preferido: viernes 27/11 – turno tarde',
-    'Comentario: le toca la antirrábica'
+    'Comentario: le toca la antirrábica',
+    '¿Qué días y horarios tienen?'
   ].join('\n');
   check(wa.length === 1 && textoWA(wa[0]) === esperado, 'el mensaje del turno sale bien armado', '\n' + (wa[0] ? textoWA(wa[0]) : ''));
   console.log('\n' + textoWA(wa[0]).split('\n').map(l => '      ' + l).join('\n') + '\n');
@@ -443,6 +435,66 @@ console.log('\n11. Lo que se cambia en la planilla se ve en la página');
   check((await page.locator('#servicios').innerText()).includes('Peluquería'), 'servicios de la planilla');
   check(errores.length === 0, 'sin errores de JavaScript', errores.join(' | '));
   await ctx.close();
+}
+
+// ---------------------------------------------------------------------------
+console.log('\n12. Subir el Excel base de Don Gato');
+if (!REAL) {
+  const ctx = await browser.newContext({ viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true });
+  const pedidos = [];
+  let claveMala = false;
+  await ctx.route(/\/api\/subir/, async r => {
+    const cuerpo = JSON.parse(r.request().postData() || '{}');
+    pedidos.push(r.request().postData());
+    if (claveMala || cuerpo.clave !== 'clave-de-prueba') return r.fulfill({ status: 401, contentType: 'application/json', body: '{"error":"La clave no es correcta."}' });
+    if (cuerpo.accion === 'leer') return r.fulfill({ contentType: 'application/json', body: JSON.stringify({ ok: true, hayAnterior: true, actual: { archivo: 'viejo.xlsx', productos: [{ c: '1001', n: 'Royal Canin Mini Adult 3 kg', $: 40000 }, { c: '9999', n: 'Ya no está', $: 100 }, ...Array.from({ length: 30 }, (_, i) => ({ c: String(1008 + i), n: 'Collar', $: 3500 + 1008 + i }))] } }) });
+    if (cuerpo.accion === 'publicar') return r.fulfill({ contentType: 'application/json', body: JSON.stringify({ ok: true, cantidad: cuerpo.productos.length, subido: new Date().toISOString() }) });
+    r.fulfill({ status: 400, body: '{}' });
+  });
+  const page = await ctx.newPage();
+  const base = BASE.replace(/index\.html$/, '').replace(/\/$/, '');
+  await page.goto(base + '/subir.html', { waitUntil: 'load' });
+  // clave equivocada
+  await page.fill('#clave', 'otra');
+  await page.setInputFiles('#archivo', path.join(AQUI, 'excel-prueba.xlsx'));
+  await page.waitForSelector('#lectura .aviso--mal', { timeout: 20000 });
+  check((await page.locator('#lectura').innerText()).includes('La clave no es correcta'), 'con la clave equivocada no deja subir');
+  // clave buena
+  await page.fill('#clave', 'clave-de-prueba');
+  await page.setInputFiles('#archivo', path.join(AQUI, 'excel-prueba.xlsx'));
+  await page.waitForSelector('#paso-revisar:not([hidden])', { timeout: 20000 });
+  const lectura = await page.locator('#lectura').innerText();
+  check(/Descripción: columna «Descripcion»/.test(lectura) && /Precio: columna «Precio»/.test(lectura) && /Rubro/.test(lectura), 'reconoce las columnas de su Excel (con el título arriba)', lectura);
+  check(/Costo: columna «Costo» — no se sube/.test(lectura), 'avisa que el costo no se sube');
+  const resumen = await page.locator('#resumen').innerText();
+  check(/39\s*productos para publicar/.test(resumen), 'cuenta 39 productos (salta vacías y repetidos aparte)', resumen.slice(0, 200));
+  check(/1\s*sin precio/.test(resumen), 'cuenta los que no tienen precio');
+  check(/1\s*precios que cambian/.test(resumen) && /1\s*dejan de estar/.test(resumen), 'compara con lo publicado: precios que cambian y los que salen');
+  check(/Códigos repetidos/.test(resumen), 'avisa códigos repetidos');
+  check(/\$40\.000\s*\$45\.000/.test(resumen.replace(/\t/g, ' ')), 'muestra el precio de antes y el de ahora', JSON.stringify(resumen.slice(resumen.indexOf('Algunos'), resumen.indexOf('Algunos') + 120)));
+  await page.click('#publicar');
+  await page.waitForSelector('#resultado .aviso--ok', { timeout: 20000 });
+  check((await page.locator('#resultado').innerText()).includes('Publicamos 39 productos'), 'publica y confirma');
+  const enviado = pedidos[pedidos.length - 1];
+  const datos = JSON.parse(enviado);
+  check(!/costo/i.test(enviado) && !enviado.includes('31000') && !enviado.includes('20500'), 'el costo no sale de la computadora (ni la columna ni los valores)');
+  const rc = datos.productos.find(p => p.codigo === '1001');
+  const comedero = datos.productos.find(p => p.codigo === '1004');
+  check(rc && rc.precio === 45000 && rc.rubro === 'ALIMENTOS' && rc.especie === 'Perro', 'manda código, descripción, rubro, marca, precio y especie');
+  check(comedero && comedero.precio === 3000 && comedero.especie === 'Perro, Gato', 'precio escrito como texto "$ 3.000" y dos especies');
+  const sw = await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth);
+  check(sw, 'la página de subida entra en el celular sin scroll horizontal');
+  await ctx.close();
+} else if (process.env.SUBIR_CLAVE) {
+  const llamar = async cuerpo => { const r = await fetch(BASE.replace(/\/$/, '') + '/api/subir', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(cuerpo) }); return { estado: r.status, datos: await r.json() }; };
+  const mala = await llamar({ clave: 'equivocada', accion: 'leer' });
+  check(mala.estado === 401, 'en vivo: la clave equivocada no entra');
+  const leer = await llamar({ clave: process.env.SUBIR_CLAVE, accion: 'leer' });
+  check(leer.estado === 200 && leer.datos.ok, 'en vivo: la clave buena entra', JSON.stringify(leer.datos).slice(0, 200));
+  const prueba = await llamar({ clave: process.env.SUBIR_CLAVE, accion: 'probar', archivo: 'prueba.xlsx', productos: [{ codigo: 'T1', nombre: 'Producto de prueba', precio: 1000, costo: 1 }] });
+  check(prueba.estado === 200 && prueba.datos.ok, 'en vivo: guarda y vuelve a leer del almacenamiento privado', JSON.stringify(prueba.datos));
+  const get = await fetch(BASE.replace(/\/$/, '') + '/api/subir');
+  check(get.status === 405, 'en vivo: no se puede leer el listado sin clave');
 }
 
 await browser.close();

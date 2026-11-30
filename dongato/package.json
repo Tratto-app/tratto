@@ -1,0 +1,9 @@
+{
+  "name": "dongato",
+  "private": true,
+  "description": "Página de Don Gato Veterinaria & Pet Shop (sitio estático + funciones de Vercel)",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@vercel/blob": "2.9.0"
+  }
+}

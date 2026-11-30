@@ -234,11 +234,11 @@ function pares(filas) {
   return out;
 }
 
-function armarCatalogo(hojas, { ahora = new Date(), revisar = false } = {}) {
+function armarCatalogo(hojas, { ahora = new Date(), revisar = false, base = null } = {}) {
   const avisos = [];
   const avisar = (hoja, fila, texto) => { if (avisos.length < 500) avisos.push({ hoja, fila, texto }); };
 
-  // Precios (pestaña aparte para pegar la lista del sistema de gestión)
+  // Precios (pestaña opcional para pegar una lista de código y precio)
   const precios = new Map();
   if (hojas.precios) {
     for (const f of filasAObjetos(parseCSV(hojas.precios), { buscarEncabezado: ['codigo', 'cod', 'sku'] })) {
@@ -251,61 +251,113 @@ function armarCatalogo(hojas, { ahora = new Date(), revisar = false } = {}) {
     }
   }
 
-  // Productos
+  // Excel base de Don Gato (lo suben en /subir): código, descripción, rubro, marca, precio, especie.
+  // El costo nunca llega acá: se descarta en la computadora de quien sube el archivo.
+  const delExcel = new Map();
+  if (base && Array.isArray(base.productos)) {
+    for (const b of base.productos) {
+      const nombre = limpio(b && b.n);
+      if (!nombre) continue;
+      const codigo = limpio(b.c);
+      const clave = codigo ? codigo.toUpperCase() : 'SIN-CODIGO:' + slug(nombre);
+      if (delExcel.has(clave)) continue; // repetido en el Excel: queda el primero
+      delExcel.set(clave, {
+        codigo, nombre, marca: limpio(b.m), especie: limpio(b.e), categoria: limpio(b.r), presentacion: limpio(b.p),
+        precio: typeof b.$ === 'number' && b.$ > 0 ? Math.round(b.$ * 100) / 100 : aPrecio(b.$),
+        precioTexto: '', anteriorTexto: '', foto: '', etiqueta: '', destacado: '', visible: '', palabras: '',
+        hoja: 'Excel', fila: null, rubroDelExcel: true
+      });
+    }
+  }
+
+  // Planilla, pestaña Productos: una fila por producto. Si el código está en el Excel,
+  // la fila solo completa o corrige ese producto (foto, especie, destacado, etc.).
+  const desdeFila = f => ({
+    codigo: limpio(campo(f, 'codigo', 'cod', 'sku', 'codigo_de_barras')).replace(/^'/, ''),
+    nombre: campo(f, 'nombre', 'descripcion', 'producto', 'articulo_descripcion'),
+    marca: campo(f, 'marca'),
+    especie: campo(f, 'especie', 'especies', 'mascota', 'animal'),
+    categoria: campo(f, 'categoria', 'rubro', 'familia'),
+    presentacion: campo(f, 'presentacion', 'presentacion_tamano', 'tamano', 'peso'),
+    precio: null,
+    precioTexto: campo(f, 'precio', 'precio_venta', 'pvp'),
+    anteriorTexto: campo(f, 'precio_anterior', 'antes'),
+    foto: campo(f, 'foto', 'imagen', 'foto_link'),
+    etiqueta: limpio(campo(f, 'etiqueta')),
+    destacado: campo(f, 'destacado', 'destacar'),
+    visible: campo(f, 'visible', 'mostrar', 'publicar'),
+    palabras: campo(f, 'palabras_clave', 'buscar', 'sinonimos'),
+    hoja: 'Productos', fila: f._fila, rubroDelExcel: false
+  });
+  const filasProd = hojas.productos ? filasAObjetos(parseCSV(hojas.productos), { buscarEncabezado: ['nombre', 'descripcion', 'producto'] }) : [];
+  const codigosVistos = new Map();
+  const soloPlanilla = [];
+  for (const f of filasProd) {
+    const fila = desdeFila(f);
+    const cm = fila.codigo.toUpperCase();
+    if (fila.codigo && codigosVistos.has(cm)) avisar('Productos', f._fila, `El código ${fila.codigo} está repetido (también en la fila ${codigosVistos.get(cm)}).`);
+    if (fila.codigo && !codigosVistos.has(cm)) codigosVistos.set(cm, f._fila);
+    const delMismoCodigo = fila.codigo ? delExcel.get(cm) : null;
+    if (delMismoCodigo) {
+      for (const k of ['nombre', 'marca', 'especie', 'categoria', 'presentacion', 'anteriorTexto', 'foto', 'etiqueta', 'destacado', 'visible', 'palabras']) if (fila[k]) delMismoCodigo[k] = fila[k];
+      if (fila.categoria) delMismoCodigo.rubroDelExcel = false;
+      if (delMismoCodigo.precio == null && fila.precioTexto) delMismoCodigo.precioTexto = fila.precioTexto;
+      delMismoCodigo.hoja = 'Productos'; delMismoCodigo.fila = f._fila;
+      continue;
+    }
+    if (!fila.nombre) {
+      if (fila.codigo || fila.precioTexto) avisar('Productos', f._fila, delExcel.size ? `El código ${fila.codigo || '(vacío)'} no está en el Excel subido y la fila no tiene nombre: no se muestra.` : 'Falta el nombre: este producto no se muestra.');
+      continue;
+    }
+    soloPlanilla.push(fila);
+  }
+
   const productos = [];
   const usados = new Set();
-  const codigosVistos = new Map();
-  const filasProd = hojas.productos ? filasAObjetos(parseCSV(hojas.productos), { buscarEncabezado: ['nombre', 'descripcion', 'producto'] }) : [];
-  for (const f of filasProd) {
-    const nombre = campo(f, 'nombre', 'descripcion', 'producto', 'articulo_descripcion');
-    const codigo = limpio(campo(f, 'codigo', 'cod', 'sku', 'codigo_de_barras')).replace(/^'/, '');
-    if (!nombre) { if (codigo || campo(f, 'precio')) avisar('Productos', f._fila, 'Falta el nombre: este producto no se muestra.'); continue; }
-    if (!siNo(campo(f, 'visible', 'mostrar', 'publicar'), true)) continue;
-
-    const codMayus = codigo.toUpperCase();
-    let id = codigo || slug(nombre + ' ' + campo(f, 'presentacion'));
-    if (codigo && codigosVistos.has(codMayus)) avisar('Productos', f._fila, `El código ${codigo} está repetido (también en la fila ${codigosVistos.get(codMayus)}).`);
-    if (codigo) codigosVistos.set(codMayus, f._fila);
-    let base = id, k = 2;
-    while (usados.has(id.toUpperCase())) id = `${base}-${k++}`;
+  for (const s of [...delExcel.values(), ...soloPlanilla]) {
+    if (!siNo(s.visible, true)) continue;
+    const cm = s.codigo.toUpperCase();
+    let id = s.codigo || slug(s.nombre + ' ' + s.presentacion);
+    const idBase = id;
+    let k = 2;
+    while (usados.has(id.toUpperCase())) id = `${idBase}-${k++}`;
     usados.add(id.toUpperCase());
 
-    const textoPrecio = campo(f, 'precio', 'precio_venta', 'pvp');
-    let precio = aPrecio(textoPrecio);
-    let anterior = aPrecio(campo(f, 'precio_anterior', 'antes'));
-    if (textoPrecio && precio == null) avisar('Productos', f._fila, `El precio «${textoPrecio}» no se entiende como número.`);
-    const lista = codigo ? precios.get(codMayus) : null;
+    let precio = s.precio != null ? s.precio : aPrecio(s.precioTexto);
+    if (s.precio == null && s.precioTexto && precio == null) avisar(s.hoja, s.fila, `El precio «${s.precioTexto}» no se entiende como número.`);
+    let anterior = aPrecio(s.anteriorTexto);
+    const lista = s.codigo ? precios.get(cm) : null;
     if (lista) { if (lista.precio != null) precio = lista.precio; if (lista.anterior != null) anterior = lista.anterior; }
     if (anterior != null && (precio == null || anterior <= precio)) anterior = null;
 
-    const cat = categoriaDe(campo(f, 'categoria', 'rubro', 'familia'), nombre + ' ' + campo(f, 'presentacion'));
-    if (campo(f, 'categoria') && cat.adivinada) avisar('Productos', f._fila, `No reconozco la categoría «${campo(f, 'categoria')}»; la puse en ${CATEGORIAS.find(c => c.id === cat.id).nombre}.`);
+    const cat = categoriaDe(s.categoria, s.nombre + ' ' + s.presentacion);
+    if (s.categoria && cat.adivinada && !s.rubroDelExcel) avisar(s.hoja, s.fila, `No reconozco la categoría «${s.categoria}»; la puse en ${CATEGORIAS.find(c => c.id === cat.id).nombre}.`);
 
-    const fotoTexto = campo(f, 'foto', 'imagen', 'foto_link');
-    const foto = urlFoto(fotoTexto);
-    if (fotoTexto && !foto) avisar('Productos', f._fila, 'El link de la foto no es una imagen ni un link de Google Drive.');
+    const foto = urlFoto(s.foto);
+    if (s.foto && !foto) avisar(s.hoja, s.fila, 'El link de la foto no es una imagen ni un link de Google Drive.');
 
-    const etiqueta = limpio(campo(f, 'etiqueta'));
     const p = {
       i: id,
-      n: nombre,
-      m: campo(f, 'marca'),
-      e: especiesDe(campo(f, 'especie', 'especies', 'mascota', 'animal'), nombre + ' ' + campo(f, 'marca') + ' ' + campo(f, 'presentacion')),
+      n: s.nombre,
+      m: s.marca,
+      e: especiesDe(s.especie, s.nombre + ' ' + s.marca + ' ' + s.presentacion + ' ' + (s.rubroDelExcel ? s.categoria : '')),
       c: cat.id,
-      p: campo(f, 'presentacion', 'presentacion_tamano', 'tamano', 'peso'),
+      p: s.presentacion,
       $: precio,
       a: anterior,
       f: foto,
-      t: /^ejemplo$/i.test(etiqueta) ? '' : etiqueta,
-      d: siNo(campo(f, 'destacado', 'destacar'), false) ? 1 : 0,
-      k: campo(f, 'palabras_clave', 'buscar', 'sinonimos')
+      t: /^ejemplo$/i.test(s.etiqueta) ? '' : s.etiqueta,
+      d: siNo(s.destacado, false) ? 1 : 0,
+      k: s.palabras
     };
-    if (/^ejemplo$/i.test(etiqueta)) p.x = 1;
+    if (/^ejemplo$/i.test(s.etiqueta)) p.x = 1;
     for (const key of Object.keys(p)) if (p[key] === '' || p[key] == null) delete p[key];
     productos.push(p);
   }
-  if (lista_precios_sin_producto(precios, codigosVistos).length && revisar) {
-    for (const cod of lista_precios_sin_producto(precios, codigosVistos).slice(0, 50)) avisar('Precios', null, `El código ${cod} tiene precio pero no está en Productos.`);
+  if (revisar) {
+    const conProducto = new Set([...codigosVistos.keys(), ...delExcel.keys()]);
+    let n = 0;
+    for (const cod of precios.keys()) if (!conProducto.has(cod) && n++ < 50) avisar('Precios', null, `El código ${cod} tiene precio pero no está en Productos.`);
   }
 
   // Promos
@@ -390,14 +442,9 @@ function armarCatalogo(hojas, { ahora = new Date(), revisar = false } = {}) {
   }
 
   const out = { version: 1, actualizado: ahora.toISOString(), negocio, portada, promos, productos };
+  if (base && base.subido) out.excel = { archivo: base.archivo || '', subido: base.subido, cantidad: delExcel.size };
   if (servicios) out.servicios = servicios;
   if (revisar) out.avisos = avisos;
-  return out;
-}
-
-function lista_precios_sin_producto(precios, codigosVistos) {
-  const out = [];
-  for (const cod of precios.keys()) if (!codigosVistos.has(cod)) out.push(cod);
   return out;
 }
 

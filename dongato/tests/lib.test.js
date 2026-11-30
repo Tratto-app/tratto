@@ -113,6 +113,37 @@ t('armado completo del catálogo', () => {
   assert.ok(/ZZZ tiene precio pero no está/.test(textos), 'avisa precio sin producto');
 });
 
+t('Excel subido + planilla (fotos y extras por código)', () => {
+  const base = { archivo: 'Lista base.xlsx', subido: '2026-12-01T12:00:00Z', productos: [
+    { c: '1001', n: 'Royal Canin Mini Adult 3 kg', r: 'ALIMENTOS', m: 'Royal Canin', $: 45000, e: 'Perro' },
+    { c: '1002', n: 'Piedras sanitarias 4 kg', r: 'ACCESORIOS', m: 'Pipicat', $: 6500, e: '' },
+    { c: '1003', n: 'Comedero acero', r: 'ACCESORIOS', m: '', $: 3000, e: 'Perro, Gato' },
+    { c: '1004', n: 'Producto viejo', r: '', m: '', $: 100, e: '' },
+    { c: '1001', n: 'Repetido', r: '', m: '', $: 1, e: '' }
+  ] };
+  const productos = [
+    'Código,Nombre,Marca,Especie,Categoría,Presentación,Precio,Precio anterior,Foto,Etiqueta,Destacado,Visible',
+    '1001,,,,,,,52000,fotos/rc.webp,Promo del mes,Sí,',
+    '1004,,,,,,,,,,,No',
+    'EXTRA-1,Producto solo de la planilla,,Gato,Juguetes,,900,,,,,'
+  ].join('\n');
+  const c = L.armarCatalogo({ productos }, { base, revisar: true });
+  const ids = c.productos.map(p => p.i);
+  assert.deepStrictEqual(ids, ['1001', '1002', '1003', 'EXTRA-1'], ids.join(','));
+  const [rc, piedras, comedero] = c.productos;
+  assert.strictEqual(rc.n, 'Royal Canin Mini Adult 3 kg', 'el nombre sale del Excel');
+  assert.strictEqual(rc.$, 45000, 'el precio sale del Excel');
+  assert.strictEqual(rc.a, 52000, 'precio anterior de la planilla');
+  assert.strictEqual(rc.f, 'fotos/rc.webp'); assert.strictEqual(rc.d, 1); assert.strictEqual(rc.t, 'Promo del mes');
+  assert.strictEqual(rc.c, 'alimento', 'rubro ALIMENTOS → Alimento');
+  assert.deepStrictEqual(piedras.e, ['gato'], 'especie vacía: se adivina por la descripción');
+  assert.strictEqual(piedras.c, 'higiene', 'rubro ACCESORIOS: se adivina por la descripción');
+  assert.deepStrictEqual(comedero.e, ['gato', 'perro'], 'dos especies separadas por coma');
+  assert.ok(!c.avisos.some(a => /ACCESORIOS/.test(a.texto)), 'no avisa por rubros del Excel');
+  assert.strictEqual(c.excel.cantidad, 4);
+  assert.ok(!JSON.stringify(c).toLowerCase().includes('costo'));
+});
+
 t('3.500 productos se arman rápido', () => {
   const filas = ['Código,Nombre,Marca,Especie,Categoría,Presentación,Precio'];
   const nombres = ['Alimento perro adulto', 'Piedras sanitarias', 'Pelota de goma', 'Collar regulable', 'Snack dental', 'Alpiste canario', 'Cama moisés'];
