@@ -24,7 +24,11 @@
   .btn--borde { background: #fff; }
   .btn[disabled] { opacity: .5; cursor: not-allowed; }
   .archivo { display: block; border: 2px dashed var(--violeta); border-radius: 14px; padding: 22px 14px; text-align: center; background: var(--claro); cursor: pointer; font-weight: 700; }
-  .archivo input { display: block; margin: 10px auto 0; max-width: 100%; }
+  .archivo input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+  .archivo:focus-within { outline: 3px solid var(--negro); outline-offset: 3px; }
+  .archivo__boton { display: inline-flex; align-items: center; min-height: 46px; margin-top: 10px; padding: 8px 18px; border-radius: 999px; border: 2px solid var(--negro); background: var(--amarillo); font-weight: 800; }
+  .archivo__nombre { display: block; margin-top: 8px; font-weight: 600; color: var(--suave); overflow-wrap: anywhere; }
+  .archivo { position: relative; }
   .chico { color: var(--suave); font-size: .92rem; }
   .tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 12px 0; }
   .tarjeta { background: var(--claro); border-radius: 12px; padding: 12px; }
@@ -59,7 +63,9 @@
 
   <section class="paso">
     <h2><span>2</span>Elegir el archivo</h2>
-    <label class="archivo" for="archivo">Tocá acá y elegí el Excel (.xlsx, .xls o .csv)
+    <label class="archivo" for="archivo">Tocá acá y elegí el Excel (.xlsx, .xls o .csv)<br>
+      <span class="archivo__boton" aria-hidden="true">Elegir archivo</span>
+      <span class="archivo__nombre" id="nombre-archivo">Ningún archivo elegido</span>
       <input id="archivo" type="file" accept=".xlsx,.xls,.xlsm,.csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel,text/csv">
     </label>
     <div id="lectura"></div>
@@ -199,6 +205,7 @@
 
   $('#archivo').addEventListener('change', async ev => {
     const archivo = ev.target.files[0];
+    $('#nombre-archivo').textContent = archivo ? archivo.name : 'Ningún archivo elegido';
     $('#paso-revisar').hidden = true;
     $('#resultado').innerHTML = '';
     $('#publicar').disabled = true;
