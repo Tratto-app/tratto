@@ -75,8 +75,12 @@ Herramientas: Gmail (`send_message`, `search_threads`, `get_thread`,
 Firecrawl (`firecrawl_search`, `firecrawl_scrape`) y lectura gratis de
 páginas (`curl`, `r.jina.ai`). **Firecrawl es pago desde el 9/10/2026: 5.000
 créditos por mes**, y el fundador pidió "usarlo al máximo, que no quede un
-crédito" (sección 2b). Si falta Gmail o Firecrawl, no envíes ni inventes
-direcciones: dejá un item `alerta` y terminá.
+crédito" (sección 2b). **Cuando Firecrawl se quede sin créditos (01/12/2026),
+no se usa más y se pasa a Composio** con las herramientas y el tope de 1 dólar
+por día de `CLAUDE.md` (sección "Firecrawl se termina: pasar a Composio"). Con
+Composio el límite del día es ese tope, no `presupuesto_hoy`; la meta de mails
+no cambia. Si falta Gmail, o si Firecrawl no tiene créditos y Composio no tiene
+saldo, no envíes ni inventes direcciones: dejá un item `alerta` y terminá.
 
 ## 0. Frenos (antes de enviar nada)
 

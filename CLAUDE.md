@@ -85,6 +85,30 @@ menciones: esas respuestas quedan listas para pegar. No se sigue gente, no se
 dan "me gusta" ni se responde en masa a quien no nos mencionó (reglas de X
 para cuentas automatizadas).
 
+## Firecrawl se termina: pasar a Composio (fundador, 01/12/2026)
+
+"Cuando me quede sin límite en Firecrawl no lo uses más y paso a Composio."
+Mientras Firecrawl tenga créditos, se sigue usando como siempre. Cuando
+responda que no quedan créditos (error de créditos insuficientes o de pago),
+desde ese momento no se usa más, tampoco cuando se renueve el plan (día 9 de
+cada mes), salvo que el fundador lo pida. Todo lo que lo usaba (prospección de
+proveedores, búsqueda de clientes para sus páginas web, radar viral, SEO local)
+pasa a Composio (`COMPOSIO_SEARCH_TOOLS`):
+
+- Búsquedas web: las de GetAnyAPI (por ejemplo `GETANYAPI_GOOGLE_SEARCH_100`)
+  o `APIFY_SEARCH_GOOGLE`.
+- Leer una página: primero gratis con `curl`; si no alcanza,
+  `GETANYAPI_WEB_SCRAPE`.
+- Perfiles de Instagram: `GETANYAPI_GET_INSTAGRAM_PROFILE`, y
+  `GETANYAPI_INSTAGRAM_PROFILE_CONTACT` para el teléfono y el mail del botón de
+  contacto.
+
+Composio descuenta cada uso del saldo que carga el fundador: tope de 1 dólar
+por día entre todas las tareas, y al terminar se le dice en una línea cuánto
+se gastó. Si el saldo está en cero, no se reemplaza por otra herramienta paga:
+se deja una alerta y se le pasa el link para cargar saldo
+(https://dashboard.composio.dev/~/org/connect/team/budget?add-funds=true).
+
 ## Mapa del código (graphify): el mismo para Claude y Codex
 
 Claude y Codex usan el mismo mapa del proyecto. Se arma con
