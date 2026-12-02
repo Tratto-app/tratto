@@ -1,0 +1,152 @@
+[
+ {
+  "efecto": "tic",
+  "t": 0.7,
+  "db": -19
+ },
+ {
+  "efecto": "tic",
+  "t": 1.4,
+  "db": -19
+ },
+ {
+  "efecto": "latigazo",
+  "t": 3.3,
+  "db": -19
+ },
+ {
+  "efecto": "golpe",
+  "t": 4.48,
+  "db": -13
+ },
+ {
+  "efecto": "ladrido",
+  "t": 4.63,
+  "db": -15
+ },
+ {
+  "efecto": "latigazo",
+  "t": 8.43,
+  "db": -18
+ },
+ {
+  "efecto": "ladrido",
+  "t": 10.15,
+  "db": -16
+ },
+ {
+  "efecto": "campanita",
+  "t": 11.61,
+  "db": -15
+ },
+ {
+  "efecto": "campanita",
+  "t": 11.96,
+  "db": -17
+ },
+ {
+  "efecto": "crujido",
+  "t": 12.11,
+  "db": -16
+ },
+ {
+  "efecto": "apagado",
+  "t": 13.79,
+  "db": -17
+ },
+ {
+  "efecto": "latigazo",
+  "t": 14.88,
+  "db": -19
+ },
+ {
+  "efecto": "sello",
+  "t": 15.78,
+  "db": -14
+ },
+ {
+  "efecto": "acierto",
+  "t": 16.13,
+  "db": -18
+ },
+ {
+  "efecto": "pop",
+  "t": 17.52,
+  "db": -16
+ },
+ {
+  "efecto": "campanita",
+  "t": 17.72,
+  "db": -18
+ },
+ {
+  "efecto": "latigazo",
+  "t": 20.92,
+  "db": -19
+ },
+ {
+  "efecto": "latigazo",
+  "t": 21.87,
+  "db": -17
+ },
+ {
+  "efecto": "pop",
+  "t": 22.42,
+  "db": -15
+ },
+ {
+  "efecto": "latigazo",
+  "t": 22.62,
+  "db": -19
+ },
+ {
+  "efecto": "golpe",
+  "t": 23.52,
+  "db": -16
+ },
+ {
+  "efecto": "ladrido",
+  "t": 24.07,
+  "db": -15
+ },
+ {
+  "efecto": "golpe",
+  "t": 25.62,
+  "db": -14
+ },
+ {
+  "efecto": "tic",
+  "t": 9.16,
+  "db": -14
+ },
+ {
+  "efecto": "tic",
+  "t": 9.3,
+  "db": -14
+ },
+ {
+  "efecto": "tic",
+  "t": 9.44,
+  "db": -14
+ },
+ {
+  "efecto": "tic",
+  "t": 9.58,
+  "db": -14
+ },
+ {
+  "efecto": "tic",
+  "t": 9.72,
+  "db": -14
+ },
+ {
+  "efecto": "tic",
+  "t": 9.86,
+  "db": -14
+ },
+ {
+  "efecto": "tic",
+  "t": 10,
+  "db": -14
+ }
+]
