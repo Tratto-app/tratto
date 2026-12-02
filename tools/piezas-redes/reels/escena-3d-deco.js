@@ -23,7 +23,7 @@ window.ESCENA3D = (function () {
   const PUERTA = { z0: -0.6, ancho: 0.9, alto: 2.05 };   // en la pared derecha; bisagra en z0, se abre hacia adentro
   const PERRO0 = { x: -1.0, z: 0.3 }, ASIENTO = { x: 0.2, z: SOFA.z + 0.08 };
   const V1 = { x: 1.55, z: 0.1 }, V2 = { x: 2.0, z: 0.55 };
-  const DECO = { x: 1.2, z: 1.0 };
+  const DECO = { x: 1.05, z: -0.5 };
   const YO = { x: 1.95, z: -0.7 };
 
   function tiempos() {
@@ -201,7 +201,7 @@ window.ESCENA3D = (function () {
       mira = V(0.35, 0.9, -0.1); pos = mira.clone().add(V(0.3 * z, 5.4 * z, 12.8 * z));
     } else {                                      // 7. remate: el perro en el sillón, con anteojos
       const g = k.suave((t - P.rem) / 0.8);
-      const a = { m: V(0.35, 0.9, -0.1), o: V(0.3, 5.4, 12.3) }, b = { m: V(ASIENTO.x, 1.05, ASIENTO.z + 0.1), o: V(0.0, 2.5, 4.4) };
+      const a = { m: V(0.35, 0.9, -0.1), o: V(0.3, 5.4, 12.3) }, b = { m: V(ASIENTO.x - 0.1, 1.05, ASIENTO.z + 0.1), o: V(-0.2, 2.5, 4.4) };
       mira = a.m.clone().lerp(b.m, g); pos = mira.clone().add(a.o.clone().lerp(b.o, g));
     }
     cam.position.copy(pos); cam.lookAt(mira); cam.updateProjectionMatrix(); cam.updateMatrixWorld();
@@ -293,11 +293,11 @@ window.ESCENA3D = (function () {
       {
         const cae = k.clamp((t - P.violeta) / 0.32);
         const yCae = t < P.violeta ? 6 : 2.2 * (1 - cae * cae);
-        const ySale = t > P.magia ? 3.2 * k.suave((t - P.magia) / 0.5) : 0;
-        funda.position.set(SOFA.x, yCae + ySale, SOFA.z);
+        const sale = t > P.magia ? k.suave((t - P.magia) / 0.4) : 0;
+        funda.position.set(SOFA.x, yCae + 0.5 * sale, SOFA.z);
         const aplasta = t >= P.violeta + 0.32 && t < P.violeta + 0.6 ? 1 - 0.12 * Math.sin(Math.PI * (t - P.violeta - 0.32) / 0.28) : 1;
-        funda.scale.set(1, aplasta, 1);
-        funda.visible = t >= P.violeta - 0.05 && t < P.magia + 0.5;
+        funda.scale.set(Math.max(0.001, 1 - sale), Math.max(0.001, aplasta * (1 - sale)), Math.max(0.001, 1 - sale));
+        funda.visible = t >= P.violeta - 0.05 && t < P.magia + 0.42;
         const sofaCol = new k.THREE.Color('#A9A39A').lerp(new k.THREE.Color('#6E9C86'), mg);
         const almCol = new k.THREE.Color('#B5AFA5').lerp(new k.THREE.Color('#8FB59F'), mg);
         sofaMats.forEach((mm, i) => mm.color.copy(i < 4 ? sofaCol : almCol));
@@ -330,7 +330,7 @@ window.ESCENA3D = (function () {
 
       // ---- vos ----
       U.cadera.position.set(0, 0.92, 0); U.cadera.rotation.set(0, 0, 0);
-      const L2 = { x: 1.85, z: -0.75 }, L3 = { x: -0.55, z: -1.2 }, L4 = { x: 0.8, z: 0.35 }, L5 = { x: -1.4, z: -0.8 };
+      const L2 = { x: 1.85, z: -0.75 }, L3 = { x: -0.55, z: -1.2 }, L4 = { x: 0.45, z: -0.15 }, L5 = { x: -1.4, z: -0.8 };
       if (t < P.f2) {                                   // mirás el living gris y te frotás las manos
         ubicar(yo, YO.x, YO.z, -0.6);
         if (t < 1.6) k.pose(yo, { cabezaY: 0.5 * Math.sin(t * 2.2) });
@@ -420,8 +420,9 @@ window.ESCENA3D = (function () {
       // ---- la persona de decoración ----
       deco.visible = t >= P.llega;
       {
-        const mm = ruta(t, P.llega, P.magia - 0.25, [afuera, umbral, { x: 1.0, z: -0.3 }, DECO]);
-        ubicar(deco, mm.x, mm.z, mm.andando ? mm.rumbo : mirar(DECO, SOFA.x, SOFA.z));
+        const FONDO_DER = { x: 1.8, z: -1.0 };            // después se corre al fondo, al lado de la planta
+        const mm = t < P.f6 ? ruta(t, P.llega, P.magia - 0.25, [afuera, umbral, DECO]) : ruta(t, P.f6, P.f6 + 0.7, [DECO, FONDO_DER]);
+        ubicar(deco, mm.x, mm.z, mm.andando ? mm.rumbo : (t < P.f6 ? mirar(DECO, SOFA.x, SOFA.z) : mirar(FONDO_DER, 0.3, 1.5)));
         if (mm.andando) k.pose(deco, { caminar: 1, paso: mm.paso });
         else if (t < P.magia + 0.5) k.pose(deco, { aplaudir: (t - P.magia + 0.5) * 0.6 });
         else if (t >= P.f6) k.pose(deco, { saludo: t });
@@ -433,14 +434,14 @@ window.ESCENA3D = (function () {
       camara(t);
 
       // ---- carteles y textos ----
-      etqSillon.animar(t, P.violeta2 + 0.1, P.f3 + 0.05, { x: SOFA.x + 0.6, y: 0.95, z: SOFA.z + 0.2 }, 60, -330);
+      etqSillon.animar(t, P.violeta2 + 0.1, P.f3 + 0.05, { x: SOFA.x + 0.4, y: 0.95, z: SOFA.z + 0.2 }, -40, -330);
       etqCuadros.animar(t, P.torcidos + 0.15, P.f4 + 0.05, { x: 1.55, y: 1.45, z: FONDO.z + 0.12 }, -40, 380);
       vis2.updateMatrixWorld(true);
       const pv = new V3(); U2.cuello.localToWorld(pv.set(0, 0.3, 0.2));
       etqAnteojos.animar(t, P.anteojos + 0.35, P.f5 + 0.05, pv, -60, 330);
       perro.updateMatrixWorld(true);
       const pp = new V3(); UP.cuello.localToWorld(pp.set(0, 0.3, 0.2));
-      etqPerro.animar(t, P.sube + 0.95, P.cierre + 0.2, pp, 40, 300);
+      etqPerro.animar(t, P.sube + 0.95, P.cierre + 0.2, pp, -40, 300);
       k.mostrar(card, t, P.precio - 0.15, P.f6 - 0.05);
       k.mostrar(chip, t, P.f6 + 0.45, P.rem + 0.4);
       url.style.opacity = t < P.cierre ? 1 : 0;
