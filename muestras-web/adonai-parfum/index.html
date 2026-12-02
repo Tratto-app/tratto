@@ -599,6 +599,13 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
 .cierre .btn--claro { color: var(--marca); }
 .vista__titulo { font-size: calc(2.1rem * var(--titulo-escala)); font-weight: 500; }
 .carrito__titulo { font-size: calc(1.7rem * var(--titulo-escala)); font-weight: 500; }
+/* ajustes de celular */
+@media (max-width: 519px) { .orden select { padding: 0 32px 0 14px; } .orden .ico { right: 12px; } }
+.tarjeta__info { flex: 1; display: flex; flex-direction: column; align-items: center; }
+.tarjeta .precios { margin-top: auto; padding-top: 6px; }
+@media (max-width: 519px) { .cat__nombre { font-size: calc(min(1.2rem, 4.6vw) * var(--titulo-escala)); } }
+.galeria__pista { width: 100%; }
+.vista__caja:focus-visible, .menu__caja:focus-visible { outline: none; }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Adonai Parfum","description":"Catálogo online de Adonai Parfum: perfumes árabes por mayor y menor. Armá tu pedido y mandalo por WhatsApp. Envíos a todo el país.","url":"https://adonai-parfum.vercel.app/","image":"https://adonai-parfum.vercel.app/img/og.jpg","logo":"https://adonai-parfum.vercel.app/img/icono-192.png","telephone":"+5491166407971","address":{"@type":"PostalAddress","streetAddress":"General O'Higgins 2074, Lanús Este","addressCountry":"AR"},"sameAs":["https://instagram.com/adonai.parfumm"],"areaServed":"AR","paymentAccepted":"Efectivo, Transferencia, Mercado Pago"}</script>
 </head>
@@ -2043,6 +2050,12 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
   // barra fija de abajo
   const barra = $('[data-barra]');
   const waFlot = $('[data-wa-flotante]');
+  // en el celular, el botón flotante no tapa el "Consultanos" de la portada
+  let waPortada = false;
+  const botonesPortada = $('.portada__botones');
+  if (botonesPortada && waFlot && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => { waPortada = e.isIntersecting && innerWidth < 720; actualizarBarra(); }).observe(botonesPortada);
+  }
   function actualizarBarra() {
     if (!barra) return;
     const t = totales(lineas);
@@ -2052,7 +2065,7 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
     barra.setAttribute('aria-hidden', visible ? 'false' : 'true');
     const btn = $('button', barra); if (btn) btn.tabIndex = visible ? 0 : -1;
     document.documentElement.classList.toggle('con-barra', visible);
-    if (waFlot) waFlot.classList.toggle('oculto-wa', visible || algunModal);
+    if (waFlot) waFlot.classList.toggle('oculto-wa', visible || algunModal || waPortada);
     if (!t.unidades) return;
     $('[data-b-titulo]', barra).textContent = `${t.unidades} ${t.unidades === 1 ? 'unidad' : 'unidades'} · ${plata(t.total)}`;
     let sub = '';
