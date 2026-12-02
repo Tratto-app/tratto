@@ -151,7 +151,9 @@ def letras(n):
 def normal(texto):
     t = unicodedata.normalize("NFD", texto.lower())
     t = "".join(c for c in t if unicodedata.category(c) != "Mn")
-    t = re.sub(r"(\d)[.,](\d{3})", r"\1\2", t)
+    # El oído a veces parte los miles en dos palabras ("$88" y ",000"): al juntarlas con
+    # espacios quedaba "88 ,000" y se leía "ochenta y ocho cero". Se unen igual.
+    t = re.sub(r"(\d)\s*[.,](\d{3})(?!\d)", r"\1\2", t)
     t = re.sub(r"\d+", lambda m: f" {letras(int(m.group()))} ", t)
     t = re.sub(r"[^a-z0-9ñ ]+", " ", t.replace("tratto", "trato"))
     # Delante de "mil" se dice "un" y "veintiún" ("sesenta y un mil"): las cifras
