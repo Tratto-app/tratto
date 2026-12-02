@@ -6,6 +6,7 @@ node_modules/
 tools/ios-app/ios/
 tools/android/
 **/salida/
+muestras-web/
 *.min.js
 *.pdf
 *.mp4

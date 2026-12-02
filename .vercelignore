@@ -22,3 +22,8 @@ supabase
 # Growth OS: panel interno separado (React + Vite) con su propio despliegue;
 # no se sirve desde el dominio de la app
 growth
+
+# Páginas de muestra para clientes del negocio de páginas web: cada carpeta
+# tiene su propio proyecto en Vercel (raíz muestras-web/<proyecto>); no se
+# sirven desde el dominio de Tratto
+muestras-web
