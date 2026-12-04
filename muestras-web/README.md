@@ -13,6 +13,7 @@ un proyecto de Vercel con raíz `muestras-web/<proyecto>` y se publica en
 | elzar-perfumeria | El Zar Perfumería (Tucumán) | https://elzar-perfumeria.vercel.app |
 | santos-perfumes | Santos Perfumes (Rosario) | https://santos-perfumes.vercel.app |
 | adonai-parfum | Adonai Parfum (Lanús Este) | https://adonai-parfum.vercel.app |
+| adictiva-jeans | Adictiva Jeans (Flores) | https://adictiva-jeans.vercel.app |
 
 Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cinta
 "Página de muestra" con vencimiento el 16/12/2026 y `noindex` para que Google no
