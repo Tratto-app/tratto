@@ -29,7 +29,7 @@ export default async function handler(req, res) {
       return;
     }
     mismoOrigen(req);
-    await exigirAcceso(req);
+    exigirAcceso(req);
     const {imagen} = cuerpo(req);
     if (typeof imagen !== "string" || imagen.length > 2796204 || imagen.length % 4 ||
         !/^[A-Za-z0-9+/]+={0,2}$/.test(imagen)) throw new ErrorApi(400, "Elegí una foto de hasta 2 MB.");

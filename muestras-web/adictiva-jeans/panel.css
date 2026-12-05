@@ -33,6 +33,7 @@ button:disabled { cursor: wait; opacity: .65 }
 .button.dark { color: #fff; border-color: #888; background: transparent }
 .container { max-width: 1280px; margin-inline: auto; padding: 48px 20px 96px }
 .title, .toolbar, .modal-head, .edit-actions, .color-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap }
+.title { margin-bottom: 18px }
 .title p { margin-top: 8px; color: #464c52 }
 .tabs { display: flex; gap: 8px; margin-block: 30px 16px; border-bottom: 1px solid var(--linea) }
 .tabs button { background: transparent; color: #34393e; border: 0; border-bottom: 3px solid transparent; padding: 0 14px; min-height: 44px; font-weight: 700 }
@@ -55,11 +56,6 @@ tbody tr:last-child td { border: 0 }
 .status.low { color: #882c2c; background: #fae9e6 }
 .empty { padding: 20px }
 .money { white-space: nowrap; font-weight: 700; font-variant-numeric: tabular-nums }
-.acceso { display: grid; place-items: center; min-height: calc(100dvh - 76px); padding: 20px }
-.login { width: min(100%, 490px); padding: clamp(18px, 5vw, 36px); background: #fff; border: 1px solid var(--linea); border-radius: 4px }
-.login p { margin-top: 12px }
-.stitch { margin-bottom: 20px; border-block: 1px dashed var(--hilo); height: 6px }
-.login form { display: grid; gap: 12px; margin-top: 20px }
 label { display: grid; gap: 4px; font-weight: 700; min-width: 0 }
 label small { font-weight: 400 }
 input, select, textarea { width: 100%; min-height: 44px; padding: 8px 10px; min-width: 0; background: #fff; color: #14212d; border: 1px solid #838b91; border-radius: 4px }
@@ -68,7 +64,6 @@ input[type=color] { padding: 4px; cursor: pointer }
 dialog { width: min(820px, calc(100vw - 24px)); max-height: 94dvh; padding: 0; border: 1px solid var(--linea); border-radius: 6px; background: #fff; color: var(--negro); scroll-padding-block: 72px 76px }
 dialog::backdrop { background: #101723b0 }
 body:has(dialog[open]) { overflow: hidden }
-#clave-dialog { width: min(470px, calc(100vw - 24px)) }
 .modal-head, .modal-foot { position: sticky; z-index: 2; padding: 10px 16px; background: #f4f2ee }
 .modal-head { top: 0; border-bottom: 1px solid var(--linea) }
 .modal-foot { bottom: 0; border-top: 1px solid var(--linea) }
@@ -103,7 +98,7 @@ body:has(dialog[open]) { overflow: hidden }
   td { display: block; border: 0; padding: 6px }
   td:first-child { grid-column: 1/-1 }
   td[data-campo]::before { content: attr(data-campo); display: block; font-size: .78rem; color: #4c5156; font-weight: 500 }
-  td:last-child { align-self: end; justify-self: end }
+  td:has([data-edit]):last-child { align-self: end; justify-self: end }
   .fields.three { grid-template-columns: repeat(2,minmax(0,1fr)) }
   .choices { grid-template-columns: 1fr }
 }

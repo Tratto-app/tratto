@@ -6,10 +6,9 @@ const buscar = texto => texto.normalize("NFD").replace(/\p{Diacritic}/gu, "").to
 const fotoUrl = archivo => /\.(webp|jpg|png)$/.test(archivo) ? "/api/foto?archivo=" + encodeURIComponent(archivo) : "/img/" + encodeURIComponent(archivo) + "-640.webp";
 const estados = {activo:"Publicado", borrador:"Borrador", baja:"De baja"};
 const local = new Intl.DateTimeFormat("es-AR", {dateStyle:"short", timeStyle:"short"});
-const params = new URLSearchParams(location.hash.slice(1));
-let codigo = params.get("activar");
-if (codigo) history.replaceState(null, "", location.pathname + location.search);
-let datos;
+let carga = Promise.resolve();
+let datos = {catalogo:{productos:[], promociones:[]}};
+let editable = false;
 let vista = "productos";
 let editando;
 let subiendo = 0;
@@ -31,33 +30,41 @@ function mensaje(id, text = "") {
   p.hidden = !text;
 }
 
-function mostrarAcceso() {
-  $("gestion").hidden = true;
+async function mostrarCatalogo() {
+  editable = false;
+  vista = "productos";
   $("salir").hidden = true;
-  $("acceso").hidden = false;
-  const form = $("acceso-form");
-  form.reset();
-  form.elements.clave.autocomplete = codigo ? "new-password" : "current-password";
-  form.elements.clave.minLength = codigo ? 14 : 0;
-  $("acceso-titulo").textContent = codigo ? "Activá tu acceso" : "Entrá al catálogo";
-  $("acceso-ayuda").textContent = codigo ? "Elegí una contraseña de al menos 14 caracteres. Guardala para volver a entrar." : "Ingresá la contraseña del panel de Adictiva.";
-  form.querySelector("button").textContent = codigo ? "Activar panel" : "Entrar";
-}
-
-function mostrarGestion() {
-  $("acceso").hidden = true;
-  $("gestion").hidden = false;
-  $("salir").hidden = false;
+  $("vistas").hidden = true;
+  $("filtro-label").hidden = true;
+  $("nuevo").hidden = true;
+  $("gestion-titulo").textContent = "Catálogo de Adictiva";
+  $("gestion-descripcion").textContent = "Precios y disponibilidad de la tienda.";
+  const {productos} = await peticion("/api/catalogo");
+  datos = {catalogo:{productos, promociones:[]}};
   render();
 }
 
-async function entrar() {
+async function iniciar(codigo) {
   try {
+    if (codigo) {
+      mensaje("gestion-error");
+      await peticion("/api/gestion", "POST", {accion:"abrir", codigo});
+    }
     datos = await peticion("/api/gestion");
-    mostrarGestion();
+    editable = true;
+    $("salir").hidden = false;
+    $("vistas").hidden = false;
+    $("gestion-titulo").textContent = "Tu catálogo";
+    $("gestion-descripcion").textContent = "Al guardar, los cambios se publican automáticamente en la tienda.";
+    render();
   } catch (error) {
-    mostrarAcceso();
-    if (error.status !== 401) mensaje("acceso-error", error.message);
+    if (error.status !== 401) mensaje("gestion-error", error.message);
+    try {
+      await mostrarCatalogo();
+    } catch (lectura) {
+      $("actualizado").textContent = "";
+      mensaje("gestion-error", lectura.message);
+    }
   }
 }
 
@@ -65,6 +72,7 @@ function detalleStock(p) {
   const values = p.colores.flatMap(c => Object.values(c.stock));
   const total = values.reduce((n, v) => n + (v || 0), 0);
   const parciales = values.includes(null);
+  if (!editable) return total ? "Disponible" : parciales ? "A confirmar" : "Agotado";
   if (parciales && !total) return "Sin informar";
   if (parciales) return total + " informadas";
   return total ? total + " u." : "Agotado";
@@ -80,10 +88,11 @@ function filaProducto(p) {
   return `<tr><td><div class="item">${foto ? `<img src="${fotoUrl(foto)}" alt="" loading="lazy">` : '<span class="thumb"></span>'}
     <div><strong>${esc(p.nombre)}</strong><small>${esc(p.tipo)} · ${p.linea === "dama" ? "Dama" : "Hombre"}${p.ejemplo ? " · Ejemplo" : ""}</small>
     ${referencia ? `<p class="note">${esc(referencia)}</p>` : ""}</div></div></td>
+    <td data-campo="Talles">${p.talles.join(", ")}</td>
     <td class="money" data-campo="Por mayor">${dinero(p.precioMayor)}</td><td class="money" data-campo="Por menor">${dinero(p.precioMenor)}</td>
-    <td data-campo="Stock">${detalleStock(p)}</td>
-    <td data-campo="Estado"><span class="status ${p.estado === "activo" ? "ok" : ""}">${estados[p.estado]}</span></td>
-    <td><button class="button secondary" data-edit="${esc(p.id)}" aria-label="Editar ${esc(p.nombre)}">Editar</button></td></tr>`;
+    <td data-campo="${editable ? "Stock" : "Disponibilidad"}">${detalleStock(p)}</td>
+    ${editable ? `<td data-campo="Estado"><span class="status ${p.estado === "activo" ? "ok" : ""}">${estados[p.estado]}</span></td>
+    <td><button class="button secondary" data-edit="${esc(p.id)}" aria-label="Editar ${esc(p.nombre)}">Editar</button></td>` : ""}</tr>`;
 }
 
 function filaPromo(p) {
@@ -100,15 +109,19 @@ function render() {
   const esProducto = vista === "productos";
   all("[data-vista]").forEach(b => b.setAttribute("aria-pressed", b.dataset.vista === vista));
   $("buscar-label").hidden = !esProducto;
-  $("filtro-label").hidden = !esProducto;
+  $("filtro-label").hidden = !esProducto || !editable;
+  $("nuevo").hidden = !editable;
   $("nuevo").textContent = esProducto ? "+ Agregar producto" : "+ Agregar promoción";
   const consulta = buscar($("buscar").value.trim());
-  const estado = $("filtro").value;
+  const estado = editable ? $("filtro").value : "";
   const registros = datos.catalogo[vista].filter(p => !esProducto || ((!estado || p.estado === estado) &&
-    buscar([p.nombre, p.tipo, ...p.colores.map(c => c.nombre)].join(" ")).includes(consulta)));
-  const columnas = esProducto ? ["Producto", "Por mayor", "Por menor", "Stock", "Estado"] : ["Promoción", "Descuento", "Alcance", "Vigencia"];
+    buscar([p.nombre, p.tipo, ...p.colores.map(c => c.nombre), ...p.talles].join(" ")).includes(consulta)));
+  const columnas = esProducto
+    ? ["Producto", "Talles", "Por mayor", "Por menor", editable ? "Stock" : "Disponibilidad", ...(editable ? ["Estado"] : [])]
+    : ["Promoción", "Descuento", "Alcance", "Vigencia"];
+  if (editable) columnas.push("Acciones");
   $("tabla").innerHTML = registros.length
-    ? `<table><thead><tr>${[...columnas, "Acciones"].map(n => `<th scope="col">${n}</th>`).join("")}</tr></thead><tbody>${registros.map(esProducto ? filaProducto : filaPromo).join("")}</tbody></table>`
+    ? `<table><thead><tr>${columnas.map(n => `<th scope="col">${n}</th>`).join("")}</tr></thead><tbody>${registros.map(esProducto ? filaProducto : filaPromo).join("")}</tbody></table>`
     : `<p class="empty">${esProducto ? "No hay productos con esos filtros." : "Todavía no cargaste promociones."}</p>`;
   $("actualizado").textContent = datos.catalogo.actualizado ? "Último guardado · " + local.format(new Date(datos.catalogo.actualizado)) : "";
 }
@@ -226,6 +239,7 @@ function agregarColor(color) {
 }
 
 function abrir(id) {
+  if (!editable) return;
   const esProducto = vista === "productos";
   const original = id && datos.catalogo[vista].find(p => p.id === id);
   const registro = original || (esProducto ? nuevoProducto() : nuevaPromo());
@@ -312,52 +326,15 @@ async function subirFotos(input) {
   }
 }
 
-$("acceso-form").addEventListener("submit", async event => {
-  event.preventDefault();
-  const form = event.currentTarget;
-  const button = form.querySelector("button");
-  button.disabled = true;
-  mensaje("acceso-error");
-  try {
-    await peticion("/api/gestion", "POST", {accion:codigo ? "activar" : "ingresar", codigo, clave:form.elements.clave.value});
-    codigo = null;
-    form.reset();
-    await entrar();
-  } catch (error) {
-    mensaje("acceso-error", error.message);
-  } finally {
-    button.disabled = false;
-  }
-});
 $("salir").addEventListener("click", async () => {
   try {
     await peticion("/api/gestion", "POST", {accion:"salir"});
-    datos = null;
+    datos = {catalogo:{productos:[], promociones:[]}};
     $("tabla").replaceChildren();
-    mostrarAcceso();
+    mensaje("gestion-error");
+    await mostrarCatalogo();
   } catch (error) {
-    mensaje("gestion-error",error.message);
-  }
-});
-$("clave-abrir").addEventListener("click", () => {
-  $("clave-form").reset();
-  mensaje("clave-error");
-  $("clave-dialog").showModal();
-});
-$("clave-form").addEventListener("submit", async event => {
-  event.preventDefault();
-  const form = event.currentTarget;
-  const button = form.querySelector('[type="submit"]');
-  button.disabled = true;
-  try {
-    await peticion("/api/gestion","POST",{accion:"clave", actual:form.elements.actual.value, clave:form.elements.clave.value});
-    form.reset();
-    $("clave-dialog").close();
-    $("actualizado").textContent = "La contraseña cambió.";
-  } catch (error) {
-    mensaje("clave-error", error.message);
-  } finally {
-    button.disabled = false;
+    mensaje("gestion-error", error.message);
   }
 });
 $("buscar").addEventListener("input", render);
@@ -398,7 +375,7 @@ $("editor").addEventListener("cancel", event => {
 });
 $("editor-form").addEventListener("submit", async event => {
   event.preventDefault();
-  if (subiendo) return;
+  if (!editable || subiendo) return;
   const form = new FormData(event.currentTarget);
   const guardar = $("guardar");
   guardar.disabled = true;
@@ -423,5 +400,14 @@ $("editor-form").addEventListener("submit", async event => {
   }
 });
 
-mostrarAcceso();
-if (!codigo) entrar();
+function cargarPanel() {
+  const params = new URLSearchParams(location.hash.slice(1));
+  const codigo = params.get("editar");
+  if (params.has("editar") || params.has("activar")) history.replaceState(null, "", location.pathname + location.search);
+  carga = carga.then(() => iniciar(codigo));
+}
+
+window.addEventListener("hashchange", () => {
+  if (new URLSearchParams(location.hash.slice(1)).has("editar")) cargarPanel();
+});
+cargarPanel();

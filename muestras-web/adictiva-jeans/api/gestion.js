@@ -1,5 +1,5 @@
 import { randomUUID } from "node:crypto";
-import { activar, cambiarClave, exigirAcceso, ingresar, salir } from "../lib/acceso.js";
+import { abrirEdicion, exigirAcceso, salir } from "../lib/acceso.js";
 import { guardarDatos, leerDatos, leerFoto } from "../lib/almacen.js";
 import { catalogoInicial, ErrorApi, fotoCargada, validarCatalogo } from "../lib/catalogo.js";
 import { cuerpo, enviarError, metodo, mismoOrigen, proteger } from "../lib/http.js";
@@ -11,16 +11,17 @@ export default async function handler(req, res) {
     if (req.method !== "GET") mismoOrigen(req);
     if (req.method === "POST") {
       const datos = cuerpo(req);
-      if (datos.accion === "activar") return res.json(await activar(res, datos));
-      if (datos.accion === "ingresar") return res.json(await ingresar(res, datos));
-      if (datos.accion === "clave") return res.json(await cambiarClave(req, res, datos));
+      if (datos.accion === "abrir") {
+        abrirEdicion(res, datos.codigo);
+        return res.json({ok: true});
+      }
       if (datos.accion === "salir") {
         salir(res);
         return res.json({ok: true});
       }
       throw new ErrorApi(400, "Acción inválida.");
     }
-    await exigirAcceso(req);
+    exigirAcceso(req);
     const guardado = await leerDatos("catalogo.json", req.method === "PUT");
     const actual = guardado?.valor || catalogoInicial;
     const actualRevision = actual.revision || null;

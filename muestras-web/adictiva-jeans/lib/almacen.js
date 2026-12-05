@@ -1,5 +1,5 @@
 import { BlobError, BlobNotFoundError, BlobPreconditionFailedError, get, head, put } from "@vercel/blob";
-import { ErrorApi } from "./catalogo.js";
+import { catalogoInicial, ErrorApi, publicarCatalogo } from "./catalogo.js";
 
 const acceso = {access: "private"};
 const ambito = process.env.CATALOG_TEST_NAMESPACE ? process.env.CATALOG_TEST_NAMESPACE + "/" : "";
@@ -51,4 +51,9 @@ export function leerFoto(path) {
 
 export function guardarFoto(path, contentType, datos) {
   return put(ambito + "fotos/" + path, datos, {...acceso, contentType, addRandomSuffix: false, cacheControlMaxAge: 31536000});
+}
+
+export async function leerCatalogoPublicado() {
+  const datos = await leerDatos("catalogo.json");
+  return publicarCatalogo(datos?.valor || catalogoInicial);
 }
