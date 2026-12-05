@@ -1,0 +1,1393 @@
+{
+  "productos": [
+    {
+      "id": "baggy-regulador",
+      "nombre": "Baggy con regulador",
+      "linea": "dama",
+      "tipo": "Baggy",
+      "tela": "Rígido",
+      "detalle": "Con regulador en la cintura.",
+      "talles": [
+        36,
+        38,
+        40,
+        42,
+        44,
+        46
+      ],
+      "precioMayor": 20000,
+      "precioMenor": 30000,
+      "etiqueta": "Más pedido",
+      "destacado": true,
+      "colores": [
+        {
+          "nombre": "Celeste",
+          "hex": "#98adbb",
+          "fotos": [
+            [
+              "dama-baggy-regulador-celeste-frente",
+              "de frente"
+            ],
+            [
+              "dama-baggy-regulador-celeste-espalda",
+              "de espalda"
+            ],
+            [
+              "dama-baggy-regulador-bolsillo",
+              "detalle del bolsillo"
+            ],
+            [
+              "dama-baggy-regulador-detalles",
+              "detalle de la cintura"
+            ]
+          ],
+          "id": "celeste",
+          "stock": {
+            "36": null,
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null
+          }
+        },
+        {
+          "nombre": "Gris",
+          "hex": "#747779",
+          "fotos": [
+            [
+              "dama-baggy-regulador-gris-frente",
+              "de frente"
+            ],
+            [
+              "dama-baggy-regulador-gris-espalda",
+              "de espalda"
+            ],
+            [
+              "dama-baggy-regulador-gris-detalles",
+              "detalle de la cintura"
+            ]
+          ],
+          "id": "gris",
+          "stock": {
+            "36": null,
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null
+          }
+        },
+        {
+          "nombre": "Azul",
+          "hex": "#436484",
+          "fotos": [
+            [
+              "dama-baggy-regulador-azul-frente",
+              "de frente"
+            ],
+            [
+              "dama-baggy-regulador-azul-espalda",
+              "de espalda"
+            ]
+          ],
+          "id": "azul",
+          "stock": {
+            "36": null,
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null
+          }
+        }
+      ],
+      "estado": "activo",
+      "ejemplo": true
+    },
+    {
+      "id": "wideleg-elastizado",
+      "nombre": "Wide leg elastizado",
+      "linea": "dama",
+      "tipo": "Wide leg",
+      "tela": "Elastizado",
+      "talles": [
+        36,
+        38,
+        40,
+        42,
+        44,
+        46
+      ],
+      "precioMayor": 21000,
+      "precioMenor": 32000,
+      "etiqueta": "Nuevo ingreso",
+      "destacado": true,
+      "colores": [
+        {
+          "nombre": "Azul nevado",
+          "hex": "#65829b",
+          "fotos": [
+            [
+              "dama-wideleg-azul-nevado-frente",
+              "de frente"
+            ],
+            [
+              "dama-wideleg-azul-nevado-pose",
+              "en pose"
+            ],
+            [
+              "dama-wideleg-azul-nevado-costado",
+              "de costado"
+            ]
+          ],
+          "id": "azul nevado",
+          "stock": {
+            "36": null,
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null
+          }
+        }
+      ],
+      "estado": "activo",
+      "ejemplo": true
+    },
+    {
+      "id": "wideleg-cargo",
+      "nombre": "Wide leg cargo",
+      "linea": "dama",
+      "tipo": "Cargo",
+      "tela": "Rígido",
+      "detalle": "Con bolsillos cargo.",
+      "talles": [
+        48,
+        50,
+        52,
+        54,
+        56
+      ],
+      "precioMayor": 24000,
+      "precioMenor": 36000,
+      "etiqueta": "Talles especiales",
+      "especial": true,
+      "destacado": true,
+      "colores": [
+        {
+          "nombre": "Negro óxido",
+          "hex": "#393638",
+          "fotos": [
+            [
+              "dama-cargo-negro-oxido-frente",
+              "de frente"
+            ],
+            [
+              "dama-cargo-negro-oxido-espalda",
+              "de espalda"
+            ],
+            [
+              "dama-cargo-negro-oxido-pose",
+              "en pose"
+            ]
+          ],
+          "id": "negro oxido",
+          "stock": {
+            "48": null,
+            "50": null,
+            "52": null,
+            "54": null,
+            "56": null
+          }
+        }
+      ],
+      "estado": "activo",
+      "ejemplo": true
+    },
+    {
+      "id": "clasico-hombre",
+      "nombre": "Clásico rígido",
+      "linea": "hombre",
+      "tipo": "Clásico",
+      "tela": "Rígido",
+      "detalle": "Con bigote y localizado.",
+      "talles": [
+        38,
+        40,
+        42,
+        44,
+        46,
+        48
+      ],
+      "precioMayor": 22000,
+      "precioMenor": 33000,
+      "etiqueta": "Directo de fábrica",
+      "destacado": true,
+      "colores": [
+        {
+          "nombre": "Negro",
+          "hex": "#292a2d",
+          "fotos": [
+            [
+              "hombre-clasico-negro",
+              "de frente"
+            ],
+            [
+              "hombre-clasico-negro-local",
+              "en el local"
+            ]
+          ],
+          "id": "negro",
+          "stock": {
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null,
+            "48": null
+          }
+        },
+        {
+          "nombre": "Gris",
+          "hex": "#707475",
+          "fotos": [
+            [
+              "hombre-clasico-gris",
+              "de frente"
+            ]
+          ],
+          "id": "gris",
+          "stock": {
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null,
+            "48": null
+          }
+        },
+        {
+          "nombre": "Celeste",
+          "hex": "#7399b5",
+          "fotos": [
+            [
+              "hombre-clasico-celeste",
+              "de frente"
+            ],
+            [
+              "hombre-clasico-celeste-local",
+              "en el local"
+            ]
+          ],
+          "id": "celeste",
+          "stock": {
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null,
+            "48": null
+          }
+        },
+        {
+          "nombre": "Celeste claro",
+          "hex": "#9eb4c7",
+          "fotos": [
+            [
+              "hombre-clasico-celeste-claro",
+              "de frente"
+            ],
+            [
+              "hombre-clasico-celeste-claro-local",
+              "en el local"
+            ]
+          ],
+          "id": "celeste claro",
+          "stock": {
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null,
+            "48": null
+          }
+        },
+        {
+          "nombre": "Azul",
+          "hex": "#395975",
+          "fotos": [
+            [
+              "hombre-clasico-azul-local",
+              "en el local"
+            ]
+          ],
+          "id": "azul",
+          "stock": {
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null,
+            "48": null
+          }
+        }
+      ],
+      "estado": "activo",
+      "ejemplo": true
+    },
+    {
+      "id": "whatsapp-mon-oxido",
+      "nombre": "Bermuda Mon óxido con rotura y bigote",
+      "linea": "hombre",
+      "tipo": "Bermuda",
+      "tela": "Sin informar",
+      "detalle": "Con localizado.",
+      "talles": [
+        38,
+        40,
+        42,
+        44,
+        46,
+        48
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 11000,
+      "precioEleccion": 12000,
+      "precioCatalogo": 11000,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Óxido",
+          "hex": "#918675",
+          "fotos": [
+            [
+              "catalogo-mon-oxido-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null,
+            "48": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-mon-azul-nevado",
+      "nombre": "Bermuda Mon azul nevado con rotura",
+      "linea": "hombre",
+      "tipo": "Bermuda",
+      "tela": "Sin informar",
+      "detalle": "Con localizado.",
+      "talles": [
+        38,
+        40,
+        42,
+        44
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 11000,
+      "precioEleccion": 11500,
+      "precioCatalogo": 11000,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Azul nevado",
+          "hex": "#6b8fac",
+          "fotos": [
+            [
+              "catalogo-mon-azul-nevado-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-mon-celeste-nevado",
+      "nombre": "Bermuda Mon celeste nevado con rotura",
+      "linea": "hombre",
+      "tipo": "Bermuda",
+      "tela": "Sin informar",
+      "detalle": "Con localizado.",
+      "talles": [
+        38,
+        40,
+        42,
+        44,
+        46,
+        48
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 11000,
+      "precioEleccion": 12000,
+      "precioCatalogo": 11000,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Celeste nevado",
+          "hex": "#93b3c8",
+          "fotos": [
+            [
+              "catalogo-mon-celeste-nevado-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null,
+            "48": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-mon-azul-nevado-localizado",
+      "nombre": "Bermuda Mon azul nevado localizado con rotura",
+      "linea": "hombre",
+      "tipo": "Bermuda",
+      "tela": "Sin informar",
+      "detalle": "",
+      "talles": [
+        38,
+        40,
+        42,
+        44,
+        46,
+        48
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 10000,
+      "precioEleccion": 11000,
+      "precioCatalogo": 10000,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Azul nevado",
+          "hex": "#6b8fac",
+          "fotos": [
+            [
+              "catalogo-mon-azul-nevado-localizado-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null,
+            "48": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-wide-azul-rigido",
+      "nombre": "Wide leg azul rígido",
+      "linea": "dama",
+      "tipo": "Wide leg",
+      "tela": "Rígido",
+      "detalle": "",
+      "talles": [
+        36,
+        38,
+        40,
+        42,
+        44,
+        46
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 14000,
+      "precioEleccion": 15000,
+      "precioCatalogo": 14000,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Azul",
+          "hex": "#416486",
+          "fotos": [
+            [
+              "catalogo-wide-azul-rigido-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "36": null,
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-short-azul-localizado",
+      "nombre": "Short elastizado azul localizado",
+      "linea": "dama",
+      "tipo": "Short",
+      "tela": "Elastizado",
+      "detalle": "",
+      "talles": [
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 14000,
+      "precioEleccion": 15000,
+      "precioCatalogo": 14000,
+      "especial": true,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Azul",
+          "hex": "#416486",
+          "fotos": [
+            [
+              "catalogo-short-azul-localizado-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "48": null,
+            "50": null,
+            "52": null,
+            "54": null,
+            "56": null,
+            "58": null,
+            "60": null,
+            "62": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-mon-negro",
+      "nombre": "Bermuda Mon negra con rotura",
+      "linea": "hombre",
+      "tipo": "Bermuda",
+      "tela": "Sin informar",
+      "detalle": "",
+      "talles": [
+        38,
+        40,
+        42,
+        44,
+        46,
+        48
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 11000,
+      "precioEleccion": 12000,
+      "precioCatalogo": 11000,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Negro",
+          "hex": "#292a2d",
+          "fotos": [
+            [
+              "catalogo-mon-negro-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null,
+            "48": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-semi-baggy-azul",
+      "nombre": "Bermuda semi baggy rígida azul",
+      "linea": "hombre",
+      "tipo": "Bermuda",
+      "tela": "Rígido",
+      "detalle": "",
+      "talles": [
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 0,
+      "precioEleccion": 0,
+      "precioCatalogo": 0,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Azul",
+          "hex": "#416486",
+          "fotos": [
+            [
+              "catalogo-semi-baggy-azul-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null,
+            "48": null,
+            "50": null,
+            "52": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-baggy-cargo-recortes",
+      "nombre": "Baggy con cargo y recortes",
+      "linea": "dama",
+      "tipo": "Baggy",
+      "tela": "Sin informar",
+      "detalle": "",
+      "talles": [
+        36,
+        38,
+        40,
+        42,
+        44,
+        46
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 16000,
+      "precioEleccion": 17000,
+      "precioCatalogo": 16000,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Azul",
+          "hex": "#416486",
+          "fotos": [
+            [
+              "catalogo-baggy-cargo-recortes-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "36": null,
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null
+          }
+        },
+        {
+          "id": "color-2",
+          "nombre": "Celeste",
+          "hex": "#86a9c2",
+          "fotos": [
+            [
+              "catalogo-baggy-cargo-recortes-2",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "36": null,
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-wide-elastizado",
+      "nombre": "Wide leg elastizado",
+      "linea": "dama",
+      "tipo": "Wide leg",
+      "tela": "Elastizado",
+      "detalle": "",
+      "talles": [
+        36,
+        38,
+        40,
+        42,
+        44,
+        46
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 14000,
+      "precioEleccion": 15000,
+      "precioCatalogo": 14000,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Azul",
+          "hex": "#416486",
+          "fotos": [
+            [
+              "catalogo-wide-elastizado-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "36": null,
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null
+          }
+        },
+        {
+          "id": "color-2",
+          "nombre": "Celeste",
+          "hex": "#86a9c2",
+          "fotos": [
+            [
+              "catalogo-wide-elastizado-2",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "36": null,
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-short-especial",
+      "nombre": "Short especial elastizado",
+      "linea": "dama",
+      "tipo": "Short",
+      "tela": "Elastizado",
+      "detalle": "",
+      "talles": [
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 14000,
+      "precioEleccion": 15000,
+      "precioCatalogo": 14000,
+      "especial": true,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Azul",
+          "hex": "#416486",
+          "fotos": [
+            [
+              "catalogo-short-especial-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "48": null,
+            "50": null,
+            "52": null,
+            "54": null,
+            "56": null,
+            "58": null,
+            "60": null,
+            "62": null
+          }
+        },
+        {
+          "id": "color-2",
+          "nombre": "Celeste",
+          "hex": "#86a9c2",
+          "fotos": [
+            [
+              "catalogo-short-especial-2",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "48": null,
+            "50": null,
+            "52": null,
+            "54": null,
+            "56": null,
+            "58": null,
+            "60": null,
+            "62": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-bermuda-caballero-gris",
+      "nombre": "Bermuda de caballero gris",
+      "linea": "hombre",
+      "tipo": "Bermuda",
+      "tela": "Sin informar",
+      "detalle": "",
+      "talles": [
+        38,
+        40,
+        42,
+        44,
+        46,
+        48
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 11000,
+      "precioEleccion": 11500,
+      "precioCatalogo": 11000,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Gris",
+          "hex": "#777b79",
+          "fotos": [
+            [
+              "catalogo-bermuda-caballero-gris-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null,
+            "48": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-wide-rigido-nevado",
+      "nombre": "Wide leg rígido azul nevado",
+      "linea": "dama",
+      "tipo": "Wide leg",
+      "tela": "Rígido",
+      "detalle": "",
+      "talles": [
+        38,
+        40,
+        42
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 14000,
+      "precioEleccion": 15000,
+      "precioCatalogo": 14000,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Azul nevado",
+          "hex": "#6b8fac",
+          "fotos": [
+            [
+              "catalogo-wide-rigido-nevado-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "38": null,
+            "40": null,
+            "42": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-bermuda-caballero-azul",
+      "nombre": "Bermuda de caballero azul",
+      "linea": "hombre",
+      "tipo": "Bermuda",
+      "tela": "Sin informar",
+      "detalle": "",
+      "talles": [
+        38,
+        40,
+        42,
+        44,
+        46,
+        48
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 0,
+      "precioEleccion": 0,
+      "precioCatalogo": 11000,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Azul",
+          "hex": "#416486",
+          "fotos": [
+            [
+              "catalogo-bermuda-caballero-azul-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null,
+            "48": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-wide-rigido-celeste",
+      "nombre": "Wide leg rígido celeste",
+      "linea": "dama",
+      "tipo": "Wide leg",
+      "tela": "Rígido",
+      "detalle": "",
+      "talles": [
+        36,
+        38,
+        40,
+        42,
+        44,
+        46
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 14000,
+      "precioEleccion": 15000,
+      "precioCatalogo": 14000,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Celeste",
+          "hex": "#86a9c2",
+          "fotos": [
+            [
+              "catalogo-wide-rigido-celeste-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "36": null,
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-short-especial-rotura",
+      "nombre": "Short especial rígido con rotura",
+      "linea": "dama",
+      "tipo": "Short",
+      "tela": "Rígido",
+      "detalle": "",
+      "talles": [
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 0,
+      "precioEleccion": 0,
+      "precioCatalogo": 16000,
+      "especial": true,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Celeste",
+          "hex": "#86a9c2",
+          "fotos": [
+            [
+              "catalogo-short-especial-rotura-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "48": null,
+            "50": null,
+            "52": null,
+            "54": null,
+            "56": null,
+            "58": null,
+            "60": null,
+            "62": null
+          }
+        },
+        {
+          "id": "color-2",
+          "nombre": "Azul",
+          "hex": "#416486",
+          "fotos": [
+            [
+              "catalogo-short-especial-rotura-2",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "48": null,
+            "50": null,
+            "52": null,
+            "54": null,
+            "56": null,
+            "58": null,
+            "60": null,
+            "62": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-baggy-celeste-reguladores",
+      "nombre": "Baggy celeste rígido con reguladores",
+      "linea": "dama",
+      "tipo": "Baggy",
+      "tela": "Rígido",
+      "detalle": "",
+      "talles": [
+        36,
+        38,
+        40,
+        42,
+        44,
+        46
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 16000,
+      "precioEleccion": 17000,
+      "precioCatalogo": 16000,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Celeste",
+          "hex": "#86a9c2",
+          "fotos": [
+            [
+              "catalogo-baggy-celeste-reguladores-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "36": null,
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-wide-regulador",
+      "nombre": "Wide leg elastizado azul con regulador",
+      "linea": "dama",
+      "tipo": "Wide leg",
+      "tela": "Elastizado",
+      "detalle": "",
+      "talles": [
+        48,
+        50,
+        52,
+        54,
+        56
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 16000,
+      "precioEleccion": 17000,
+      "precioCatalogo": 16000,
+      "especial": true,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Azul",
+          "hex": "#416486",
+          "fotos": [
+            [
+              "catalogo-wide-regulador-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "48": null,
+            "50": null,
+            "52": null,
+            "54": null,
+            "56": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-semi-baggy-celeste",
+      "nombre": "Bermuda semi baggy celeste",
+      "linea": "hombre",
+      "tipo": "Bermuda",
+      "tela": "Sin informar",
+      "detalle": "",
+      "talles": [
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 0,
+      "precioEleccion": 0,
+      "precioCatalogo": 0,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Celeste",
+          "hex": "#86a9c2",
+          "fotos": [
+            [
+              "catalogo-semi-baggy-celeste-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null,
+            "48": null,
+            "50": null,
+            "52": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-short-playero",
+      "nombre": "Short playero rígido",
+      "linea": "dama",
+      "tipo": "Short",
+      "tela": "Rígido",
+      "detalle": "",
+      "talles": [
+        36,
+        38,
+        40,
+        42,
+        44,
+        46
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 0,
+      "precioEleccion": 0,
+      "precioCatalogo": 8000,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Celeste",
+          "hex": "#86a9c2",
+          "fotos": [
+            [
+              "catalogo-short-playero-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "36": null,
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null
+          }
+        },
+        {
+          "id": "color-2",
+          "nombre": "Óxido",
+          "hex": "#918675",
+          "fotos": [
+            [
+              "catalogo-short-playero-2",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "36": null,
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-bermuda-oxido-nevado",
+      "nombre": "Bermuda óxido nevado con rotura y localizado",
+      "linea": "hombre",
+      "tipo": "Bermuda",
+      "tela": "Sin informar",
+      "detalle": "",
+      "talles": [
+        38,
+        40,
+        42,
+        44,
+        46,
+        48
+      ],
+      "precioMayor": 0,
+      "precioMenor": 0,
+      "precioCurva": 10000,
+      "precioEleccion": 11000,
+      "precioCatalogo": 10000,
+      "especial": false,
+      "estado": "activo",
+      "ejemplo": false,
+      "colores": [
+        {
+          "id": "color-1",
+          "nombre": "Óxido",
+          "hex": "#918675",
+          "fotos": [
+            [
+              "catalogo-bermuda-oxido-nevado-1",
+              "foto del catálogo"
+            ]
+          ],
+          "stock": {
+            "38": null,
+            "40": null,
+            "42": null,
+            "44": null,
+            "46": null,
+            "48": null
+          }
+        }
+      ]
+    }
+  ],
+  "promociones": []
+}

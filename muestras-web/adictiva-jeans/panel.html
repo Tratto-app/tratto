@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Gestionar catálogo · Adictiva Jeans</title>
+<link rel="icon" href="/img/logo-adictiva-negro.png">
+<link rel="stylesheet" href="/panel.css">
+<script type="module" src="/panel.js"></script>
+</head>
+<body>
+<header class="top">
+  <a href="/" aria-label="Ir a Adictiva Jeans"><img src="/img/logo-adictiva-blanco.png" alt="Adictiva" width="95" height="36"></a>
+  <span class="current">Gestión de catálogo</span>
+  <div class="top-actions">
+    <a class="link" href="/" target="_blank" rel="noopener">Ver tienda <span aria-hidden="true">↗</span></a>
+    <button class="button dark" id="salir" hidden>Cerrar sesión</button>
+  </div>
+</header>
+<main>
+  <section class="acceso" id="acceso" aria-labelledby="acceso-titulo">
+    <div class="login">
+      <div class="stitch" aria-hidden="true"></div>
+      <h1 id="acceso-titulo">Entrá al catálogo</h1>
+      <p id="acceso-ayuda">Ingresá la contraseña del panel de Adictiva.</p>
+      <form id="acceso-form">
+        <label>Contraseña <input name="clave" type="password" required maxlength="128" autocomplete="current-password"></label>
+        <p class="alert" id="acceso-error" role="alert" hidden></p>
+        <button class="button primary" type="submit">Entrar</button>
+      </form>
+    </div>
+  </section>
+  <section id="gestion" class="container" hidden aria-labelledby="gestion-titulo">
+    <div class="title">
+      <div><h1 id="gestion-titulo">Tu catálogo</h1><p>Al guardar, los cambios se publican automáticamente en la tienda.</p></div>
+      <button class="button secondary" id="clave-abrir">Cambiar contraseña</button>
+    </div>
+    <nav class="tabs" aria-label="Gestión">
+      <button type="button" data-vista="productos" aria-pressed="true">Productos</button>
+      <button type="button" data-vista="promociones" aria-pressed="false">Promociones</button>
+    </nav>
+    <div class="toolbar">
+      <label id="buscar-label"><span class="sr-only">Buscar productos</span><input id="buscar" type="search" placeholder="Buscá por nombre, tipo o color"></label>
+      <label id="filtro-label"><span class="sr-only">Filtrar estado</span><select id="filtro"><option value="">Todos los estados</option><option value="activo">Publicados</option><option value="borrador">Borradores</option><option value="baja">De baja</option></select></label>
+      <button class="button primary" id="nuevo">+ Agregar producto</button>
+    </div>
+    <p id="actualizado" class="note" role="status"></p>
+    <p id="gestion-error" class="alert" role="alert" hidden></p>
+    <div class="table-wrap" id="tabla"></div>
+  </section>
+</main>
+<dialog id="editor" aria-labelledby="editor-titulo">
+  <form id="editor-form" class="edit">
+    <div class="modal-head"><h2 id="editor-titulo"></h2><button class="button secondary" type="button" data-cerrar="editor">Cerrar</button></div>
+    <div id="campos" class="edit-body"></div>
+    <div class="modal-foot">
+      <p class="alert" id="editor-error" role="alert" hidden></p>
+      <div class="edit-actions">
+        <button class="button secondary" type="button" data-cerrar="editor">Cancelar</button>
+        <button class="button primary" type="submit" id="guardar">Guardar cambios</button>
+      </div>
+    </div>
+  </form>
+</dialog>
+<dialog id="clave-dialog" aria-labelledby="clave-titulo">
+  <form id="clave-form" class="edit">
+    <div class="modal-head"><h2 id="clave-titulo">Cambiar contraseña</h2><button class="button secondary" type="button" data-cerrar="clave-dialog">Cerrar</button></div>
+    <div class="edit-body">
+      <label>Actual <input name="actual" type="password" maxlength="128" autocomplete="current-password" required></label>
+      <label>Nueva <input name="clave" type="password" minlength="14" maxlength="128" autocomplete="new-password" required></label>
+      <p class="note">Usá al menos 14 caracteres.</p>
+    </div>
+    <div class="modal-foot">
+      <p class="alert" id="clave-error" role="alert" hidden></p>
+      <div class="edit-actions"><button class="button primary" type="submit">Cambiar contraseña</button></div>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>

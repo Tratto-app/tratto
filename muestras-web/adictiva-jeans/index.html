@@ -42,7 +42,6 @@ const CONFIG = {
   cambios: "", // [COMPLETAR] Política de cambios.
   marcaPropia: "", // [COMPLETAR] Confirmar si ofrecen esta modalidad.
   esMuestra: true,
-  preciosDeEjemplo: true,
   disponibleHasta: "18 de diciembre",
   mensajes: {
     catalogo: "Hola Adictiva! Quiero ver el catálogo",
@@ -51,81 +50,10 @@ const CONFIG = {
   }
 };
 
-/*
- * Reemplazá precioMayor y precioMenor por los valores confirmados, en pesos.
- * Cada color tiene una lista de fotos: [nombre sin sufijo ni extensión, vista].
- * Dejando frente y espalda primero, la grilla alterna esas dos vistas.
- */
-const PRODUCTOS = [
-  {
-    id: "baggy-regulador", nombre: "Baggy con regulador", linea: "dama", tipo: "Baggy",
-    tela: "Rígido", detalle: "Con regulador en la cintura.", talles: [36, 38, 40, 42, 44, 46],
-    precioMayor: 20000, precioMenor: 30000, etiqueta: "Más pedido", destacado: true,
-    colores: [
-      {nombre: "Celeste", hex: "#98adbb", fotos: [
-        ["dama-baggy-regulador-celeste-frente", "de frente"],
-        ["dama-baggy-regulador-celeste-espalda", "de espalda"],
-        ["dama-baggy-regulador-bolsillo", "detalle del bolsillo"],
-        ["dama-baggy-regulador-detalles", "detalle de la cintura"]
-      ]},
-      {nombre: "Gris", hex: "#747779", fotos: [
-        ["dama-baggy-regulador-gris-frente", "de frente"],
-        ["dama-baggy-regulador-gris-espalda", "de espalda"],
-        ["dama-baggy-regulador-gris-detalles", "detalle de la cintura"]
-      ]},
-      {nombre: "Azul", hex: "#436484", fotos: [
-        ["dama-baggy-regulador-azul-frente", "de frente"],
-        ["dama-baggy-regulador-azul-espalda", "de espalda"]
-      ]}
-    ]
-  },
-  {
-    id: "wideleg-elastizado", nombre: "Wide leg elastizado", linea: "dama", tipo: "Wide leg",
-    tela: "Elastizado", talles: [36, 38, 40, 42, 44, 46],
-    precioMayor: 21000, precioMenor: 32000, etiqueta: "Nuevo ingreso", destacado: true,
-    colores: [{nombre: "Azul nevado", hex: "#65829b", fotos: [
-      ["dama-wideleg-azul-nevado-frente", "de frente"],
-      ["dama-wideleg-azul-nevado-pose", "en pose"],
-      ["dama-wideleg-azul-nevado-costado", "de costado"]
-    ]}]
-  },
-  {
-    id: "wideleg-cargo", nombre: "Wide leg cargo", linea: "dama", tipo: "Cargo",
-    tela: "Rígido", detalle: "Con bolsillos cargo.", talles: [48, 50, 52, 54, 56],
-    precioMayor: 24000, precioMenor: 36000, etiqueta: "Talles especiales", especial: true, destacado: true,
-    colores: [{nombre: "Negro óxido", hex: "#393638", fotos: [
-      ["dama-cargo-negro-oxido-frente", "de frente"],
-      ["dama-cargo-negro-oxido-espalda", "de espalda"],
-      ["dama-cargo-negro-oxido-pose", "en pose"]
-    ]}]
-  },
-  {
-    id: "clasico-hombre", nombre: "Clásico rígido", linea: "hombre", tipo: "Clásico",
-    tela: "Rígido", detalle: "Con bigote y localizado.", talles: [38, 40, 42, 44, 46, 48],
-    precioMayor: 22000, precioMenor: 33000, etiqueta: "Directo de fábrica", destacado: true,
-    colores: [
-      {nombre: "Negro", hex: "#292a2d", fotos: [
-        ["hombre-clasico-negro", "de frente"], ["hombre-clasico-negro-local", "en el local"]
-      ]},
-      {nombre: "Gris", hex: "#707475", fotos: [["hombre-clasico-gris", "de frente"]]},
-      {nombre: "Celeste", hex: "#7399b5", fotos: [
-        ["hombre-clasico-celeste", "de frente"], ["hombre-clasico-celeste-local", "en el local"]
-      ]},
-      {nombre: "Celeste claro", hex: "#9eb4c7", fotos: [
-        ["hombre-clasico-celeste-claro", "de frente"], ["hombre-clasico-celeste-claro-local", "en el local"]
-      ]},
-      {nombre: "Azul", hex: "#395975", fotos: [["hombre-clasico-azul-local", "en el local"]]}
-    ]
-  }
-];
-// Cuando haya fotos y fichas confirmadas, duplicá un producto y asignale un id nuevo.
-// Pendientes: baggy con strass de dama (36–46), baggy con recorte de dama,
-// baggy de hombre (38–50), bermudas de hombre con roturas y shorts de dama en talles grandes.
-
 /* [COMPLETAR] Medidas en cm por talle. Ejemplo de clave: 36: [cintura, cadera, largo]. */
 const TALLES = {
-  dama: {rango: [36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56], medidas: {}},
-  hombre: {rango: [38, 40, 42, 44, 46, 48, 50], medidas: {}}
+  dama: {rango: [36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62], medidas: {}},
+  hombre: {rango: [38, 40, 42, 44, 46, 48, 50, 52], medidas: {}}
 };
 
 if (CONFIG.esMuestra) {
@@ -271,6 +199,7 @@ small {font-size:.83rem}
 .product-media {position:relative;aspect-ratio:4/5;padding:0;border:0;background:var(--hueso);overflow:hidden;border-radius:3px 3px 0 0}
 .oscuro .product-media {background:#171719}
 .product-media img {width:100%;height:100%;object-position:center 39%}
+.foto-catalogo .product-media img {object-fit:contain}
 .product-media .back {position:absolute;inset:0;opacity:0;transition:opacity .25s}
 @media (hover:hover) { .product:hover {transform:translateY(-4px)} .product-media:hover .back {opacity:1} }
 .tag {position:absolute;top:9px;left:8px;max-width:calc(100% - 16px);padding:6px 8px 5px 16px;background:var(--blanco);color:var(--negro);line-height:1.15;clip-path:polygon(5px 0,100% 0,100% 100%,0 100%,0 5px);text-align:left;font-weight:700;font-size:.69rem;text-transform:uppercase;letter-spacing:.04em}
@@ -285,6 +214,9 @@ small {font-size:.83rem}
 .swatch {flex:none;width:36px;min-height:44px;padding:0;border-radius:4px;background:transparent;color:inherit}
 .swatch span {width:19px;height:19px;border-radius:50%;background:var(--swatch);border:1px solid #6b6d72}
 .swatch[aria-pressed=true] span {outline:2px solid currentColor;outline-offset:3px}
+.price del {color:var(--secundario);font-size:.78em;margin-right:4px}
+.oscuro .price del {color:#c1c3c6}
+.promo-nombre {font-size:.87rem;font-weight:700}
 .product-info .btn {width:100%;padding-inline:5px;font-size:.87rem}
 .extra-model {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:19px;margin-top:24px;border:1px dashed #9b6217;border-radius:4px;background:var(--hueso)}
 .extra-model h3 {font-size:1.15rem}
@@ -578,7 +510,7 @@ dialog[open] {animation:entrada .23s ease-out}
         <div class="line-copy">
           <img src="img/logo-adictiva-negro.png" width="1255" height="573" alt="Adictiva" loading="lazy" decoding="async">
           <strong class="display">Dama</strong>
-          <p>Del 36 al 46 · Talles especiales hasta el 56</p>
+          <p>Del 36 al 46 · Talles especiales hasta el 62 en shorts</p>
           <span class="btn">Ver dama <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg></span>
         </div>
         <img class="line-photo" src="img/dama-wideleg-azul-nevado-pose-640.webp" srcset="img/dama-wideleg-azul-nevado-pose-640.webp 640w, img/dama-wideleg-azul-nevado-pose-grande.webp 1200w" sizes="(max-width: 730px) 46vw, 24vw" width="640" height="800" alt="Jean wide leg azul nevado elastizado, en pose" loading="lazy" decoding="async">
@@ -587,7 +519,7 @@ dialog[open] {animation:entrada .23s ease-out}
         <div class="line-copy">
           <img src="img/logo-adictos-blanco.png" width="866" height="834" alt="Adictos" loading="lazy" decoding="async">
           <strong class="display">Hombre</strong>
-          <p>Del 38 al 50</p>
+          <p>Clásicos del 38 al 48 · Bermudas hasta el 52</p>
           <span class="btn light">Ver hombre <svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg></span>
         </div>
         <img class="line-photo" src="img/hombre-clasico-celeste-local-640.webp" srcset="img/hombre-clasico-celeste-local-640.webp 640w, img/hombre-clasico-celeste-local-grande.webp 1152w" sizes="(max-width: 730px) 46vw, 24vw" width="640" height="800" alt="Jean clásico celeste de hombre en el local" loading="lazy" decoding="async">
@@ -620,6 +552,8 @@ dialog[open] {animation:entrada .23s ease-out}
         </div>
       </div>
       <p id="resultados" class="sr-only" role="status"></p>
+      <p id="estado-catalogo" role="status">Cargando catálogo…</p>
+      <button class="btn outline" id="recargar-catalogo" hidden>Volver a cargar</button>
       <div class="product-grid" id="productos"></div>
       <button class="btn outline" id="restablecer" hidden>Ver todos los productos</button>
       <aside class="extra-model">
@@ -686,7 +620,7 @@ dialog[open] {animation:entrada .23s ease-out}
       <div class="benefit-grid">
         <article><svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><use href="#i-factory"/></svg><h3>Fabricantes directos</h3><p>Precio de fábrica, sin intermediarios.</p></article>
         <article><svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bag"/></svg><h3>Dama y hombre</h3><p>Adictiva y Adictos, en el mismo pedido.</p></article>
-        <article><svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><use href="#i-ruler"/></svg><h3>Talles reales</h3><p>Dama del 36 al 46, especiales hasta el 56 y hombre del 38 al 50.</p></article>
+        <article><svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><use href="#i-ruler"/></svg><h3>Talles reales</h3><p>Dama del 36 al 46, especiales hasta el 62 y hombre del 38 al 52 en bermudas.</p></article>
         <article><svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><use href="#i-truck"/></svg><h3>Stock permanente</h3><p>Envíos todos los días.</p></article>
       </div>
       <p class="followers">Más de 33 mil personas nos siguen en Instagram.</p>
@@ -819,7 +753,8 @@ dialog[open] {animation:entrada .23s ease-out}
       <p id="modelo-detalles" class="muted"></p>
       <div id="modelo-precios" class="quick-prices"></div>
       <fieldset><legend id="modelo-color"></legend><div id="modelo-colores" class="swatches"></div></fieldset>
-      <fieldset><legend>Unidades por talle</legend><div id="modelo-talles" class="sizes-grid"></div></fieldset>
+      <p id="modelo-stock" class="muted"></p>
+      <fieldset id="modelo-unidades"><legend>Unidades por talle</legend><div id="modelo-talles" class="sizes-grid"></div></fieldset>
       <div class="actions">
         <button class="btn outline" id="curva">Sumar una curva</button>
         <button class="link icon-btn" data-open="guia">¿Qué talle soy?</button>
@@ -827,6 +762,7 @@ dialog[open] {animation:entrada .23s ease-out}
       <div class="quick-total" id="modelo-total">
         <div><small>Subtotal</small><p class="price" id="modelo-subtotal" role="status"></p></div>
         <button class="btn" id="modelo-agregar">Agregar al pedido</button>
+        <a class="btn" id="modelo-consultar" hidden>Consultar por WhatsApp</a>
       </div>
     </div>
   </div>
@@ -836,6 +772,7 @@ dialog[open] {animation:entrada .23s ease-out}
   <div class="modal-body">
     <div id="pedido-progreso"></div>
     <button class="btn outline" id="repetir" hidden>Repetir mi último pedido</button>
+    <p id="pedido-actualizacion" class="muted" role="status" hidden></p>
     <div id="pedido-lineas"></div>
     <div class="order-totals" id="pedido-totales"></div>
     <form class="shipment" id="entrega" hidden>
@@ -859,6 +796,32 @@ dialog[open] {animation:entrada .23s ease-out}
 "use strict";
 /* Dimensiones de los WebP provistos. Valores: ancho chico, alto chico, ancho grande. */
 const FOTOS = {
+  "catalogo-baggy-cargo-recortes-1": [640, 638, 1100],
+  "catalogo-baggy-cargo-recortes-2": [640, 638, 1100],
+  "catalogo-baggy-celeste-reguladores-1": [640, 638, 1100],
+  "catalogo-bermuda-caballero-azul-1": [640, 638, 1100],
+  "catalogo-bermuda-caballero-gris-1": [640, 638, 1100],
+  "catalogo-bermuda-oxido-nevado-1": [640, 638, 1100],
+  "catalogo-mon-azul-nevado-1": [640, 638, 1100],
+  "catalogo-mon-azul-nevado-localizado-1": [640, 638, 1100],
+  "catalogo-mon-celeste-nevado-1": [640, 638, 1100],
+  "catalogo-mon-negro-1": [640, 638, 1100],
+  "catalogo-mon-oxido-1": [640, 638, 1100],
+  "catalogo-semi-baggy-azul-1": [640, 638, 1100],
+  "catalogo-semi-baggy-celeste-1": [640, 638, 1100],
+  "catalogo-short-azul-localizado-1": [640, 580, 942],
+  "catalogo-short-especial-1": [640, 580, 942],
+  "catalogo-short-especial-2": [640, 638, 1100],
+  "catalogo-short-especial-rotura-1": [640, 638, 1100],
+  "catalogo-short-especial-rotura-2": [640, 638, 1100],
+  "catalogo-short-playero-1": [640, 638, 1100],
+  "catalogo-short-playero-2": [640, 638, 1100],
+  "catalogo-wide-azul-rigido-1": [640, 638, 1100],
+  "catalogo-wide-elastizado-1": [640, 638, 1100],
+  "catalogo-wide-elastizado-2": [640, 638, 1100],
+  "catalogo-wide-regulador-1": [640, 638, 1100],
+  "catalogo-wide-rigido-celeste-1": [640, 638, 1100],
+  "catalogo-wide-rigido-nevado-1": [640, 638, 1100],
   "dama-baggy-regulador-azul-espalda": [640, 800, 1152],
   "dama-baggy-regulador-azul-frente": [640, 800, 1152],
   "dama-baggy-regulador-bolsillo": [640, 800, 864],
@@ -899,9 +862,15 @@ const nombreLinea = (linea) => linea === "dama" ? "Dama" : "Hombre";
 const wa = (message) => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(message)}`;
 const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const storageKey = "adictiva-pedido-v1";
-const porId = new Map(PRODUCTOS.map((producto) => [producto.id, producto]));
-const colorKey = (name) => limpiar(name);
-const findColor = (producto, key) => producto.colores.find((color) => colorKey(color.nombre) === key);
+let PRODUCTOS = [];
+const porId = new Map();
+const colorKey = color => color.id;
+const findColor = (producto, key) => producto.colores.find(color => colorKey(color) === key);
+let catalogoCargado = false;
+let catalogoCache = "";
+let consultaPendiente;
+const limiteTalle = (color, talle) => color.stock[talle] ?? limite;
+const disponible = producto => producto.colores.some(color => producto.talles.some(talle => limiteTalle(color, talle) > 0));
 const unidades = (talles) => Object.values(talles).reduce((suma, n) => suma + n, 0);
 const limite = 999;
 const precio = (producto, mode = modo) => mode === "menor" ? producto.precioMenor : producto.precioMayor;
@@ -914,22 +883,24 @@ function leerGuardado() {
   }
 }
 
-function tallesValidos(producto, talles) {
+function tallesValidos(producto, color, talles) {
   const result = {};
   for (const talle of producto.talles) {
     const valor = talles?.[talle];
-    if (Number.isInteger(valor) && valor > 0) result[talle] = Math.min(valor, limite);
+    const valida = Math.min(valor, limiteTalle(color, talle));
+    if (Number.isInteger(valida) && valida > 0) result[talle] = valida;
   }
   return result;
 }
 
-function pedidoValido(lineas) {
+function pedidoValido(lineas, mode = modo) {
   if (!Array.isArray(lineas)) return [];
   const validas = [];
   for (const linea of lineas) {
     const producto = porId.get(linea?.id);
-    if (!producto || !findColor(producto, linea.color)) continue;
-    const talles = tallesValidos(producto, linea.talles);
+    const color = producto && findColor(producto, linea.color);
+    if (!color || !precio(producto, mode)) continue;
+    const talles = tallesValidos(producto, color, linea.talles);
     if (unidades(talles)) validas.push({id: producto.id, color: linea.color, talles});
   }
   return validas;
@@ -937,8 +908,8 @@ function pedidoValido(lineas) {
 
 const guardado = leerGuardado();
 let modo = guardado.modo === "menor" ? "menor" : "mayor";
-let pedido = pedidoValido(guardado.pedido);
-let ultimo = pedidoValido(guardado.ultimo);
+let pedido = Array.isArray(guardado.pedido) ? guardado.pedido : [];
+let ultimo = Array.isArray(guardado.ultimo) ? guardado.ultimo : [];
 let ultimoModo = guardado.ultimoModo === "menor" ? "menor" : "mayor";
 let filtro = "todos";
 let tipo = "";
@@ -949,6 +920,7 @@ let precioEditado = false;
 const coloresTarjeta = new Map();
 
 function guardar() {
+  if (!catalogoCargado) return;
   try {
     localStorage.setItem(storageKey, JSON.stringify({modo, pedido, ultimo, ultimoModo}));
   } catch {
@@ -960,12 +932,15 @@ function foto(producto, color, vista, sizes, extraClass = "") {
   const [archivo, pose] = vista;
   const [width, height, grande] = FOTOS[archivo] || [640, 800, 1280];
   const alt = escapeHTML(`Jean ${producto.nombre.toLowerCase()} de ${nombreLinea(producto.linea).toLowerCase()}, ${color.nombre.toLowerCase()}, ${pose}`);
+  if (/\.(?:webp|jpg|png)$/.test(archivo)) {
+    return `<img src="/api/foto?archivo=${encodeURIComponent(archivo)}" width="640" height="800" class="${extraClass}" alt="${alt}" loading="lazy" decoding="async">`;
+  }
   return `<img src="img/${archivo}-640.webp" srcset="img/${archivo}-640.webp ${width}w, img/${archivo}-grande.webp ${grande}w" sizes="${sizes}" width="${width}" height="${height}" class="${extraClass}" alt="${extraClass === "back" ? "" : alt}" loading="lazy" decoding="async">`;
 }
 
 function swatches(producto, elegido, accion) {
   return producto.colores.map((color) => {
-    const key = colorKey(color.nombre);
+    const key = colorKey(color);
     return `<button class="swatch" type="button" data-${accion}="${escapeHTML(key)}" data-id="${producto.id}" aria-label="${escapeHTML(color.nombre)}" title="${escapeHTML(color.nombre)}" aria-pressed="${elegido === key}" style="--swatch:${color.hex}"><span></span></button>`;
   }).join("");
 }
@@ -982,22 +957,51 @@ function imagenTarjeta(producto, color) {
     (producto.etiqueta ? `<span class="tag"><b>Denim</b>${escapeHTML(producto.etiqueta)}</span>` : "");
 }
 
+function preciosReferencia(producto) {
+  const campos = producto.precioCurva || producto.precioEleccion
+    ? [["precioCurva", "por curva"], ["precioEleccion", "a elección"]]
+    : [["precioCatalogo", "en catálogo de WhatsApp"]];
+  const visibles = campos.filter(([campo]) => producto[campo]);
+  return visibles.map(([campo, texto]) => {
+    const promo = producto.promo?.[campo];
+    return `${promo ? `<del>${plata(promo.base)}</del> ` : ""}${plata(producto[campo])} ${texto}`;
+  }).join(" · ");
+}
+
+function nombrePromo(producto) {
+  const promos = producto.promo || {};
+  const referencia = producto.precioCurva || producto.precioEleccion ? promos.precioCurva || promos.precioEleccion : promos.precioCatalogo;
+  return promos[modo]?.nombre || referencia?.nombre || "";
+}
+
+function vistaPrecio(producto, mode = modo) {
+  const vigente = precio(producto, mode);
+  if (!vigente) return "Consultar precio";
+  const promo = producto.promo?.[mode];
+  return `${promo ? `<del>${plata(promo.base)}</del> ` : ""}${plata(vigente)}`;
+}
+
 function tarjeta(producto) {
   const color = colorTarjeta(producto);
-  return `<article class="product ${producto.linea === "hombre" ? "oscuro" : ""} ${producto.especial ? "especial" : ""}">
+  return `<article class="product ${producto.linea === "hombre" ? "oscuro" : ""} ${producto.especial ? "especial" : ""} ${producto.id.startsWith("whatsapp-") ? "foto-catalogo" : ""}">
     <button class="product-media" data-producto="${producto.id}" aria-label="Ver fotos de ${escapeHTML(producto.nombre)}">
       ${imagenTarjeta(producto, color)}
     </button>
     <div class="product-info">
-      <div><h3>${escapeHTML(producto.nombre)}</h3><p class="muted">${nombreLinea(producto.linea)} · ${producto.tela}</p></div>
-      <div class="swatches" role="group" aria-label="Colores de ${escapeHTML(producto.nombre)}">${swatches(producto, colorKey(color.nombre), "tarjeta-color")}</div>
-      <p class="price">${plata(precio(producto))} <small>c/u</small></p>
-      <button class="btn ${producto.linea === "hombre" ? "light" : ""}" data-producto="${producto.id}" aria-label="Elegir talles de ${escapeHTML(producto.nombre)}">Elegir talles</button>
+      <div><h3>${escapeHTML(producto.nombre)}</h3><p class="muted">${nombreLinea(producto.linea)}${producto.tela === "Sin informar" ? "" : " · " + escapeHTML(producto.tela)}</p></div>
+      <div class="swatches" role="group" aria-label="Colores de ${escapeHTML(producto.nombre)}">${swatches(producto, colorKey(color), "tarjeta-color")}</div>
+      <div><p class="price">${vistaPrecio(producto)} ${precio(producto) ? "<small>c/u</small>" : ""}</p>
+        ${nombrePromo(producto) ? `<p class="promo-nombre">${escapeHTML(nombrePromo(producto))}</p>` : ""}
+        ${producto.ejemplo ? '<p class="muted">Precio de ejemplo</p>' : ""}
+        ${preciosReferencia(producto) ? `<p class="muted">${preciosReferencia(producto)}</p>` : ""}
+      </div>
+      <button class="btn ${producto.linea === "hombre" ? "light" : ""}" data-producto="${producto.id}" aria-label="${disponible(producto) ? "Elegir talles de" : "Ver modelo agotado"} ${escapeHTML(producto.nombre)}">${!disponible(producto) ? "Agotado" : precio(producto) ? "Elegir talles" : "Ver talles"}</button>
     </div>
   </article>`;
 }
 
 function renderCatalogo() {
+  if (!catalogoCargado) return;
   const palabras = limpiar(termino.trim()).split(/\s+/).filter(Boolean);
   const visibles = PRODUCTOS.filter((producto) => {
     const coincideLinea = filtro === "todos" || filtro === producto.linea || (filtro === "especial" && producto.especial);
@@ -1012,7 +1016,7 @@ function renderCatalogo() {
   if (orden === "novedades") {
     visibles.sort((a, b) => prioridad(b) - prioridad(a));
   } else {
-    visibles.sort((a, b) => (precio(a) - precio(b)) * (orden === "asc" ? 1 : -1));
+    visibles.sort((a, b) => Number(!precio(a)) - Number(!precio(b)) || (precio(a) - precio(b)) * (orden === "asc" ? 1 : -1));
   }
   $("productos").innerHTML = visibles.map(tarjeta).join("");
   const resultados = $("resultados");
@@ -1036,6 +1040,7 @@ function renderModo() {
 
 function cambiarModo(nuevo) {
   modo = nuevo;
+  if (catalogoCargado) revisarPedido();
   guardar();
   renderModo();
 }
@@ -1051,16 +1056,16 @@ function verLinea(linea) {
 
 function abrirProducto(producto, {color, editar = -1, curva = false} = {}) {
   const elegido = color || colorTarjeta(producto);
-  const key = colorKey(elegido.nombre);
+  const key = colorKey(elegido);
   const talles = editar >= 0 ? {...pedido[editar].talles} : {};
-  if (curva) producto.talles.forEach((talle) => { talles[talle] = 1; });
+  if (curva && producto.talles.every(talle => limiteTalle(elegido, talle))) producto.talles.forEach(talle => { talles[talle] = 1; });
   seleccion = {producto, color: elegido, editar, borradores: new Map([[key, talles]])};
   $("producto-title").textContent = editar >= 0 ? "Editá tu selección" : "Elegí tus talles";
   $("modelo-nombre").textContent = producto.nombre;
-  $("modelo-detalles").textContent = [nombreLinea(producto.linea), producto.tela, producto.detalle].filter(Boolean).join(" · ");
-  $("modelo-precios").innerHTML = ["mayor", "menor"].map((mode) =>
-    `<span class="${modo === mode ? "price" : "muted"}">${plata(precio(producto, mode))} <small>por ${mode}</small></span>`
-  ).join("");
+  $("modelo-detalles").textContent = [nombreLinea(producto.linea), producto.tela === "Sin informar" ? "" : producto.tela, producto.detalle].filter(Boolean).join(" · ");
+  $("modelo-precios").innerHTML = ["mayor", "menor"].map(mode =>
+    `<span class="${modo === mode ? "price" : "muted"}">${vistaPrecio(producto, mode)} <small>por ${mode}</small></span>`
+  ).join("") + (preciosReferencia(producto) ? `<p class="muted">${preciosReferencia(producto)}</p>` : "");
   $("modelo-agregar").textContent = editar >= 0 ? "Guardar cambios" : "Agregar al pedido";
   renderColor();
   $("producto").scrollTop = 0;
@@ -1068,12 +1073,12 @@ function abrirProducto(producto, {color, editar = -1, curva = false} = {}) {
 }
 
 function tallesSeleccionados() {
-  return seleccion.borradores.get(colorKey(seleccion.color.nombre));
+  return seleccion.borradores.get(colorKey(seleccion.color));
 }
 
 function renderColor() {
   const {producto, color} = seleccion;
-  const key = colorKey(color.nombre);
+  const key = colorKey(color);
   if (!seleccion.borradores.has(key)) seleccion.borradores.set(key, {});
   $("modelo-color").textContent = `Color · ${color.nombre}`;
   $("modelo-colores").innerHTML = swatches(producto, key, "modal-color");
@@ -1096,13 +1101,33 @@ function renderColor() {
   actualizarTalles();
 }
 
+function disponibleParaSumar(talle) {
+  const {producto, color, editar} = seleccion;
+  const previo = pedido.find((linea, i) => i !== editar && linea.id === producto.id && linea.color === colorKey(color));
+  return Math.max(0, limiteTalle(color, talle) - (previo?.talles[talle] || 0));
+}
+
 function actualizarTalles() {
   const talles = tallesSeleccionados();
+  const {producto, color} = seleccion;
+  const cotiza = Boolean(precio(producto));
+  const agotado = producto.talles.every(talle => limiteTalle(color, talle) === 0);
+  const mensaje = agotado ? "Este color está agotado." : !cotiza ? `Talles ${producto.talles.join(", ")}. Consultá el precio ${modo === "mayor" ? "mayorista" : "minorista"}.` : "";
+  $("modelo-stock").textContent = mensaje;
+  $("modelo-stock").hidden = !mensaje;
+  $("modelo-unidades").hidden = !cotiza || agotado;
+  $("curva").hidden = !cotiza || agotado;
+  $("curva").disabled = producto.talles.some(talle => (talles[talle] || 0) >= disponibleParaSumar(talle));
+  $("modelo-agregar").hidden = !cotiza || agotado;
+  $("modelo-consultar").hidden = cotiza || agotado;
+  $("modelo-consultar").href = wa(`Hola Adictiva! Quiero consultar por ${producto.nombre}, color ${color.nombre}, por ${modo}.`);
+  $("modelo-total").hidden = agotado;
+  $("modelo-subtotal").parentElement.hidden = !cotiza;
   all("[data-talle]", $("modelo-talles")).forEach((step) => {
     const cuenta = talles[step.dataset.talle] || 0;
     step.querySelector("output").value = cuenta;
     step.querySelector('[data-delta="-1"]').disabled = cuenta === 0;
-    step.querySelector('[data-delta="1"]').disabled = cuenta >= limite;
+    step.querySelector('[data-delta="1"]').disabled = cuenta >= disponibleParaSumar(step.dataset.talle);
   });
   const cuenta = unidades(talles);
   $("modelo-subtotal").textContent = plata(cuenta * precio(seleccion.producto));
@@ -1124,17 +1149,17 @@ function moverGaleria(valor) {
 
 function agregarSeleccion() {
   const {producto, color, editar} = seleccion;
-  const talles = tallesValidos(producto, tallesSeleccionados());
+  const talles = tallesValidos(producto, color, tallesSeleccionados());
   const cuenta = unidades(talles);
   if (!cuenta) return;
   const origen = $("modelo-agregar").getBoundingClientRect();
   if (editar >= 0) pedido.splice(editar, 1);
 
-  const key = colorKey(color.nombre);
+  const key = colorKey(color);
   const existente = pedido.find((linea) => linea.id === producto.id && linea.color === key);
   if (existente) {
     for (const [talle, n] of Object.entries(talles)) {
-      existente.talles[talle] = Math.min((existente.talles[talle] || 0) + n, limite);
+      existente.talles[talle] = Math.min((existente.talles[talle] || 0) + n, limiteTalle(color, talle));
     }
   } else {
     pedido.push({id: producto.id, color: key, talles});
@@ -1211,7 +1236,7 @@ function lineaPedido(linea, index) {
 }
 
 function renderPedido() {
-  const {cuenta, total} = totales();
+  const {cuenta, total} = catalogoCargado ? totales() : {cuenta: 0, total: 0};
   const mayor = modo === "mayor";
   const faltan = Math.max(0, CONFIG.minimoMayor - cuenta);
   const listo = cuenta > 0 && (!mayor || !faltan);
@@ -1231,7 +1256,7 @@ function renderPedido() {
   $("pedido-progreso").innerHTML = mayor ? `<div class="progress-box"><span id="panel-anillo"></span><span>${mensaje}</span></div>` : "";
   if (mayor) ponerAnillo("panel-anillo", cuenta);
 
-  $("repetir").hidden = !ultimo.length;
+  $("repetir").hidden = !catalogoCargado || !ultimo.length;
   $("pedido-lineas").innerHTML = cuenta
     ? pedido.map(lineaPedido).join("")
     : '<p>Tu pedido está vacío.</p><a href="#catalogo" class="link">Elegí un modelo para empezar</a>';
@@ -1266,9 +1291,10 @@ function textoPedido(form) {
 
 function renderCalculadora() {
   const modelo = porId.get($("calc-modelo").value);
-  const actual = totales();
+  const actual = catalogoCargado ? totales() : {cuenta: 0, mayor: 0, menor: 0};
   const cuenta = modelo ? modelo.talles.length : actual.cuenta;
   const inversion = modelo ? cuenta * modelo.precioMayor : actual.mayor;
+  const sinMayor = !modelo && catalogoCargado && pedido.some(linea => !porId.get(linea.id).precioMayor);
   const sugerido = modelo ? modelo.precioMenor : cuenta ? Math.round(actual.menor / cuenta) : 0;
   const campo = $("calc-precio");
   const rango = $("calc-rango");
@@ -1280,7 +1306,7 @@ function renderCalculadora() {
   const resultados = {"calc-inversion": inversion, "calc-venta": venta, "calc-ganancia": venta - inversion};
   for (const [id, valor] of Object.entries(resultados)) {
     const salida = $(id);
-    const texto = plata(valor);
+    const texto = sinMayor && id !== "calc-venta" ? "Consultar" : plata(valor);
     if (salida.value === texto) continue;
     salida.value = texto;
     if (!motion.matches) salida.animate([{opacity: .55, transform: "translateY(2px)"}, {opacity: 1, transform: "none"}], 220);
@@ -1296,7 +1322,7 @@ function renderTalles() {
         <button data-tabla="dama" aria-pressed="${talleLinea === "dama"}">Dama</button>
         <button data-tabla="hombre" aria-pressed="${talleLinea === "hombre"}">Hombre</button>
       </div>
-      <p class="muted">${nombre} · ${talleLinea === "dama" ? "36 al 46 y especiales del 48 al 56" : "38 al 50"}</p>
+      <p class="muted">${nombre} · ${talleLinea === "dama" ? "36 al 46 y especiales del 48 al 62" : "38 al 52"}</p>
       ${rango.some((talle) => !medidas[talle]) ? '<p class="muted"><small>Medidas en centímetros pendientes de confirmación.</small></p>' : ""}
       <div class="table-holder" tabindex="0" role="region" aria-label="Medidas de ${nombre}">
         <table><caption class="sr-only">Medidas en centímetros para ${nombre}</caption>
@@ -1310,7 +1336,7 @@ function renderTalles() {
 function configurarNegocio() {
   if (CONFIG.esMuestra) {
     $("cinta").hidden = false;
-    $("cinta").textContent = ["Página de muestra para Adictiva Jeans", CONFIG.preciosDeEjemplo && "Los precios son de ejemplo", `Disponible hasta el ${CONFIG.disponibleHasta}`].filter(Boolean).join(" · ");
+    actualizarCinta();
   }
   all("[data-wa]").forEach((link) => { link.href = wa(CONFIG.mensajes[link.dataset.wa]); });
   all("[data-instagram]").forEach((link) => { link.href = CONFIG.instagram; });
@@ -1329,7 +1355,7 @@ function configurarNegocio() {
   const preguntas = [
     ["¿Venden por menor?", "Sí, vendemos por mayor y por menor."],
     ["¿Cuál es el mínimo por mayor?", `${CONFIG.minimoMayor} prendas surtidas.${CONFIG.esMuestra ? " Mínimo de muestra, pendiente de confirmación." : ""}`],
-    ["¿Qué talles tienen?", "Dama del 36 al 46, talles especiales del 48 al 56 y hombre del 38 al 48 (baggy hasta el 50)."],
+    ["¿Qué talles tienen?", "Dama del 36 al 46, talles especiales de dama hasta el 62. Hombre del 38 al 48 en clásicos y hasta el 52 en bermudas."],
     ["¿Hacen envíos?", [CONFIG.envios, CONFIG.detalleEnvios || "Consultanos por el medio y el costo."].join(" ")],
     ["¿Cómo pago?", CONFIG.pagos || "Te confirmamos las formas de pago por WhatsApp."],
     ["¿Puedo ir al local?", `Sí, en ${CONFIG.zona}. ${CONFIG.direccion || "Pedinos la dirección por WhatsApp."}`],
@@ -1427,7 +1453,7 @@ document.addEventListener("click", (event) => {
 $("curva").addEventListener("click", () => {
   const talles = tallesSeleccionados();
   for (const talle of seleccion.producto.talles) {
-    talles[talle] = Math.min((talles[talle] || 0) + 1, limite);
+    talles[talle] = Math.min((talles[talle] || 0) + 1, disponibleParaSumar(talle));
   }
   actualizarTalles();
 });
@@ -1472,19 +1498,33 @@ $("busqueda").addEventListener("keydown", (event) => {
 });
 $("repetir").addEventListener("click", () => {
   if (pedido.length && !window.confirm("¿Querés reemplazar el pedido actual por el último que enviaste?")) return;
-  pedido = pedidoValido(ultimo);
+  pedido = pedidoValido(ultimo, ultimoModo);
   cambiarModo(ultimoModo);
-  $("estado-pedido").textContent = "Último pedido cargado.";
+  avisoPedido(pedido.length ? "Revisá tu último pedido con los precios y el stock de hoy." : "Los modelos de tu último pedido ya no están disponibles.");
 });
-$("entrega").addEventListener("submit", (event) => {
+$("entrega").addEventListener("submit", async (event) => {
   event.preventDefault();
-  const minimo = modo === "mayor" ? CONFIG.minimoMayor : 1;
-  if (totales().cuenta < minimo) return;
-  ultimo = pedidoValido(pedido);
-  ultimoModo = modo;
-  guardar();
-  $("repetir").hidden = false;
-  window.open(wa(textoPedido(new FormData(event.target))), "_blank", "noopener,noreferrer");
+  const form = new FormData(event.target);
+  const anterior = firmaPedido();
+  $("enviar").disabled = true;
+  try {
+    await cargarCatalogo();
+    if (anterior !== firmaPedido()) {
+      avisoPedido("Cambió el precio o la disponibilidad. Revisá tu pedido y volvé a enviarlo.");
+      return;
+    }
+    const minimo = modo === "mayor" ? CONFIG.minimoMayor : 1;
+    if (totales().cuenta < minimo) return;
+    ultimo = pedidoValido(pedido);
+    ultimoModo = modo;
+    guardar();
+    $("repetir").hidden = false;
+    window.location.assign(wa(textoPedido(form)));
+  } catch {
+    avisoPedido("No pudimos verificar el catálogo. Volvé a intentar.");
+  } finally {
+    renderPedido();
+  }
 });
 $("calculadora").addEventListener("submit", (event) => event.preventDefault());
 $("calc-modelo").addEventListener("change", () => {
@@ -1515,7 +1555,7 @@ $("calc-pedido").addEventListener("click", () => {
 
 function iniciarMovimiento() {
   const anuncio = $("anuncios");
-  const anuncios = [anuncio.textContent, "Envíos a todo el país", "Dama del 36 al 46 · Hombre del 38 al 48", "Talles especiales hasta el 56"];
+  const anuncios = [anuncio.textContent, "Envíos a todo el país", "Dama del 36 al 46 · Hombre del 38 al 48", "Talles especiales hasta el 62"];
   let index = 0;
   let pausa = false;
   $("pausar").addEventListener("click", (event) => {
@@ -1541,15 +1581,85 @@ function iniciarMovimiento() {
   window.addEventListener("scroll", () => $("encabezado").classList.toggle("scrolled", window.scrollY > 60), {passive: true});
 }
 
-$("filtros-tipo").innerHTML = [...new Set(PRODUCTOS.map((producto) => producto.tipo))]
-  .map((nombre) => `<button class="chip" data-tipo="${escapeHTML(nombre)}" aria-pressed="false">${escapeHTML(nombre)}</button>`).join("");
-$("calc-modelo").insertAdjacentHTML("beforeend", PRODUCTOS.map((producto) =>
-  `<option value="${producto.id}">${escapeHTML(producto.nombre)} · una curva</option>`
-).join(""));
+function actualizarCinta() {
+  $("cinta").textContent = [
+    "Página de muestra para Adictiva Jeans",
+    PRODUCTOS.some(p => p.ejemplo) && "Hay precios de ejemplo identificados",
+    `Disponible hasta el ${CONFIG.disponibleHasta}`
+  ].filter(Boolean).join(" · ");
+}
+
+function avisoPedido(texto) {
+  $("pedido-actualizacion").textContent = texto;
+  $("pedido-actualizacion").hidden = !texto;
+}
+
+function revisarPedido() {
+  const validos = pedidoValido(pedido);
+  if (JSON.stringify(pedido) !== JSON.stringify(validos)) avisoPedido("Ajustamos el pedido según el precio y el stock disponibles. Revisalo antes de enviar.");
+  pedido = validos;
+}
+
+function firmaPedido() {
+  return JSON.stringify(pedido.map(linea => [linea, precio(porId.get(linea.id))]));
+}
+
+function aplicarCatalogo(modelos) {
+  const firmaNueva = JSON.stringify(modelos);
+  if (catalogoCargado && catalogoCache === firmaNueva) return;
+  const anterior = catalogoCargado ? firmaPedido() : "";
+  catalogoCache = firmaNueva;
+  PRODUCTOS = modelos;
+  porId.clear();
+  for (const producto of PRODUCTOS) porId.set(producto.id, producto);
+  catalogoCargado = true;
+  if ($("producto").open) $("producto").close();
+  revisarPedido();
+  if (anterior && anterior !== firmaPedido()) avisoPedido("Cambió el precio o la disponibilidad. Revisá el pedido antes de enviarlo.");
+  guardar();
+  const tipos = [...new Set(PRODUCTOS.map(p => p.tipo))];
+  if (!tipos.includes(tipo)) tipo = "";
+  $("filtros-tipo").innerHTML = tipos.map(nombre => `<button class="chip" data-tipo="${escapeHTML(nombre)}" aria-pressed="false">${escapeHTML(nombre)}</button>`).join("");
+  const calc = $("calc-modelo");
+  const previo = calc.value;
+  calc.innerHTML = '<option value="">Mi pedido actual</option>' + PRODUCTOS.filter(p => p.precioMayor && p.precioMenor && disponible(p))
+    .map(p => `<option value="${p.id}">${escapeHTML(p.nombre)} · una curva</option>`).join("");
+  calc.value = [...calc.options].some(op => op.value === previo) ? previo : "";
+  actualizarCinta();
+  renderModo();
+}
+
+async function consultarCatalogo() {
+  const response = await fetch("/api/catalogo", {cache:"no-store", signal:AbortSignal.timeout(12000)});
+  if (!response.ok) throw new Error("No se pudo consultar el catálogo.");
+  const {productos} = await response.json();
+  if (!Array.isArray(productos)) throw new Error("Catálogo inválido.");
+  aplicarCatalogo(productos);
+  $("estado-catalogo").hidden = true;
+  $("recargar-catalogo").hidden = true;
+}
+
+function cargarCatalogo() {
+  consultaPendiente ??= consultarCatalogo().finally(() => { consultaPendiente = null; });
+  return consultaPendiente;
+}
+
+function actualizarCatalogo() {
+  cargarCatalogo().catch(() => {
+    $("estado-catalogo").textContent = catalogoCargado ? "No pudimos actualizar el catálogo. Volvé a intentar." : "El catálogo no está disponible en este momento.";
+    $("estado-catalogo").hidden = false;
+    $("recargar-catalogo").hidden = false;
+  });
+}
+
+$("recargar-catalogo").addEventListener("click", actualizarCatalogo);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) actualizarCatalogo(); });
+window.setInterval(() => { if (!document.hidden) actualizarCatalogo(); }, 45000);
 configurarNegocio();
 renderTalles();
 renderModo();
 iniciarMovimiento();
+actualizarCatalogo();
 </script>
 </body>
 </html>
