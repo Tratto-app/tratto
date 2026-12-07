@@ -19,7 +19,7 @@ export default async function handler(req, res) {
   try {
     metodo(req, res, ["GET", "POST"]);
     if (req.method === "GET") {
-      const archivo = new URL(req.url, "https://adictiva-jeans.vercel.app").searchParams.get("archivo");
+      const archivo = new URL(req.url, "https://adictivajeans.site").searchParams.get("archivo");
       if (!fotoCargada.test(archivo || "")) throw new ErrorApi(404, "Foto no encontrada.");
       const foto = await leerFoto(archivo);
       if (!foto || foto.statusCode !== 200) throw new ErrorApi(404, "Foto no encontrada.");

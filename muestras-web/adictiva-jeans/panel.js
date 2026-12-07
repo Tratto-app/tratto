@@ -86,7 +86,7 @@ function filaProducto(p) {
     !p.precioCurva && !p.precioEleccion && p.precioCatalogo && dinero(p.precioCatalogo)
   ].filter(Boolean).join(" · ");
   return `<tr><td><div class="item">${foto ? `<img src="${fotoUrl(foto)}" alt="" loading="lazy">` : '<span class="thumb"></span>'}
-    <div><strong>${esc(p.nombre)}</strong><small>${esc(p.tipo)} · ${p.linea === "dama" ? "Dama" : "Hombre"}${p.ejemplo ? " · Ejemplo" : ""}</small>
+    <div><strong>${esc(p.nombre)}</strong><small>${esc(p.tipo)} · ${p.linea === "dama" ? "Dama" : "Hombre"}</small>
     ${referencia ? `<p class="note">${esc(referencia)}</p>` : ""}</div></div></td>
     <td data-campo="Talles">${p.talles.join(", ")}</td>
     <td class="money" data-campo="Por mayor">${dinero(p.precioMayor)}</td><td class="money" data-campo="Por menor">${dinero(p.precioMenor)}</td>
@@ -159,7 +159,7 @@ function editorProducto(p) {
     ${input("precioMayor", "Precio por mayor ($)", p.precioMayor || "", "type=number min=1 max=99999999 inputmode=numeric")}
     ${input("precioMenor", "Precio por menor ($)", p.precioMenor || "", "type=number min=1 max=99999999 inputmode=numeric")}
     <label>Estado <select name="estado">${opciones(p.estado,Object.entries(estados))}</select></label>
-    <p class="note wide">Dejá vacío el precio que se consulta por WhatsApp.</p>
+    <p class="note wide">Para publicar, cargá al menos un precio vigente, por mayor, por menor o del catálogo de WhatsApp.</p>
     ${input("talles", "Talles separados por coma", p.talles.join(", "), "id=talles required maxlength=110 inputmode=text", "wide")}
     ${input("etiqueta", "Etiqueta opcional", p.etiqueta, "maxlength=45")}
     ${input("detalle", "Detalle opcional", p.detalle, "maxlength=180", "wide")}
@@ -172,7 +172,7 @@ function editorProducto(p) {
       ${input("precioCatalogo", "Precio publicado ($)", p.precioCatalogo || "", "type=number min=1 max=99999999")}
     </div>
   </details>
-  <div class="checks">${check("especial","Talles especiales",p.especial)}${check("destacado","Destacado",p.destacado)}${check("ejemplo","Precios de ejemplo",p.ejemplo)}</div>
+  <div class="checks">${check("especial","Talles especiales",p.especial)}${check("destacado","Destacado",p.destacado)}</div>
   <div id="fotos-base"><h3>Colores, fotos y stock</h3>
     <p class="note">Indicá las unidades por talle. Usá 0 para marcarlo agotado y dejalo vacío si el stock se confirma por WhatsApp.</p>
     <div id="colores" class="color-list"></div><button type="button" class="button secondary" id="color-nuevo">+ Agregar color</button></div>`;
@@ -265,7 +265,7 @@ function opcionProducto(form) {
   return {id:editando.registro.id, talles, colores,
     ...Object.fromEntries(["nombre","linea","tipo","tela","estado","etiqueta","detalle"].map(k => [k, form.get(k)])),
     ...Object.fromEntries(["precioMayor","precioMenor","precioCurva","precioEleccion","precioCatalogo"].map(k => [k, Number(form.get(k)) || 0])),
-    ...Object.fromEntries(["especial","destacado","ejemplo"].map(k => [k, form.has(k)]))};
+    ...Object.fromEntries(["especial","destacado"].map(k => [k, form.has(k)]))};
 }
 
 function opcionPromo(form) {

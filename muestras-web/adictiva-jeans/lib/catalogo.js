@@ -105,10 +105,18 @@ function validarPromo(promo, productos) {
     desde, hasta, activa: promo.activa === true};
 }
 
+function tienePrecio(producto) {
+  return ["precioMayor", "precioMenor", "precioCatalogo", "precioCurva", "precioEleccion"].some(campo => producto[campo] > 0);
+}
+
 export function validarCatalogo(catalogo) {
   asegurar(Array.isArray(catalogo?.productos) && catalogo.productos.length <= 300, "El catálogo admite hasta 300 productos.");
   asegurar(Array.isArray(catalogo.promociones) && catalogo.promociones.length <= 100, "Se admiten hasta 100 promociones.");
   const productos = catalogo.productos.map(validarProducto);
+  for (const p of productos) {
+    if (p.estado !== "activo") continue;
+    asegurar(!p.ejemplo && tienePrecio(p), `Cargá un precio vigente para «${p.nombre}» o guardalo como borrador.`);
+  }
   unicos(productos.map(p => p.id), "Hay identificadores de producto repetidos.");
   const ids = new Set(productos.map(p => p.id));
   const promociones = catalogo.promociones.map(p => validarPromo(p, ids));
@@ -120,7 +128,7 @@ export const catalogoInicial = validarCatalogo(inicial);
 
 export function publicarCatalogo(catalogo, ahora = Date.now()) {
   const promociones = catalogo.promociones.filter(p => p.activa && (!p.desde || ahora >= Date.parse(p.desde)) && (!p.hasta || ahora < Date.parse(p.hasta)));
-  const productos = catalogo.productos.filter(p => p.estado === "activo").map(producto => {
+  const productos = catalogo.productos.filter(p => p.estado === "activo" && !p.ejemplo && tienePrecio(p)).map(producto => {
     const {estado, ...publico} = producto;
     const compatibles = promociones.filter(p => !p.productos.length || p.productos.includes(producto.id));
     const promo = {};

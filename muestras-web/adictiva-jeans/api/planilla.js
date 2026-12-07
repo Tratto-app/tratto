@@ -2,9 +2,9 @@ import { leerCatalogoPublicado } from "../lib/almacen.js";
 import { fotoCargada } from "../lib/catalogo.js";
 import { enviarError, metodo, proteger } from "../lib/http.js";
 
-const tienda = "https://adictiva-jeans.vercel.app";
+const tienda = "https://adictivajeans.site";
 const columnas = ["Producto", "Línea", "Tipo", "Tela", "Color", "Talle", "Disponibilidad", "Por mayor",
-  "Por menor", "Por curva", "A elección", "Precio de WhatsApp", "Promoción", "Precio de ejemplo", "Foto"];
+  "Por menor", "Por curva", "A elección", "Precio de WhatsApp", "Promoción", "Foto"];
 
 function celda(valor) {
   if (typeof valor === "number") return String(valor);
@@ -34,7 +34,7 @@ export default async function handler(req, res) {
           const disponibilidad = stock === null ? "A confirmar" : stock > 0 ? "Disponible" : "Agotado";
           filas.push([p.nombre, p.linea === "dama" ? "Dama" : "Hombre", p.tipo, p.tela, color.nombre, talle, disponibilidad,
             p.precioMayor || "", p.precioMenor || "", p.precioCurva || "", p.precioEleccion || "", p.precioCatalogo || "",
-            promo, p.ejemplo ? "Sí" : "No", fotoUrl(color)]);
+            promo, fotoUrl(color)]);
         }
       }
     }

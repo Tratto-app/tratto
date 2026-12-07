@@ -10,13 +10,20 @@
 <meta property="og:locale" content="es_AR">
 <meta property="og:title" content="Adictiva Jeans Company | Fábrica de jeans por mayor en Flores">
 <meta property="og:description" content="Fábrica de jeans en Flores, zona Avellaneda. Baggy, wide leg, cargo y clásicos de mujer y de hombre por mayor y por menor, talles especiales y envíos a todo el país.">
-<meta property="og:url" content="https://adictiva-jeans.vercel.app/">
-<meta property="og:image" content="https://adictiva-jeans.vercel.app/img/logo-adictiva-negro.png">
+<link rel="canonical" href="https://adictivajeans.site/">
+<meta property="og:url" content="https://adictivajeans.site/">
+<meta property="og:site_name" content="Adictiva Jeans">
+<meta property="og:image" content="https://adictivajeans.site/img/adictiva-compartir.jpg">
+<meta property="og:image:secure_url" content="https://adictivajeans.site/img/adictiva-compartir.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Logo de Adictiva Jeans">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Adictiva Jeans Company | Fábrica de jeans por mayor en Flores">
 <meta name="twitter:description" content="Fábrica de jeans en Flores, zona Avellaneda. Baggy, wide leg, cargo y clásicos de mujer y de hombre por mayor y por menor, talles especiales y envíos a todo el país.">
-<meta name="twitter:image" content="https://adictiva-jeans.vercel.app/img/logo-adictiva-negro.png">
+<meta name="twitter:image" content="https://adictivajeans.site/img/adictiva-compartir.jpg">
+<meta name="twitter:image:alt" content="Logo de Adictiva Jeans">
 <link rel="icon" type="image/png" href="img/logo-adictiva-negro.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +31,7 @@
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&amp;family=Big+Shoulders+Stencil+Display:wght@700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap"></noscript>
 <script>
 "use strict";
-/* Datos editables de la muestra. Dejá los campos pendientes vacíos hasta confirmarlos. */
+/* Datos del negocio. Completá los campos pendientes al confirmarlos con Adictiva. */
 const CONFIG = {
   nombre: "ADICTIVA JEANS COMPANY",
   whatsapp: "5491171282566",
@@ -35,14 +42,12 @@ const CONFIG = {
   localidad: "Flores, Ciudad de Buenos Aires",
   direccion: "", // [COMPLETAR] Dirección del local. [CONFIRMAR] Puesto en Urkupiña.
   horarios: "", // [COMPLETAR]
-  minimoMayor: 6, // [CONFIRMAR] Prendas surtidas para activar el precio mayorista.
+  minimoMayor: null, // Cantidad mínima de prendas surtidas cuando Adictiva la confirme.
   envios: "Sí, hacemos envíos a todo el país todos los días.",
   detalleEnvios: "", // [COMPLETAR] Medio, cobertura específica y costo.
   pagos: "", // [COMPLETAR] Formas de pago y recargos vigentes.
   cambios: "", // [COMPLETAR] Política de cambios.
   marcaPropia: "", // [COMPLETAR] Confirmar si ofrecen esta modalidad.
-  esMuestra: true,
-  disponibleHasta: "18 de diciembre",
   mensajes: {
     catalogo: "Hola Adictiva! Quiero ver el catálogo",
     visita: "Hola Adictiva! Quiero pasar por el local. ¿Me pasan la dirección y los horarios?",
@@ -56,17 +61,11 @@ const TALLES = {
   hombre: {rango: [38, 40, 42, 44, 46, 48, 50, 52], medidas: {}}
 };
 
-if (CONFIG.esMuestra) {
-  const robots = document.createElement("meta");
-  robots.name = "robots";
-  robots.content = "noindex";
-  document.head.append(robots);
-}
 const ficha = document.createElement("script");
 ficha.type = "application/ld+json";
 ficha.textContent = JSON.stringify({
   "@context": "https://schema.org", "@type": "ClothingStore",
-  name: CONFIG.nombre, telephone: CONFIG.telefono, sameAs: [CONFIG.instagram],
+  name: CONFIG.nombre, url: "https://adictivajeans.site/", telephone: CONFIG.telefono, sameAs: [CONFIG.instagram],
   areaServed: {"@type": "Country", name: "Argentina"},
   address: {"@type": "PostalAddress", addressLocality: CONFIG.localidad, addressCountry: "AR"}
 });
@@ -125,7 +124,6 @@ small {font-size:.83rem}
 .skip {position:fixed;top:8px;left:8px;z-index:15;transform:translateY(-150%)}
 .skip:focus {transform:none}
 .sr-only {position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.cinta-muestra {padding:7px 12px;border-bottom:1px solid var(--borde);text-align:center;font-size:.75rem;font-weight:700;background:#eee9df}
 .anuncios {display:grid;place-items:center;min-height:29px;padding:3px 12px;text-align:center;font-size:.76rem;letter-spacing:.045em}
 .site-head {position:sticky;top:0;z-index:5;background:#f4f2eef5;border-bottom:1px solid var(--borde);backdrop-filter:blur(12px)}
 .head-row {display:flex;align-items:center;justify-content:space-between;min-height:80px;gap:14px;transition:min-height .2s}
@@ -214,6 +212,9 @@ small {font-size:.83rem}
 .swatch {flex:none;width:36px;min-height:44px;padding:0;border-radius:4px;background:transparent;color:inherit}
 .swatch span {width:19px;height:19px;border-radius:50%;background:var(--swatch);border:1px solid #6b6d72}
 .swatch[aria-pressed=true] span {outline:2px solid currentColor;outline-offset:3px}
+.precio-opciones {display:grid;gap:3px}
+.precio-opciones .price {line-height:1.26}
+.precio-opciones small {font-size:.7em}
 .price del {color:var(--secundario);font-size:.78em;margin-right:4px}
 .oscuro .price del {color:#c1c3c6}
 .promo-nombre {font-size:.87rem;font-weight:700}
@@ -221,6 +222,7 @@ small {font-size:.83rem}
 .extra-model {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:19px;margin-top:24px;border:1px dashed #9b6217;border-radius:4px;background:var(--hueso)}
 .extra-model h3 {font-size:1.15rem}
 .resale-layout,.guide-layout,.store-layout {display:grid;grid-template-columns: minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,88px)}
+.resale-layout:has(.calc[hidden]) {grid-template-columns:minmax(0,1fr)}
 .resale-copy,.store-copy {display:grid;gap:16px;justify-items:start}
 .calc {background:#fff;color:var(--negro);padding:clamp(16px,3vw,32px);border-radius:4px;border:1px dashed #986116;outline:1px dashed var(--hilo);outline-offset:4px}
 .calc form,.calc label,.shipment label {display:grid;gap:6px}
@@ -449,7 +451,6 @@ dialog[open] {animation:entrada .23s ease-out}
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
 </svg>
 <a class="skip btn" href="#contenido">Saltar al contenido</a>
-<div class="cinta-muestra" id="cinta" hidden></div>
 <div class="anuncios oscuro" id="anuncios">Fábrica de jeans · Por mayor y por menor</div>
 <header class="site-head" id="encabezado">
   <div class="head-row wrap">
@@ -571,7 +572,7 @@ dialog[open] {animation:entrada .23s ease-out}
         <p>Pedí el catálogo y empezá a generar ingresos con jeans de fábrica.</p>
         <a class="btn outline" data-wa="catalogo">Pedir catálogo por WhatsApp</a>
       </div>
-      <div class="calc">
+      <div class="calc" id="calc-card" hidden>
         <h3>¿Cuánto ganás revendiendo?</h3>
         <form id="calculadora">
           <label>Prendas a revender
@@ -603,7 +604,7 @@ dialog[open] {animation:entrada .23s ease-out}
       <article class="steps">
         <h3>Por mayor</h3>
         <ol>
-          <li>Elegís modelos, colores y talles (mínimo <span data-minimo></span> prendas surtidas).</li>
+          <li>Elegís modelos, colores y talles. Adictiva te confirma las condiciones mayoristas.</li>
           <li>Mandás el pedido por WhatsApp.</li><li>Te confirmamos stock y cómo pagar.</li><li>Te lo enviamos o lo retirás.</li>
         </ol>
       </article>
@@ -760,9 +761,8 @@ dialog[open] {animation:entrada .23s ease-out}
         <button class="link icon-btn" data-open="guia">¿Qué talle soy?</button>
       </div>
       <div class="quick-total" id="modelo-total">
-        <div><small>Subtotal</small><p class="price" id="modelo-subtotal" role="status"></p></div>
+        <div><small id="modelo-subtotal-titulo">Subtotal</small><p class="price" id="modelo-subtotal" role="status"></p></div>
         <button class="btn" id="modelo-agregar">Agregar al pedido</button>
-        <a class="btn" id="modelo-consultar" hidden>Consultar por WhatsApp</a>
       </div>
     </div>
   </div>
@@ -874,6 +874,7 @@ const disponible = producto => producto.colores.some(color => producto.talles.so
 const unidades = (talles) => Object.values(talles).reduce((suma, n) => suma + n, 0);
 const limite = 999;
 const precio = (producto, mode = modo) => mode === "menor" ? producto.precioMenor : producto.precioMayor;
+const minimoPedido = () => modo === "mayor" && CONFIG.minimoMayor ? CONFIG.minimoMayor : 1;
 
 function leerGuardado() {
   try {
@@ -899,7 +900,7 @@ function pedidoValido(lineas, mode = modo) {
   for (const linea of lineas) {
     const producto = porId.get(linea?.id);
     const color = producto && findColor(producto, linea.color);
-    if (!color || !precio(producto, mode)) continue;
+    if (!color || !preciosTarjeta(producto, mode).length) continue;
     const talles = tallesValidos(producto, color, linea.talles);
     if (unidades(talles)) validas.push({id: producto.id, color: linea.color, talles});
   }
@@ -957,32 +958,38 @@ function imagenTarjeta(producto, color) {
     (producto.etiqueta ? `<span class="tag"><b>Denim</b>${escapeHTML(producto.etiqueta)}</span>` : "");
 }
 
-function preciosReferencia(producto) {
+function tarifa(producto, campo, etiqueta, monto = producto[campo]) {
+  return {monto, etiqueta, promo: producto.promo?.[campo]};
+}
+
+function tarifasCatalogo(producto) {
   const campos = producto.precioCurva || producto.precioEleccion
-    ? [["precioCurva", "por curva"], ["precioEleccion", "a elección"]]
-    : [["precioCatalogo", "en catálogo de WhatsApp"]];
-  const visibles = campos.filter(([campo]) => producto[campo]);
-  return visibles.map(([campo, texto]) => {
-    const promo = producto.promo?.[campo];
-    return `${promo ? `<del>${plata(promo.base)}</del> ` : ""}${plata(producto[campo])} ${texto}`;
-  }).join(" · ");
+    ? [["precioCurva", "por curva"], ["precioEleccion", "a elección de talles"]]
+    : [["precioCatalogo", "precio de catálogo"]];
+  return campos.filter(([campo]) => producto[campo]).map(([campo, etiqueta]) => tarifa(producto, campo, etiqueta));
 }
 
-function nombrePromo(producto) {
-  const promos = producto.promo || {};
-  const referencia = producto.precioCurva || producto.precioEleccion ? promos.precioCurva || promos.precioEleccion : promos.precioCatalogo;
-  return promos[modo]?.nombre || referencia?.nombre || "";
+function tarifaDeModo(producto, mode) {
+  return tarifa(producto, mode, `por ${mode}`, precio(producto, mode));
 }
 
-function vistaPrecio(producto, mode = modo) {
-  const vigente = precio(producto, mode);
-  if (!vigente) return "Consultar precio";
-  const promo = producto.promo?.[mode];
-  return `${promo ? `<del>${plata(promo.base)}</del> ` : ""}${plata(vigente)}`;
+function preciosTarjeta(producto, mode = modo) {
+  const principal = tarifaDeModo(producto, mode);
+  if (principal.monto) return [principal];
+  const catalogo = tarifasCatalogo(producto);
+  if (catalogo.length) return catalogo;
+  const otra = tarifaDeModo(producto, mode === "mayor" ? "menor" : "mayor");
+  return otra.monto ? [otra] : [];
+}
+
+function mostrarTarifa({monto, etiqueta, promo}, clase = "price") {
+  return `<p class="${clase}">${promo ? `<del>${plata(promo.base)}</del> ` : ""}${plata(monto)} <small>${etiqueta}</small></p>`;
 }
 
 function tarjeta(producto) {
   const color = colorTarjeta(producto);
+  const precios = preciosTarjeta(producto);
+  const promo = precios.find(opcion => opcion.promo)?.promo;
   return `<article class="product ${producto.linea === "hombre" ? "oscuro" : ""} ${producto.especial ? "especial" : ""} ${producto.id.startsWith("whatsapp-") ? "foto-catalogo" : ""}">
     <button class="product-media" data-producto="${producto.id}" aria-label="Ver fotos de ${escapeHTML(producto.nombre)}">
       ${imagenTarjeta(producto, color)}
@@ -990,12 +997,10 @@ function tarjeta(producto) {
     <div class="product-info">
       <div><h3>${escapeHTML(producto.nombre)}</h3><p class="muted">${nombreLinea(producto.linea)}${producto.tela === "Sin informar" ? "" : " · " + escapeHTML(producto.tela)}</p></div>
       <div class="swatches" role="group" aria-label="Colores de ${escapeHTML(producto.nombre)}">${swatches(producto, colorKey(color), "tarjeta-color")}</div>
-      <div><p class="price">${vistaPrecio(producto)} ${precio(producto) ? "<small>c/u</small>" : ""}</p>
-        ${nombrePromo(producto) ? `<p class="promo-nombre">${escapeHTML(nombrePromo(producto))}</p>` : ""}
-        ${producto.ejemplo ? '<p class="muted">Precio de ejemplo</p>' : ""}
-        ${preciosReferencia(producto) ? `<p class="muted">${preciosReferencia(producto)}</p>` : ""}
+      <div class="precio-opciones">${precios.map(opcion => mostrarTarifa(opcion)).join("")}
+        ${promo ? `<p class="promo-nombre">${escapeHTML(promo.nombre)}</p>` : ""}
       </div>
-      <button class="btn ${producto.linea === "hombre" ? "light" : ""}" data-producto="${producto.id}" aria-label="${disponible(producto) ? "Elegir talles de" : "Ver modelo agotado"} ${escapeHTML(producto.nombre)}">${!disponible(producto) ? "Agotado" : precio(producto) ? "Elegir talles" : "Ver talles"}</button>
+      <button class="btn ${producto.linea === "hombre" ? "light" : ""}" data-producto="${producto.id}" aria-label="${disponible(producto) ? "Elegir talles de" : "Ver modelo agotado"} ${escapeHTML(producto.nombre)}">${disponible(producto) ? "Elegir talles" : "Agotado"}</button>
     </div>
   </article>`;
 }
@@ -1016,7 +1021,8 @@ function renderCatalogo() {
   if (orden === "novedades") {
     visibles.sort((a, b) => prioridad(b) - prioridad(a));
   } else {
-    visibles.sort((a, b) => Number(!precio(a)) - Number(!precio(b)) || (precio(a) - precio(b)) * (orden === "asc" ? 1 : -1));
+    const importe = producto => preciosTarjeta(producto)[0]?.monto ?? 0;
+    visibles.sort((a, b) => (importe(a) - importe(b)) * (orden === "asc" ? 1 : -1));
   }
   $("productos").innerHTML = visibles.map(tarjeta).join("");
   const resultados = $("resultados");
@@ -1033,7 +1039,9 @@ function prioridad(producto) {
 
 function renderModo() {
   all("[data-modo]").forEach((button) => button.setAttribute("aria-pressed", button.dataset.modo === modo));
-  $("condiciones").textContent = modo === "mayor" ? `Mínimo ${CONFIG.minimoMayor} prendas surtidas` : "Desde 1 prenda";
+  $("condiciones").textContent = modo === "mayor" && CONFIG.minimoMayor
+    ? `Mínimo ${CONFIG.minimoMayor} prendas surtidas`
+    : "Elegí los talles y confirmá tu pedido por WhatsApp.";
   renderCatalogo();
   renderPedido();
 }
@@ -1063,9 +1071,8 @@ function abrirProducto(producto, {color, editar = -1, curva = false} = {}) {
   $("producto-title").textContent = editar >= 0 ? "Editá tu selección" : "Elegí tus talles";
   $("modelo-nombre").textContent = producto.nombre;
   $("modelo-detalles").textContent = [nombreLinea(producto.linea), producto.tela === "Sin informar" ? "" : producto.tela, producto.detalle].filter(Boolean).join(" · ");
-  $("modelo-precios").innerHTML = ["mayor", "menor"].map(mode =>
-    `<span class="${modo === mode ? "price" : "muted"}">${vistaPrecio(producto, mode)} <small>por ${mode}</small></span>`
-  ).join("") + (preciosReferencia(producto) ? `<p class="muted">${preciosReferencia(producto)}</p>` : "");
+  const precios = [...["mayor", "menor"].map(mode => tarifaDeModo(producto, mode)).filter(opcion => opcion.monto), ...tarifasCatalogo(producto)];
+  $("modelo-precios").innerHTML = precios.map(opcion => mostrarTarifa(opcion)).join("");
   $("modelo-agregar").textContent = editar >= 0 ? "Guardar cambios" : "Agregar al pedido";
   renderColor();
   $("producto").scrollTop = 0;
@@ -1110,19 +1117,13 @@ function disponibleParaSumar(talle) {
 function actualizarTalles() {
   const talles = tallesSeleccionados();
   const {producto, color} = seleccion;
-  const cotiza = Boolean(precio(producto));
   const agotado = producto.talles.every(talle => limiteTalle(color, talle) === 0);
-  const mensaje = agotado ? "Este color está agotado." : !cotiza ? `Talles ${producto.talles.join(", ")}. Consultá el precio ${modo === "mayor" ? "mayorista" : "minorista"}.` : "";
-  $("modelo-stock").textContent = mensaje;
-  $("modelo-stock").hidden = !mensaje;
-  $("modelo-unidades").hidden = !cotiza || agotado;
-  $("curva").hidden = !cotiza || agotado;
+  $("modelo-stock").textContent = "Este color está agotado.";
+  $("modelo-stock").hidden = !agotado;
+  $("modelo-unidades").hidden = agotado;
+  $("curva").hidden = agotado;
   $("curva").disabled = producto.talles.some(talle => (talles[talle] || 0) >= disponibleParaSumar(talle));
-  $("modelo-agregar").hidden = !cotiza || agotado;
-  $("modelo-consultar").hidden = cotiza || agotado;
-  $("modelo-consultar").href = wa(`Hola Adictiva! Quiero consultar por ${producto.nombre}, color ${color.nombre}, por ${modo}.`);
   $("modelo-total").hidden = agotado;
-  $("modelo-subtotal").parentElement.hidden = !cotiza;
   all("[data-talle]", $("modelo-talles")).forEach((step) => {
     const cuenta = talles[step.dataset.talle] || 0;
     step.querySelector("output").value = cuenta;
@@ -1130,7 +1131,9 @@ function actualizarTalles() {
     step.querySelector('[data-delta="1"]').disabled = cuenta >= disponibleParaSumar(step.dataset.talle);
   });
   const cuenta = unidades(talles);
-  $("modelo-subtotal").textContent = plata(cuenta * precio(seleccion.producto));
+  const porPrenda = precio(producto);
+  $("modelo-subtotal-titulo").textContent = porPrenda ? "Subtotal" : "Selección";
+  $("modelo-subtotal").textContent = porPrenda ? plata(cuenta * porPrenda) : cantidad(cuenta);
   $("modelo-agregar").disabled = cuenta === 0;
 }
 
@@ -1196,10 +1199,11 @@ function totales() {
     const cuenta = unidades(linea.talles);
     suma.cuenta += cuenta;
     suma.total += cuenta * precio(producto);
+    suma.confirmarTotal ||= !precio(producto);
     suma.mayor += cuenta * producto.precioMayor;
     suma.menor += cuenta * producto.precioMenor;
     return suma;
-  }, {cuenta: 0, total: 0, mayor: 0, menor: 0});
+  }, {cuenta: 0, total: 0, mayor: 0, menor: 0, confirmarTotal: false});
 }
 
 function ponerAnillo(destino, cuenta) {
@@ -1222,13 +1226,24 @@ function desglose(talles) {
   return Object.entries(talles).map(([talle, n]) => `${talle} ×${n}`).join(" · ");
 }
 
+function tarifasDeLinea(producto, talles) {
+  const precios = preciosTarjeta(producto);
+  if (precio(producto) || precios.length < 2) return precios;
+  const primeraCantidad = talles[producto.talles[0]];
+  const curvaCompleta = primeraCantidad > 0 && producto.talles.every(talle => talles[talle] === primeraCantidad);
+  return precios.filter(p => p.etiqueta === (curvaCompleta ? "por curva" : "a elección de talles"));
+}
+
 function lineaPedido(linea, index) {
   const producto = porId.get(linea.id);
   const color = findColor(producto, linea.color);
   const etiqueta = escapeHTML(`${producto.nombre}, ${color.nombre}`);
   return `<article class="order-line">
     ${foto(producto, color, color.fotos[0], "67px")}
-    <div><h3>${etiqueta}</h3><p>${desglose(linea.talles)}</p><p class="price">${plata(unidades(linea.talles) * precio(producto))}</p>
+    <div><h3>${etiqueta}</h3><p>${desglose(linea.talles)}</p>
+      ${precio(producto)
+        ? `<p class="price">${plata(unidades(linea.talles) * precio(producto))}</p>`
+        : tarifasDeLinea(producto, linea.talles).map(opcion => mostrarTarifa(opcion)).join("")}
       <button class="link" data-editar="${index}" aria-label="Editar ${etiqueta}">Editar</button>
       <button class="link" data-quitar="${index}" aria-label="Quitar ${etiqueta}">Quitar</button>
     </div>
@@ -1236,10 +1251,10 @@ function lineaPedido(linea, index) {
 }
 
 function renderPedido() {
-  const {cuenta, total} = catalogoCargado ? totales() : {cuenta: 0, total: 0};
-  const mayor = modo === "mayor";
-  const faltan = Math.max(0, CONFIG.minimoMayor - cuenta);
-  const listo = cuenta > 0 && (!mayor || !faltan);
+  const {cuenta, total, confirmarTotal} = catalogoCargado ? totales() : {cuenta: 0, total: 0, confirmarTotal: false};
+  const mostrarMinimo = modo === "mayor" && CONFIG.minimoMayor > 0;
+  const faltan = Math.max(0, minimoPedido() - cuenta);
+  const listo = cuenta >= minimoPedido();
   const mensaje = faltan
     ? `Te ${faltan === 1 ? "falta" : "faltan"} ${cantidad(faltan)} para el precio por mayor`
     : '<span class="ready">PEDIDO POR MAYOR LISTO</span>';
@@ -1249,26 +1264,32 @@ function renderPedido() {
   $("pedido-flotante").hidden = !cuenta;
   $("whatsapp-flotante").hidden = Boolean(cuenta);
   $("pie").classList.toggle("order-space", Boolean(cuenta));
-  $("flotante-anillo").hidden = !mayor;
-  $("flotante-total").textContent = plata(total);
-  $("flotante-mensaje").innerHTML = mayor ? mensaje : cantidad(cuenta);
-  ponerAnillo("flotante-anillo", cuenta);
-  $("pedido-progreso").innerHTML = mayor ? `<div class="progress-box"><span id="panel-anillo"></span><span>${mensaje}</span></div>` : "";
-  if (mayor) ponerAnillo("panel-anillo", cuenta);
+  $("flotante-anillo").hidden = !mostrarMinimo;
+  $("flotante-total").textContent = confirmarTotal ? "Tu pedido" : plata(total);
+  $("flotante-mensaje").innerHTML = mostrarMinimo ? mensaje : cantidad(cuenta);
+  $("pedido-progreso").innerHTML = mostrarMinimo ? `<div class="progress-box"><span id="panel-anillo"></span><span>${mensaje}</span></div>` : "";
+  if (mostrarMinimo) {
+    ponerAnillo("flotante-anillo", cuenta);
+    ponerAnillo("panel-anillo", cuenta);
+  }
 
   $("repetir").hidden = !catalogoCargado || !ultimo.length;
   $("pedido-lineas").innerHTML = cuenta
     ? pedido.map(lineaPedido).join("")
     : '<p>Tu pedido está vacío.</p><a href="#catalogo" class="link">Elegí un modelo para empezar</a>';
-  $("pedido-totales").innerHTML = cuenta ? `<span>${cantidad(cuenta)}</span><strong class="price">Total ${plata(total)}</strong>` : "";
+  $("pedido-totales").innerHTML = cuenta
+    ? `<span>${cantidad(cuenta)}</span><strong class="price">${confirmarTotal ? "Total por confirmar" : "Total " + plata(total)}</strong>`
+    : "";
   $("entrega").hidden = !cuenta;
   $("enviar").disabled = !listo;
-  $("pedido-ayuda").textContent = listo ? "Te confirmamos el stock y cómo pagar por WhatsApp." : mayor ? mensaje : "Agregá una prenda para continuar.";
+  $("pedido-ayuda").textContent = listo
+    ? confirmarTotal ? "Te confirmamos el stock, el total y cómo pagar por WhatsApp." : "Te confirmamos el stock y cómo pagar por WhatsApp."
+    : mostrarMinimo ? mensaje : "Agregá una prenda para continuar.";
   renderCalculadora();
 }
 
 function textoPedido(form) {
-  const {cuenta, total} = totales();
+  const {cuenta, total, confirmarTotal} = totales();
   const detalle = pedido.map((linea) => {
     const producto = porId.get(linea.id);
     const color = findColor(producto, linea.color);
@@ -1276,11 +1297,14 @@ function textoPedido(form) {
     const curva = producto.talles.every((talle) => linea.talles[talle] === 1);
     const rango = `${producto.talles[0]} al ${producto.talles.at(-1)}`;
     const nombre = producto.id === "clasico-hombre" ? "Clásico de hombre" : producto.nombre;
-    return `• ${nombre}, ${color.nombre.toLowerCase()} — ${curva ? "curva " + rango : desglose(linea.talles).replaceAll(" · ", ", ")} (${numero} u.) — ${plata(numero * precio(producto))}`;
+    const importe = precio(producto)
+      ? plata(numero * precio(producto))
+      : tarifasDeLinea(producto, linea.talles).map(({monto, etiqueta}) => `${plata(monto)} (${etiqueta})`).join(" · ");
+    return `• ${nombre}, ${color.nombre.toLowerCase()} — ${curva ? "curva " + rango : desglose(linea.talles).replaceAll(" · ", ", ")} (${numero} u.) — ${importe}`;
   });
   const textos = [
     `Hola Adictiva! Quiero hacer este pedido POR ${modo.toUpperCase()} 👖`, ...detalle,
-    `Total: ${cantidad(cuenta)} — ${plata(total)}`,
+    confirmarTotal ? `Pedido de ${cantidad(cuenta)}. ¿Me confirmás el total?` : `Total: ${cantidad(cuenta)} — ${plata(total)}`,
     `Nombre: ${form.get("nombre").trim() || "—"}`,
     `Ciudad / provincia: ${form.get("ciudad").trim() || "—"}`,
     `Entrega: ${form.get("entrega").toLowerCase()}`
@@ -1316,6 +1340,7 @@ function renderCalculadora() {
 function renderTalles() {
   const {rango, medidas} = TALLES[talleLinea];
   const nombre = nombreLinea(talleLinea);
+  const tallesMedidos = rango.filter(talle => Array.isArray(medidas[talle]));
   for (const panel of all("[data-fit]")) {
     panel.innerHTML = `
       <div class="switch" role="group" aria-label="Línea de la tabla de talles">
@@ -1323,24 +1348,19 @@ function renderTalles() {
         <button data-tabla="hombre" aria-pressed="${talleLinea === "hombre"}">Hombre</button>
       </div>
       <p class="muted">${nombre} · ${talleLinea === "dama" ? "36 al 46 y especiales del 48 al 62" : "38 al 52"}</p>
-      ${rango.some((talle) => !medidas[talle]) ? '<p class="muted"><small>Medidas en centímetros pendientes de confirmación.</small></p>' : ""}
-      <div class="table-holder" tabindex="0" role="region" aria-label="Medidas de ${nombre}">
+      ${tallesMedidos.length ? `<div class="table-holder" tabindex="0" role="region" aria-label="Medidas de ${nombre}">
         <table><caption class="sr-only">Medidas en centímetros para ${nombre}</caption>
           <thead><tr><th scope="col">Talle</th><th scope="col">Cintura</th><th scope="col">Cadera</th><th scope="col">Largo</th></tr></thead>
-          <tbody>${rango.map((talle) => `<tr><th scope="row">${talle}</th>${[0, 1, 2].map((i) => `<td>${escapeHTML(medidas[talle]?.[i] ?? "—")}</td>`).join("")}</tr>`).join("")}</tbody>
+          <tbody>${tallesMedidos.map((talle) => `<tr><th scope="row">${talle}</th>${[0, 1, 2].map((i) => `<td>${escapeHTML(medidas[talle][i] ?? "—")}</td>`).join("")}</tr>`).join("")}</tbody>
         </table>
-      </div>`;
+      </div>` : `<p class="muted">Cada modelo muestra sus talles disponibles.</p>
+      <a class="link" href="${wa(CONFIG.mensajes.talle)}">Pedinos las medidas por WhatsApp</a>`}`;
   }
 }
 
 function configurarNegocio() {
-  if (CONFIG.esMuestra) {
-    $("cinta").hidden = false;
-    actualizarCinta();
-  }
   all("[data-wa]").forEach((link) => { link.href = wa(CONFIG.mensajes[link.dataset.wa]); });
   all("[data-instagram]").forEach((link) => { link.href = CONFIG.instagram; });
-  all("[data-minimo]").forEach((span) => { span.textContent = CONFIG.minimoMayor; });
   $("instagram-handle").textContent = CONFIG.usuarioInstagram;
   $("nombre-pie").textContent = CONFIG.nombre;
   $("local-direccion").textContent = `${CONFIG.zona}. ${CONFIG.direccion || "Pedinos la dirección por WhatsApp."}`;
@@ -1354,7 +1374,7 @@ function configurarNegocio() {
   }
   const preguntas = [
     ["¿Venden por menor?", "Sí, vendemos por mayor y por menor."],
-    ["¿Cuál es el mínimo por mayor?", `${CONFIG.minimoMayor} prendas surtidas.${CONFIG.esMuestra ? " Mínimo de muestra, pendiente de confirmación." : ""}`],
+    ["¿Cuál es el mínimo por mayor?", CONFIG.minimoMayor ? `${CONFIG.minimoMayor} prendas surtidas.` : "Confirmá el mínimo mayorista con Adictiva por WhatsApp."],
     ["¿Qué talles tienen?", "Dama del 36 al 46, talles especiales de dama hasta el 62. Hombre del 38 al 48 en clásicos y hasta el 52 en bermudas."],
     ["¿Hacen envíos?", [CONFIG.envios, CONFIG.detalleEnvios || "Consultanos por el medio y el costo."].join(" ")],
     ["¿Cómo pago?", CONFIG.pagos || "Te confirmamos las formas de pago por WhatsApp."],
@@ -1513,8 +1533,7 @@ $("entrega").addEventListener("submit", async (event) => {
       avisoPedido("Cambió el precio o la disponibilidad. Revisá tu pedido y volvé a enviarlo.");
       return;
     }
-    const minimo = modo === "mayor" ? CONFIG.minimoMayor : 1;
-    if (totales().cuenta < minimo) return;
+    if (totales().cuenta < minimoPedido()) return;
     ultimo = pedidoValido(pedido);
     ultimoModo = modo;
     guardar();
@@ -1581,14 +1600,6 @@ function iniciarMovimiento() {
   window.addEventListener("scroll", () => $("encabezado").classList.toggle("scrolled", window.scrollY > 60), {passive: true});
 }
 
-function actualizarCinta() {
-  $("cinta").textContent = [
-    "Página de muestra para Adictiva Jeans",
-    PRODUCTOS.some(p => p.ejemplo) && "Hay precios de ejemplo identificados",
-    `Disponible hasta el ${CONFIG.disponibleHasta}`
-  ].filter(Boolean).join(" · ");
-}
-
 function avisoPedido(texto) {
   $("pedido-actualizacion").textContent = texto;
   $("pedido-actualizacion").hidden = !texto;
@@ -1601,7 +1612,7 @@ function revisarPedido() {
 }
 
 function firmaPedido() {
-  return JSON.stringify(pedido.map(linea => [linea, precio(porId.get(linea.id))]));
+  return JSON.stringify(pedido.map(linea => [linea, tarifasDeLinea(porId.get(linea.id), linea.talles)]));
 }
 
 function aplicarCatalogo(modelos) {
@@ -1625,7 +1636,7 @@ function aplicarCatalogo(modelos) {
   calc.innerHTML = '<option value="">Mi pedido actual</option>' + PRODUCTOS.filter(p => p.precioMayor && p.precioMenor && disponible(p))
     .map(p => `<option value="${p.id}">${escapeHTML(p.nombre)} · una curva</option>`).join("");
   calc.value = [...calc.options].some(op => op.value === previo) ? previo : "";
-  actualizarCinta();
+  $("calc-card").hidden = calc.options.length === 1;
   renderModo();
 }
 

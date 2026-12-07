@@ -15,8 +15,8 @@
         44,
         46
       ],
-      "precioMayor": 20000,
-      "precioMenor": 30000,
+      "precioMayor": 0,
+      "precioMenor": 0,
       "etiqueta": "Más pedido",
       "destacado": true,
       "colores": [
@@ -102,8 +102,8 @@
           }
         }
       ],
-      "estado": "activo",
-      "ejemplo": true
+      "estado": "borrador",
+      "ejemplo": false
     },
     {
       "id": "wideleg-elastizado",
@@ -119,8 +119,8 @@
         44,
         46
       ],
-      "precioMayor": 21000,
-      "precioMenor": 32000,
+      "precioMayor": 0,
+      "precioMenor": 0,
       "etiqueta": "Nuevo ingreso",
       "destacado": true,
       "colores": [
@@ -152,8 +152,8 @@
           }
         }
       ],
-      "estado": "activo",
-      "ejemplo": true
+      "estado": "borrador",
+      "ejemplo": false
     },
     {
       "id": "wideleg-cargo",
@@ -169,8 +169,8 @@
         54,
         56
       ],
-      "precioMayor": 24000,
-      "precioMenor": 36000,
+      "precioMayor": 0,
+      "precioMenor": 0,
       "etiqueta": "Talles especiales",
       "especial": true,
       "destacado": true,
@@ -202,8 +202,8 @@
           }
         }
       ],
-      "estado": "activo",
-      "ejemplo": true
+      "estado": "borrador",
+      "ejemplo": false
     },
     {
       "id": "clasico-hombre",
@@ -220,8 +220,8 @@
         46,
         48
       ],
-      "precioMayor": 22000,
-      "precioMenor": 33000,
+      "precioMayor": 0,
+      "precioMenor": 0,
       "etiqueta": "Directo de fábrica",
       "destacado": true,
       "colores": [
@@ -333,8 +333,8 @@
           }
         }
       ],
-      "estado": "activo",
-      "ejemplo": true
+      "estado": "borrador",
+      "ejemplo": false
     },
     {
       "id": "whatsapp-mon-oxido",
@@ -674,7 +674,7 @@
       "precioEleccion": 0,
       "precioCatalogo": 0,
       "especial": false,
-      "estado": "activo",
+      "estado": "borrador",
       "ejemplo": false,
       "colores": [
         {
@@ -1253,7 +1253,7 @@
       "precioEleccion": 0,
       "precioCatalogo": 0,
       "especial": false,
-      "estado": "activo",
+      "estado": "borrador",
       "ejemplo": false,
       "colores": [
         {
