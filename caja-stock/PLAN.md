@@ -1,6 +1,6 @@
 # Caja y Stock · Plan de la primera versión
 
-> **Etapa 1 de 7 · Esperando tu visto bueno.** Todavía no se escribió código.
+> **Etapa 1 de 7 · Plan terminado.** Todas las decisiones están tomadas. Si estás de acuerdo, decime "seguí" y arranco la etapa 2 (todavía no se escribió código).
 > Nombre provisorio: **Caja y Stock** (se cambia cuando quieras) · Negocio piloto: **Artu Accesorios**
 > Armado el 11/12/2026.
 
@@ -16,13 +16,13 @@
 - **Todo queda a nombre de alguien.** Cada venta, gasto, ajuste o cambio de precio guarda quién lo hizo, cuándo y desde qué aparato.
 - **Los permisos se controlan en la base de datos**, no solo escondiendo botones: aunque alguien quiera saltearse la pantalla, la base no lo deja.
 - **Con qué se hace:** React + TypeScript + Vite (aplicación instalable), Supabase (base de datos y usuarios) y Cloudflare Pages para publicarla (gratis y permitido para algo que se cobra).
-- Hay **cosas del pedido que conviene cambiar** (parte 2) y **6 decisiones para vos** (parte 3). Lo demás lo decidí yo y está anotado en la parte 4, para que lo puedas cambiar.
+- **Está todo decidido:** en la parte 2 están los cambios respecto del pedido y por qué; en la 3, las 6 decisiones más importantes, cada una con la otra opción por si la preferís, y en la 4, el resto. Solo faltan unos datos de Artu que recién hacen falta en la etapa 7 (parte 20).
 
 ---
 
-## 2. Lo que conviene cambiar del pedido
+## 2. Cambios respecto del pedido
 
-Te lo aviso antes de hacer nada, como pediste.
+Te los aviso antes de hacer nada, como pediste.
 
 ### 2.1 Vercel gratis no se puede usar para algo que se cobra
 Los términos de Vercel dicen que el plan gratis (Hobby) es **solo para uso personal o no comercial**. Un sistema con abono mensual es comercial, y Vercel puede frenar el proyecto.
@@ -40,7 +40,7 @@ Supabase gratis permite **2 proyectos activos** por persona y ya tenés 2: "Mark
 Sin un servicio de mails propio, Supabase manda muy pocos mails por hora y **solo a direcciones de tu equipo**, no a los dueños de los negocios. Para "olvidé mi contraseña" y para invitar dueños hace falta conectar uno. → Decisión **D2**.
 
 ### 2.5 El encargado carga mercadería con costo, pero no puede ver costos
-El pedido dice las dos cosas. **Propongo** que el encargado pueda **escribir** el costo de lo que entra (lo tiene en la factura del proveedor), pero **no ver** los costos guardados ni las ganancias. Si lo deja vacío, le queda al dueño para completar. → Decisión **D5**.
+El pedido dice las dos cosas. **Queda así:** el encargado puede **escribir** el costo de lo que entra (lo tiene en la factura del proveedor), pero **no ver** los costos guardados ni las ganancias. Si lo deja vacío, le queda al dueño para completar. → Decisión **D5**.
 
 ### 2.6 Dos límites de trabajar sin internet
 - **Cerrar la caja sin internet** se puede si en ese turno la caja se usó desde **un solo aparato**. Si vendieron desde dos celulares en la misma caja, para cerrarla hace falta internet, porque hay que juntar las ventas de los dos. Si no, el cierre podría dar mal.
@@ -54,43 +54,37 @@ Son 10.000 combinaciones posibles. La cuidamos así: solo sirve en aparatos que 
 
 ---
 
-## 3. Decisiones para vos
+## 3. Las 6 decisiones más importantes
 
-Cada una con dos opciones y mi recomendación. Si estás de acuerdo con todas mis recomendaciones, alcanza con que me digas **"de acuerdo con todo"**.
+Las tomé con lo que más te conviene. Cada una tiene la otra opción en una línea: si preferís esa, decímelo y la cambio.
 
 **D1 · Dónde va la base de datos** (tu cuenta gratis de Supabase ya tiene sus 2 proyectos)
-- **A.** Pausar "Tratto Staging" mientras construimos: gratis. Ojo: ahí Tratto prueba cada cambio de su base antes de pasarlo a la app (lo piden sus guías; el último fue el 6/11). Cuando Tratto lo necesite, pauso Caja y Stock un rato y prendo "Tratto Staging" (tarda unos minutos y no se pierde nada).
-- **B.** Una organización aparte en Supabase Pro, solo para Caja y Stock: US$25 por mes desde ahora, sin pausas y con copias diarias de la base.
-- **Recomiendo A para construir** (etapas 2 a 6: todavía no lo usa nadie) **y volver a decidir antes del piloto** (etapa 7): desde ahí lo usa un negocio de verdad y ya no conviene pausarlo.
+- **Elegí:** pausar "Tratto Staging" mientras construimos (etapas 2 a 6). Es gratis y todavía nadie usa Caja y Stock. Ahí Tratto prueba cada cambio de su base antes de pasarlo a la app (el último fue el 6/11): cuando lo necesite, pauso Caja y Stock un rato y prendo "Tratto Staging" en unos minutos, sin perder nada. Antes del piloto (etapa 7) se vuelve a mirar, porque desde ahí lo usa un negocio de verdad y no conviene pausarlo.
+- **La otra opción:** una organización aparte en Supabase Pro, solo para Caja y Stock: US$25 por mes desde ahora, sin pausas y con copias diarias de la base.
 
 **D2 · Mails del sistema** (recuperar la contraseña e invitar dueños)
-- **A.** Una cuenta nueva de Brevo, solo para Caja y Stock (la de Tratto ya usa su cupo diario): gratis hasta 300 mails por día. La creás vos y la conectamos juntos (10 minutos).
-- **B.** Sin mails por ahora: das de alta a cada dueño con una contraseña provisoria que le mandás por WhatsApp y que cambia al entrar; si se la olvida, se la cambiás vos desde tu panel.
-- **Recomiendo B para construir y A antes del piloto.**
+- **Elegí:** sin mails mientras construimos. Das de alta a cada dueño con una contraseña provisoria que le mandás por WhatsApp y que cambia al entrar; si se la olvida, se la cambiás vos desde tu panel. Antes del piloto se conecta una cuenta nueva de Brevo, gratis hasta 300 mails por día (la de Tratto ya usa su cupo diario).
+- **La otra opción:** conectar Brevo desde ahora (la creás vos y la conectamos juntos en 10 minutos).
 
 **D3 · El dueño en el celular del negocio**
-- **A.** Entra siempre con su mail y su contraseña; la sesión se cierra sola a los 10 minutos sin uso.
-- **B.** Además tiene una clave de 4 números para el día a día (vender, registrar un retiro), como un encargado; para ganancias, precios, empleados o configuración le pide la contraseña.
-- **Recomiendo B:** si el dueño también atiende el puesto, no va a escribir el mail en cada venta.
+- **Elegí:** además de su mail y su contraseña, el dueño tiene una clave de 4 números para el día a día (vender, registrar un retiro), como un encargado. Para ganancias, precios, empleados o configuración le pide la contraseña. Así, si atiende el puesto, no escribe el mail en cada venta.
+- **La otra opción:** que entre siempre con su mail y su contraseña, y que la sesión se cierre sola a los 10 minutos sin uso.
 
-**D4 · El mínimo para precio mayorista** (por ejemplo, 6 unidades surtidas)
-- **A.** Cuentan todas las unidades de la venta; el precio mayorista se aplica a los productos que lo tienen cargado.
-- **B.** Cuentan solo las unidades de productos que tienen precio mayorista.
-- **Recomiendo A**, que es como se cuenta en las ferias. Lo que se vende por peso no cuenta.
+**D4 · El mínimo para precio mayorista** (6 unidades surtidas en Artu)
+- **Elegí:** cuentan todas las unidades de la venta, como se cuenta en las ferias, y el precio mayorista se aplica a los productos que lo tienen cargado. Lo que se vende por peso no cuenta.
+- **La otra opción:** que cuenten solo las unidades de productos con precio mayorista.
 
 **D5 · El encargado y los costos**
-- **A.** Puede escribir el costo de lo que entra, pero no ve costos guardados ni ganancias.
-- **B.** No ve ni escribe costos: carga la mercadería sin costo y el dueño lo completa.
-- **Recomiendo A.**
+- **Elegí:** puede escribir el costo de lo que entra, pero no ve costos guardados ni ganancias.
+- **La otra opción:** que no vea ni escriba costos: carga la mercadería sin costo y el dueño lo completa.
 
 **D6 · Devolver plata**
-- **A.** El cajero puede cambiar un producto por otro, pero devolver plata solo lo hacen el encargado o el dueño.
-- **B.** El cajero también puede devolver plata (queda registrado y aparece en el resumen del cierre).
-- **Recomiendo A.** Si a algún negocio le conviene B, el dueño lo prende con un permiso suelto.
+- **Elegí:** el cajero puede cambiar un producto por otro, pero devolver plata solo lo hacen el encargado o el dueño. Si a algún negocio le conviene otra cosa, el dueño lo prende con un permiso suelto.
+- **La otra opción:** que el cajero también pueda devolver plata (queda registrado y aparece en el resumen del cierre).
 
 ---
 
-## 4. Decisiones que tomé yo (las podés cambiar)
+## 4. Otras decisiones (todas se pueden cambiar)
 
 1. **El link de cada negocio** es la dirección del sistema más el nombre del negocio (por ejemplo `…pages.dev/artu`), gratis desde el primer día. Si más adelante comprás un dominio, cada negocio puede tener el suyo (`artu.<dominio>`); hay que reinstalar la aplicación una vez.
 2. **El código vive en la carpeta `caja-stock/` del repositorio de Tratto**, como hicimos siempre, y no se publica en la página de Tratto. Cuando lo vendas conviene pasarlo a un repositorio propio (se pasa con todo el historial).
@@ -257,7 +251,7 @@ Cada una con dos opciones y mi recomendación. Si estás de acuerdo con todas mi
 - **Dos medios de pago:** "Dividir el pago" suma un toque.
 - **La próxima venta** arranca tocando un producto desde la pantalla del vuelto, sin pasos de más.
 
-Bocetos (los productos y los precios son de ejemplo; en la etapa 2 te muestro las pantallas reales):
+Bocetos de las pantallas (los productos y los precios son de ejemplo):
 
 ```
 ┌────────────────────────────────────┐
@@ -408,7 +402,7 @@ Por agotarse: Aros perla (2), Vincha negra (1)
 - **Textos cortos y en vos:** "Abrí la caja", "Contá la plata", "Te faltan $2.300". Sin palabras en inglés.
 - **Cada acción responde:** "Venta guardada", "Sin conexión, se sube después".
 - **En la compu** se puede usar todo con el teclado (atajos para buscar y para cobrar).
-- **Sobrio y prolijo**, sin adornos. En la etapa 2 te muestro capturas reales en celular y en compu.
+- **Sobrio y prolijo**, sin adornos.
 
 ---
 
@@ -578,30 +572,36 @@ Al terminar cada etapa freno y te muestro capturas en celular y en compu, cómo 
 
 ## 19. Costos
 
-| | Mientras se construye y en el piloto | Con negocios pagando |
+| | Mientras se construye | Con negocios pagando |
 |---|---|---|
 | Publicación (Cloudflare Pages) | $0 | $0 (la parte que arma el nombre de cada negocio tiene 100.000 usos gratis por día) |
-| Base de datos (Supabase) | $0 si se libera un lugar (D1-A) | US$25 por mes (Pro) |
-| Mails (Brevo) | $0, hasta 300 por día | $0 |
-| Dominio propio | No hace falta | Opcional, [COMPLETAR] por año |
+| Base de datos (Supabase) | $0, pausando "Tratto Staging" (D1) | US$25 por mes (Pro) |
+| Mails (Brevo) | No hace falta (D2) | $0, hasta 300 por día |
+| Dominio propio | No hace falta | Opcional: solo si querés un link propio para cada negocio |
 
-**Cuándo pasar a pago.** Supabase gratis tiene 500 MB de base, 1 GB de archivos y 5 GB de tráfico por mes; no hace copias propias y, si pasa una semana sin uso, pausa el proyecto (se reactiva desde su panel). Calculo que un negocio con 50 ventas por día ocupa unos 60 MB de base por año, y sus fotos y sus 30 copias, entre 100 y 300 MB. Con unos 4 a 8 negocios activos se llega a algún límite durante el primer año (primero se llenan los archivos, por las copias). Igual **recomiendo pasar a Pro (US$25 por mes) desde el primer negocio que pague**, por las copias diarias de la base y para que nunca se pause; con un abono se cubre. En la entrega final lo confirmo con números reales.
+**Cuándo pasar a pago.** Supabase gratis tiene 500 MB de base, 1 GB de archivos y 5 GB de tráfico por mes; no hace copias propias y, si pasa una semana sin uso, pausa el proyecto (se reactiva desde su panel). Calculo que un negocio con 50 ventas por día ocupa unos 60 MB de base por año, y sus fotos y sus 30 copias, entre 100 y 300 MB. Con unos 4 a 8 negocios activos se llega a algún límite durante el primer año (primero se llenan los archivos, por las copias). Igual **recomiendo pasar a Pro (US$25 por mes) desde el primer negocio que pague**, por las copias diarias de la base y para que nunca se pause; con un abono se cubre. Al final del proyecto rehago esta cuenta con el uso real.
 
 ---
 
-## 20. Lo que necesito de vos
+## 20. El piloto con Artu (etapa 7)
 
-- Tu visto bueno al plan y las respuestas de D1 a D6 (o "de acuerdo con todo").
-- Si elegís D1-A, que me confirmes que puedo pausar "Tratto Staging".
-- Para el piloto (etapa 7), de Artu Accesorios:
-  - logo, colores, dirección, teléfono y redes [COMPLETAR];
-  - lugares donde tiene mercadería (¿depósito?, ¿puesto?, ¿local?) [COMPLETAR];
-  - quiénes trabajan y con qué rol [COMPLETAR];
-  - medios de pago que usa [COMPLETAR];
-  - tope de descuento y tope de diferencia de caja [COMPLETAR];
-  - si usa impresora térmica o lector de códigos, marca y modelo [COMPLETAR];
-  - el catálogo en Excel o JSON [COMPLETAR].
-- El nombre definitivo del sistema, cuando lo tengas (por ahora, "Caja y Stock").
+Así queda configurado, con lo que dice el pedido y los valores de entrada de la parte 4 (todo se cambia desde la configuración):
+
+| Qué | Cómo queda |
+|---|---|
+| Rubro | Ropa y accesorios: talle y color |
+| Mínimo mayorista | 6 unidades surtidas |
+| Cajas | "Puesto feria" y "Envíos" |
+| Lugares de stock | Uno por caja: "Feria" y "Envíos" (si tiene un depósito aparte, se suma) |
+| Medios de pago | Efectivo, transferencia, Mercado Pago, débito, crédito y cuenta corriente |
+| Topes | Descuento del cajero hasta 10 % · diferencia de caja hasta $500 sin explicación |
+| Comprobante | Por WhatsApp, como imagen o PDF |
+| Catálogo | El Excel o JSON que me pasás vos, como dice el pedido |
+
+No encontré la página ni las redes de Artu buscando ese nombre. Si me pasás el link de su página, saco de ahí el logo, los colores y los datos de contacto. Hasta entonces quedan marcados como pide el pedido (recién hacen falta en la etapa 7):
+- logo, colores, dirección, teléfono y redes: [COMPLETAR];
+- quiénes trabajan y con qué rol: [COMPLETAR];
+- si usa impresora térmica o lector de códigos, marca y modelo: [COMPLETAR].
 
 ---
 
