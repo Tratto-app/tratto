@@ -14,7 +14,7 @@
     Servicios  servicio, icono, texto, mostrar
 */
 
-const ESPECIES = ['perro', 'gato', 'aves', 'roedores', 'peces', 'otros'];
+const ESPECIES = ['perro', 'gato', 'granja', 'aves', 'roedores', 'peces', 'otros'];
 
 // Orden importa: la primera categoría cuyas palabras aparecen en el nombre gana.
 const CATEGORIAS = [
@@ -123,6 +123,13 @@ function aPrecio(v) {
   return Math.round(n * 100) / 100;
 }
 
+// "0", "$ 0", "0,00": en el Excel de Don Gato quiere decir «Sin stock».
+function esCero(v) {
+  if (typeof v === 'number') return v === 0;
+  const s = limpio(v).replace(/[\s$]/g, '');
+  return /^0+([.,]0+)?$/.test(s);
+}
+
 function siNo(v, porDefecto) {
   const s = norm(v);
   if (!s) return porDefecto;
@@ -154,8 +161,9 @@ function urlFoto(v, ancho = 600) {
 const PALABRAS_ESPECIE = [
   ['gato', /\b(gato|gatos|gatito|gatitos|felino|felinos|cat|cats|kitten|whiskas|cat chow|felix|gati|litera|literas|rascador|rascadores|piedras sanitarias)\b/],
   ['perro', /\b(perro|perros|perrito|perritos|canino|caninos|dog|dogs|puppy|cachorro|cachorros|pedigree|dog chow|dogui|bozal|pretal|pretales)\b/],
-  ['aves', /\b(ave|aves|pajaro|pajaros|canario|canarios|loro|loros|periquito|periquitos|cotorra|alpiste|mixtura|gallina|gallinas|aves de corral)\b/],
-  ['roedores', /\b(roedor|roedores|hamster|hamsters|conejo|conejos|cobayo|cobayos|chinchilla|chinchillas|viruta|raton|ratones|rata)\b/],
+  ['granja', /\b(granja|gallina|gallinas|gallo|gallos|pollito|pollitos|aves de corral|ponedora|ponedoras|pato|patos|ganso|gansos|cerdo|cerdos|chancho|chanchos|caballo|caballos|equino|equinos)\b/],
+  ['aves', /\b(ave|aves|pajaro|pajaros|canario|canarios|loro|loros|periquito|periquitos|cotorra|alpiste|mixtura)\b/],
+  ['roedores', /\b(roedor|roedores|pequeno|pequenos|hamster|hamsters|conejo|conejos|cobayo|cobayos|coballo|coballos|cuis|chinchilla|chinchillas|degu|viruta|raton|ratones|rata)\b/],
   ['peces', /\b(pez|peces|acuario|acuarios|pecera|peceras|betta|escamas|goldfish)\b/],
   ['otros', /\b(erizo|erizos|tortuga|tortugas|reptil|reptiles|huron|hurones|iguana)\b/]
 ];
@@ -246,8 +254,9 @@ function armarCatalogo(hojas, { ahora = new Date(), revisar = false, base = null
       if (!cod) continue;
       const precio = aPrecio(campo(f, 'precio', 'precio_venta', 'p_venta', 'pvp', 'precio_final'));
       const anterior = aPrecio(campo(f, 'precio_anterior', 'antes'));
-      if (precio == null && campo(f, 'precio')) avisar('Precios', f._fila, `El precio «${campo(f, 'precio')}» no se entiende como número.`);
-      precios.set(cod, { precio, anterior });
+      const cero = esCero(campo(f, 'precio', 'precio_venta', 'p_venta', 'pvp', 'precio_final'));
+      if (precio == null && !cero && campo(f, 'precio')) avisar('Precios', f._fila, `El precio «${campo(f, 'precio')}» no se entiende como número.`);
+      precios.set(cod, { precio, anterior, cero });
     }
   }
 
@@ -264,6 +273,7 @@ function armarCatalogo(hojas, { ahora = new Date(), revisar = false, base = null
       delExcel.set(clave, {
         codigo, nombre, marca: limpio(b.m), especie: limpio(b.e), categoria: limpio(b.r), presentacion: limpio(b.p),
         precio: typeof b.$ === 'number' && b.$ > 0 ? Math.round(b.$ * 100) / 100 : aPrecio(b.$),
+        sinStock: esCero(b.$),
         precioTexto: '', anteriorTexto: '', foto: '', etiqueta: '', destacado: '', visible: '', palabras: '',
         hoja: 'Excel', fila: null, rubroDelExcel: true
       });
@@ -324,10 +334,16 @@ function armarCatalogo(hojas, { ahora = new Date(), revisar = false, base = null
     usados.add(id.toUpperCase());
 
     let precio = s.precio != null ? s.precio : aPrecio(s.precioTexto);
-    if (s.precio == null && s.precioTexto && precio == null) avisar(s.hoja, s.fila, `El precio «${s.precioTexto}» no se entiende como número.`);
+    let sinStock = !!s.sinStock || (s.precio == null && esCero(s.precioTexto));
+    if (s.precio == null && s.precioTexto && precio == null && !sinStock) avisar(s.hoja, s.fila, `El precio «${s.precioTexto}» no se entiende como número.`);
     let anterior = aPrecio(s.anteriorTexto);
     const lista = s.codigo ? precios.get(cm) : null;
-    if (lista) { if (lista.precio != null) precio = lista.precio; if (lista.anterior != null) anterior = lista.anterior; }
+    if (lista) {
+      if (lista.cero) sinStock = true;
+      else if (lista.precio != null) { precio = lista.precio; sinStock = false; }
+      if (lista.anterior != null) anterior = lista.anterior;
+    }
+    if (sinStock) { precio = null; anterior = null; }
     if (anterior != null && (precio == null || anterior <= precio)) anterior = null;
 
     const cat = categoriaDe(s.categoria, s.nombre + ' ' + s.presentacion);
@@ -351,6 +367,7 @@ function armarCatalogo(hojas, { ahora = new Date(), revisar = false, base = null
       k: s.palabras
     };
     if (/^ejemplo$/i.test(s.etiqueta)) p.x = 1;
+    if (sinStock) p.s = 1;
     for (const key of Object.keys(p)) if (p[key] === '' || p[key] == null) delete p[key];
     productos.push(p);
   }
@@ -448,4 +465,4 @@ function armarCatalogo(hojas, { ahora = new Date(), revisar = false, base = null
   return out;
 }
 
-module.exports = { parseCSV, filasAObjetos, aPrecio, siNo, idDrive, urlFoto, especiesDe, categoriaDe, aFecha, horariosDe, armarCatalogo, norm, CATEGORIAS, ESPECIES, COLORES };
+module.exports = { parseCSV, filasAObjetos, aPrecio, esCero, siNo, idDrive, urlFoto, especiesDe, categoriaDe, aFecha, horariosDe, armarCatalogo, norm, CATEGORIAS, ESPECIES, COLORES };

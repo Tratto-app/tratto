@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Subir el Excel de productos · Don Gato</title>
+<title>Panel de Don Gato</title>
 <link rel="icon" href="favicon.png" sizes="48x48" type="image/png">
 <style>
   :root { --violeta: #78489A; --violeta-osc: #5B3279; --amarillo: #FFE11A; --negro: #17121C; --claro: #F4EEF9; --medio: #E4D6F0; --texto: #231C2A; --suave: #5C5466; --verde: #2E9E5B; --rojo: #C2264B; }
@@ -34,6 +34,10 @@
   .tarjeta { background: var(--claro); border-radius: 12px; padding: 12px; }
   .tarjeta b { display: block; font-size: 1.6rem; line-height: 1.1; }
   .tarjeta span { color: var(--suave); font-size: .9rem; }
+  .interruptor { display: flex; gap: 12px; align-items: flex-start; padding: 12px; border-radius: 12px; background: var(--claro); margin-bottom: 10px; font-weight: 700; cursor: pointer; }
+  .interruptor input { width: 24px; height: 24px; flex: none; margin-top: 2px; accent-color: var(--violeta); }
+  .interruptor small { display: block; font-weight: 500; color: var(--suave); }
+  textarea { width: 100%; min-height: 80px; padding: 10px 14px; border: 2px solid #CFC2DC; border-radius: 12px; font: inherit; font-size: 16px; }
   .aviso { border-radius: 12px; padding: 12px 14px; margin: 10px 0; font-weight: 600; }
   .aviso--ok { background: #E7F8EE; border: 2px solid var(--verde); }
   .aviso--mal { background: #FFF1F3; border: 2px solid var(--rojo); }
@@ -49,7 +53,7 @@
 <body>
 <header>
   <img src="logo.png" alt="" width="48" height="48">
-  <h1>Subir el Excel de productos</h1>
+  <h1>Panel de Don Gato</h1>
 </header>
 <main>
   <p>Suban el mismo Excel base que usan para su sistema. La página toma <strong>código, descripción, rubro, marca, precio y especie</strong>. La columna Costo no se sube: queda en esta computadora.</p>
@@ -59,6 +63,18 @@
     <label for="clave">Clave para subir</label>
     <input id="clave" type="password" autocomplete="current-password">
     <p class="fila chico" style="margin-top:8px"><label style="display:flex;gap:8px;align-items:center;font-weight:600;margin:0"><input type="checkbox" id="recordar"> Recordar la clave en esta computadora</label></p>
+    <button class="btn" type="button" id="entrar">Entrar</button>
+    <div id="resultado-entrar"></div>
+  </section>
+
+  <section class="paso" id="paso-ajustes" hidden>
+    <h2>Ajustes de la página</h2>
+    <label class="interruptor"><input type="checkbox" id="mostrar-precios" checked><span>Mostrar los precios<small>Si lo apagan, los productos dicen «Consultá el precio» y el pedido llega por WhatsApp sin precios.</small></span></label>
+    <label class="interruptor"><input type="checkbox" id="pausa"><span>Pausar la página<small>La página muestra solo la leyenda de abajo, el botón de WhatsApp, la dirección y los horarios.</small></span></label>
+    <label for="mensaje-pausa">Leyenda mientras está en pausa</label>
+    <textarea id="mensaje-pausa" maxlength="300">Estamos actualizando los productos. Volvemos en un rato.</textarea>
+    <p class="fila" style="margin-top:12px"><button class="btn" type="button" id="guardar-ajustes">Guardar ajustes</button></p>
+    <div id="resultado-ajustes"></div>
   </section>
 
   <section class="paso">
@@ -136,6 +152,12 @@
     });
   }
 
+  function esCero(v) {
+    if (typeof v === 'number') return v === 0;
+    return /^0+([.,]0+)?$/.test(String(v == null ? '' : v).replace(/[\s$]/g, ''));
+  }
+  const textoPrecio = v => v === 0 ? 'Sin stock' : (v ? plata(v) : 'a confirmar');
+
   function aPrecio(v) {
     if (typeof v === 'number') return isFinite(v) && v > 0 ? Math.round(v * 100) / 100 : null;
     let s = String(v == null ? '' : v).trim().replace(/[^\d.,-]/g, '');
@@ -170,7 +192,7 @@
 
   function leerFilas(d) {
     const productos = [], repetidos = [], vistos = new Map();
-    let vacias = 0, sinPrecio = 0, sinEspecie = 0;
+    let vacias = 0, sinPrecio = 0, sinEspecie = 0, sinStock = 0;
     for (let i = d.fila + 1; i < d.filas.length; i++) {
       const f = d.filas[i];
       const val = campo => d.mapa[campo] != null ? f[d.mapa[campo]] : '';
@@ -178,14 +200,16 @@
       if (!nombre) { if (f.some(x => String(x).trim())) vacias++; continue; }
       const codigo = String(val('codigo') ?? '').trim();
       if (codigo) { const k = codigo.toUpperCase(); if (vistos.has(k)) { repetidos.push(`${codigo} (filas ${vistos.get(k)} y ${i + 1})`); continue; } vistos.set(k, i + 1); }
-      const precio = aPrecio(val('precio'));
-      if (precio == null) sinPrecio++;
+      // Precio 0 = sin stock (así lo usan en su Excel). Vacío = precio a confirmar.
+      const cero = esCero(val('precio'));
+      const precio = cero ? 0 : aPrecio(val('precio'));
+      if (cero) sinStock++; else if (precio == null) sinPrecio++;
       const especie = String(val('especie') || '').trim();
       if (!especie) sinEspecie++;
       // Solo estos campos salen de esta computadora. El costo no.
       productos.push({ codigo, nombre, rubro: String(val('rubro') || '').trim(), marca: String(val('marca') || '').trim(), precio, especie, presentacion: String(val('presentacion') || '').trim() });
     }
-    return { productos, repetidos, vacias, sinPrecio, sinEspecie };
+    return { productos, repetidos, vacias, sinPrecio, sinEspecie, sinStock };
   }
 
   function comparar(nuevos) {
@@ -197,11 +221,45 @@
     for (const [k, p] of ahora) {
       const a = antes.get(k);
       if (!a) agregados++;
-      else if ((a.$ || null) !== (p.precio || null)) cambios.push({ nombre: p.nombre, antes: a.$, ahora: p.precio });
+      else if ((a.$ ?? null) !== (p.precio ?? null)) cambios.push({ nombre: p.nombre, antes: a.$ ?? null, ahora: p.precio ?? null });
     }
     for (const k of antes.keys()) if (!ahora.has(k)) quitados++;
     return { agregados, quitados, cambios };
   }
+
+  function mostrarAjustes(a) {
+    $('#paso-ajustes').hidden = false;
+    $('#mostrar-precios').checked = !a || a.mostrarPrecios !== false;
+    $('#pausa').checked = !!(a && a.pausa);
+    if (a && a.mensajePausa) $('#mensaje-pausa').value = a.mensajePausa;
+  }
+
+  $('#entrar').addEventListener('click', async () => {
+    const caja = $('#resultado-entrar');
+    if (!clave()) { caja.innerHTML = '<p class="aviso aviso--mal">Escriban la clave.</p>'; return; }
+    caja.innerHTML = '<p>Entrando…</p>';
+    try {
+      const info = await api('leer');
+      recordar();
+      actual = info.actual; $('#paso-deshacer').hidden = !info.hayAnterior;
+      mostrarAjustes(info.ajustes);
+      caja.innerHTML = `<p class="aviso aviso--ok">Listo.${info.actual ? ` En la página hay ${num(info.actual.productos.length)} productos del Excel${info.actual.subido ? `, subidos el ${new Date(info.actual.subido).toLocaleDateString('es-AR')}` : ''}.` : ' Todavía no subieron ningún Excel.'}</p>`;
+    } catch (e) {
+      caja.innerHTML = `<p class="aviso aviso--mal">${esc(e.message)}</p>`;
+    }
+  });
+
+  $('#guardar-ajustes').addEventListener('click', async () => {
+    const caja = $('#resultado-ajustes');
+    caja.innerHTML = '<p>Guardando…</p>';
+    try {
+      const d = await api('ajustes', { ajustes: { mostrarPrecios: $('#mostrar-precios').checked, pausa: $('#pausa').checked, mensajePausa: $('#mensaje-pausa').value } });
+      const partes = [d.ajustes.pausa ? 'La página queda en pausa' : 'La página está abierta', d.ajustes.mostrarPrecios ? 'con precios' : 'sin precios'];
+      caja.innerHTML = `<p class="aviso aviso--ok">Guardado. ${partes.join(' y ')}. En un par de minutos se ve en la página.</p>`;
+    } catch (e) {
+      caja.innerHTML = `<p class="aviso aviso--mal">${esc(e.message)}</p>`;
+    }
+  });
 
   $('#archivo').addEventListener('change', async ev => {
     const archivo = ev.target.files[0];
@@ -217,6 +275,7 @@
       const [XLSX, info] = await Promise.all([cargarSheetJS(), api('leer')]);
       recordar();
       actual = info.actual; $('#paso-deshacer').hidden = !info.hayAnterior;
+      if ($('#paso-ajustes').hidden) mostrarAjustes(info.ajustes);
       const wb = XLSX.read(await archivo.arrayBuffer(), { type: 'array' });
       const d = detectar(wb, XLSX);
       if (!d) throw new Error('No encontramos una columna Descripción (o Nombre) en el archivo.');
@@ -238,6 +297,7 @@
     let html = `<div class="tarjetas">
       <div class="tarjeta"><b>${num(r.productos.length)}</b><span>productos para publicar</span></div>
       <div class="tarjeta"><b>${num(r.sinPrecio)}</b><span>sin precio (dicen «a confirmar»)</span></div>
+      <div class="tarjeta"><b>${num(r.sinStock)}</b><span>sin stock (precio en $0)</span></div>
       <div class="tarjeta"><b>${num(r.sinEspecie)}</b><span>sin especie (se adivina)</span></div>
       ${dif ? `<div class="tarjeta"><b>${num(dif.cambios.length)}</b><span>precios que cambian</span></div>
       <div class="tarjeta"><b>${num(dif.agregados)}</b><span>productos nuevos</span></div>
@@ -250,9 +310,9 @@
       html += `<p class="aviso aviso--ojo">Este archivo tiene ${num(r.productos.length)} productos y lo publicado tiene ${num(actual.productos.length)}. ¿Es el archivo completo?<br><label style="display:flex;gap:8px;align-items:center;margin-top:8px"><input type="checkbox" id="confirmo"> Sí, publicar igual</label></p>`;
     }
     if (dif && dif.cambios.length) {
-      html += `<p><strong>Algunos precios que cambian:</strong></p><div class="tabla"><table><thead><tr><th>Producto</th><th>Antes</th><th>Ahora</th></tr></thead><tbody>${dif.cambios.slice(0, 8).map(c => `<tr><td>${esc(c.nombre)}</td><td>${c.antes ? plata(c.antes) : 'a confirmar'}</td><td>${c.ahora ? plata(c.ahora) : 'a confirmar'}</td></tr>`).join('')}</tbody></table></div>`;
+      html += `<p><strong>Algunos precios que cambian:</strong></p><div class="tabla"><table><thead><tr><th>Producto</th><th>Antes</th><th>Ahora</th></tr></thead><tbody>${dif.cambios.slice(0, 8).map(c => `<tr><td>${esc(c.nombre)}</td><td>${textoPrecio(c.antes)}</td><td>${textoPrecio(c.ahora)}</td></tr>`).join('')}</tbody></table></div>`;
     }
-    html += `<p style="margin-top:14px"><strong>Así se ven los primeros:</strong></p><div class="tabla"><table><thead><tr><th>Código</th><th>Descripción</th><th>Marca</th><th>Precio</th><th>Especie</th></tr></thead><tbody>${r.productos.slice(0, 6).map(p => `<tr><td>${esc(p.codigo)}</td><td>${esc(p.nombre)}</td><td>${esc(p.marca)}</td><td>${p.precio ? plata(p.precio) : 'a confirmar'}</td><td>${esc(p.especie || '(se adivina)')}</td></tr>`).join('')}</tbody></table></div>`;
+    html += `<p style="margin-top:14px"><strong>Así se ven los primeros:</strong></p><div class="tabla"><table><thead><tr><th>Código</th><th>Descripción</th><th>Marca</th><th>Precio</th><th>Especie</th></tr></thead><tbody>${r.productos.slice(0, 6).map(p => `<tr><td>${esc(p.codigo)}</td><td>${esc(p.nombre)}</td><td>${esc(p.marca)}</td><td>${textoPrecio(p.precio)}</td><td>${esc(p.especie || '(se adivina)')}</td></tr>`).join('')}</tbody></table></div>`;
     $('#resumen').innerHTML = html;
     $('#paso-revisar').hidden = false;
     const boton = $('#publicar');

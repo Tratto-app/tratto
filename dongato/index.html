@@ -105,6 +105,8 @@ const CONFIG = {
   pagos: null,
   urgencias: null,
   promos: [],
+  mostrarPrecios: true,               // se cambia en /subir
+  pausa: { activa: false, mensaje: '' }, // se cambia en /subir
   servicios: [
     { nombre: 'Consultas', icono: '🩺', texto: 'Para perros y gatos, y también aves, conejos, hámsters y otros compañeros.' },
     { nombre: 'Vacunación', icono: '💉', texto: 'Traé su libreta y la dejamos al día.' },
@@ -113,12 +115,15 @@ const CONFIG = {
   dominio: 'dongatobegui.vercel.app'
 };
 
+// Coinciden con las categorías de Don Gato: CANINOS, FELINOS, GRANJA, AVES, PEQUEÑOS y ACUARIO.
+// Solo se muestran las que tienen productos.
 const ESPECIES = [
   { id: 'perro', nombre: 'Perros', emoji: '🐕' },
   { id: 'gato', nombre: 'Gatos', emoji: '🐈' },
+  { id: 'granja', nombre: 'Granja', emoji: '🐓' },
   { id: 'aves', nombre: 'Aves', emoji: '🦜' },
-  { id: 'roedores', nombre: 'Roedores', emoji: '🐹' },
-  { id: 'peces', nombre: 'Peces', emoji: '🐠' },
+  { id: 'roedores', nombre: 'Pequeños', emoji: '🐹' },
+  { id: 'peces', nombre: 'Acuario', emoji: '🐠' },
   { id: 'otros', nombre: 'Otros', emoji: '🦔' }
 ];
 
@@ -481,6 +486,10 @@ section[id], [id].ancla { scroll-margin-top: calc(var(--alto-cabecera) + 8px); }
   padding: 2px 10px; border: 2px solid var(--negro); border-radius: 10px; transform: rotate(-1.5deg);
 }
 .precio-anterior { color: var(--texto-suave); font-size: .88rem; font-weight: 700; text-decoration: line-through; }
+.sin-stock { display: inline-block; font-size: .82rem; font-weight: 900; color: var(--blanco); background: var(--negro); padding: 5px 10px; border-radius: 999px; }
+.badge--sinstock { background: var(--negro); color: var(--blanco); border-color: var(--negro); }
+.card--sin-stock .card__foto img, .card--sin-stock .card__ph { opacity: .5; filter: grayscale(.7); }
+.btn--apagado { background: #EFEAF3; color: var(--texto-suave); border-color: #CFC2DC; box-shadow: none; cursor: default; }
 .sin-precio { display: inline-block; font-size: .82rem; font-weight: 800; color: var(--violeta-osc); background: var(--violeta-claro); padding: 5px 10px; border-radius: 999px; }
 .card__acciones { padding: 6px 12px 12px; display: grid; gap: 8px; }
 .card__acciones .btn { width: 100%; padding-left: 10px; padding-right: 10px; }
@@ -703,6 +712,16 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
   animation: aparecer .2s ease;
 }
 
+/* ===================== Página en pausa (se activa en /subir) ===================== */
+.pausa { display: none; background: var(--violeta); color: var(--blanco); padding: 48px 0 56px; text-align: center; }
+.pausa__caja { display: grid; gap: 18px; justify-items: center; max-width: 640px; }
+.pausa__logo { width: 140px; height: 140px; border-radius: 50%; border: 3px solid var(--negro); }
+.pausa__texto { font-size: 1.2rem; font-weight: 700; white-space: pre-line; }
+.pausa__datos { font-weight: 600; opacity: .95; }
+body.en-pausa .pausa { display: block; }
+body.en-pausa main > :not(#pausa), body.en-pausa .buscador, body.en-pausa .cabecera .btn--chico,
+body.en-pausa .btn-carrito, body.en-pausa .barra-pedido, body.en-pausa .saltar { display: none !important; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -732,6 +751,17 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
 </header>
 
 <main id="contenido">
+
+  <!-- ============ PAUSA (solo se ve si la activan en /subir) ============ -->
+  <section class="pausa sobre-oscuro" id="pausa" aria-labelledby="titulo-pausa">
+    <div class="contenedor pausa__caja">
+      <img class="pausa__logo" src="logo.png" alt="Logo de Don Gato" width="140" height="140" loading="lazy">
+      <h2 class="titulo titulo--marca" id="titulo-pausa">Volvemos enseguida</h2>
+      <p class="pausa__texto" id="pausa-mensaje">Estamos actualizando los productos. Volvemos en un rato.</p>
+      <a class="btn btn--amarillo btn--grande" href="https://wa.me/5491142165130?text=Hola%20Don%20Gato!%20Tengo%20una%20consulta" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+      <p class="pausa__datos">Calle 12 N° 4842, Berazategui<br><span id="pausa-horarios"></span></p>
+    </div>
+  </section>
 
   <!-- ============ PORTADA ============ -->
   <section class="portada sobre-oscuro" id="inicio">
@@ -1108,7 +1138,8 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
   const especie = id => ESPECIES.find(e => e.id === id);
   const categoria = id => CATEGORIAS.find(c => c.id === id);
   const titulo = p => [p.marca, p.nombre].filter(Boolean).join(' ');
-  const tienePrecio = p => typeof p.precio === 'number' && p.precio > 0;
+  const preciosVisibles = () => CONFIG.mostrarPrecios !== false;
+  const tienePrecio = p => preciosVisibles() && !p.sinStock && typeof p.precio === 'number' && p.precio > 0;
 
   /* ---------- Abrir WhatsApp (sin window.open en el celu: los navegadores de Instagram lo bloquean) ---------- */
   function abrirWhatsApp(destino) {
@@ -1198,6 +1229,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     const grupos = gruposHorario();
     $('#tabla-horarios tbody').innerHTML = grupos.map(g => `<tr data-dias="${g.dias.join(',')}"><td>${esc(g.nombre)}</td><td>${esc(g.texto)}</td></tr>`).join('');
     $('#pie-horarios').textContent = grupos.filter(g => g.texto !== 'Cerrado').map(g => `${g.nombre}: ${g.texto}`).join(' · ');
+    $('#pausa-horarios').textContent = $('#pie-horarios').textContent;
   }
 
   /* =================== CARRITO (se guarda en el navegador) =================== */
@@ -1221,6 +1253,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
 
   function cambiarCantidad(id, delta, { silencio = false } = {}) {
     const p = porId.get(id); if (!p) return;
+    if (p.sinStock && delta > 0) return;
     const antes = carrito.get(id) || 0;
     const nueva = Math.max(0, Math.min(99, antes + delta));
     if (nueva === 0) carrito.delete(id); else carrito.set(id, nueva);
@@ -1251,7 +1284,8 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
       if (palabras.length) { const h = indice.get(p.id) || ''; return palabras.every(w => h.includes(w) || (w.length > 3 && w.endsWith('s') && h.includes(w.slice(0, -1)))); }
       return true;
     });
-    return lista.map((p, i) => ({ p, i })).sort((a, b) => (b.p.destacado ? 1 : 0) - (a.p.destacado ? 1 : 0) || a.i - b.i).map(x => x.p);
+    // Primero los destacados, al final los que no tienen stock.
+    return lista.map((p, i) => ({ p, i })).sort((a, b) => (a.p.sinStock ? 1 : 0) - (b.p.sinStock ? 1 : 0) || (b.p.destacado ? 1 : 0) - (a.p.destacado ? 1 : 0) || a.i - b.i).map(x => x.p);
   }
 
   function htmlFoto(p) {
@@ -1261,12 +1295,15 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
   }
 
   function htmlPrecio(p) {
+    if (p.sinStock) return '<span class="sin-stock">Sin stock</span>';
+    if (!preciosVisibles()) return '<span class="sin-precio">Consultá el precio</span>';
     if (!tienePrecio(p)) return '<span class="sin-precio">Precio a confirmar</span>';
     const anterior = typeof p.precioAnterior === 'number' && p.precioAnterior > p.precio ? `<span class="precio-anterior"><span class="sr-only">Antes </span>${plata(p.precioAnterior)}</span>` : '';
     return `${anterior}<span class="precio"><span class="sr-only">${anterior ? 'Ahora ' : 'Precio: '}</span>${plata(p.precio)}</span>`;
   }
 
   function htmlControl(p) {
+    if (p.sinStock) return '<span class="btn btn--apagado" aria-disabled="true">Sin stock</span>';
     const cant = carrito.get(p.id) || 0;
     if (!cant) return `<button class="btn btn--amarillo" type="button" data-accion="sumar" data-id="${esc(p.id)}" aria-label="Agregar ${esc(titulo(p))} al pedido">${ICONO_MAS} Agregar</button>`;
     return `<div class="stepper" role="group" aria-label="Cantidad de ${esc(titulo(p))}">
@@ -1281,7 +1318,8 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     if (typeof p.precioAnterior === 'number' && tienePrecio(p) && p.precioAnterior > p.precio) badges.push('<span class="badge badge--oferta">Oferta</span>');
     if (p.etiqueta) badges.push(`<span class="badge${/promo/i.test(p.etiqueta) ? ' badge--promo' : ''}">${esc(p.etiqueta)}</span>`);
     if (p.ejemplo) badges.push('<span class="badge badge--ejemplo">Ejemplo</span>');
-    return `<article class="card" data-id="${esc(p.id)}">
+    if (p.sinStock) badges.unshift('<span class="badge badge--sinstock">Sin stock</span>');
+    return `<article class="card${p.sinStock ? ' card--sin-stock' : ''}" data-id="${esc(p.id)}">
       <div class="card__foto">${htmlFoto(p)}${badges.length ? `<div class="card__badges">${badges.join('')}</div>` : ''}</div>
       <div class="card__info">
         ${p.marca ? `<p class="card__marca">${esc(p.marca)}</p>` : ''}
@@ -1309,7 +1347,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
 
   function pintarChips() {
     const base = filtrados({ ignorarCategoria: true });
-    const esp = [{ id: 'todas', nombre: 'Todas', emoji: '🐾' }, ...ESPECIES];
+    const esp = [{ id: 'todas', nombre: 'Todas', emoji: '🐾' }, ...ESPECIES.filter(e => cuentaEspecies[e.id] || estado.especie === e.id)];
     $('#chips-especie').innerHTML = esp.map(e => `<button class="chip" type="button" data-especie="${e.id}" aria-pressed="${estado.especie === e.id}"><span aria-hidden="true">${e.emoji}</span> ${esc(e.nombre)}</button>`).join('');
     const cuenta = {};
     for (const p of base) cuenta[p.categoria] = (cuenta[p.categoria] || 0) + 1;
@@ -1379,7 +1417,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     document.body.classList.toggle('con-barra', !barra.hidden);
     const { suma, sinPrecio } = totales();
     $('#barra-texto').textContent = `Ver mi pedido (${n})`;
-    $('#barra-total').textContent = sinPrecio && !suma ? 'Precio a confirmar' : plata(suma) + (sinPrecio ? ' +' : '');
+    $('#barra-total').textContent = !preciosVisibles() ? 'Precio por WhatsApp' : (sinPrecio && !suma ? 'Precio a confirmar' : plata(suma) + (sinPrecio ? ' +' : ''));
 
     const listo = !$('#carrito-listo').hidden;
     $('#carrito-vacio').hidden = ls.length > 0 || listo;
@@ -1401,7 +1439,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
             <output>${cant}</output>
             <button type="button" data-accion="sumar" data-id="${esc(p.id)}" aria-label="Sumar uno de ${esc(titulo(p))}">${ICONO_MAS}</button>
           </div>
-          <p class="item__subtotal">${tienePrecio(p) ? `${plata(p.precio * cant)}${cant > 1 ? `<small>${plata(p.precio)} c/u</small>` : ''}` : '<small>Precio a confirmar</small>'}</p>
+          <p class="item__subtotal">${tienePrecio(p) ? `${plata(p.precio * cant)}${cant > 1 ? `<small>${plata(p.precio)} c/u</small>` : ''}` : (preciosVisibles() ? '<small>Precio a confirmar</small>' : '')}</p>
         </div>
       </li>`).join('');
     if (claveFoco) {
@@ -1409,7 +1447,10 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
       if (mismo) mismo.focus(); else $('#carrito-panel').focus();
     }
 
-    $('#carrito-resumen').innerHTML = `
+    $('#carrito-resumen').innerHTML = !preciosVisibles() ? `
+      <div><span>Productos</span><span>${n}</span></div>
+      <div><span>Envío a domicilio</span><span><strong>Sin cargo</strong></span></div>
+      <p class="resumen__nota">Te pasamos los precios por WhatsApp.</p>` : `
       <div><span>Productos</span><span>${n}</span></div>
       <div><span>Envío a domicilio</span><span><strong>Sin cargo</strong></span></div>
       <div class="resumen__total"><span>Total</span><span>${sinPrecio && !suma ? 'A confirmar' : plata(suma)}</span></div>
@@ -1418,7 +1459,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     // Mínimo para el envío gratis: solo si está cargado en la pestaña Negocio.
     const minimo = $('#carrito-minimo');
     const m = Number(CONFIG.envio.minimo);
-    if (m > 0 && ls.length) {
+    if (m > 0 && ls.length && preciosVisibles()) {
       const falta = Math.max(0, m - suma);
       minimo.hidden = false;
       minimo.innerHTML = (falta > 0 ? `Te faltan ${plata(falta)} para el envío sin cargo.` : '¡Tu pedido ya tiene envío sin cargo!') +
@@ -1510,8 +1551,8 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
 
   function armarMensajePedido(datos) {
     const filas = ['Hola Don Gato! Quiero hacer este pedido 🐾'];
-    for (const { p, cant } of lineas()) filas.push(`• ${cant} x ${titulo(p)}${p.presentacion ? ` (${p.presentacion})` : ''} — ${tienePrecio(p) ? plata(p.precio * cant) : 'precio a confirmar'}`);
-    filas.push(`Total: ${textoTotal()}`);
+    for (const { p, cant } of lineas()) filas.push(`• ${cant} x ${titulo(p)}${p.presentacion ? ` (${p.presentacion})` : ''}${preciosVisibles() ? ` — ${tienePrecio(p) ? plata(p.precio * cant) : 'precio a confirmar'}` : ''}`);
+    if (preciosVisibles()) filas.push(`Total: ${textoTotal()}`);
     filas.push(`Nombre: ${datos.nombre}`);
     const entre = datos.entre ? datos.entre.replace(/^entre\s+/i, '') : '';
     filas.push(`Dirección: ${datos.direccion}${entre ? ` (entre ${entre})` : ''}, barrio ${datos.barrio}`);
@@ -1534,8 +1575,9 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
   function ultimoPedido() {
     const u = guardado.leer(CLAVES.ultimo, null);
     if (!u || !Array.isArray(u.items)) return null;
-    const items = u.items.filter(x => porId.has(x.id) && x.cant > 0);
-    return items.length ? { fecha: u.fecha, items } : null;
+    const items = u.items.filter(x => porId.has(x.id) && x.cant > 0 && !porId.get(x.id).sinStock);
+    const sinStock = u.items.filter(x => porId.has(x.id) && porId.get(x.id).sinStock).length;
+    return items.length ? { fecha: u.fecha, items, sinStock } : null;
   }
   function pintarRepetir() {
     const u = cargado ? ultimoPedido() : null;
@@ -1553,7 +1595,7 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     guardarCarrito();
     actualizarTarjetas();
     abrirCarrito();
-    avisar('Cargamos tu último pedido');
+    avisar(u.sinStock ? `Cargamos tu último pedido (${u.sinStock === 1 ? '1 producto no tiene' : u.sinStock + ' productos no tienen'} stock ahora)` : 'Cargamos tu último pedido');
   }
 
   /* =================== TURNOS =================== */
@@ -1591,8 +1633,10 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
   }
 
   /* =================== Secciones que salen de la planilla =================== */
+  let cuentaEspecies = {};
   function pintarEspecies() {
-    $('#especies-botones').innerHTML = ESPECIES.map(e => `<button class="especie" type="button" data-especie="${e.id}" aria-pressed="false"><span class="especie__emoji" aria-hidden="true">${e.emoji}</span>${esc(e.nombre)}</button>`).join('');
+    const visibles = cargado ? ESPECIES.filter(e => cuentaEspecies[e.id]) : ESPECIES.filter(e => e.id !== 'otros');
+    $('#especies-botones').innerHTML = visibles.map(e => `<button class="especie" type="button" data-especie="${e.id}" aria-pressed="false"><span class="especie__emoji" aria-hidden="true">${e.emoji}</span>${esc(e.nombre)}</button>`).join('');
   }
 
   function pintarPortada(po) {
@@ -1665,6 +1709,13 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     $('#paso-envio').textContent = env.demora ? `${env.demora} Sin costo de envío.` : 'Lo coordinamos por WhatsApp y te lo llevamos a tu casa.';
   }
 
+  function pintarPausa() {
+    const p = CONFIG.pausa || {};
+    document.body.classList.toggle('en-pausa', !!p.activa);
+    if (p.mensaje) $('#pausa-mensaje').textContent = p.mensaje;
+    if (p.activa && !$('#carrito').hidden) cerrarCarrito();
+  }
+
   // Si cambian el WhatsApp en la planilla, se actualizan todos los botones fijos.
   function actualizarLinksWhatsApp() {
     $$('a[href^="https://wa.me/"]').forEach(a => { a.href = a.href.replace(/wa\.me\/\d+/, 'wa.me/' + CONFIG.whatsapp); });
@@ -1686,26 +1737,38 @@ body.con-barra .wa-flotante { bottom: calc(88px + env(safe-area-inset-bottom)); 
     CONFIG.promos = Array.isArray(d.promos) ? d.promos : [];
     if (Array.isArray(d.servicios)) CONFIG.servicios = d.servicios;
 
+    if (d.ajustes) {
+      CONFIG.mostrarPrecios = d.ajustes.precios !== false;
+      CONFIG.pausa = { activa: !!d.ajustes.pausa, mensaje: d.ajustes.mensajePausa || '' };
+    }
+
     PRODUCTOS = d.productos.map(p => ({
       id: String(p.i), nombre: p.n, marca: p.m || '', especie: p.e && p.e.length ? p.e : ['perro', 'gato'],
       categoria: categoria(p.c) ? p.c : 'varios', presentacion: p.p || '', precio: typeof p.$ === 'number' ? p.$ : null,
       precioAnterior: typeof p.a === 'number' ? p.a : null, foto: p.f || '', etiqueta: p.t || '', destacado: !!p.d,
-      buscar: p.k || '', ejemplo: !!p.x
+      buscar: p.k || '', ejemplo: !!p.x, sinStock: !!p.s
     }));
+    cuentaEspecies = {};
+    for (const p of PRODUCTOS) for (const e of p.especie) cuentaEspecies[e] = (cuentaEspecies[e] || 0) + 1;
     porId = new Map(PRODUCTOS.map(p => [p.id, p]));
     indice = new Map(PRODUCTOS.map(p => [p.id, textoBusqueda(p)]));
     // Del carrito guardado quedan solo los productos que siguen en el catálogo.
     const antes = carrito.size;
-    carrito = new Map(Array.from(carrito).filter(([id]) => porId.has(id)));
+    const sinStockEnPedido = Array.from(carrito.keys()).filter(id => porId.has(id) && porId.get(id).sinStock).length;
+    carrito = new Map(Array.from(carrito).filter(([id]) => porId.has(id) && !porId.get(id).sinStock));
     if (carrito.size !== antes) guardarCarrito();
+    if (estado.especie !== 'todas' && !cuentaEspecies[estado.especie]) estado.especie = 'todas';
     cargado = true;
 
+    pintarPausa();
+    pintarEspecies();
     pintarPortada(d.portada);
     pintarHorarios(); pintarEstado();
     pintarPromos(); pintarServicios(); pintarFAQ();
     opcionesPago(); completarDatosGuardados();
     actualizarLinksWhatsApp();
     pintarCatalogo(); pintarCarrito(); pintarRepetir();
+    if (sinStockEnPedido) avisar(sinStockEnPedido === 1 ? 'Sacamos de tu pedido 1 producto que se quedó sin stock' : `Sacamos de tu pedido ${sinStockEnPedido} productos que se quedaron sin stock`);
     return true;
   }
 

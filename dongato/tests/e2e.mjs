@@ -284,8 +284,8 @@ console.log('\n6. Filtros, buscador y "Ver más"');
   check(await page.locator('#vacio').isVisible() && textoWA(await page.locator('#vacio a').getAttribute('href')) === 'Hola Don Gato! ¿Tienen xyzabc?', 'sin resultados ofrece preguntar por WhatsApp');
   await page.fill('#buscar', '');
   await page.waitForTimeout(400);
-  await page.click('#chips-especie [data-especie="otros"]');
-  check((await page.locator('#vacio').innerText()).includes('erizos'), 'especie "Otros" invita a consultar');
+  check(await page.locator('#chips-especie [data-especie="otros"]').count() === 0 && await page.locator('#especies-botones [data-especie="granja"]').count() === 0, 'solo aparecen las especies que tienen productos');
+  check((await page.locator('#especies-botones').innerText()).includes('Pequeños') && (await page.locator('#especies-botones').innerText()).includes('Acuario'), 'usa sus nombres: Pequeños y Acuario');
   await page.click('#chips-especie [data-especie="aves"]');
   check(await page.locator('#grilla .badge--ejemplo').count() === 3, 'aves muestra 3 productos marcados EJEMPLO');
   await page.click('#chips-especie [data-especie="todas"]');
@@ -447,7 +447,8 @@ if (!REAL) {
     const cuerpo = JSON.parse(r.request().postData() || '{}');
     pedidos.push(r.request().postData());
     if (claveMala || cuerpo.clave !== 'clave-de-prueba') return r.fulfill({ status: 401, contentType: 'application/json', body: '{"error":"La clave no es correcta."}' });
-    if (cuerpo.accion === 'leer') return r.fulfill({ contentType: 'application/json', body: JSON.stringify({ ok: true, hayAnterior: true, actual: { archivo: 'viejo.xlsx', productos: [{ c: '1001', n: 'Royal Canin Mini Adult 3 kg', $: 40000 }, { c: '9999', n: 'Ya no está', $: 100 }, ...Array.from({ length: 30 }, (_, i) => ({ c: String(1008 + i), n: 'Collar', $: 3500 + 1008 + i }))] } }) });
+    if (cuerpo.accion === 'ajustes') return r.fulfill({ contentType: 'application/json', body: JSON.stringify({ ok: true, ajustes: cuerpo.ajustes }) });
+    if (cuerpo.accion === 'leer') return r.fulfill({ contentType: 'application/json', body: JSON.stringify({ ok: true, hayAnterior: true, ajustes: { mostrarPrecios: true, pausa: false, mensajePausa: 'Estamos actualizando los productos. Volvemos en un rato.' }, actual: { archivo: 'viejo.xlsx', productos: [{ c: '1001', n: 'Royal Canin Mini Adult 3 kg', $: 40000 }, { c: '9999', n: 'Ya no está', $: 100 }, ...Array.from({ length: 30 }, (_, i) => ({ c: String(1008 + i), n: 'Collar', $: 3500 + 1008 + i }))] } }) });
     if (cuerpo.accion === 'publicar') return r.fulfill({ contentType: 'application/json', body: JSON.stringify({ ok: true, cantidad: cuerpo.productos.length, subido: new Date().toISOString() }) });
     r.fulfill({ status: 400, body: '{}' });
   });
@@ -469,6 +470,7 @@ if (!REAL) {
   const resumen = await page.locator('#resumen').innerText();
   check(/39\s*productos para publicar/.test(resumen), 'cuenta 39 productos (salta vacías y repetidos aparte)', resumen.slice(0, 200));
   check(/1\s*sin precio/.test(resumen), 'cuenta los que no tienen precio');
+  check(/1\s*sin stock/.test(resumen), 'precio en $0 cuenta como sin stock');
   check(/1\s*precios que cambian/.test(resumen) && /1\s*dejan de estar/.test(resumen), 'compara con lo publicado: precios que cambian y los que salen');
   check(/Códigos repetidos/.test(resumen), 'avisa códigos repetidos');
   check(/\$40\.000\s*\$45\.000/.test(resumen.replace(/\t/g, ' ')), 'muestra el precio de antes y el de ahora', JSON.stringify(resumen.slice(resumen.indexOf('Algunos'), resumen.indexOf('Algunos') + 120)));
@@ -482,6 +484,20 @@ if (!REAL) {
   const comedero = datos.productos.find(p => p.codigo === '1004');
   check(rc && rc.precio === 45000 && rc.rubro === 'ALIMENTOS' && rc.especie === 'Perro', 'manda código, descripción, rubro, marca, precio y especie');
   check(comedero && comedero.precio === 3000 && comedero.especie === 'Perro, Gato', 'precio escrito como texto "$ 3.000" y dos especies');
+  const collarSinStock = datos.productos.find(p => p.codigo === '1039');
+  check(collarSinStock && collarSinStock.precio === 0, 'manda el $0 para marcarlo sin stock');
+  // ajustes: ocultar precios y pausar
+  await page.click('#entrar');
+  await page.waitForSelector('#paso-ajustes:not([hidden])');
+  check(await page.locator('#mostrar-precios').isChecked() && !(await page.locator('#pausa').isChecked()), 'muestra los ajustes actuales al entrar');
+  await page.uncheck('#mostrar-precios');
+  await page.check('#pausa');
+  await page.fill('#mensaje-pausa', 'Estamos cargando la lista nueva. Volvemos a las 16.');
+  await page.click('#guardar-ajustes');
+  await page.waitForSelector('#resultado-ajustes .aviso--ok');
+  const aj = JSON.parse(pedidos[pedidos.length - 1]).ajustes;
+  check(aj.mostrarPrecios === false && aj.pausa === true && aj.mensajePausa.includes('lista nueva'), 'guarda los ajustes', JSON.stringify(aj));
+  check((await page.locator('#resultado-ajustes').innerText()).includes('en pausa y sin precios'), 'confirma qué quedó guardado');
   const sw = await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth);
   check(sw, 'la página de subida entra en el celular sin scroll horizontal');
   await ctx.close();
@@ -495,6 +511,55 @@ if (!REAL) {
   check(prueba.estado === 200 && prueba.datos.ok, 'en vivo: guarda y vuelve a leer del almacenamiento privado', JSON.stringify(prueba.datos));
   const get = await fetch(BASE.replace(/\/$/, '') + '/api/subir');
   check(get.status === 405, 'en vivo: no se puede leer el listado sin clave');
+}
+
+// ---------------------------------------------------------------------------
+console.log('\n13. Sin stock, precios ocultos y página en pausa');
+{
+  const sinStock = d => { d.productos.find(p => p.i === 'fuente-agua').s = 1; d.productos.find(p => p.i === 'rc-mini').$ = 45000; };
+  const { ctx, page, wa, errores } = await contexto(browser, { cambiar: sinStock });
+  // un pedido guardado de antes con un producto que se quedó sin stock
+  await page.addInitScript(() => { try { if (!sessionStorage.getItem('ya')) { localStorage.setItem('dongato.carrito.v1', JSON.stringify([{ id: 'fuente-agua', cant: 1 }, { id: 'rc-mini', cant: 1 }])); sessionStorage.setItem('ya', '1'); } } catch (e) {} });
+  await ir(page);
+  await page.click('#chips-categoria [data-categoria="comederos"]');
+  const ordenComederos = await page.$$eval('#grilla .card', cs => cs.map(c => c.dataset.id));
+  check(ordenComederos.join(',') === 'comedero-acero,fuente-agua', 'los que no tienen stock van al final (aunque sean destacados)', ordenComederos.join(','));
+  const card = page.locator('.card[data-id="fuente-agua"]');
+  check(await card.locator('.badge--sinstock').count() === 1 && (await card.locator('.card__precio').innerText()).includes('Sin stock'), 'el producto en $0 dice «Sin stock»');
+  check(await card.locator('[data-accion="sumar"]').count() === 0, 'no se puede agregar al pedido');
+  check(await card.locator('.btn-consultar').count() === 1, 'se puede consultar por WhatsApp igual');
+  check(await page.locator('#burbuja').innerText() === '1', 'saca del pedido guardado lo que se quedó sin stock');
+  await ctx.close();
+}
+{
+  const ocultos = d => { d.ajustes = { precios: false, pausa: false }; d.productos.find(p => p.i === 'rc-mini').$ = 45000; d.productos.find(p => p.i === 'rc-mini').a = 52000; };
+  const { ctx, page, wa } = await contexto(browser, { cambiar: ocultos });
+  await ir(page);
+  const card = page.locator('.card[data-id="rc-mini"]');
+  check((await card.locator('.card__precio').innerText()).includes('Consultá el precio') && await card.locator('.precio').count() === 0 && await card.locator('.badge--oferta').count() === 0, 'con los precios ocultos dice «Consultá el precio» (sin oferta ni precio tachado)');
+  await card.getByRole('button', { name: /Agregar/ }).click();
+  await page.click('#barra-pedido');
+  check(!(await page.locator('.resumen').innerText()).includes('$') && (await page.locator('.resumen').innerText()).includes('Te pasamos los precios por WhatsApp'), 'el pedido no muestra precios');
+  await page.fill('#p-nombre', 'Ana'); await page.fill('#p-direccion', '14 N° 4520'); await page.fill('#p-barrio', 'Centro');
+  await page.check('#p-pago input[value="Efectivo"]');
+  await Promise.all([page.waitForURL(/wa\.me/), page.click('#enviar-pedido')]);
+  const t = textoWA(wa[0]);
+  check(t.includes('• 1 x Royal Canin Alimento seco línea Mini (Bolsas de 3 kg en adelante)\n') && !t.includes('$') && !t.includes('Total'), 'el mensaje de WhatsApp va sin precios ni total', '\n' + t);
+  await ctx.close();
+}
+{
+  const pausa = d => { d.ajustes = { precios: true, pausa: true, mensajePausa: 'Estamos cargando la lista nueva. Volvemos a las 16.' }; };
+  const { ctx, page, errores } = await contexto(browser, { cambiar: pausa });
+  await page.goto(BASE, { waitUntil: 'load' });
+  await page.waitForFunction(() => document.body.classList.contains('en-pausa'), null, { timeout: 20000 });
+  check(await page.locator('#pausa').isVisible() && (await page.locator('#pausa-mensaje').innerText()).includes('lista nueva'), 'en pausa muestra la leyenda');
+  check(await page.locator('#tienda').isHidden() && await page.locator('#buscar').isHidden() && await page.locator('#abrir-carrito').isHidden(), 'en pausa no se ve la tienda ni el carrito');
+  check(textoWA(await page.locator('#pausa a.btn').getAttribute('href')) === 'Hola Don Gato! Tengo una consulta' && await page.locator('#wa-flotante').isVisible(), 'en pausa se puede escribir por WhatsApp');
+  check((await page.locator('#pausa-horarios').innerText()).includes('9 a 13'), 'en pausa muestra los horarios');
+  const sw = await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth);
+  check(sw, 'en pausa entra en el celular sin scroll horizontal');
+  check(errores.length === 0, 'sin errores de JavaScript', errores.join(' | '));
+  await ctx.close();
 }
 
 await browser.close();

@@ -35,7 +35,7 @@ t('links de fotos de Drive y otros', () => {
 t('especie escrita o adivinada por el nombre', () => {
   assert.deepStrictEqual(L.especiesDe('Perro y gato', ''), ['gato', 'perro']);
   assert.deepStrictEqual(L.especiesDe('Aves', ''), ['aves']);
-  assert.deepStrictEqual(L.especiesDe('Todas', '').length, 6);
+  assert.deepStrictEqual(L.especiesDe('Todas', '').length, 7);
   assert.deepStrictEqual(L.especiesDe('', 'Royal Canin Kitten 1,5 kg'), ['gato']);
   assert.deepStrictEqual(L.especiesDe('', 'Dog Chow Adulto 21 kg'), ['perro']);
   assert.deepStrictEqual(L.especiesDe('', 'Alpiste para canarios 1 kg'), ['aves']);
@@ -142,6 +142,33 @@ t('Excel subido + planilla (fotos y extras por código)', () => {
   assert.ok(!c.avisos.some(a => /ACCESORIOS/.test(a.texto)), 'no avisa por rubros del Excel');
   assert.strictEqual(c.excel.cantidad, 4);
   assert.ok(!JSON.stringify(c).toLowerCase().includes('costo'));
+});
+
+t('las categorías de animales de Don Gato', () => {
+  assert.deepStrictEqual(L.especiesDe('CANINOS', ''), ['perro']);
+  assert.deepStrictEqual(L.especiesDe('FELINOS', ''), ['gato']);
+  assert.deepStrictEqual(L.especiesDe('GRANJA', ''), ['granja']);
+  assert.deepStrictEqual(L.especiesDe('AVES', ''), ['aves']);
+  assert.deepStrictEqual(L.especiesDe('PEQUEÑOS', ''), ['roedores']);
+  assert.deepStrictEqual(L.especiesDe('ACUARIO', ''), ['peces']);
+  assert.deepStrictEqual(L.especiesDe('CANINOS, FELINOS', '').sort(), ['gato', 'perro']);
+  assert.deepStrictEqual(L.especiesDe('', 'Alimento para gallinas ponedoras 25 kg'), ['granja']);
+  assert.deepStrictEqual(L.especiesDe('', 'Heno para coballos'), ['roedores']);
+  assert.strictEqual(L.especiesDe('Todas', '').length, 7);
+});
+
+t('precio en $0 = sin stock', () => {
+  assert.strictEqual(L.esCero('0'), true); assert.strictEqual(L.esCero('$ 0'), true); assert.strictEqual(L.esCero('0,00'), true);
+  assert.strictEqual(L.esCero(0), true); assert.strictEqual(L.esCero(''), false); assert.strictEqual(L.esCero('100'), false);
+  const base = { subido: 'x', productos: [{ c: 'A1', n: 'Con stock', $: 1000 }, { c: 'A2', n: 'Sin stock del Excel', $: 0 }] };
+  const productos = 'Código,Nombre,Precio,Precio anterior\nB1,Sin stock de la planilla,$ 0,5000\nB2,Sin precio,,\n';
+  const c = L.armarCatalogo({ productos }, { base, revisar: true });
+  const por = Object.fromEntries(c.productos.map(p => [p.i, p]));
+  assert.strictEqual(por.A1.s, undefined); assert.strictEqual(por.A1.$, 1000);
+  assert.strictEqual(por.A2.s, 1); assert.strictEqual(por.A2.$, undefined);
+  assert.strictEqual(por.B1.s, 1); assert.strictEqual(por.B1.a, undefined, 'sin stock no muestra precio anterior');
+  assert.strictEqual(por.B2.s, undefined, 'vacío es «a confirmar», no sin stock');
+  assert.ok(!c.avisos.some(a => /no se entiende/.test(a.texto)), 'el 0 no es un error');
 });
 
 t('3.500 productos se arman rápido', () => {

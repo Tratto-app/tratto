@@ -13,6 +13,7 @@ const { put, get } = require('@vercel/blob');
 const BASE = 'catalogo/base.json';
 const ANTERIOR = 'catalogo/anterior.json';
 const PRUEBA = 'catalogo/prueba.json';
+const AJUSTES = 'catalogo/ajustes.json';
 const MAX_PRODUCTOS = 20000;
 
 function claveOk(dada) {
@@ -32,7 +33,8 @@ function limpiarProductos(lista) {
     if (!p || typeof p !== 'object') continue;
     const n = texto(p.nombre, 200);
     if (!n) continue;
-    const precio = typeof p.precio === 'number' && isFinite(p.precio) && p.precio > 0 ? Math.round(p.precio * 100) / 100 : null;
+    // 0 = sin stock (así lo usan en su Excel); vacío = precio a confirmar.
+    const precio = typeof p.precio === 'number' && isFinite(p.precio) && p.precio >= 0 ? Math.round(p.precio * 100) / 100 : null;
     const item = { c: texto(p.codigo, 60), n, r: texto(p.rubro, 80), m: texto(p.marca, 80), $: precio, e: texto(p.especie, 80), p: texto(p.presentacion, 120) };
     for (const k of Object.keys(item)) if (item[k] === '' || item[k] == null) delete item[k];
     out.push(item);
@@ -68,7 +70,19 @@ module.exports = async (req, res) => {
     const accion = cuerpo.accion || 'leer';
     if (accion === 'leer') {
       const actual = await leer(BASE);
-      res.status(200).json({ ok: true, actual: actual ? { archivo: actual.archivo, subido: actual.subido, productos: actual.productos.map(p => ({ c: p.c, n: p.n, $: p.$ })) } : null, hayAnterior: !!(await leer(ANTERIOR)) });
+      res.status(200).json({ ok: true, actual: actual ? { archivo: actual.archivo, subido: actual.subido, productos: actual.productos.map(p => ({ c: p.c, n: p.n, $: p.$ })) } : null, hayAnterior: !!(await leer(ANTERIOR)), ajustes: await leer(AJUSTES) });
+      return;
+    }
+    if (accion === 'ajustes') {
+      const a = cuerpo.ajustes || {};
+      const ajustes = {
+        mostrarPrecios: a.mostrarPrecios !== false,
+        pausa: a.pausa === true,
+        mensajePausa: texto(a.mensajePausa, 300) || 'Estamos actualizando los productos. Volvemos en un rato.',
+        guardado: new Date().toISOString()
+      };
+      await guardar(AJUSTES, ajustes);
+      res.status(200).json({ ok: true, ajustes });
       return;
     }
     if (accion === 'deshacer') {
