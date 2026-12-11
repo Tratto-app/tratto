@@ -541,6 +541,8 @@ const URL_PUBLICA = 'https://fotografiadigitallp.com/caja/';
    desde Más → Configuración y Productos.
    ════════════════════════════════════════════════════════════════════ */
 const INICIAL = {
+  // Con este nombre arranca la caja, sin clave (se cambia en Más → Equipo).
+  dueno: 'Vane',
   negocio: {
     nombre: 'Fotografía Digital LP',
     rubro: 'Laboratorio fotográfico e impresión profesional',
@@ -2081,20 +2083,26 @@ ACC.menuUsuario = () => abrir('usuario');
 MOD.usuario = () => `${cab(esc(S.usuario.nombre), ROLES[S.usuario.rol])}
   <div class="lista-botones">
     <button type="button" class="btn btn-xl" data-a="bloquear">${ICON.candado} Cambiar de usuario</button>
-    <button type="button" class="btn btn-xl" data-a="cambiarMiClave">Cambiar mi clave</button>
+    <button type="button" class="btn btn-xl" data-a="cambiarMiClave">${S.usuario.pin ? 'Cambiar mi clave' : 'Ponerme una clave'}</button>
   </div>`;
 ACC.bloquear = () => bloquear();
 ACC.cambiarMiClave = () => { cerrarModal(); abrir('miClave'); };
-MOD.miClave = () => `${cab('Cambiar mi clave')}
+MOD.miClave = () => `${cab(S.usuario.pin ? 'Cambiar mi clave' : 'Ponerme una clave', S.usuario.pin ? '' : 'Ahora entrás sin clave. Con una clave, nadie más puede entrar con tu nombre.')}
   <form data-f="miClave">
-    <label class="campo"><span>Clave actual</span><input type="password" name="actual" inputmode="numeric" maxlength="4" pattern="\\d{4}" required autofocus autocomplete="off"></label>
+    ${S.usuario.pin ? `<label class="campo"><span>Clave actual</span><input type="password" name="actual" inputmode="numeric" maxlength="4" pattern="\\d{4}" required autofocus autocomplete="off"></label>` : ''}
     <label class="campo"><span>Clave nueva (4 números)</span><input type="password" name="nueva" inputmode="numeric" maxlength="4" pattern="\\d{4}" required autocomplete="off"></label>
     <label class="campo"><span>Repetí la clave nueva</span><input type="password" name="nueva2" inputmode="numeric" maxlength="4" pattern="\\d{4}" required autocomplete="off"></label>
     <button class="btn btn-pri btn-xl">Guardar</button>
-  </form>`;
+  </form>
+  ${S.usuario.pin ? '<button type="button" class="btn btn-xl mt" data-a="sacarMiClave">Entrar sin clave</button>' : ''}`;
+ACC.sacarMiClave = () => {
+  S.usuario = DB.editar(S.usuario.id, (e) => { e.pin = null; });
+  cerrarModal();
+  aviso('Listo, ahora entrás sin clave');
+};
 FRM.miClave = (fd) => {
   const u = DB.get(S.usuario.id);
-  if (hashPin(fd.get('actual'), u.sal) !== u.pin) return aviso('La clave actual no es esa', 'mal');
+  if (u.pin && hashPin(fd.get('actual'), u.sal) !== u.pin) return aviso('La clave actual no es esa', 'mal');
   if (!/^\d{4}$/.test(fd.get('nueva'))) return aviso('La clave nueva tiene que ser de 4 números', 'mal');
   if (fd.get('nueva') !== fd.get('nueva2')) return aviso('Las dos claves nuevas no son iguales', 'mal');
   const sal = Almacen.codigoAzar(12);
@@ -2126,7 +2134,16 @@ function vistaPin(emp) {
     <button type="button" class="link mt" data-a="olvideClave">Me olvidé la clave</button>
   </div>`;
 }
-ACC.elegirPersona = (id) => { S.pinPara = id; S.pin = ''; S.pinError = ''; render(); };
+ACC.elegirPersona = (id) => {
+  const e = DB.get(id);
+  if (e && !e.pin) return entrar(e);
+  S.pinPara = id; S.pin = ''; S.pinError = ''; render();
+};
+// Si hay una sola persona y no tiene clave, se entra sin pasar por "¿Quién sos?".
+function usuarioSinClave() {
+  const t = empleados();
+  return t.length === 1 && !t[0].pin ? t[0] : null;
+}
 ACC.pinVolver = () => { S.pinPara = null; S.pin = ''; S.pinError = ''; render(); };
 ACC.tecla = (x) => {
   if (x === 'borrar') S.pin = S.pin.slice(0, -1);
@@ -2243,8 +2260,6 @@ function vistaBienvenida() {
       <p class="sub">Empezá acá si nunca usaste la caja en ningún aparato.</p>
       <form data-f="empezar">
         <label class="campo"><span>Tu nombre</span><input type="text" name="nombre" required maxlength="40" autocomplete="name" placeholder="Por ejemplo: Vane"></label>
-        <label class="campo"><span>Elegí una clave de 4 números</span><input type="password" name="pin" inputmode="numeric" maxlength="4" pattern="\\d{4}" required autocomplete="off"></label>
-        <label class="campo"><span>Repetí la clave</span><input type="password" name="pin2" inputmode="numeric" maxlength="4" pattern="\\d{4}" required autocomplete="off"></label>
         <button class="btn btn-pri btn-xl">Empezar</button>
       </form>
     </div>
@@ -2260,11 +2275,8 @@ function vistaBienvenida() {
 }
 FRM.empezar = (fd) => {
   const nombre = String(fd.get('nombre') || '').trim();
-  const pin = String(fd.get('pin') || '');
   if (!nombre) return aviso('Escribí tu nombre', 'mal');
-  if (!/^\d{4}$/.test(pin)) return aviso('La clave tiene que ser de 4 números', 'mal');
-  if (pin !== fd.get('pin2')) return aviso('Las dos claves no son iguales', 'mal');
-  const dueno = crearNegocioInicial(nombre, pin);
+  const dueno = crearNegocioInicial(nombre);
   S.duenoNuevo = dueno.id;
   S.bienvenida = 'listo';
   render();
@@ -2275,8 +2287,9 @@ ACC.entrarAhora = () => {
   if (e) entrar(e);
   else render();
 };
-ACC.mandarmeLink = () => abrirWhatsApp('', `Link de la caja de ${CFG().negocio.nombre} (no lo compartas): ${linkNegocio()}`);
-ACC.copiarLink = () => copiarTexto(linkNegocio());
+ACC.mandarmeLink = () => { Almacen.setMeta('linkVisto', true); abrirWhatsApp('', `Link de la caja de ${CFG().negocio.nombre} (no lo compartas): ${linkNegocio()}`); render(); };
+ACC.copiarLink = () => { Almacen.setMeta('linkVisto', true); copiarTexto(linkNegocio()); render(); };
+ACC.linkVisto = () => { Almacen.setMeta('linkVisto', true); render(); };
 function crearNegocioInicial(nombreDueno, pin) {
   const I = INICIAL;
   DB.guardar({
@@ -2299,7 +2312,7 @@ function crearNegocioInicial(nombreDueno, pin) {
     creado: Date.now(),
   });
   const sal = Almacen.codigoAzar(12);
-  const dueno = DB.guardar({ id: uid(), tipo: 'empleado', nombre: nombreDueno, rol: 'dueno', sal, pin: hashPin(pin, sal), activo: true });
+  const dueno = DB.guardar({ id: uid(), tipo: 'empleado', nombre: nombreDueno, rol: 'dueno', sal, pin: pin ? hashPin(pin, sal) : null, activo: true });
   I.productos.forEach(([nombre, categoria, clase, fav], i) => {
     DB.guardar({ id: uid(), tipo: 'producto', clase, nombre, categoria, precio: null, escalas: [], costo: null, unidad: 'u', codigo: '', stockMin: 0, favorito: fav, activo: true, orden: i, historial: [] });
   });
@@ -2348,7 +2361,10 @@ async function conectarCon(datos, op) {
   S.usuario = null;
   S.modales = [];
   S.bienvenida = 'inicio';
-  render();
+  Almacen.setMeta('linkVisto', true);
+  const libre = CFG() ? usuarioSinClave() : null;
+  if (libre) entrar(libre);
+  else render();
   aviso(CFG() ? 'Conectado. Ya tenés todos los datos.' : 'Conectado, pero todavía no llegaron los datos. Esperá un momento.');
 }
 MOD.conectando = () => `<div class="centro pad"><div class="girando"></div><p class="grande">Conectando y bajando los datos…</p></div>`;
@@ -2398,6 +2414,7 @@ PANT.vender = () => {
   return `<div class="vender">
     <section class="catalogo">
       ${turno ? '' : `<div class="banda banda-aviso"><span>La caja está cerrada.</span><button type="button" class="btn btn-pri" data-a="abrirCaja">Abrí la caja</button></div>`}
+      ${S.usuario.rol === 'dueno' && Almacen.meta('nube') && !Almacen.meta('linkVisto') ? `<div class="banda"><span>Guardá el link del negocio: con él usás la caja en otro celu o en la compu, y recuperás todo si se rompe este.</span><span class="botones"><button type="button" class="btn btn-pri" data-a="mandarmeLink">${ICON.whatsapp} Mandármelo</button><button type="button" class="btn" data-a="linkVisto">Ahora no</button></span></div>` : ''}
       ${S.carrito.presupuestoId ? `<div class="banda"><span>Estás cobrando un presupuesto.</span><button type="button" class="link" data-a="vaciar">Cancelar</button></div>` : ''}
       <div class="buscador">
         <input id="buscar" type="search" placeholder="Buscar, escanear o escribir una cantidad" value="${esc(S.busqueda)}" data-in="buscar" autocomplete="off" enterkeyhint="search" aria-label="Buscar producto">
@@ -5046,7 +5063,8 @@ MOD.empleado = (m) => {
   <form data-f="empleado">
     <label class="campo"><span>Nombre</span><input type="text" name="nombre" required maxlength="40" value="${esc(e ? e.nombre : '')}" autocomplete="off" ${e ? '' : 'autofocus'}></label>
     <label class="campo"><span>Puesto</span><select name="rol">${Object.entries(ROLES).map(([k, t]) => `<option value="${k}" ${(e ? e.rol : 'cajero') === k ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
-    <label class="campo"><span>${e ? 'Clave nueva (dejala vacía para no cambiarla)' : 'Clave de 4 números'}</span><input type="password" name="pin" inputmode="numeric" maxlength="4" pattern="\\d{4}" ${e ? '' : 'required'} autocomplete="off"></label>
+    <label class="campo"><span>${e ? 'Clave nueva (dejala vacía para no cambiarla)' : 'Clave de 4 números (opcional)'}</span><input type="password" name="pin" inputmode="numeric" maxlength="4" pattern="\\d{4}" autocomplete="off"></label>
+    ${e ? '' : '<p class="sub">Sin clave, entra tocando su nombre.</p>'}
     <button class="btn btn-pri btn-xl">Guardar</button>
   </form>
   ${e && e.id !== S.usuario.id ? (e.activo === false ? `<button type="button" class="btn btn-xl mt" data-a="altaEmpleado" data-x="${e.id}">Volver a darle acceso</button>` : `<button type="button" class="btn btn-peligro btn-xl mt" data-a="bajaEmpleado" data-x="${e.id}">Dar de baja</button><p class="sub">Deja de poder entrar. Lo que vendió queda guardado con su nombre.</p>`) : ''}`;
@@ -5058,7 +5076,7 @@ FRM.empleado = (fd) => {
   const rol = fd.get('rol');
   const pin = String(fd.get('pin') || '');
   if (!nombre) return aviso('Escribí el nombre', 'mal');
-  if ((!m.id || pin) && !/^\d{4}$/.test(pin)) return aviso('La clave tiene que ser de 4 números', 'mal');
+  if (pin && !/^\d{4}$/.test(pin)) return aviso('La clave tiene que ser de 4 números', 'mal');
   if (DB.todos('empleado').some((x) => x.activo !== false && x.id !== m.id && sinTildes(x.nombre) === sinTildes(nombre))) return aviso('Ya hay alguien con ese nombre: agregale el apellido', 'mal');
   if (m.id) {
     const e = DB.get(m.id);
@@ -5068,7 +5086,7 @@ FRM.empleado = (fd) => {
     if (nuevo.id === S.usuario.id) S.usuario = nuevo;
   } else {
     const sal = Almacen.codigoAzar(12);
-    DB.guardar({ id: uid(), tipo: 'empleado', nombre, rol, sal, pin: hashPin(pin, sal), activo: true });
+    DB.guardar({ id: uid(), tipo: 'empleado', nombre, rol, sal, pin: pin ? hashPin(pin, sal) : null, activo: true });
   }
   cerrarModal();
   render();
@@ -5179,6 +5197,9 @@ MOD.instalar = () => {
     : android ? '<ol class="pasos"><li>Abrila en <strong>Chrome</strong>.</li><li>Tocá los <strong>tres puntitos</strong> de arriba a la derecha.</li><li>Elegí <strong>Instalar aplicación</strong> (o <strong>Agregar a la pantalla principal</strong>).</li></ol>'
     : '<ol class="pasos"><li>Abrila en <strong>Chrome</strong> o <strong>Edge</strong>.</li><li>Tocá el ícono de <strong>instalar</strong> que aparece a la derecha de la barra de direcciones (una pantallita con una flecha).</li><li>Confirmá con <strong>Instalar</strong>.</li></ol>'}
   <p class="sub">Queda un ícono como cualquier aplicación. Funciona también sin internet.</p>
+  <h3>En la compu, también como archivo</h3>
+  <p class="sub">Un solo archivo que se abre con doble clic. Tiene los mismos datos que acá.</p>
+  <a class="btn btn-xl" href="Caja-Fotografia-Digital-LP.html" download>Bajar el archivo</a>
   <button type="button" class="btn btn-xl mt" data-a="cerrarModal">Entendido</button>`;
 };
 
@@ -5209,7 +5230,7 @@ PANT.ayuda = () => `<div class="pagina pagina-angosta"><h1>Ayuda</h1>
 /* ════════════════════════════════════════════════════════════════════
    Arranque: carga los datos, conecta los botones y queda escuchando.
    ════════════════════════════════════════════════════════════════════ */
-const VERSION = '2026.12.11-1716';
+const VERSION = '2026.12.11-1830';
 
 function nuevoDispositivo() {
   const letras = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
@@ -5270,7 +5291,7 @@ function actividad() {
 }
 function comprobarBloqueo() {
   const c = CFG();
-  if (!S.usuario || !c || !c.bloqueoMin) return;
+  if (!S.usuario || !S.usuario.pin || !c || !c.bloqueoMin) return;
   if (Date.now() - S.ultimaActividad > c.bloqueoMin * 60000) {
     pararCamara();
     bloquear();
@@ -5403,6 +5424,13 @@ async function iniciar() {
   if (!Almacen.meta('dispositivo')) Almacen.setMeta('dispositivo', nuevoDispositivo());
   const car = Almacen.meta('carrito');
   if (car && Array.isArray(car.lineas)) S.carrito = { lineas: car.lineas, desc: car.desc || null, presupuestoId: car.presupuestoId || null };
+  const link = leerLink(location.hash);
+  if (link) limpiarHash();
+  // La primera vez (sin link de otro aparato) la caja arranca sola, sin clave.
+  if (!CFG() && !link) {
+    const d = crearNegocioInicial(INICIAL.dueno || 'Dueño/a');
+    Almacen.setMeta('sesion', { id: d.id, ultima: Date.now() });
+  }
   const c = CFG();
   const ses = Almacen.meta('sesion');
   if (c && ses) {
@@ -5413,8 +5441,10 @@ async function iniciar() {
       S.ultimaActividad = Date.now();
     }
   }
-  const link = leerLink(location.hash);
-  if (link) limpiarHash();
+  if (c && !S.usuario && usuarioSinClave()) {
+    S.usuario = usuarioSinClave();
+    S.ultimaActividad = Date.now();
+  }
   render();
   Almacen.alCambiarEstado(() => refrescarNube());
   Almacen.alRecibir(() => redibujarPorCambios());

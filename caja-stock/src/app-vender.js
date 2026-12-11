@@ -42,6 +42,7 @@ PANT.vender = () => {
   return `<div class="vender">
     <section class="catalogo">
       ${turno ? '' : `<div class="banda banda-aviso"><span>La caja está cerrada.</span><button type="button" class="btn btn-pri" data-a="abrirCaja">Abrí la caja</button></div>`}
+      ${S.usuario.rol === 'dueno' && Almacen.meta('nube') && !Almacen.meta('linkVisto') ? `<div class="banda"><span>Guardá el link del negocio: con él usás la caja en otro celu o en la compu, y recuperás todo si se rompe este.</span><span class="botones"><button type="button" class="btn btn-pri" data-a="mandarmeLink">${ICON.whatsapp} Mandármelo</button><button type="button" class="btn" data-a="linkVisto">Ahora no</button></span></div>` : ''}
       ${S.carrito.presupuestoId ? `<div class="banda"><span>Estás cobrando un presupuesto.</span><button type="button" class="link" data-a="vaciar">Cancelar</button></div>` : ''}
       <div class="buscador">
         <input id="buscar" type="search" placeholder="Buscar, escanear o escribir una cantidad" value="${esc(S.busqueda)}" data-in="buscar" autocomplete="off" enterkeyhint="search" aria-label="Buscar producto">

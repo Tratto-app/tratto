@@ -8,6 +8,8 @@
    desde Más → Configuración y Productos.
    ════════════════════════════════════════════════════════════════════ */
 const INICIAL = {
+  // Con este nombre arranca la caja, sin clave (se cambia en Más → Equipo).
+  dueno: 'Vane',
   negocio: {
     nombre: 'Fotografía Digital LP',
     rubro: 'Laboratorio fotográfico e impresión profesional',

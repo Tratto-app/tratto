@@ -1,6 +1,6 @@
 /* Modo sin internet de la caja: primero intenta traer la versión nueva
    y, si no hay internet o tarda más de 3 segundos, abre la guardada. */
-const CACHE = 'caja-2026.12.11-1716';
+const CACHE = 'caja-2026.12.11-1830';
 const ARCHIVOS = ['./', 'manifest.webmanifest', 'icono-192.png', 'icono-512.png', 'icono-maskable.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {

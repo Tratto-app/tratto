@@ -62,7 +62,7 @@ function actividad() {
 }
 function comprobarBloqueo() {
   const c = CFG();
-  if (!S.usuario || !c || !c.bloqueoMin) return;
+  if (!S.usuario || !S.usuario.pin || !c || !c.bloqueoMin) return;
   if (Date.now() - S.ultimaActividad > c.bloqueoMin * 60000) {
     pararCamara();
     bloquear();
@@ -195,6 +195,13 @@ async function iniciar() {
   if (!Almacen.meta('dispositivo')) Almacen.setMeta('dispositivo', nuevoDispositivo());
   const car = Almacen.meta('carrito');
   if (car && Array.isArray(car.lineas)) S.carrito = { lineas: car.lineas, desc: car.desc || null, presupuestoId: car.presupuestoId || null };
+  const link = leerLink(location.hash);
+  if (link) limpiarHash();
+  // La primera vez (sin link de otro aparato) la caja arranca sola, sin clave.
+  if (!CFG() && !link) {
+    const d = crearNegocioInicial(INICIAL.dueno || 'Dueño/a');
+    Almacen.setMeta('sesion', { id: d.id, ultima: Date.now() });
+  }
   const c = CFG();
   const ses = Almacen.meta('sesion');
   if (c && ses) {
@@ -205,8 +212,10 @@ async function iniciar() {
       S.ultimaActividad = Date.now();
     }
   }
-  const link = leerLink(location.hash);
-  if (link) limpiarHash();
+  if (c && !S.usuario && usuarioSinClave()) {
+    S.usuario = usuarioSinClave();
+    S.ultimaActividad = Date.now();
+  }
   render();
   Almacen.alCambiarEstado(() => refrescarNube());
   Almacen.alRecibir(() => redibujarPorCambios());

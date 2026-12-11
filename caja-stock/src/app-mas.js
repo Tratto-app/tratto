@@ -941,7 +941,8 @@ MOD.empleado = (m) => {
   <form data-f="empleado">
     <label class="campo"><span>Nombre</span><input type="text" name="nombre" required maxlength="40" value="${esc(e ? e.nombre : '')}" autocomplete="off" ${e ? '' : 'autofocus'}></label>
     <label class="campo"><span>Puesto</span><select name="rol">${Object.entries(ROLES).map(([k, t]) => `<option value="${k}" ${(e ? e.rol : 'cajero') === k ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
-    <label class="campo"><span>${e ? 'Clave nueva (dejala vacía para no cambiarla)' : 'Clave de 4 números'}</span><input type="password" name="pin" inputmode="numeric" maxlength="4" pattern="\\d{4}" ${e ? '' : 'required'} autocomplete="off"></label>
+    <label class="campo"><span>${e ? 'Clave nueva (dejala vacía para no cambiarla)' : 'Clave de 4 números (opcional)'}</span><input type="password" name="pin" inputmode="numeric" maxlength="4" pattern="\\d{4}" autocomplete="off"></label>
+    ${e ? '' : '<p class="sub">Sin clave, entra tocando su nombre.</p>'}
     <button class="btn btn-pri btn-xl">Guardar</button>
   </form>
   ${e && e.id !== S.usuario.id ? (e.activo === false ? `<button type="button" class="btn btn-xl mt" data-a="altaEmpleado" data-x="${e.id}">Volver a darle acceso</button>` : `<button type="button" class="btn btn-peligro btn-xl mt" data-a="bajaEmpleado" data-x="${e.id}">Dar de baja</button><p class="sub">Deja de poder entrar. Lo que vendió queda guardado con su nombre.</p>`) : ''}`;
@@ -953,7 +954,7 @@ FRM.empleado = (fd) => {
   const rol = fd.get('rol');
   const pin = String(fd.get('pin') || '');
   if (!nombre) return aviso('Escribí el nombre', 'mal');
-  if ((!m.id || pin) && !/^\d{4}$/.test(pin)) return aviso('La clave tiene que ser de 4 números', 'mal');
+  if (pin && !/^\d{4}$/.test(pin)) return aviso('La clave tiene que ser de 4 números', 'mal');
   if (DB.todos('empleado').some((x) => x.activo !== false && x.id !== m.id && sinTildes(x.nombre) === sinTildes(nombre))) return aviso('Ya hay alguien con ese nombre: agregale el apellido', 'mal');
   if (m.id) {
     const e = DB.get(m.id);
@@ -963,7 +964,7 @@ FRM.empleado = (fd) => {
     if (nuevo.id === S.usuario.id) S.usuario = nuevo;
   } else {
     const sal = Almacen.codigoAzar(12);
-    DB.guardar({ id: uid(), tipo: 'empleado', nombre, rol, sal, pin: hashPin(pin, sal), activo: true });
+    DB.guardar({ id: uid(), tipo: 'empleado', nombre, rol, sal, pin: pin ? hashPin(pin, sal) : null, activo: true });
   }
   cerrarModal();
   render();
@@ -1074,6 +1075,9 @@ MOD.instalar = () => {
     : android ? '<ol class="pasos"><li>Abrila en <strong>Chrome</strong>.</li><li>Tocá los <strong>tres puntitos</strong> de arriba a la derecha.</li><li>Elegí <strong>Instalar aplicación</strong> (o <strong>Agregar a la pantalla principal</strong>).</li></ol>'
     : '<ol class="pasos"><li>Abrila en <strong>Chrome</strong> o <strong>Edge</strong>.</li><li>Tocá el ícono de <strong>instalar</strong> que aparece a la derecha de la barra de direcciones (una pantallita con una flecha).</li><li>Confirmá con <strong>Instalar</strong>.</li></ol>'}
   <p class="sub">Queda un ícono como cualquier aplicación. Funciona también sin internet.</p>
+  <h3>En la compu, también como archivo</h3>
+  <p class="sub">Un solo archivo que se abre con doble clic. Tiene los mismos datos que acá.</p>
+  <a class="btn btn-xl" href="Caja-Fotografia-Digital-LP.html" download>Bajar el archivo</a>
   <button type="button" class="btn btn-xl mt" data-a="cerrarModal">Entendido</button>`;
 };
 

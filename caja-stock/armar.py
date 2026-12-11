@@ -8,7 +8,7 @@ Deja:
   publicar/                            la misma caja como aplicación instalable (index.html,
                                        manifest, modo sin internet e íconos)
   ../lab-fotografico/public/caja/      copia de publicar/: sale en fotografiadigitallp.com/caja/
-                                       cuando se sube la página
+                                       (y el archivo en fotografiadigitallp.com/caja/Caja-Fotografia-Digital-LP.html)
 
 Necesita Python 3 con Pillow y numpy (para achicar el logo y los íconos).
 """
@@ -184,6 +184,7 @@ def main():
     (PUBLICAR / 'manifest.webmanifest').write_text(manifest(), encoding='utf-8')
     (PUBLICAR / 'sw.js').write_text(SW.replace('__VERSION__', version), encoding='utf-8')
     iconos(PUBLICAR)
+    shutil.copy(ARCHIVO_UNICO, PUBLICAR / ARCHIVO_UNICO.name)  # el archivo, también bajable desde la web
 
     if DESTINO_WEB.exists():
         shutil.rmtree(DESTINO_WEB)
