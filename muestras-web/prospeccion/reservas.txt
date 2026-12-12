@@ -1,0 +1,2 @@
+# Candidatos que pasaron todos los controles y sobraron. Formato: @cuenta · 549... · nota
+# Se usan primero en la próxima búsqueda; al entregarlos, pasalos a ya-contactados.txt.

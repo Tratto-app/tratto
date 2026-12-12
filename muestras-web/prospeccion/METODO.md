@@ -1,0 +1,100 @@
+# Cómo conseguir números de posibles clientes para las páginas web
+
+Este es el método que pidió el fundador el 12/12/2026, cuando dijo que estos datos le
+sirvieron "hasta mejor" que los que salían de Firecrawl. Usalo cada vez que pida
+"números", "contactos" o "potenciales clientes" para las páginas web, como hacemos
+siempre.
+
+## Qué negocio buscamos
+
+- **Rubro:** importadoras, mayoristas o fabricantes chicos. Por ejemplo ropa, calzado,
+  accesorios, marroquinería, lencería, bazar o tecnología.
+- **Zona:** CABA o Provincia de Buenos Aires, sobre todo Flores, Once, Avellaneda y
+  La Salada.
+- **Instagram:** activo, con publicaciones del último mes.
+- **Página:** sin página web propia. Son de los mejores los que tuvieron una tienda
+  online y la dejaron suspendida o desactivada (Tienda Nube o Empretienda): ya
+  quisieron una página y no la sostuvieron. Un catálogo en Pedix o un Linktree no
+  cuenta como página.
+- **WhatsApp:** número visible en el perfil, en el botón de contacto o en las
+  publicaciones.
+- **Contacto previo:** que no esté en `ya-contactados.txt` ni en `descartados.txt`.
+
+## De dónde salen (lo que hace la diferencia)
+
+No se buscan palabras como "importadora" o "mayorista": eso trae revendedores,
+cuentas muertas y gente de otras provincias.
+
+Se arranca por las **cuentas que recorren locales y galerías y etiquetan a cada
+negocio que muestran**. Si una de esas cuentas muestra un negocio, ese negocio es
+real, mayorista, tiene local en la zona y está activo. Muchos son fabricantes
+chicos que nunca hicieron una página.
+
+Cuentas de recorridos que ya funcionaron:
+
+- elyflores.oficial
+- tourfloresbynaty
+- puntamogotelasalada
+- ocean.lasalada
+- galeria27demayo.lasalada
+- shearim.galerias
+- camibeca
+- soofiferrara
+
+Si aparece otra cuenta del mismo estilo, sumala a esta lista.
+
+## Paso a paso
+
+1. **Reservas primero.** Usá lo que haya en `reservas.txt`.
+2. **Etiquetados de las cuentas de recorridos.** Traé las últimas publicaciones de
+   esas cuentas y anotá los @ que etiquetan o mencionan en el texto. Algunas
+   publicaciones traen también el teléfono escrito.
+3. **Filtrar.** Sacá los @ que ya están en `ya-contactados.txt` o en
+   `descartados.txt`.
+4. **Revisar cada uno:**
+   1. **Página propia.** Corré `bash muestras-web/prospeccion/revisar-web.sh nombre`
+      con el nombre de la cuenta sin puntos ni guiones bajos, más el link de la bio
+      si tiene.
+      - Una Empretienda desactivada pesa unos 1,9 KB y dice "La tienda se encuentra
+        momentaneamente desactivada".
+      - Una Tienda Nube suspendida dice "La tienda fue momentáneamente suspendida"
+        o "A loja está temporariamente fora de serviço".
+      - Ojo con los dominios de otro negocio que se llama igual: abrí la página y
+        fijate que sea de ellos.
+   2. **Número de WhatsApp.** Puede estar en la bio, en el botón de contacto o en las
+      publicaciones.
+   3. **Actividad.** Que haya publicado en el último mes.
+   4. **Rubro y zona.** Que sea mayorista o fabricante, de CABA o de Provincia.
+5. **Anotar lo que no sirve** en `descartados.txt`, con el motivo, para no volver a
+   revisarlo: `@cuenta · tiene web`, `· inactivo`, `· sin número visible`,
+   `· no es mayorista`, `· fuera de zona`.
+6. **Guardar lo que sobra** en `reservas.txt` (`@cuenta · 549... · nota`).
+7. **Entregar.**
+   - Solo los enlaces `https://wa.me/549...`, sin nombres.
+   - Separados en "Más seguros" y "Dudosos", con una línea por cada dudoso que diga
+     por qué lo es.
+   - Si pide separarlos en bloques (por ejemplo 13 y 7), hacelo.
+8. **Registrar.**
+   - Sumá los @ entregados a `ya-contactados.txt`.
+   - Sacá de `reservas.txt` los que se usaron.
+   - Hacé el commit para que no se pierda.
+9. **Avisar el gasto.** Al final, decí en una línea cuánto se gastó.
+
+## Herramientas y gasto
+
+- **Firecrawl no se usa más.** Se terminó el 09/12/2026 y no vuelve, salvo que el
+  fundador lo pida (ver `CLAUDE.md`).
+- **Composio** cobra de su billetera, con un tope de 1 dólar por día. Las que sirven
+  para este método:
+  - Publicaciones de una cuenta de recorridos: `GETANYAPI_INSTAGRAM_USER_POSTS`,
+    `SCRAPECREATORS_LIST_INSTAGRAM_USER_POSTS` o `GETANYAPI_INSTAGRAM_TAGGED_POSTS`.
+  - Perfil (bio, link y cantidad de publicaciones): `SCRAPECREATORS_GET_INSTAGRAM_PROFILE`,
+    a 0,001 dólar cada uno.
+  - Teléfono y mail del botón de contacto: `GETANYAPI_INSTAGRAM_PROFILE_CONTACT`, desde
+    1,75 dólares cada 1.000.
+- **Si Composio está en cero,** no se reemplaza por otra herramienta paga. Se usan las
+  reservas y se le pasa al fundador el link para cargar saldo:
+  https://dashboard.composio.dev/~/org/connect/team/budget?add-funds=true
+- **Lo gratis:** la revisión de páginas con `curl`.
+- **Lo que no se hace:** Instagram sin iniciar sesión muestra la pantalla de login.
+  No se esquiva, y tampoco ningún captcha.

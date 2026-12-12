@@ -109,6 +109,15 @@ se gastó. Si el saldo está en cero, no se reemplaza por otra herramienta paga:
 se deja una alerta y se le pasa el link para cargar saldo
 (https://dashboard.composio.dev/~/org/connect/team/budget?add-funds=true).
 
+## Números de posibles clientes para las páginas web
+
+Cuando el fundador pida números o contactos de posibles clientes para sus páginas
+web ("como hacemos siempre"), seguí `muestras-web/prospeccion/METODO.md`: se sacan
+de los negocios que etiquetan las cuentas que recorren locales de Flores y La
+Salada, no buscando palabras sueltas (fundador, 12/12/2026: así salieron mejores).
+Antes de entregar, cruzá con `ya-contactados.txt` y `descartados.txt` de esa
+carpeta. Al entregar, actualizá las listas y hacé el commit.
+
 ## Mapa del código (graphify): el mismo para Claude y Codex
 
 Claude y Codex usan el mismo mapa del proyecto. Se arma con

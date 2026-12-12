@@ -20,3 +20,9 @@ Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cin
 las muestre. Precios de ejemplo; logos provisorios. Adonai Parfum va con su
 logo, sus fotos y sus precios por menor reales (sacados de su catálogo de
 WhatsApp); solo el precio por mayor es de ejemplo.
+
+## Números de posibles clientes
+
+Cómo se consiguen y qué se revisa: `muestras-web/prospeccion/METODO.md`. Ahí también
+están las listas de ya contactados, descartados y reservas, que se actualizan en cada
+entrega.
