@@ -7,9 +7,14 @@ Lo arma `node scripts/revisar-fotos.mjs` (desde `muestras-web/leo-ropa`). Volvé
 | Foto | Motivo |
 |---|---|
 | Foto de perfil de Instagram | Tiene logo ajeno, reemplazar |
-| Las fotos del video de historias del 12/12 (remeras, conjuntos, zapatillas, ojotas y jeans) | Tiene logo ajeno, reemplazar. Todas las prendas tienen estampas o etiquetas de otras marcas |
+| Remeras, conjuntos, zapatillas y ojotas del video de historias del 12/12 | Tiene logo ajeno, reemplazar. El logo es parte del diseño de la prenda: no se puede sacar encuadrando |
+| Jean 9109 del mismo video | Tiene logo ajeno, reemplazar. Lleva colgado en el frente un dije con logo de otra marca |
 
-Ninguna se usó en la página. Hacen falta fotos propias: prendas lisas o con diseños de Leo Ropa, sin logos ni etiquetas de otras marcas.
+## Fotos tomadas del video
+
+Los jeans 9119, 9120 y 9092 salen del video, encuadrados para que no se vean las etiquetas de otra marca de la cintura ni los colgantes. Son capturas de pantalla: conviene reemplazarlas por las fotos originales, en buena calidad y sin esas etiquetas. La segunda foto de cada jean (entero) tiene los costados rellenos con la misma foto desenfocada.
+
+Para las demás prendas hacen falta fotos propias: lisas o con diseños de Leo Ropa, sin logos ni etiquetas de otras marcas.
 
 ## Cómo tienen que venir
 
@@ -18,7 +23,7 @@ Ninguna se usó en la página. Hacen falta fotos propias: prendas lisas o con di
 - Cada una en dos tamaños, en `img/`: `nombre-640.webp` (640 px de ancho) y `nombre-grande.webp` (1600 px).
 - Después se escribe el nombre (sin `-640.webp`) en `fotos: [...]` del color, en `PRODUCTOS`, arriba de todo en `index.html`.
 
-## Prendas y colores sin foto (18)
+## Prendas y colores sin foto (16)
 
 | Prenda | Color | Nombre de los archivos |
 |---|---|---|
@@ -27,8 +32,6 @@ Ninguna se usó en la página. Hacen falta fotos propias: prendas lisas o con di
 | Remera de algodón | Rojo | `remera-algodon-rojo-1` (frente) y `remera-algodon-rojo-2` (espalda) |
 | Conjunto remera y short | Negro | `conjunto-remera-short-negro-1` (frente) y `conjunto-remera-short-negro-2` (espalda) |
 | Conjunto remera y short | Gris melange | `conjunto-remera-short-gris-1` (frente) y `conjunto-remera-short-gris-2` (espalda) |
-| Jean con roturas | Negro gastado | `jean-roturas-negro-gastado-1` (frente) y `jean-roturas-negro-gastado-2` (espalda) |
-| Jean con roturas | Azul gastado | `jean-roturas-azul-gastado-1` (frente) y `jean-roturas-azul-gastado-2` (espalda) |
 | Remera oversize | Negro | `remera-oversize-negro-1` (frente) y `remera-oversize-negro-2` (espalda) |
 | Remera oversize | Blanco | `remera-oversize-blanco-1` (frente) y `remera-oversize-blanco-2` (espalda) |
 | Remera oversize | Gris melange | `remera-oversize-gris-1` (frente) y `remera-oversize-gris-2` (espalda) |
@@ -43,6 +46,6 @@ Ninguna se usó en la página. Hacen falta fotos propias: prendas lisas o con di
 
 ## Otras fotos
 
-- **Portada:** falta. Va la prenda más fuerte, en 4:5. Nombre sugerido: `portada`. Se carga en `CONFIG.portada.foto`.
-- **Instagram:** faltan 4 a 6 fotos que no estén en la portada y no tengan logos ajenos. Nombres sugeridos: `instagram-1` a `instagram-6`. Se cargan en `CONFIG.instagramFotos`.
+- **Portada:** cargada.
+- **Instagram:** cargadas.
 - **Logo propio:** falta. Hoy el logotipo está compuesto con letras. Ver el comentario en el encabezado de `index.html`.

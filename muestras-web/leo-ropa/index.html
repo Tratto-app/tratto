@@ -66,8 +66,8 @@ const CONFIG = {
   cambios: '',                         // [COMPLETAR] política de cambios
 
   // --- Fotos generales (nombre base de la foto en img/, sin "-640.webp") ---
-  portada: { foto: '', alt: '' },      // vacía = va la ficha técnica de la prenda destacada
-  instagramFotos: [],                  // 4 a 6 nombres base, sin logos ajenos y que no estén en la portada
+  portada: { foto: 'jean-9120-1', alt: 'Jean con roturas azul, artículo 9120, de frente' }, // vacía = va la ficha técnica
+  instagramFotos: ['jean-9119-2', 'jean-9120-2', 'jean-9092-2'], // 3 a 6 nombres base, sin logos ajenos y que no estén en la portada
 
   // --- Página de muestra ---
   esMuestra: true,                     // true = cinta arriba + noindex. false = página final
@@ -129,16 +129,38 @@ const PRODUCTOS = [
     precioMayor: 20000, precioMenor: 29000,
     etiqueta: 'Nuevo ingreso', destacado: true, dibujo: 'conjunto', ingreso: '2026-12-05',
   },
+  /* Los tres jeans son artículos reales de sus historias (9119, 9120 y 9092).
+     Las fotos salen del video, encuadradas para que no se vean las etiquetas
+     de otra marca. Tela, talles y precios siguen siendo de ejemplo. */
   {
-    id: 'jean-roturas', codigo: '501', nombre: 'Jean con roturas', categoria: 'jeans',
-    tela: 'Denim elastizado, calce chupín',
+    id: 'jean-9120', codigo: '9120', nombre: 'Jean con roturas azul', categoria: 'jeans',
+    tela: 'Denim azul gastado, roturas con parche',
     colores: [
-      { id: 'negro-gastado', nombre: 'Negro gastado', tono: '#2E2E2E', fotos: [] },
-      { id: 'azul-gastado',  nombre: 'Azul gastado',  tono: '#4A6A8F', fotos: [] },
+      { id: 'azul', nombre: 'Azul gastado', tono: '#3F5F8F', fotos: ['jean-9120-1', 'jean-9120-2'] },
     ],
     talles: ['38', '40', '42', '44', '46'],
     precioMayor: 22000, precioMenor: 32000,
-    etiqueta: 'Nuevo ingreso', destacado: false, dibujo: 'jean', ingreso: '2026-12-08',
+    etiqueta: 'Nuevo ingreso', destacado: false, dibujo: 'jean', ingreso: '2026-12-11',
+  },
+  {
+    id: 'jean-9119', codigo: '9119', nombre: 'Jean con roturas negro', categoria: 'jeans',
+    tela: 'Denim negro gastado, roturas con parche',
+    colores: [
+      { id: 'negro', nombre: 'Negro gastado', tono: '#2E2E2E', fotos: ['jean-9119-1', 'jean-9119-2'] },
+    ],
+    talles: ['38', '40', '42', '44', '46'],
+    precioMayor: 22000, precioMenor: 32000,
+    etiqueta: 'Nuevo ingreso', destacado: false, dibujo: 'jean', ingreso: '2026-12-11',
+  },
+  {
+    id: 'jean-9092', codigo: '9092', nombre: 'Jean con roturas azul oscuro', categoria: 'jeans',
+    tela: 'Denim azul oscuro, roturas con parche',
+    colores: [
+      { id: 'azul-oscuro', nombre: 'Azul oscuro', tono: '#27406A', fotos: ['jean-9092-1', 'jean-9092-2'] },
+    ],
+    talles: ['38', '40', '42', '44', '46'],
+    precioMayor: 22000, precioMenor: 32000,
+    etiqueta: '', destacado: false, dibujo: 'jean', ingreso: '2026-12-11',
   },
   {
     id: 'remera-oversize', codigo: '102', nombre: 'Remera oversize', categoria: 'remeras',
@@ -204,6 +226,16 @@ if (CONFIG.esMuestra) {
   const m = document.createElement('meta');
   m.name = 'robots'; m.content = 'noindex';
   document.head.appendChild(m);
+}
+/* Con foto de portada: se pide antes que nada y la ficha de reemplazo no se pinta */
+if (CONFIG.portada && CONFIG.portada.foto) {
+  const f = CONFIG.portada.foto, l = document.createElement('link');
+  l.rel = 'preload'; l.as = 'image'; l.setAttribute('fetchpriority', 'high');
+  l.href = `img/${f}-640.webp`;
+  l.setAttribute('imagesrcset', `img/${f}-640.webp 640w, img/${f}-grande.webp 1600w`);
+  l.setAttribute('imagesizes', '(min-width:900px) 40vw, 100vw');
+  document.head.appendChild(l);
+  document.documentElement.setAttribute('data-portada-foto', '');
 }
 </script>
 <script type="application/ld+json">
@@ -328,6 +360,7 @@ h1,h2,h3{font-family:var(--f-titulo);font-weight:800;text-transform:uppercase;li
 }
 .marco{position:relative;overflow:hidden;background:var(--asfalto)}
 .marco img{width:100%;height:100%;object-fit:cover}
+[data-portada-foto] #portada-marco .ficha{visibility:hidden}
 .etiqueta-portada{position:absolute;right:-6px;bottom:0;width:min(78%,300px);transform:rotate(-3deg);transform-origin:right bottom;z-index:3}
 @media (min-width:900px){.etiqueta-portada{right:auto;left:-44px;bottom:-26px;width:300px}}
 
@@ -524,6 +557,7 @@ table.medidas{width:100%;border-collapse:collapse;font-variant-numeric:tabular-n
 .insta-cabeza p{color:var(--gris);margin-top:12px}
 .insta-grilla{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 @media (min-width:900px){.insta-grilla{grid-template-columns:repeat(4,1fr);gap:var(--gap)}}
+.insta-grilla.tres{grid-template-columns:repeat(3,1fr)}
 .insta-grilla li{position:relative;aspect-ratio:4/5}
 .insta-grilla img{width:100%;height:100%;object-fit:cover}
 
@@ -1928,9 +1962,10 @@ function renderInstagram() {
   const fotos = (CONFIG.instagramFotos || []).slice(0, 6);
   const ul = $('#insta-grilla');
   if (fotos.length) {
-    ul.innerHTML = fotos.map((f) => `<li>${imgFoto(f, 'Foto de Instagram de Leo Ropa', { sizes: '(min-width:900px) 25vw, 50vw' })}</li>`).join('');
+    ul.classList.toggle('tres', fotos.length === 3);
+    ul.innerHTML = fotos.map((f) => `<li>${imgFoto(f, 'Foto de las historias de Leo Ropa', { sizes: fotos.length === 3 ? '(min-width:900px) 30vw, 33vw' : '(min-width:900px) 25vw, 50vw' })}</li>`).join('');
   } else {
-    const elegidos = ['jean-roturas', 'conjunto-remera-short', 'buzo-canguro', 'bermuda-jean'].map((id) => porId[id]).filter(Boolean);
+    const elegidos = ['conjunto-remera-short', 'buzo-canguro', 'bermuda-jean', 'jogger-cargo'].map((id) => porId[id]).filter(Boolean);
     ul.innerHTML = elegidos.map((p) => `<li class="marco">${ficha(p, p.colores[p.colores.length > 1 ? 1 : 0])}</li>`).join('');
   }
 }

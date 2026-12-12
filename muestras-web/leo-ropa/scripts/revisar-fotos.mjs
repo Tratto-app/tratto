@@ -48,12 +48,12 @@ for (const p of PRODUCTOS) for (const c of p.colores) {
   if (!(c.fotos || []).length) faltan.push({ prenda: p.nombre, color: c.nombre, nombres: [`${p.id}-${c.id}-1`, `${p.id}-${c.id}-2`] });
 }
 const sinPortada = !(CONFIG.portada && CONFIG.portada.foto);
-const sinInsta = (CONFIG.instagramFotos || []).length < 4;
+const sinInsta = (CONFIG.instagramFotos || []).length < 3;
 
 console.log(`Rutas revisadas: ${rutas.size} en el HTML y ${cargadas.length} fotos cargadas.`);
 if (errores.length) { console.log('\nProblemas:'); errores.forEach((e) => console.log('  - ' + e)); }
 else console.log('Todas las fotos nombradas existen.');
-console.log(`\nPrendas y colores sin foto: ${faltan.length}${sinPortada ? ' · Portada sin foto' : ''}${sinInsta ? ' · Instagram con menos de 4 fotos' : ''}`);
+console.log(`\nPrendas y colores sin foto: ${faltan.length}${sinPortada ? ' · Portada sin foto' : ''}${sinInsta ? ' · Instagram con menos de 3 fotos' : ''}`);
 
 if (!soloRevisar) {
   const filas = faltan.map((f) => `| ${f.prenda} | ${f.color} | \`${f.nombres[0]}\` (frente) y \`${f.nombres[1]}\` (espalda) |`).join('\n');
@@ -66,9 +66,14 @@ Lo arma \`node scripts/revisar-fotos.mjs\` (desde \`muestras-web/leo-ropa\`). Vo
 | Foto | Motivo |
 |---|---|
 | Foto de perfil de Instagram | Tiene logo ajeno, reemplazar |
-| Las fotos del video de historias del 12/12 (remeras, conjuntos, zapatillas, ojotas y jeans) | Tiene logo ajeno, reemplazar. Todas las prendas tienen estampas o etiquetas de otras marcas |
+| Remeras, conjuntos, zapatillas y ojotas del video de historias del 12/12 | Tiene logo ajeno, reemplazar. El logo es parte del diseño de la prenda: no se puede sacar encuadrando |
+| Jean 9109 del mismo video | Tiene logo ajeno, reemplazar. Lleva colgado en el frente un dije con logo de otra marca |
 
-Ninguna se usó en la página. Hacen falta fotos propias: prendas lisas o con diseños de Leo Ropa, sin logos ni etiquetas de otras marcas.
+## Fotos tomadas del video
+
+Los jeans 9119, 9120 y 9092 salen del video, encuadrados para que no se vean las etiquetas de otra marca de la cintura ni los colgantes. Son capturas de pantalla: conviene reemplazarlas por las fotos originales, en buena calidad y sin esas etiquetas. La segunda foto de cada jean (entero) tiene los costados rellenos con la misma foto desenfocada.
+
+Para las demás prendas hacen falta fotos propias: lisas o con diseños de Leo Ropa, sin logos ni etiquetas de otras marcas.
 
 ## Cómo tienen que venir
 
@@ -86,7 +91,7 @@ ${filas}
 ## Otras fotos
 
 - **Portada:** ${sinPortada ? 'falta. Va la prenda más fuerte, en 4:5. Nombre sugerido: `portada`. Se carga en `CONFIG.portada.foto`.' : 'cargada.'}
-- **Instagram:** ${sinInsta ? 'faltan 4 a 6 fotos que no estén en la portada y no tengan logos ajenos. Nombres sugeridos: `instagram-1` a `instagram-6`. Se cargan en `CONFIG.instagramFotos`.' : 'cargadas.'}
+- **Instagram:** ${sinInsta ? 'faltan 3 a 6 fotos que no estén en la portada y no tengan logos ajenos. Nombres sugeridos: `instagram-1` a `instagram-6`. Se cargan en `CONFIG.instagramFotos`.' : 'cargadas.'}
 - **Logo propio:** falta. Hoy el logotipo está compuesto con letras. Ver el comentario en el encabezado de \`index.html\`.
 ${errores.length ? '\n## Problemas encontrados\n\n' + errores.map((e) => '- ' + e).join('\n') + '\n' : ''}`;
   writeFileSync(join(raiz, 'FOTOS-QUE-FALTAN.md'), md);
