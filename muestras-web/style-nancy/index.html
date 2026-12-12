@@ -762,9 +762,10 @@ a.regla:hover .regla__pie span:first-child{text-decoration:underline;text-underl
 .falta-foto span{font-size:12px;font-weight:500;letter-spacing:.03em;color:var(--gris)}
 
 /* Etiqueta colgante (cartón de percha) */
-.colgante{position:absolute;top:0;left:14px;z-index:2;transform:rotate(-3deg);transform-origin:50% 0;pointer-events:none}
-.colgante::before{content:'';position:absolute;left:50%;top:0;z-index:1;width:1px;height:22px;background:var(--argolla)}
-.colgante span{position:relative;display:block;margin-top:15px;padding:13px 10px 7px;font:600 11px/1.15 var(--f-texto);letter-spacing:.02em;white-space:nowrap;clip-path:polygon(7px 0,calc(100% - 7px) 0,100% 7px,100% 100%,0 100%,0 7px);background:var(--limon);color:var(--tinta)}
+/* Cuelga de la cadera, abajo a la izquierda, para no tapar la cara de la modelo */
+.colgante{position:absolute;bottom:12px;left:10px;z-index:2;transform:rotate(-4deg);transform-origin:50% 0;pointer-events:none}
+.colgante::before{content:'';position:absolute;left:50%;top:-16px;z-index:1;width:1px;height:23px;background:var(--argolla)}
+.colgante span{position:relative;display:block;padding:13px 10px 7px;font:600 11px/1.15 var(--f-texto);letter-spacing:.02em;white-space:nowrap;clip-path:polygon(7px 0,calc(100% - 7px) 0,100% 7px,100% 100%,0 100%,0 7px);background:var(--limon);color:var(--tinta)}
 .colgante span::before{content:'';position:absolute;top:4px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--estudio);box-shadow:inset 0 0 0 1px rgba(20,20,20,.35)}
 .colgante--especial span{background:var(--esmeralda);color:#fff}
 .colgante--pedida span{background:var(--tinta);color:#fff}
