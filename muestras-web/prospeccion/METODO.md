@@ -96,5 +96,18 @@ Si aparece otra cuenta del mismo estilo, sumala a esta lista.
   reservas y se le pasa al fundador el link para cargar saldo:
   https://dashboard.composio.dev/~/org/connect/team/budget?add-funds=true
 - **Lo gratis:** la revisión de páginas con `curl`.
+- **Sin Composio ni Firecrawl (14/12/2026): Linktree.** Las páginas de Linktree de los
+  negocios son públicas y se leen gratis. Muestran el WhatsApp, si tienen web propia y
+  la fecha en que las tocaron por última vez, que sirve como señal de que siguen activos
+  (no se ve Instagram, así que se toma esa fecha).
+  1. Buscar con la búsqueda web limitada a `linktr.ee`, por ejemplo "mayorista Flores
+     whatsapp", "La Salada puesto", "fabricantes jeans Flores", "lencería mayorista".
+  2. Pasar los usuarios por `python3 -I muestras-web/prospeccion/linktree.py <carpeta
+     temporal> usuario1 usuario2 ...`: muestra teléfonos, webs (y si la tienda está
+     suspendida o no responde) y la fecha de la última edición.
+  3. Sirven los que no tienen web, los que tienen la tienda suspendida o desactivada y los
+     que tienen la web caída. Se descartan los de fuera de CABA y Provincia y los que solo
+     tienen un link corto de WhatsApp (`wa.me/message/...`), porque no muestra el número.
+  4. Cruzar con las listas como siempre.
 - **Lo que no se hace:** Instagram sin iniciar sesión muestra la pantalla de login.
   No se esquiva, y tampoco ningún captcha.
