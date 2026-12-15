@@ -18,3 +18,25 @@ Cada foto está en dos tamaños, recortada en 4:5: `-640.webp` y `-grande.webp`.
 
 El logo está en `logo-blanco.png` y `logo-negro.png` (fondo transparente, sacado del PNG
 de su Linktree), más `logo-blanco-480.webp` y `logo-negro-480.webp`.
+
+## Hechas para la página
+
+| Archivo | Qué es |
+|---|---|
+| `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` | Ícono de la pestaña: las letras L’U del logo (trazadas del PNG, sin redibujar) sobre un círculo negro |
+| `og-lu.jpg` | Imagen de 1200 × 630 que aparece al compartir el link: la foto `frente` en su marco, el cartel con el logo, el nombre y la dirección |
+
+## Fotos que faltan
+
+`node revisar-fotos.mjs` (desde esta carpeta) avisa si falta algún archivo y lista lo
+que todavía no tiene foto. Hoy faltan:
+
+- Mechas o babylights y Color completo: en la carta de color muestran el mechón dibujado
+  con "Foto de trabajo en camino".
+- Color de raíz y Baño de color: no están en la carta, no llevan foto propia.
+- Trabajos de peluquería (cortes), barbería, manos y pies, y podología: la sección
+  "Trabajos" solo tiene color.
+
+Para sumar una foto: recortala en 4:5, guardala en dos tamaños (`nombre-640.webp` de
+640 × 800 y `nombre-grande.webp` de hasta 1174 × 1468), anotala en esta tabla y cargala
+en `COLOR` (campo `foto`) o en `TRABAJOS` dentro de `index.html`.
