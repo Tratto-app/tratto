@@ -154,7 +154,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .enc .btn-principal { white-space: nowrap; }
 /* Un solo botón principal por pantalla: el del encabezado se esconde mientras se ve el grande de la portada o del final, o la reserva */
 #enc-reservar { transition: opacity .25s, visibility .25s; }
-body.cta-a-la-vista #enc-reservar { opacity: 0; visibility: hidden; }
+body.cta-a-la-vista #enc-reservar, body.barra-a-la-vista #enc-reservar { opacity: 0; visibility: hidden; }
 @media (max-width: 389px) {
   .btn-menu { padding: 0 10px; min-width: 44px; justify-content: center; }
   .btn-menu > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -2360,6 +2360,7 @@ function pintarBarra() {
     $('#barra-texto').innerHTML = `${esc(t('barra', { n: nServ(turno.ids.length), dur: dur(totalMin()) }))}<strong class="precio">${esc(totalTexto())}</strong>`;
     requestAnimationFrame(() => b.classList.add('visible'));
   } else b.classList.remove('visible');
+  document.body.classList.toggle('barra-a-la-vista', mostrar); // con la barra abajo, el botón del encabezado sobra
   $('#wa-flotante').classList.toggle('oculto', mostrar || reservaVisible || menuAbierto);
   $('#wa-flotante').classList.toggle('arriba', scrollY < innerHeight * 0.75);
 }
