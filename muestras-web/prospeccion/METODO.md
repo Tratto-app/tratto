@@ -109,5 +109,9 @@ Si aparece otra cuenta del mismo estilo, sumala a esta lista.
      que tienen la web caída. Se descartan los de fuera de CABA y Provincia y los que solo
      tienen un link corto de WhatsApp (`wa.me/message/...`), porque no muestra el número.
   4. Cruzar con las listas como siempre.
+  5. Resultado: el 14/12 con mayoristas rindió 5 de 15 (el fundador). El 15/12 se probó
+     con negocios de barrio (estética, barberías, tatuajes, pastelerías, talleres,
+     veterinarias, quintas), que usan apps de turnos o Google Sites en vez de web propia.
+     Anotar acá cuántos sirvieron.
 - **Lo que no se hace:** Instagram sin iniciar sesión muestra la pantalla de login.
   No se esquiva, y tampoco ningún captcha.
