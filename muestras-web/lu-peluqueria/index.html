@@ -1679,7 +1679,12 @@ function dur(min, lang = idioma) {
 const precioTexto = (s, lang = idioma) => (s.desde ? `${t('desde', null, lang)} ` : '') + plata(s.precio, lang);
 /* Transición de vista si el navegador la tiene; devuelve una promesa que se cumple cuando el cambio ya está hecho */
 const vt = (fn) => {
-  if (document.startViewTransition && !RM.matches) return document.startViewTransition(fn).updateCallbackDone.catch(() => {});
+  if (document.startViewTransition && !RM.matches) {
+    const tr = document.startViewTransition(fn);
+    // Si la transición se corta (por ejemplo, porque se abre el teclado del celular), el cambio igual se hace
+    tr.ready.catch(() => {}); tr.finished.catch(() => {});
+    return tr.updateCallbackDone.catch(() => {});
+  }
   fn(); return Promise.resolve();
 };
 const lineaWA = (clave) => CONFIG.whatsapp[CONFIG.whatsapp[clave]] || CONFIG.whatsapp.linea1;
