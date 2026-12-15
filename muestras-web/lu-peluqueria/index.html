@@ -152,7 +152,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .btn-menu { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 4px 0 10px; border: 0; background: none; font: 600 var(--t-2)/1 var(--f-texto); }
 .btn-menu .ico { width: 24px; height: 24px; }
 .enc .btn-principal { white-space: nowrap; }
-/* Un solo botón principal por pantalla: el del encabezado se esconde mientras se ve el grande de la portada o del final */
+/* Un solo botón principal por pantalla: el del encabezado se esconde mientras se ve el grande de la portada o del final, o la reserva */
 #enc-reservar { transition: opacity .25s, visibility .25s; }
 body.cta-a-la-vista #enc-reservar { opacity: 0; visibility: hidden; }
 @media (max-width: 389px) {
@@ -2632,7 +2632,8 @@ function iniciar() {
     entradas.forEach((e) => (e.isIntersecting ? ctaVisibles.add(e.target) : ctaVisibles.delete(e.target)));
     document.body.classList.toggle('cta-a-la-vista', ctaVisibles.size > 0);
   }, { rootMargin: '-72px 0px 0px 0px' });
-  $$('[data-cta-grande]').forEach((b) => obsCta.observe(b));
+  // También dentro de la reserva: ahí el botón principal es "Pedir turno por WhatsApp"
+  [...$$('[data-cta-grande]'), $('#reservar')].forEach((b) => obsCta.observe(b));
   const cp = $('#cartel-portada');
   new IntersectionObserver(([e]) => {
     const estaba = document.body.classList.contains('cartel-en-portada');
