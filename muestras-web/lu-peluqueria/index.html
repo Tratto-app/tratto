@@ -152,6 +152,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .btn-menu { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 4px 0 10px; border: 0; background: none; font: 600 var(--t-2)/1 var(--f-texto); }
 .btn-menu .ico { width: 24px; height: 24px; }
 .enc .btn-principal { white-space: nowrap; }
+/* Un solo botón principal por pantalla: el del encabezado se esconde mientras se ve el grande de la portada o del final */
+#enc-reservar { transition: opacity .25s, visibility .25s; }
+body.cta-a-la-vista #enc-reservar { opacity: 0; visibility: hidden; }
 @media (max-width: 389px) {
   .btn-menu { padding: 0 10px; min-width: 44px; justify-content: center; }
   .btn-menu > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -612,7 +615,7 @@ fieldset.campo { border: 0; margin: 18px 0 0; padding: 0; }
 }
 </style>
 </head>
-<body>
+<body class="cta-a-la-vista">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
     <!-- Logo de L’U: el original de su Linktree, pasado a SVG con potrace (sin redibujar) -->
@@ -697,7 +700,7 @@ fieldset.campo { border: 0; margin: 18px 0 0; padding: 0; }
         <button type="button" data-idioma="es" lang="es" aria-pressed="true">ES</button>
         <button type="button" data-idioma="en" lang="en" aria-pressed="false">EN</button>
       </div>
-      <a class="btn btn-principal btn-chico" href="#reservar" data-t="reservar_enc">Reservar turno</a>
+      <a class="btn btn-principal btn-chico" id="enc-reservar" href="#reservar" data-t="reservar_enc">Reservar turno</a>
       <button class="btn-menu" type="button" aria-expanded="false" aria-controls="menu-movil" id="abrir-menu"><span data-t="menu">Menú</span><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg></button>
     </div>
   </div>
@@ -735,7 +738,7 @@ fieldset.campo { border: 0; margin: 18px 0 0; padding: 0; }
       <h1 id="t-portada" data-t="portada_titulo">Color, corte y barba, para todos, en Recoleta.</h1>
       <p class="portada-sub" data-t="portada_sub">Balayage, ombré y cobrizos, cortes y barbería, manos y pies. Elegí el servicio y el horario, y te confirmamos el turno por WhatsApp.</p>
       <div class="portada-accion">
-        <a class="btn btn-principal btn-grande" href="#reservar" data-t="reservar">Reservar turno</a>
+        <a class="btn btn-principal btn-grande" data-cta-grande href="#reservar" data-t="reservar">Reservar turno</a>
         <a class="btn-texto" href="#precios" data-t="ver_precios">Ver precios</a>
       </div>
       <div class="placa">
@@ -1042,7 +1045,7 @@ fieldset.campo { border: 0; margin: 18px 0 0; padding: 0; }
     <span class="cartel" data-pendulo style="color:#9AA0A4"><svg viewBox="0 0 200 214"><use href="#cartel"/></svg></span>
   </div>
   <h2 id="t-final" data-t="final_titulo">¿Te toca color o corte? Pedí tu turno en un minuto.</h2>
-  <a class="btn btn-principal btn-grande" href="#reservar" data-t="reservar">Reservar turno</a>
+  <a class="btn btn-principal btn-grande" data-cta-grande href="#reservar" data-t="reservar">Reservar turno</a>
 </section>
 </main>
 
@@ -2618,6 +2621,13 @@ function iniciar() {
   const enc = $('#enc');
   const alBajar = () => { const b = scrollY > 24; enc.classList.toggle('con-scroll', b); enc.classList.toggle('chico', b); $('#wa-flotante').classList.toggle('arriba', scrollY < innerHeight * 0.75); };
   addEventListener('scroll', alBajar, { passive: true }); alBajar();
+  // Un solo botón principal por pantalla: mientras se ve el "Reservar turno" grande, el del encabezado se esconde
+  const ctaVisibles = new Set();
+  const obsCta = new IntersectionObserver((entradas) => {
+    entradas.forEach((e) => (e.isIntersecting ? ctaVisibles.add(e.target) : ctaVisibles.delete(e.target)));
+    document.body.classList.toggle('cta-a-la-vista', ctaVisibles.size > 0);
+  }, { rootMargin: '-72px 0px 0px 0px' });
+  $$('[data-cta-grande]').forEach((b) => obsCta.observe(b));
   const cp = $('#cartel-portada');
   new IntersectionObserver(([e]) => {
     const estaba = document.body.classList.contains('cartel-en-portada');
