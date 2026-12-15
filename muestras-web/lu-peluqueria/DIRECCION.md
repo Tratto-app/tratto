@@ -125,9 +125,14 @@ foto muestran el mechón grande con "Foto de trabajo en camino".
 - **Reseñas justo antes de la reserva:** quien acaba de ver los precios en la pizarra se
   pregunta si vale la pena; la nota de Google contesta eso y, a continuación, está la
   reserva. Además, "4,6 en Google" en la portada baja ahí y deja la reserva a un paso.
-- **Sin reseñas cargadas:** no hay `RESENAS.md` ni capturas. La sección muestra la nota,
-  las estrellas y una tarjetita que invita a dejar la reseña: se ve completa, sin huecos
-  ni textos inventados. Cuando se carguen, aparecen solas como tarjetitas de turno.
+- **Reseñas reales, elegidas:** 9 de las 97 de su ficha de Google (15/12/2026), todas de
+  5 estrellas, copiadas letra por letra con sus emojis y renglones (`RESENAS.md` tiene la
+  fuente de cada una). Se eligieron las que nombran un servicio o el lugar: color y
+  cobrizo, cortes en pelo con rulos, barbero en inglés, manicura con Nancy. Dos están en
+  inglés y se muestran así, sin traducir: le sirven al turista y no se tocan. Cada
+  tarjetita lleva el link a la reseña original y, al final, "Ver las 97 reseñas en Google
+  Maps". Si se vacía `RESENAS`, la sección muestra la nota, las estrellas y una tarjetita
+  que invita a dejar la reseña, sin huecos.
 - **Menú:** "Reservar turno" es el botón del encabezado, no un link más del menú.
 - **Precios en inglés:** siguen en pesos, escritos "ARS 95,000" para que un turista no
   los confunda con dólares.

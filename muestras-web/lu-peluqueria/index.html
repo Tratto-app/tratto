@@ -407,9 +407,11 @@ body.cta-a-la-vista #enc-reservar, body.barra-a-la-vista #enc-reservar { opacity
 .tj-total { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding-top: 14px; }
 .tj-total strong { font: 700 var(--t-4)/1 var(--f-titulo); }
 .tj-estado { margin-top: 14px; padding: 12px 14px; background: var(--piedra); font-size: var(--t-2); font-weight: 600; display: flex; gap: 10px; align-items: center; }
-.resena-texto { margin-top: 14px; font-size: var(--t-2); line-height: 1.55; }
+.resena-texto { margin-top: 14px; font-size: var(--t-2); line-height: 1.55; white-space: pre-line; } /* respeta los renglones del original */
 .resena-texto.cortada { display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
 .resena-pie { margin-top: 12px; display: flex; align-items: center; gap: 10px; font-size: var(--t-1); color: var(--grafito); }
+.resena-link { color: inherit; text-underline-offset: 2px; white-space: nowrap; }
+.resena-link:hover { color: var(--negro); }
 .inicial { width: 32px; height: 32px; border: 1px solid var(--negro); border-radius: 50%; display: grid; place-items: center; font: 600 var(--t-2)/1 var(--f-titulo); color: var(--negro); flex: none; }
 .respuesta { margin-top: 14px; margin-left: 14px; padding-left: 12px; border-left: 1px solid var(--acero); font-size: var(--t-1); color: var(--grafito); }
 .respuesta strong { display: block; color: var(--negro); margin-bottom: 4px; }
@@ -1148,15 +1150,47 @@ const CONFIG = {
   /* ---------- Google ---------- */
   google: {
     nota: 4.6,
-    cantidad: null, // [COMPLETAR] cantidad de reseñas. Vacío: no se muestra.
+    cantidad: 97, // cantidad de reseñas en la ficha al 15/12/2026. Vacío (null): no se muestra.
     fecha: '2026-12-15',
     link: 'https://maps.app.goo.gl/BAAPebSLx2pwyudX6',
   },
-  // Reseñas de Google, copiadas LETRA POR LETRA (sin corregir nada).
-  // Formato: { nombre: 'Ana P.', estrellas: 5, fecha: '2026-11', servicio: 'color' | 'corte' | 'barba' | 'manos' | '',
-  //            texto: '…', respuesta: '…' (opcional) }
-  // Vacío: la sección muestra la nota, las estrellas y los botones. [COMPLETAR]
-  RESENAS: [],
+  // Reseñas de Google, copiadas LETRA POR LETRA (sin corregir nada, emojis incluidos).
+  // Salen de la ficha de Google Maps "Casa Luciano, Estética integral unisex" (15/12/2026, 97 reseñas):
+  // se eligieron 9 de 5 estrellas que nombran un servicio o el lugar. Detalle y fuente de cada una: RESENAS.md.
+  // Formato: { nombre: 'Ana P.' (nombre e inicial), estrellas: 5, fecha: '2026-11' (año y mes),
+  //            servicio: ['color' | 'corte' | 'barba' | 'manos'] (para el filtro; puede ir más de uno),
+  //            idioma: 'es' | 'en' (en qué idioma está escrita), link: la reseña en Google (opcional),
+  //            texto: '…', respuesta: '…' (opcional, la respuesta de L’U si la hay) }
+  // Vacío: la sección muestra la nota, las estrellas y los botones.
+  RESENAS: [
+    { nombre: "Rocio", estrellas: 5, fecha: "2026-11", servicio: ["corte"], idioma: "es",
+      link: "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xFeFJHOXVlR1JpZW5aNFkzTlBSelV5UzBGWlJtYxAB!2m1!1s0x0:0xddb84dbedebdbd59!3m1!1s2@1:CAIQACodChtycF9oOlExRG9ueGRienZ4Y3NPRzUyS0FZRmc%7C%7C",
+      texto: "Lu sabe ver las particularidades de cada pelo y cuidarlo a medida, además de pensar un corte que quede bien con tu cara. Te ofrece productos adecuados, efectivos y económicos. Es súper honesto y profesional. Me rescató completamente el pelo❣️Gracias Lu!!" },
+    { nombre: "Luz M.", estrellas: 5, fecha: "2025-06", servicio: ["color", "corte", "manos"], idioma: "es",
+      link: "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNwcXRXTjF3RRAB!2m1!1s0x0:0xddb84dbedebdbd59!3m1!1s2@1:CIHM0ogKEICAgICpqtWN1wE%7C%7C",
+      texto: "Gran colorista\nYo tengo rulos y Luciano sabe perfectamente cómo cortarme, colorear y peinar\nUn capo\nAdemás está Nancy que es la mejor manicurista de la zona!!!\n\nSu disponibilidad de horarios es el sumun\nNo podes dejar de probar este salón" },
+    { nombre: "Jorik D.", estrellas: 5, fecha: "2026-04", servicio: ["corte", "color"], idioma: "en",
+      link: "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pkNlNtTldOVk5VT1ZwUVZsWnNUMkkyVGxsMFduYxAB!2m1!1s0x0:0xddb84dbedebdbd59!3m1!1s2@1:CAIQACodChtycF9oOjd6SmNWNVNUOVpQVlZsT2I2Tll0Wnc%7C%7C",
+      texto: "Had a great experience. The Barber knew what he was doing was able to cut and colored my hair just how I wanted it. He spoke great English and was very nice price was over all very fair. Probably the best Barber I’ve had in South America so far." },
+    { nombre: "Maria Laura P.", estrellas: 5, fecha: "2024-01", servicio: ["color"], idioma: "es",
+      link: "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUN0b3E2bzlRRRAB!2m1!1s0x0:0xddb84dbedebdbd59!3m1!1s2@1:CIHM0ogKEICAgICtoq6o9QE%7C%7C",
+      texto: "Hace unos días me realicé un cambio de look con Lu, mi cabello era castaño oscuro y pasé a un cobrizo con reflejos divino, fue tan amable y profesional en todo, lo recomiendo 100% y volveré a visitarlo en cuando regrese a Buenos Aires ❤️❤️❤️" },
+    { nombre: "Ana L.", estrellas: 5, fecha: "2026-02", servicio: ["corte"], idioma: "es",
+      link: "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xoUk9XOWxOamxqVm1GNVdYbHROWGhuTXpWaWJFRRAB!2m1!1s0x0:0xddb84dbedebdbd59!3m1!1s2@1:CAIQACodChtycF9oOlhROW9lNjljVmF5WXltNXhnMzVibEE%7C%7C",
+      texto: "Tengo rulos y Luciano me hizo un corte divino, siempre me fue muy dificil encontrar buenos profesionales para mi pelo en Capital Federal, ahora la verdad me quedo contenta que lo tengo a él. Además es muy simpático y amable. Lo recomiendo mucho." },
+    { nombre: "Alejandro E.", estrellas: 5, fecha: "2026-04", servicio: ["corte"], idioma: "es",
+      link: "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xaRmNsaDBVRzlpZG1wWFFuVm1hMUY2VURoMU1XYxAB!2m1!1s0x0:0xddb84dbedebdbd59!3m1!1s2@1:CAIQACodChtycF9oOlZFclh0UG9idmpXQnVma1F6UDh1MWc%7C%7C",
+      texto: "Muy buen servicio. Me dejó el corte exactamente como quería. Al día siguiente volví por una corrección de algo que no había notado y no me cobró. Recomiendo." },
+    { nombre: "Hannah O.", estrellas: 5, fecha: "2026-01", servicio: ["corte"], idioma: "en",
+      link: "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tWUk5sVk5NamRsUkMxc1ZYZHdlbVYzTFdObE1tYxAB!2m1!1s0x0:0xddb84dbedebdbd59!3m1!1s2@1:CAIQACodChtycF9oOkVRNlVNMjdlRC1sVXdwemV3LWNlMmc%7C%7C",
+      texto: "I had a fantastic experience at this hair salon. From the moment I arrived, I felt very well taken care of. Luciano was warm, professional, and really attentive – he took the time to understand what I wanted and delivered a great haircut that suited me perfectly.\n\nWhat impressed me most was how efficient everything was without ever feeling rushed. The quality of the cut, combined with the fair pricing, made this an excellent value overall.\n\nAs a non-Spanish speaker, I also really appreciated that he speaks English, which made the whole experience relaxed and easy. I would absolutely come back and can highly recommend this place." },
+    { nombre: "Vito", estrellas: 5, fecha: "2025-09", servicio: ["corte"], idioma: "es",
+      link: "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pSSU5USmlXRkpRWTNGS1JtZHFOVEp0YW5sUE4xRRAB!2m1!1s0x0:0xddb84dbedebdbd59!3m1!1s2@1:CAIQACodChtycF9oOjRINTJiWFJQY3FKRmdqNTJtanlPN1E%7C%7C",
+      texto: "hoy me fui a cortar el pelo por segunda vez y me fui muy satisfecho nuevamente. Muy buena onda todos y buenos peluqueros. Si sos chico y buscabas una peluqueria que no hagan solo degrades esta es la mejor!" },
+    { nombre: "Angeles F.", estrellas: 5, fecha: "2023-08", servicio: ["manos"], idioma: "es",
+      link: "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNwaGFYZTdnRRAB!2m1!1s0x0:0xddb84dbedebdbd59!3m1!1s2@1:CIHM0ogKEICAgICphaXe7gE%7C%7C",
+      texto: "Hace ya unos años que me atiendo con Luciano. Excelente profesional y hermosa persona Siempre es un placer ir . Siempre dan lo mejor.\nTanto el como Nancy que hace magia mas que manicuria. Agradecida a los dos." },
+  ],
 
   /* ---------- Horarios ----------
      Un renglón por día (0 = domingo). estado: 'abierto' | 'turno' (solo con turno) | 'cerrado'.
@@ -1426,7 +1460,7 @@ const TEXTOS = {
     pz_ejemplo: 'Precios y duraciones de ejemplo para esta muestra.',
     pz_pagos: 'Formas de pago: {x}', pz_pagos_falta: 'Formas de pago: consultanos por WhatsApp.',
     res_titulo: 'Lo que dicen en Google', res_fecha: 'Nota de Google al {fecha}', res_cantidad: '{n} reseñas',
-    res_estrellas: '{nota} de 5 estrellas', res_ver: 'Ver todas en Google', res_dejar: 'Dejanos tu reseña',
+    res_estrellas: '{nota} de 5 estrellas', res_ver: 'Ver todas en Google', res_ver_n: 'Ver las {n} reseñas en Google Maps', res_dejar: 'Dejanos tu reseña',
     res_vacio_t: '¿Ya te atendiste en L’U?', res_vacio_p: 'Contá en Google cómo te fue con el color, el corte o la barba. Es lo primero que mira alguien que todavía no nos conoce.',
     res_de_google: 'Reseña de Google', res_respuesta: 'Respuesta de L’U', leer_mas: 'Leer más', leer_menos: 'Leer menos',
     res_f: { todas: 'Todas', color: 'Color', corte: 'Corte', barba: 'Barba', manos: 'Manos' },
@@ -1560,7 +1594,7 @@ const TEXTOS = {
     pz_ejemplo: 'Sample prices and times for this demo page.',
     pz_pagos: 'Payment: {x}', pz_pagos_falta: 'Payment methods: ask us on WhatsApp.',
     res_titulo: 'What people say on Google', res_fecha: 'Google rating as of {fecha}', res_cantidad: '{n} reviews',
-    res_estrellas: '{nota} out of 5 stars', res_ver: 'See all on Google', res_dejar: 'Leave us a review',
+    res_estrellas: '{nota} out of 5 stars', res_ver: 'See all on Google', res_ver_n: 'See all {n} reviews on Google Maps', res_dejar: 'Leave us a review',
     res_vacio_t: 'Been to L’U already?', res_vacio_p: 'Tell people on Google how your color, cut or beard turned out. It’s the first thing newcomers look at.',
     res_de_google: 'Google review', res_respuesta: 'Reply from L’U', leer_mas: 'Read more', leer_menos: 'Show less',
     res_f: { todas: 'All', color: 'Color', corte: 'Cuts', barba: 'Beard', manos: 'Nails' },
@@ -2191,7 +2225,7 @@ function pintarResenas() {
       </div>`;
   const titulo = `<h2 class="titulo" id="t-resenas">${esc(t('res_titulo'))}</h2>`;
   const cab = `<div class="resenas-cab"><div>${titulo}</div>${nota}</div>`;
-  const botones = (principal) => `<div class="resenas-botones"><a class="btn ${principal ? 'btn-principal' : ''}" href="${G.link}" target="_blank" rel="noopener">${esc(t('res_ver'))}</a><a class="btn-texto" href="${G.link}" target="_blank" rel="noopener">${esc(t('res_dejar'))}</a></div>`;
+  const botones = (principal) => `<div class="resenas-botones"><a class="btn ${principal ? 'btn-principal' : ''}" href="${G.link}" target="_blank" rel="noopener">${esc(G.cantidad ? t('res_ver_n', { n: G.cantidad.toLocaleString(idioma === 'en' ? 'en-US' : 'es-AR') }) : t('res_ver'))}</a><a class="btn-texto" href="${G.link}" target="_blank" rel="noopener">${esc(t('res_dejar'))}</a></div>`;
   let cuerpo;
   if (!R.length) {
     cuerpo = `<div class="resenas-vacio">
@@ -2204,23 +2238,32 @@ function pintarResenas() {
         <p style="margin-top:16px"><a class="btn" href="${G.link}" target="_blank" rel="noopener">${esc(t('res_dejar'))}</a></p>
       </div></div>`;
   } else {
-    const tipos = ['color', 'corte', 'barba', 'manos'].filter((k) => R.filter((r) => r.servicio === k).length >= 2);
+    const de = (r, k) => [].concat(r.servicio || []).includes(k); // servicio puede ser uno o varios
+    const tipos = ['color', 'corte', 'barba', 'manos'].filter((k) => R.filter((r) => de(r, k)).length >= 2);
     const filtro = tipos.length >= 2 ? `<div class="filtro resenas-filtro"><div class="segmentos" id="filtro-resenas">${['todas', ...tipos].map((k) => `<button type="button" data-fr="${k}" aria-pressed="${k === filtroResenas}">${esc(t('res_f')[k])}</button>`).join('')}</div></div>` : '';
-    const lista = R.filter((r) => filtroResenas === 'todas' || r.servicio === filtroResenas);
+    const lista = R.filter((r) => filtroResenas === 'todas' || de(r, filtroResenas));
     cuerpo = `${filtro}<div class="resenas-lista">${lista.map((r, i) => {
       const [y, m] = (r.fecha || '').split('-').map(Number);
       const cuando = y ? `${TEXTOS[idioma].meses[m - 1]} ${y}` : '';
       return `<article class="tarjetita">
         <div class="tj-cab"><span class="estrellas" role="img" aria-label="${esc(t('res_estrellas', { nota: r.estrellas }))}">${estrellasSVG(r.estrellas)}</span></div>
-        <p class="resena-texto cortada" id="res-${i}" lang="es">${esc(r.texto)}</p>
+        <p class="resena-texto cortada" id="res-${i}" lang="${r.idioma === 'en' ? 'en' : 'es'}">${esc(r.texto)}</p>
         <button class="btn-texto" type="button" data-leer="res-${i}" aria-expanded="false" hidden>${esc(t('leer_mas'))}</button>
-        <div class="resena-pie"><span class="inicial" aria-hidden="true">${esc((r.nombre || '?')[0])}</span><span><strong style="color:var(--negro)">${esc(r.nombre)}</strong><br>${esc(cuando)} · ${esc(t('res_de_google'))}</span></div>
+        <div class="resena-pie"><span class="inicial" aria-hidden="true">${esc((r.nombre || '?')[0])}</span><span><strong style="color:var(--negro)">${esc(r.nombre)}</strong><br>${esc(cuando)} · ${r.link ? `<a class="resena-link" href="${esc(r.link)}" target="_blank" rel="noopener" aria-label="${esc(t('res_de_google'))}, ${esc(r.nombre)}">${esc(t('res_de_google'))}</a>` : esc(t('res_de_google'))}</span></div>
         ${r.respuesta ? `<div class="respuesta"><strong>${esc(t('res_respuesta'))}</strong><span lang="es">${esc(r.respuesta)}</span></div>` : ''}
       </article>`;
     }).join('')}</div>${botones(false)}`;
   }
   $('#resenas-contenido').innerHTML = (R.length ? cab : '') + cuerpo;
-  requestAnimationFrame(() => $$('[data-leer]').forEach((b) => { const p = document.getElementById(b.dataset.leer); b.hidden = p.scrollHeight <= p.clientHeight + 2; }));
+  requestAnimationFrame(revisarLeerMas);
+}
+// "Leer más" solo donde el texto quedó cortado; se vuelve a medir cuando carga la letra o cambia el ancho
+function revisarLeerMas() {
+  $$('[data-leer]').forEach((b) => {
+    if (b.getAttribute('aria-expanded') === 'true') return;
+    const p = document.getElementById(b.dataset.leer);
+    b.hidden = p.scrollHeight <= p.clientHeight + 2;
+  });
 }
 
 /* =========================================================================
@@ -2627,6 +2670,8 @@ function iniciar() {
   const enc = $('#enc');
   const alBajar = () => { const b = scrollY > 24; enc.classList.toggle('con-scroll', b); enc.classList.toggle('chico', b); $('#wa-flotante').classList.toggle('arriba', scrollY < innerHeight * 0.75); };
   addEventListener('scroll', alBajar, { passive: true }); alBajar();
+  if (document.fonts) { document.fonts.ready.then(revisarLeerMas); document.fonts.addEventListener?.('loadingdone', revisarLeerMas); } // la letra carga sin bloquear: se mide de nuevo al llegar
+  let tLeer; addEventListener('resize', () => { clearTimeout(tLeer); tLeer = setTimeout(revisarLeerMas, 150); });
   // Un solo botón principal por pantalla: mientras se ve el "Reservar turno" grande, el del encabezado se esconde
   const ctaVisibles = new Set();
   const obsCta = new IntersectionObserver((entradas) => {
