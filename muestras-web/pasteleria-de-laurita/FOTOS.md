@@ -1,11 +1,17 @@
 # Fotos de La Pastelería de Laurita
 
-Todas las fotos salen de la grabación de pantalla de su Instagram
-(@lapasteleria.delaurita, con punto) que pasó el fundador el 16/12/2026:
-`ScreenRecording_12-16-2026_09-32-12_1.mp4`, de 592 × 1280 a 60 cuadros por
-segundo. En el video, cada publicación abierta ocupa 592 × 591: ese es el
-tamaño más grande que hay, así que ninguna foto se exporta más ancha que eso.
-El video y los cuadros originales no se suben al repositorio.
+Las fotos salen de dos lugares, los dos pasados por el fundador el 16/12/2026.
+Ninguno de los dos originales se sube al repositorio.
+
+- **La grabación de pantalla de su Instagram** (@lapasteleria.delaurita, con
+  punto): `ScreenRecording_12-16-2026_09-32-12_1.mp4`, de 592 × 1280 a 60
+  cuadros por segundo. Cada publicación abierta ocupa 592 × 591: ese es el
+  tamaño más grande que hay, así que ninguna foto se exporta más ancha que
+  eso. De acá salen los 26 trabajos, las 2 de Laurita y la mesa de cerca.
+- **Su catálogo "hasta diciembre"** (`Catálogo hasta Diciembre.pdf`, 19
+  páginas). Cada página es una imagen de 1240 × 1753, así que las fotos de
+  adentro son chicas: de ahí salen las de mini pastelería, las de la carta de
+  adicionales y la de Laurita decorando (sección "Del catálogo", más abajo).
 
 ## Cómo se limpiaron
 
@@ -27,7 +33,7 @@ El video y los cuadros originales no se suben al repositorio.
   real. Las que dicen "fondo liso o desenfocado" dan un número bajo porque
   tienen mucha pared blanca o fondo borroso, pero el trabajo se ve nítido.
 
-## Las que se usan (29)
+## Las que se usan (41)
 
 ### Catálogo de trabajos (26)
 
@@ -75,7 +81,63 @@ filtro de chocolate no aparece).
 | cuadro 02833 (seg. 47,2) | La cara de Laurita, recortada de la misma foto | Laurita | — | lila | 200 × 200 | muy buena | Sello redondo del inicio: `img/laurita-cara-200.*` |
 | cuadro 01347 (seg. 22,4) | La mesa del ganso entera, más abierta: torta, cupcakes y galletas | mesa dulce | ganso con cuadrillé | menta, blanco | 514 × 526 | muy buena | "Una mesa dulce de cerca": `img/trabajos/mesa-de-cerca-ganso-*` |
 
+El cupcake del ganso (cuadro 01444) también va en la fila "Cupcakes" de la
+mini pastelería, porque las fotos de cupcakes del catálogo no se pueden usar
+(ver abajo).
+
+### Del catálogo (12)
+
+Mismo criterio que con el video: recorte de la foto sola, sin agrandar, sin
+borrar ni agregar nada, sin tocar colores ni poner filtros, guardadas de
+nuevo desde cero (sin metadatos), en WebP (calidad 80) y AVIF (calidad 58).
+Están en `img/catalogo/`. La caja del recorte está en píxeles de la página
+(1240 × 1753).
+
+| Página del catálogo | Qué muestra | Recorte | Se exporta a | Dónde va |
+|---|---|---|---|---|
+| 5 | Cookies con globos, nubes y un osito | 358 × 358 (114, 216 a 472, 574) | 200 × 200 | Mini pastelería, Cookies: `mini-cookies-osito-globos-200` |
+| 5 | Cakepop celeste con una aleta arriba | 256 × 256 (970, 650 a 1226, 906) | 200 × 200 | Mini pastelería, Cakepops: `mini-cakepop-aleta-200` |
+| 5 | Paletas celestes con ojotas y una pelota de playa | 320 × 320 (890, 1409 a 1210, 1729) | 200 × 200 | Mini pastelería, Icepops: `mini-paletas-ojotas-pelota-200` |
+| 6 | Cupcakes con un osito de porcelana sentado arriba | 275 × 275 (165, 970 a 440, 1245) | 200 × 200 | Mini pastelería, Cupcakes 3D: `mini-cupcakes-3d-ositos-200` |
+| 6 | Tubito golosinero con pastillitas celestes y un pulpo lila | 297 × 297 (90, 1367 a 387, 1664) | 200 × 200 | Mini pastelería, Tubitos golosineros: `mini-tubito-pulpo-200` |
+| 7 | Galletitas bañadas en blanco con arcoíris y nubes | 316 × 316 (144, 232 a 460, 548) | 200 × 200 | Mini pastelería, Galletitas bañadas: `mini-galletitas-banadas-arcoiris-200` |
+| 7 | Obleas bañadas en celeste con nubes y globos | 287 × 287 (858, 610 a 1145, 897) | 200 × 200 | Mini pastelería, Obleas: `mini-obleas-nubes-ositos-200` |
+| 7 | Minidonitas bañadas en verde y en blanco | 299 × 299 (160, 975 a 459, 1274) | 200 × 200 | Mini pastelería, Minidonitas: `mini-minidonitas-verdes-200` |
+| 13 | Shots dulces en vasitos: con galletitas arriba, con frutos rojos y con merengue tostado | 628 × 419 (133, 355 a 761, 774) | 360 × 240 y 600 × 400 | Adicionales, Shots dulces: `adicional-shots-*` |
+| 13 | Tarta de coco y dulce de leche junto a postres con merengue y frutos rojos | 663 × 442 (12, 1295 a 675, 1737) | 360 × 240 y 600 × 400 | Adicionales, Combo tartas: `adicional-tartas-*` |
+| 14 | Carrito pochoclero de cartón celeste y rojo, con ruedas doradas y lleno de pochoclos | 286 × 197 (136, 820 a 422, 1017) | tamaño real | Adicionales, Papelería creativa: `adicional-carrito-pochoclero-286`. Se recortó por debajo del cartel, que tiene el nombre de un nene |
+| 19 | Laurita, de espaldas, poniendo un globo aerostático con un osito arriba de una torta | 219 × 330 (611, 1081 a 830, 1411) | tamaño real | "Quién hace tu torta", la foto tipo polaroid: `laurita-decorando-219`. Se recortó para que no se vea un nombre escrito en la pared |
+
+En la página, las de mini pastelería se ven a 60 × 60, así que el archivo de
+200 alcanza para pantallas que muestran el triple de puntos. En la carta de
+adicionales, la foto más grande se ve a 285 px de ancho (el carrito mide 286).
+Las alfacookies llevan un dibujo, no una foto (ver abajo).
+
 ## Las que se descartan
+
+### Del catálogo
+
+Se anotan por página. Ningún nombre escrito en una torta ni ningún personaje
+registrado pasa a la página: tampoco en los textos ni en los nombres de
+archivo.
+
+| Página | Qué muestra | Por qué se descarta |
+|---|---|---|
+| 1 | Tapa con el logo | No es un trabajo. De acá se trazó el logo de la página |
+| 2 a 4 | Nueve tortas de ejemplo, una por tamaño | Seis tienen un nombre escrito y tres tienen personajes registrados (dos, las dos cosas). Las dos que quedan miden unos 330 px de ancho y la página ya tiene fotos de tortas más grandes, de su Instagram |
+| 5 | Cupcakes (dos fotos) | Una tiene un personaje registrado; la otra la sostiene una mano. En la página va el cupcake del ganso del video |
+| 6 | Alfacookies | La sostiene una mano y, al recortarla, el alfajor queda cortado. En la página va un dibujo |
+| 6 | Cookies 3D, segunda foto de cupcakes 3D y segunda de tubitos | Personajes registrados |
+| 7 | Frasquitos petit souvenir (dos fotos) | Una tiene un nombre escrito y la otra, personajes registrados |
+| 8 | Piezas de los combos de mini pastelería (cuatro fotos) | En la página los combos van sin foto, con la lista de piezas. Además, dos las sostiene una mano y una tiene un nombre escrito |
+| 9 a 12 | Tortas y mesas de los combos torta + candy | Casi todas tienen un nombre escrito en la torta o personajes registrados. Las pocas que no, son chicas y no suman a lo que ya muestra la página |
+| 13 | Otra foto de postres de la misma mesa | Repite lo que muestra la de tartas |
+| 14 | Cajitas maletín, milkbox, libritos para pintar y golosinas personalizadas | Tienen nombres escritos o personajes registrados. Del carrito se usa solo la parte de abajo |
+| 15 a 17 | Placas del stand dulce y de las promos de cumpleaños | Son placas armadas con textos encima, y la imagen del stand parece generada, no una foto de un trabajo |
+| 18 | Capturas de chats y fotos de tortas | Los textos de los chats se copiaron letra por letra en "Lo que le escriben"; las fotos de tortas tienen nombres escritos |
+| 19 | Torta de autos de carrera con galletas, y una mesa | La de la mesa tiene un personaje registrado; la de autos es chica y la página ya tiene fotos de tortas más grandes |
+
+### Del video
 
 Todas son cuadros de la misma grabación. Se anotan por grupo de publicación.
 
@@ -111,8 +173,9 @@ Todas son cuadros de la misma grabación. Se anotan por grupo de publicación.
 | miniaturas de la grilla del perfil | Fotos chiquitas de la grilla | Son miniaturas: las publicaciones que valían se abrieron y están arriba |
 | centro de control del iPhone (final del video) | Pantalla del celular | No es una foto |
 
-En total: 29 fotos usadas (26 trabajos, 2 de Laurita y 1 mesa de cerca) y 52
-cuadros o publicaciones descartados.
+En total: 41 fotos usadas. Del video, 29 (26 trabajos, 2 de Laurita y 1 mesa
+de cerca), con 52 cuadros o publicaciones descartados. Del catálogo, 12 (8 de
+mini pastelería, 3 de adicionales y 1 de Laurita decorando).
 
 ## Cómo agregar o sacar una foto
 
