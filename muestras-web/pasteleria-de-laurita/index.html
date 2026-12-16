@@ -1,0 +1,1718 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Pastelería de Laurita · Tortas temáticas de buttercream en CABA</title>
+<meta name="description" content="Tortas de buttercream, galletas decoradas, cupcakes y mesas dulces temáticas por encargo en CABA. Armá tu torta en la página y mandale el pedido a Laurita por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFF8EF">
+<link rel="canonical" href="https://pasteleria-de-laurita.vercel.app/">
+<link rel="icon" type="image/svg+xml" href="img/icono.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icono-192.png">
+<link rel="apple-touch-icon" href="img/icono-192.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="La Pastelería de Laurita">
+<meta property="og:title" content="La Pastelería de Laurita · Tortas temáticas en CABA">
+<meta property="og:description" content="Elegí la temática, armá tu torta y mandale el pedido a Laurita por WhatsApp. Tortas de buttercream, galletas, cupcakes y mesas dulces.">
+<meta property="og:image" content="https://pasteleria-de-laurita.vercel.app/img/og.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ilustración de una torta de dos pisos con chorreado sobre una mesa dulce, junto al nombre La Pastelería de Laurita">
+<meta property="og:url" content="https://pasteleria-de-laurita.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Caprasimo&amp;family=Onest:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&amp;family=Onest:wght@400;500;600;700&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&amp;family=Onest:wght@400;500;600;700&amp;display=swap"></noscript>
+<style>
+:root {
+  --crema: #FFF8EF;
+  --crema-2: #FCEFE2;
+  --papel: #FFFFFF;
+  --cacao: #2B1913;
+  --cacao-2: #5B3D31;
+  --cacao-3: #7A5B4E;
+  --rosa: #F4AED1;
+  --rosa-claro: #FADDF2;
+  --rosa-medio: #F08DBB;
+  --frambuesa: #C42D68;
+  --celeste: #BFE2F4;
+  --menta: #C9EBDA;
+  --manteca: #FFE6A6;
+  --lila: #DCCDF5;
+  --wa: #137A3C;
+  --letra-titulo: 'Caprasimo', 'Cooper Black', Georgia, serif;
+  --letra-texto: 'Onest', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ancho: 1200px;
+  --gutter: clamp(16px, 4.4vw, 40px);
+  --borde: 2.5px solid var(--cacao);
+  --sombra: 5px 5px 0 var(--cacao);
+  --sombra-chica: 3px 3px 0 var(--cacao);
+  --radio: 24px;
+  --curva: cubic-bezier(.2, .8, .2, 1);
+  --alto-cabecera: 64px;
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 100px; }
+body {
+  margin: 0;
+  font-family: var(--letra-texto);
+  font-size: 16.5px;
+  line-height: 1.6;
+  color: var(--cacao);
+  background: var(--crema);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+h1, h2, h3 { font-family: var(--letra-titulo); font-weight: 400; line-height: 1.06; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+.contenedor { width: min(100% - 2 * var(--gutter), var(--ancho)); margin-inline: auto; }
+.saltar { position: absolute; left: 12px; top: -80px; z-index: 100; background: var(--cacao); color: var(--crema); padding: 10px 16px; border-radius: 12px; text-decoration: none; font-weight: 600; }
+.saltar:focus { top: 12px; }
+:focus-visible { outline: 3px solid var(--frambuesa); outline-offset: 3px; }
+.solo-lector { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+.numeros { font-variant-numeric: tabular-nums; }
+.ico { width: 22px; height: 22px; flex: none; }
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+/* Cinta de muestra */
+.cinta-muestra { background: var(--cacao); color: var(--crema); font-size: .78rem; text-align: center; padding: 7px 0; letter-spacing: .02em; }
+
+/* Cabecera con toldo */
+.cabecera { position: sticky; top: 0; z-index: 50; background: var(--crema); border-bottom: var(--borde); }
+.cabecera__in { display: flex; align-items: center; gap: 18px; min-height: var(--alto-cabecera); }
+.toldo { position: absolute; left: 0; right: 0; top: calc(100% + 2.5px); height: 19px; pointer-events: none; filter: drop-shadow(0 2.5px 0 var(--cacao)); }
+.toldo::before {
+  content: ""; position: absolute; inset: 0;
+  background: repeating-linear-gradient(90deg, var(--rosa) 0 26px, var(--papel) 26px 52px);
+  -webkit-mask: radial-gradient(13px 10px at 13px 0, #000 97%, #0000 100%) 0 8px / 26px 10px repeat-x, linear-gradient(#000 0 0) 0 0 / 100% 9px no-repeat;
+  mask: radial-gradient(13px 10px at 13px 0, #000 97%, #0000 100%) 0 8px / 26px 10px repeat-x, linear-gradient(#000 0 0) 0 0 / 100% 9px no-repeat;
+}
+.marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--cacao); flex: none; }
+.marca__icono { width: 40px; height: 40px; }
+.marca__texto { display: flex; flex-direction: column; line-height: 1; }
+.marca__chico { font-weight: 700; font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; color: var(--cacao-2); margin-bottom: 3px; }
+.marca__nombre { font-family: var(--letra-titulo); font-size: 1.72rem; line-height: .9; }
+.nav { display: none; gap: 2px; margin-left: auto; }
+.nav a { font-weight: 600; font-size: .95rem; text-decoration: none; padding: 8px 11px; border-radius: 999px; }
+.nav a:hover { text-decoration: underline wavy var(--frambuesa) 1.5px; text-underline-offset: 7px; }
+.cabecera .cabecera__cta { display: none; margin-left: auto; }
+.menu-boton { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; background: var(--papel); border: var(--borde); border-radius: 999px; padding: 6px 16px; font-weight: 700; box-shadow: var(--sombra-chica); cursor: pointer; }
+.menu-boton__rayas { display: grid; gap: 4px; }
+.menu-boton__rayas i { display: block; width: 16px; height: 2.5px; border-radius: 2px; background: var(--cacao); }
+.menu-movil { position: absolute; top: calc(100% + 34px); left: 12px; right: 12px; z-index: 2; background: var(--papel); border: var(--borde); border-radius: 22px; box-shadow: var(--sombra); padding: 8px; }
+.menu-movil[hidden] { display: none; }
+.menu-movil a { display: block; padding: 13px 16px; font-family: var(--letra-titulo); font-size: 1.35rem; text-decoration: none; border-radius: 14px; }
+.menu-movil a:hover, .menu-movil a:focus-visible { background: var(--rosa-claro); }
+.menu-movil .boton { margin: 6px; display: flex; font-family: var(--letra-texto); font-size: 1rem; }
+@media (min-width: 560px) {
+  .cabecera .cabecera__cta { display: inline-flex; }
+  .menu-boton { margin-left: 0; }
+}
+@media (min-width: 1020px) {
+  .nav { display: flex; }
+  .cabecera .cabecera__cta { margin-left: 8px; }
+  .menu-boton, .menu-movil { display: none !important; }
+}
+
+/* Botones */
+.boton {
+  --fondo: var(--frambuesa); --texto: #fff;
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 52px; padding: 12px 24px;
+  border-radius: 999px; border: var(--borde);
+  background: var(--fondo); color: var(--texto);
+  font-weight: 700; font-size: 1.02rem; line-height: 1.2; text-decoration: none; text-align: center;
+  box-shadow: var(--sombra); cursor: pointer;
+  transition: transform .15s var(--curva), box-shadow .15s var(--curva), background-color .15s;
+}
+.boton:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--cacao); }
+.boton:active { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--cacao); }
+.boton--claro { --fondo: var(--papel); --texto: var(--cacao); }
+.boton--wa { --fondo: var(--wa); --texto: #fff; }
+.boton--chico { min-height: 44px; padding: 8px 18px; font-size: .95rem; box-shadow: var(--sombra-chica); }
+.boton--chico:hover { box-shadow: 4px 4px 0 var(--cacao); }
+.boton--ancho { width: 100%; }
+.enlace { background: none; border: 0; padding: 6px 2px; font-weight: 700; color: var(--frambuesa); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; cursor: pointer; }
+.enlace:hover { text-decoration-style: wavy; }
+
+/* Inicio */
+.inicio { position: relative; padding: clamp(52px, 7vw, 92px) 0 clamp(56px, 7vw, 96px); overflow-x: clip; }
+.inicio__grid { display: grid; gap: clamp(40px, 5vw, 64px); align-items: center; }
+@media (min-width: 920px) { .inicio__grid { grid-template-columns: minmax(0, 1.02fr) minmax(0, .98fr); } }
+.inicio h1 { font-size: clamp(2.6rem, 6.4vw, 4.65rem); line-height: 1.02; margin-bottom: 22px; position: relative; z-index: 0; letter-spacing: -.01em; }
+.manga { position: relative; display: inline-block; }
+.manga::after {
+  content: ""; position: absolute; z-index: -1; left: -3%; right: -3%; bottom: -.17em; height: .34em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M3 12c8-9 16-9 24 0s16 9 24 0 16-9 24 0 16 9 24 0 16-9 24 0 16 9 24 0 16-9 24 0 16 9 24 0' fill='none' stroke='%23F08DBB' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+.inicio__bajada { font-size: clamp(1.06rem, 1.5vw, 1.2rem); color: var(--cacao-2); max-width: 33em; margin-bottom: 30px; }
+.inicio__botones { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 28px; }
+.inicio__datos { display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: .93rem; color: var(--cacao-2); font-weight: 500; }
+.inicio__datos span { display: inline-flex; align-items: center; gap: 8px; }
+.inicio__datos .ico { width: 20px; height: 20px; color: var(--frambuesa); }
+
+.escenario { width: min(100%, 540px); margin-inline: auto; }
+.escenario__caja { position: relative; aspect-ratio: 540 / 580; }
+.escenario__fondo { position: absolute; inset: 0; width: 100%; height: 100%; }
+.escenario__torta { position: absolute; left: 19%; bottom: 20.6%; width: 62%; aspect-ratio: 360 / 400; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; border-radius: 30px; }
+.escenario__torta svg { width: 100%; height: 100%; overflow: visible; transform-origin: 50% 96%; }
+.escenario__torta.salta svg { animation: salta .55s var(--curva); }
+@keyframes salta { 0% { transform: scale(.93) translateY(8px); opacity: .4; } 60% { transform: scale(1.02); opacity: 1; } 100% { transform: none; } }
+.polaroid { margin: 0; background: var(--papel); padding: 8px 8px 0; border: var(--borde); border-radius: 6px; box-shadow: var(--sombra-chica); }
+.polaroid img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 2px; }
+.polaroid figcaption { font-weight: 600; font-size: .8rem; line-height: 1.3; text-align: center; padding: 8px 4px 10px; color: var(--cacao-2); }
+.polaroid--inicio { position: absolute; left: -1%; bottom: 1%; width: 28%; transform: rotate(-7deg); z-index: 2; }
+.polaroid--inicio figcaption { font-size: clamp(.62rem, 1.6vw, .76rem); padding: 6px 2px 8px; }
+.sello { position: absolute; right: -1%; top: 4%; width: 25%; z-index: 2; transform: rotate(7deg); }
+.sello__aro { aspect-ratio: 1; border-radius: 50%; border: var(--borde); background: var(--papel); padding: 5%; box-shadow: var(--sombra-chica); }
+.sello__foto { width: 100%; height: 100%; border-radius: 50%; overflow: hidden; }
+.sello__foto img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.1); }
+.sello__nombre { position: absolute; left: 50%; bottom: -10%; transform: translateX(-50%) rotate(-5deg); background: var(--frambuesa); color: #fff; font-family: var(--letra-titulo); font-size: clamp(.78rem, 2.2vw, .98rem); padding: 2px 12px 3px; border-radius: 999px; border: var(--borde); white-space: nowrap; }
+.escenario__pista { position: absolute; left: 0; top: 24%; display: flex; flex-direction: column; align-items: flex-start; gap: 0; transform: rotate(-7deg); pointer-events: none; transition: opacity .35s, transform .35s; z-index: 2; }
+.escenario__pista span { background: var(--manteca); border: var(--borde); border-radius: 999px; padding: 3px 12px 4px; font-family: var(--letra-titulo); font-size: clamp(.8rem, 2.3vw, 1rem); white-space: nowrap; }
+.escenario__pista svg { width: clamp(30px, 7vw, 44px); height: auto; margin-left: 46%; }
+.escenario__pista.oculta { opacity: 0; transform: rotate(-7deg) translateY(-6px); }
+.escenario__control { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 6px 14px; margin-top: 16px; text-align: center; }
+.escenario__nombre { font-weight: 700; min-width: 12em; }
+.puntos { display: flex; }
+.puntos button { width: 30px; height: 30px; display: grid; place-items: center; padding: 0; background: none; border: 0; cursor: pointer; }
+.puntos button::before { content: ""; width: 13px; height: 13px; border-radius: 50%; border: 2px solid var(--cacao); background: var(--papel); transition: background-color .2s, transform .2s; }
+.puntos button[aria-pressed="true"]::before { background: var(--frambuesa); transform: scale(1.15); }
+
+/* Cinta rosa */
+.cinta { background: var(--rosa); border-block: var(--borde); overflow: hidden; padding: 13px 0; }
+.cinta__pista { display: flex; width: max-content; animation: cinta 42s linear infinite; }
+.cinta__grupo { display: flex; align-items: center; gap: 26px; padding-right: 26px; font-family: var(--letra-titulo); font-size: clamp(1.15rem, 2.3vw, 1.45rem); white-space: nowrap; }
+.cinta__grupo svg { width: 28px; height: 28px; flex: none; }
+@keyframes cinta { to { transform: translateX(-50%); } }
+
+/* Secciones */
+.seccion { padding: clamp(68px, 9vw, 116px) 0; }
+.seccion__cabeza { max-width: 700px; margin-bottom: clamp(32px, 4.5vw, 52px); }
+.seccion__cabeza h2 { font-size: clamp(2.15rem, 4.6vw, 3.3rem); margin-bottom: 14px; }
+.seccion__cabeza p { font-size: 1.08rem; color: var(--cacao-2); }
+.seccion__cabeza--centro { margin-inline: auto; text-align: center; }
+.fondo-crema-2 { background: var(--crema-2); }
+.fondo-rosa { background: var(--rosa-claro); }
+.nota { font-size: .86rem; color: var(--cacao-3); }
+
+/* Qué le podés pedir */
+.productos { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); }
+.producto { display: flex; flex-direction: column; background: var(--papel); border: var(--borde); border-radius: var(--radio); box-shadow: var(--sombra); overflow: hidden; transition: transform .2s var(--curva), box-shadow .2s var(--curva); }
+.producto:hover { transform: translate(-3px, -3px); box-shadow: 8px 8px 0 var(--cacao); }
+.producto__dibujo { display: grid; place-items: center; aspect-ratio: 16 / 10; border-bottom: var(--borde); background-color: var(--tono, var(--celeste)); background-image: radial-gradient(rgb(255 255 255 / .55) 2.2px, transparent 2.7px); background-size: 20px 20px; }
+.producto__dibujo svg { width: 46%; height: auto; }
+.producto__cuerpo { display: flex; flex-direction: column; gap: 10px; padding: 20px 22px 22px; flex: 1; }
+.producto h3 { font-size: 1.5rem; }
+.producto p { color: var(--cacao-2); font-size: .98rem; }
+.producto__pie { margin-top: auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; padding-top: 10px; flex-wrap: wrap; }
+.producto__precio { font-weight: 700; font-size: 1.05rem; line-height: 1.25; }
+.producto__precio small { display: block; font-weight: 500; font-size: .8rem; color: var(--cacao-3); }
+.producto__ir { font-weight: 700; color: var(--frambuesa); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.producto__ir:hover { text-decoration-style: wavy; }
+
+/* Armá tu torta */
+.armador { display: grid; gap: 22px; align-items: start; }
+@media (min-width: 920px) { .armador { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 44px; } }
+.vista { position: sticky; top: 86px; z-index: 5; background: var(--papel); border: var(--borde); border-radius: var(--radio); box-shadow: var(--sombra); padding: 12px 14px; }
+.vista__arriba { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 14px; align-items: center; }
+.vista__torta { position: relative; }
+.vista__torta svg { position: relative; width: 100%; height: auto; }
+.vista__titulo { font-family: var(--letra-titulo); font-size: 1.05rem; line-height: 1.1; }
+.vista__tamano { font-size: .85rem; color: var(--cacao-2); line-height: 1.35; margin-top: 2px; }
+.vista__precio { font-family: var(--letra-titulo); font-size: 1.75rem; line-height: 1.1; margin-top: 4px; }
+.vista__nota { font-size: .74rem; color: var(--cacao-3); }
+.vista__lista { display: none; }
+.vista__boton { margin-top: 10px; }
+.vista__boton .boton { min-height: 42px; padding: 7px 16px; font-size: .92rem; box-shadow: var(--sombra-chica); }
+.vista__aviso { display: none; }
+@media (min-width: 920px) {
+  .vista { top: 104px; padding: 26px 28px 28px; }
+  .vista__arriba { grid-template-columns: 1fr; text-align: center; gap: 6px; }
+  .vista__torta { width: min(100%, 340px); margin: 0 auto 6px; }
+  .vista__torta::before { content: ""; position: absolute; left: 4%; right: 4%; top: 8%; bottom: 0; border-radius: 50%; background: var(--rosa-claro); }
+  .vista__titulo { font-size: 1.3rem; }
+  .vista__precio { font-size: 2.4rem; }
+  .vista__lista { display: grid; gap: 8px; margin: 18px 0 0; padding: 16px 0 0; border-top: 1.5px dashed rgb(43 25 19 / .3); font-size: .93rem; }
+  .vista__lista div { display: grid; grid-template-columns: 7.5em 1fr; gap: 10px; }
+  .vista__lista dt { font-weight: 700; }
+  .vista__lista dd { margin: 0; color: var(--cacao-2); }
+  .vista__boton { margin-top: 20px; }
+  .vista__boton .boton { width: 100%; min-height: 52px; font-size: 1.02rem; box-shadow: var(--sombra); }
+  .vista__aviso { display: block; margin-top: 10px; text-align: center; }
+}
+.pasos-armado { display: grid; gap: 14px; }
+.paso { border: var(--borde); border-radius: 20px; background: var(--papel); padding: 18px 18px 20px; margin: 0; min-width: 0; }
+.paso legend { float: left; width: 100%; display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; padding: 0; margin-bottom: 14px; font-family: var(--letra-titulo); font-size: 1.24rem; line-height: 1.2; }
+.paso legend + * { clear: both; }
+.paso__num { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--manteca); border: 2px solid var(--cacao); font-family: var(--letra-texto); font-weight: 700; font-size: .88rem; flex: none; }
+.paso__valor { font-family: var(--letra-texto); font-size: .88rem; font-weight: 600; color: var(--cacao-2); margin-left: auto; }
+.paso__nota { font-size: .88rem; color: var(--cacao-3); margin-top: 12px; }
+.opciones { display: flex; flex-wrap: wrap; gap: 10px; }
+.opcion { position: relative; display: inline-flex; }
+.opcion input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; z-index: 1; }
+.opcion span { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 9px 16px; border: 2px solid var(--cacao); border-radius: 999px; background: var(--papel); font-weight: 600; font-size: .95rem; line-height: 1.2; transition: background-color .15s, box-shadow .15s, transform .15s; }
+.opcion small { font-weight: 500; font-size: .82rem; color: var(--cacao-2); }
+.opcion:hover input:not(:checked) + span { background: var(--rosa-claro); }
+.opcion input:checked + span { background: var(--rosa); box-shadow: var(--sombra-chica); transform: translate(-1px, -1px); }
+.opcion input:focus-visible + span { outline: 3px solid var(--frambuesa); outline-offset: 3px; }
+.tamanos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.tamano { position: relative; }
+.tamano input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; z-index: 1; }
+.tamano__caja { display: grid; grid-template-columns: 44px minmax(0, 1fr); align-items: center; column-gap: 10px; height: 100%; padding: 12px; border: 2px solid var(--cacao); border-radius: 16px; background: var(--papel); line-height: 1.3; transition: background-color .15s, box-shadow .15s, transform .15s; }
+.tamano__caja svg { grid-row: span 3; width: 44px; height: 44px; }
+.tamano__caja svg path, .tamano__caja svg ellipse { fill: var(--papel); stroke: var(--cacao); stroke-width: 2; stroke-linejoin: round; transition: fill .15s; }
+.tamano__caja b { font-size: .98rem; }
+.tamano__caja small { font-size: .8rem; color: var(--cacao-2); }
+.tamano__caja .precio { font-weight: 700; font-size: .9rem; }
+.tamano:hover input:not(:checked) + .tamano__caja { background: var(--rosa-claro); }
+.tamano input:checked + .tamano__caja { background: var(--rosa-claro); box-shadow: var(--sombra-chica); transform: translate(-1px, -1px); }
+.tamano input:checked + .tamano__caja svg path { fill: var(--rosa); }
+.tamano input:checked + .tamano__caja svg ellipse { fill: #FCD3E6; }
+.tamano input:focus-visible + .tamano__caja { outline: 3px solid var(--frambuesa); outline-offset: 3px; }
+@media (max-width: 519px) {
+  .tamano__caja { grid-template-columns: 1fr; align-content: start; row-gap: 2px; padding: 12px 12px 14px; }
+  .tamano__caja svg { grid-row: auto; margin-bottom: 6px; }
+}
+.muestras { display: flex; flex-wrap: wrap; gap: 12px; }
+.muestra { position: relative; width: 44px; height: 44px; }
+.muestra input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; z-index: 1; }
+.muestra span { position: absolute; inset: 0; border-radius: 50%; background: var(--c); border: 2.5px solid var(--cacao); transition: transform .15s, box-shadow .15s; }
+.muestra input:checked + span { box-shadow: 0 0 0 3px var(--papel), 0 0 0 5.5px var(--cacao); transform: scale(.9); }
+.muestra input:checked + span::after { content: ""; position: absolute; left: 50%; top: 50%; width: 13px; height: 7px; border: solid var(--k, var(--cacao)); border-width: 0 0 3px 3px; transform: translate(-50%, -70%) rotate(-45deg); }
+.muestra input:focus-visible + span { outline: 3px solid var(--frambuesa); outline-offset: 7px; }
+.muestras + .paso__sub { margin-top: 18px; }
+.paso__sub { display: flex; align-items: baseline; gap: 10px; font-weight: 700; font-size: .95rem; margin-bottom: 10px; }
+.paso__sub .paso__valor { margin-left: 0; }
+.rango { display: grid; gap: 8px; }
+.rango__fila { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.rango__valor { font-family: var(--letra-titulo); font-size: 1.55rem; line-height: 1.1; }
+.rango__extremos { display: flex; justify-content: space-between; font-size: .8rem; color: var(--cacao-3); }
+.sugerencia { font-size: .93rem; color: var(--cacao-2); }
+.sugerencia b { color: var(--cacao); }
+input[type="range"] { --p: 50%; -webkit-appearance: none; appearance: none; width: 100%; height: 34px; background: transparent; margin: 0; cursor: pointer; }
+input[type="range"]::-webkit-slider-runnable-track { height: 14px; border-radius: 99px; border: 2px solid var(--cacao); background: linear-gradient(90deg, var(--rosa) var(--p), var(--papel) var(--p)); }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 30px; height: 30px; margin-top: -10px; border-radius: 50%; background: var(--frambuesa); border: 3px solid var(--cacao); box-shadow: 2px 2px 0 var(--cacao); }
+input[type="range"]::-moz-range-track { height: 10px; border-radius: 99px; border: 2px solid var(--cacao); background: var(--papel); }
+input[type="range"]::-moz-range-progress { height: 10px; border-radius: 99px; border: 2px solid var(--cacao); background: var(--rosa); }
+input[type="range"]::-moz-range-thumb { width: 24px; height: 24px; border-radius: 50%; background: var(--frambuesa); border: 3px solid var(--cacao); box-shadow: 2px 2px 0 var(--cacao); }
+input[type="range"]:focus-visible { outline: none; }
+input[type="range"]:focus-visible::-webkit-slider-thumb { outline: 3px solid var(--frambuesa); outline-offset: 3px; }
+input[type="range"]:focus-visible::-moz-range-thumb { outline: 3px solid var(--frambuesa); outline-offset: 3px; }
+.campos { display: grid; gap: 12px; }
+.campos--doble { grid-template-columns: minmax(0, 1fr) 96px; }
+.campo { display: grid; gap: 6px; min-width: 0; margin: 0; padding: 0; border: 0; }
+.campo > label, .campo > legend { font-weight: 600; font-size: .92rem; padding: 0; }
+.campo > legend { margin-bottom: 6px; }
+.campo input:not([type="radio"]):not([type="checkbox"]), .campo textarea { width: 100%; min-height: 48px; padding: 11px 14px; border: 2px solid var(--cacao); border-radius: 14px; background: var(--papel); font-size: 1rem; }
+.campo textarea { min-height: 96px; resize: vertical; }
+.campo input:focus-visible, .campo textarea:focus-visible { outline: 3px solid var(--frambuesa); outline-offset: 2px; }
+.campo small { font-size: .84rem; color: var(--cacao-3); line-height: 1.4; }
+.campo .error { color: var(--frambuesa); font-weight: 600; }
+.campo [aria-invalid="true"] { border-color: var(--frambuesa) !important; }
+.campo--cartel { margin-top: 14px; }
+.tilde { display: flex; align-items: flex-start; gap: 10px; font-weight: 500; cursor: pointer; margin-top: 14px; line-height: 1.4; }
+.tilde input { width: 22px; height: 22px; accent-color: var(--frambuesa); margin: 0; flex: none; }
+
+/* Mesa dulce */
+.mesa { display: grid; gap: 22px; align-items: start; }
+@media (min-width: 920px) {
+  .mesa { grid-template-columns: minmax(0, 1.4fr) minmax(0, .6fr); gap: 36px; }
+  .mesa__panel { order: 2; position: sticky; top: 104px; }
+}
+.mesa__items { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 238px), 1fr)); }
+.item { display: grid; grid-template-columns: 44px minmax(0, 1fr); column-gap: 12px; align-items: center; padding: 14px 14px 12px; border: 2px solid var(--cacao); border-radius: 18px; background: var(--papel); transition: background-color .15s, box-shadow .15s, transform .15s; }
+.item.activo { background: var(--rosa-claro); box-shadow: var(--sombra-chica); transform: translate(-1px, -1px); }
+.item > svg { grid-row: span 2; width: 44px; height: 44px; }
+.item__nombre { display: flex; align-items: center; gap: 9px; font-weight: 700; line-height: 1.25; cursor: pointer; }
+.item__nombre input { width: 20px; height: 20px; accent-color: var(--frambuesa); margin: 0; flex: none; }
+.item__precio { font-size: .85rem; color: var(--cacao-2); padding-left: 29px; }
+.contador { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 12px; padding-top: 10px; border-top: 1.5px dashed rgb(43 25 19 / .3); }
+.contador button { width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--cacao); background: var(--papel); font-size: 1.25rem; font-weight: 700; line-height: 1; cursor: pointer; display: grid; place-items: center; }
+.contador button:hover:not(:disabled) { background: var(--rosa); }
+.contador button:disabled { opacity: .35; cursor: default; }
+.contador output { font-weight: 700; text-align: center; }
+.mesa__panel { background: var(--papel); border: var(--borde); border-radius: var(--radio); box-shadow: var(--sombra); padding: 22px; display: grid; gap: 16px; }
+.mesa__total { display: grid; gap: 2px; padding-top: 14px; border-top: 1.5px dashed rgb(43 25 19 / .3); }
+.mesa__total span { font-size: .9rem; color: var(--cacao-2); }
+.mesa__total strong { font-family: var(--letra-titulo); font-weight: 400; font-size: 2rem; line-height: 1.1; }
+
+/* Tu pedido */
+.pedido { display: grid; gap: 34px; align-items: start; }
+@media (min-width: 920px) { .pedido { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 44px; } }
+.ticket-sombra { filter: drop-shadow(2.5px 0 0 var(--cacao)) drop-shadow(-2.5px 0 0 var(--cacao)) drop-shadow(0 2.5px 0 var(--cacao)) drop-shadow(0 -2.5px 0 var(--cacao)) drop-shadow(5px 5px 0 var(--cacao)); }
+.ticket {
+  background: var(--papel); padding: 40px clamp(20px, 3vw, 32px);
+  -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 18px 51% repeat-x, conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) top / 18px 51% repeat-x;
+  mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 18px 51% repeat-x, conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) top / 18px 51% repeat-x;
+}
+.ticket__cabeza { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-bottom: 14px; border-bottom: 2px dashed rgb(43 25 19 / .35); }
+.ticket__marca { font-family: var(--letra-titulo); font-size: 1.35rem; line-height: 1.1; }
+.ticket__fecha { font-size: .85rem; color: var(--cacao-2); font-weight: 600; }
+.ticket__lineas { list-style: none; margin: 0; padding: 0; }
+.linea { display: grid; grid-template-columns: minmax(0, 1fr) auto 36px; gap: 4px 12px; align-items: start; padding: 14px 0; border-bottom: 1.5px dotted rgb(43 25 19 / .3); }
+.linea b { display: block; line-height: 1.3; }
+.linea span { display: block; font-size: .86rem; color: var(--cacao-2); line-height: 1.4; margin-top: 2px; }
+.linea strong { white-space: nowrap; }
+.linea button { width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--cacao); background: var(--papel); cursor: pointer; display: grid; place-items: center; padding: 0; }
+.linea button:hover { background: var(--rosa); }
+.linea button svg { width: 14px; height: 14px; }
+.ticket__vacio { padding: 26px 0 8px; color: var(--cacao-2); }
+.ticket__vacio a { font-weight: 700; color: var(--frambuesa); }
+.ticket__total { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-top: 18px; }
+.ticket__total span { font-weight: 700; }
+.ticket__total strong { font-family: var(--letra-titulo); font-weight: 400; font-size: 2.1rem; line-height: 1; }
+.ticket__pie { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+.datos { background: var(--papel); border: var(--borde); border-radius: var(--radio); box-shadow: var(--sombra); padding: clamp(20px, 3vw, 30px); display: grid; gap: 16px; }
+.datos h3 { font-size: 1.5rem; }
+.datos .opciones { margin-top: 2px; }
+
+/* Cómo pedir */
+.como { position: relative; background: var(--cacao); color: var(--crema); padding: clamp(72px, 9vw, 112px) 0 clamp(60px, 8vw, 92px); margin-bottom: 60px; }
+.como::before { content: ""; position: absolute; left: 0; right: 0; bottom: calc(100% - 1px); height: 14px; background: radial-gradient(circle at 14px 14px, var(--cacao) 13.4px, #0000 14px) 0 0 / 28px 14px repeat-x; }
+.como::after { content: ""; position: absolute; left: 0; right: 0; top: calc(100% - 1px); height: 64px; pointer-events: none; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 64'%3E%3Cpath fill='%232B1913' d='M0 0H600V10H572C568 10 568 13 568 18V33C568 47 546 47 546 33V18C546 13 546 10 542 10H514C510 10 510 13 510 18V41C510 55 488 55 488 41V18C488 13 488 10 484 10H464C460 10 460 13 460 18V44C460 54 444 54 444 44V18C444 13 444 10 440 10H411C407 10 407 13 407 18V26C407 36 391 36 391 26V18C391 13 391 10 387 10H359C355 10 355 13 355 18V26C355 38 337 38 337 26V18C337 13 337 10 333 10H317C313 10 313 13 313 18V49C313 63 291 63 291 49V18C291 13 291 10 287 10H253C249 10 249 13 249 18V45C249 54 235 54 235 45V18C235 13 235 10 231 10H205C201 10 201 13 201 18V50C201 63 180 63 180 50V18C180 13 180 10 176 10H139C135 10 135 13 135 18V44C135 54 119 54 119 44V18C119 13 119 10 115 10H101C97 10 97 13 97 18V26C97 40 75 40 75 26V18C75 13 75 10 71 10H56C52 10 52 13 52 18V26C52 35 38 35 38 26V18C38 13 38 10 34 10H0Z'/%3E%3C/svg%3E") 0 0 / 600px 64px repeat-x; }
+.como .seccion__cabeza p { color: rgb(255 248 239 / .82); }
+.pasos { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 228px), 1fr)); }
+.pasos li { background: rgb(255 255 255 / .05); border: 2px solid rgb(255 248 239 / .2); border-radius: 22px; padding: 22px 22px 24px; }
+.pasos__num { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--rosa); color: var(--cacao); font-family: var(--letra-titulo); font-size: 1.45rem; border: 2.5px solid var(--crema); margin-bottom: 16px; }
+.pasos li:nth-child(2) .pasos__num { background: var(--manteca); }
+.pasos li:nth-child(3) .pasos__num { background: var(--menta); }
+.pasos li:nth-child(4) .pasos__num { background: var(--celeste); }
+.pasos h3 { font-size: 1.38rem; margin-bottom: 8px; }
+.pasos p { color: rgb(255 248 239 / .82); font-size: .98rem; }
+.como__nota { margin-top: 26px; font-size: .86rem; color: rgb(255 248 239 / .66); }
+
+/* Laurita */
+.laurita__grid { display: grid; gap: 44px; align-items: center; }
+@media (min-width: 860px) { .laurita__grid { grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); gap: 68px; } }
+.laurita__foto { position: relative; width: min(100%, 360px); margin-inline: auto; aspect-ratio: 1; }
+.laurita__foto > svg { position: absolute; inset: 0; width: 100%; height: 100%; filter: drop-shadow(5px 5px 0 var(--cacao)); }
+.laurita__circulo { position: absolute; inset: 13%; border-radius: 50%; overflow: hidden; border: var(--borde); background: var(--papel); }
+.laurita__circulo img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.1); }
+.laurita__etiqueta { position: absolute; right: 0; bottom: 8%; background: var(--manteca); border: var(--borde); border-radius: 999px; padding: 4px 16px 5px; font-family: var(--letra-titulo); font-size: 1.15rem; transform: rotate(-6deg); box-shadow: var(--sombra-chica); }
+.laurita__texto h2 { font-size: clamp(2.15rem, 4.6vw, 3.3rem); margin-bottom: 18px; }
+.laurita__texto p { font-size: 1.08rem; color: var(--cacao-2); max-width: 34em; }
+.laurita__texto p + p { margin-top: 14px; }
+.laurita__texto .boton { margin-top: 28px; }
+
+/* Galería */
+.galeria { display: grid; gap: clamp(18px, 3vw, 30px); grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.galeria .polaroid { padding: 10px 10px 0; }
+.galeria .polaroid figcaption { font-size: .88rem; padding: 10px 4px 12px; }
+.g1 { transform: rotate(-2.2deg); }
+.g2 { transform: rotate(1.8deg); margin-top: 16px; }
+.g3 { grid-column: 1 / -1; transform: rotate(-1deg); }
+.g3 img { aspect-ratio: 9 / 5; }
+.ig-tarjeta { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 10px; padding: 26px; background: var(--lila); border: var(--borde); border-radius: var(--radio); box-shadow: var(--sombra); text-decoration: none; color: var(--cacao); transition: transform .2s var(--curva), box-shadow .2s var(--curva); }
+.ig-tarjeta:hover { transform: translate(-3px, -3px); box-shadow: 8px 8px 0 var(--cacao); }
+.ig-tarjeta .ico { width: 34px; height: 34px; }
+.ig-tarjeta strong { font-family: var(--letra-titulo); font-weight: 400; font-size: 1.6rem; line-height: 1.1; }
+.ig-tarjeta span { color: var(--cacao-2); }
+.ig-tarjeta em { font-style: normal; font-weight: 700; color: var(--frambuesa); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; margin-top: 4px; }
+@media (min-width: 860px) {
+  .galeria { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .g1, .g2 { grid-row: span 2; }
+  .g3, .ig-tarjeta { grid-column: auto; }
+}
+
+/* Preguntas */
+.preguntas { max-width: 820px; margin-inline: auto; display: grid; gap: 12px; }
+.pregunta { border: var(--borde); border-radius: 20px; background: var(--papel); }
+.pregunta[open] { box-shadow: var(--sombra-chica); }
+.pregunta summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 20px; font-weight: 700; font-size: 1.04rem; line-height: 1.35; border-radius: 18px; }
+.pregunta summary::-webkit-details-marker { display: none; }
+.pregunta summary::after { content: ""; flex: none; width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--cacao); background: var(--rosa-claro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M7 1.5v11M1.5 7h11' stroke='%232B1913' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") center / 13px no-repeat; transition: transform .25s var(--curva), background-color .2s; }
+.pregunta[open] summary::after { transform: rotate(45deg); background-color: var(--rosa); }
+.pregunta__resp { padding: 0 20px 20px; color: var(--cacao-2); max-width: 44em; }
+
+/* Final */
+.final { padding-top: 0; }
+.final__caja { display: grid; gap: 24px; align-items: center; padding: clamp(28px, 5vw, 56px); background-color: var(--rosa); background-image: radial-gradient(rgb(255 255 255 / .5) 2.5px, transparent 3px); background-size: 22px 22px; border: var(--borde); border-radius: 32px; box-shadow: 8px 8px 0 var(--cacao); }
+@media (min-width: 880px) { .final__caja { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); } }
+.final h2 { font-size: clamp(2.3rem, 5.4vw, 3.8rem); margin-bottom: 10px; }
+.final p { font-size: 1.08rem; color: var(--cacao); }
+.final__form { display: flex; flex-wrap: wrap; gap: 12px; }
+.final__form input { flex: 1 1 190px; min-height: 54px; border: var(--borde); border-radius: 999px; padding: 10px 18px; background: var(--papel); font-size: 1rem; min-width: 0; }
+.final__form .boton { flex: 1 1 190px; }
+
+/* Pie */
+.pie { position: relative; background: var(--cacao); color: var(--crema); padding: 64px 0 calc(36px + env(safe-area-inset-bottom)); margin-top: 14px; }
+.pie::before { content: ""; position: absolute; left: 0; right: 0; bottom: calc(100% - 1px); height: 14px; background: radial-gradient(circle at 14px 14px, var(--cacao) 13.4px, #0000 14px) 0 0 / 28px 14px repeat-x; }
+.pie__grid { display: grid; gap: 34px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.pie .marca { color: var(--crema); margin-bottom: 14px; }
+.pie .marca__chico { color: rgb(255 248 239 / .75); }
+.pie p { color: rgb(255 248 239 / .8); max-width: 28em; }
+.pie__titulo { font-family: var(--letra-titulo); font-size: 1.2rem; margin-bottom: 14px; color: var(--rosa); }
+.pie ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.pie li a, .pie li span { display: inline-flex; align-items: center; gap: 10px; color: var(--crema); text-decoration: none; }
+.pie li a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.pie .pie__legal { max-width: none; border-top: 1px solid rgb(255 248 239 / .2); margin-top: 42px; padding-top: 20px; font-size: .84rem; color: rgb(255 248 239 / .66); }
+@media (max-width: 919px) { .pie { padding-bottom: calc(104px + env(safe-area-inset-bottom)); } }
+
+/* Barra del celular, WhatsApp flotante, aviso y granas */
+.barra { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 45; display: flex; align-items: center; gap: 10px; padding: 7px 7px 7px 18px; background: var(--papel); border: var(--borde); border-radius: 999px; box-shadow: var(--sombra-chica); transform: translateY(160%); visibility: hidden; transition: transform .3s var(--curva), visibility 0s linear .3s; }
+.barra.visible { transform: none; visibility: visible; transition: transform .3s var(--curva); }
+.barra__texto { flex: 1; min-width: 0; line-height: 1.2; }
+.barra__texto b { display: block; font-size: .98rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.barra__texto small { display: block; font-size: .76rem; color: var(--cacao-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.barra .boton { min-height: 44px; padding: 8px 16px; font-size: .92rem; box-shadow: none; flex: none; }
+.barra .boton:hover, .barra .boton:active { transform: none; box-shadow: none; }
+.barra__wa { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: var(--wa); color: #fff; border: var(--borde); flex: none; }
+.barra__wa .ico { width: 24px; height: 24px; }
+.wa-flotante { position: fixed; right: 24px; bottom: 24px; z-index: 45; width: 62px; height: 62px; border-radius: 50%; display: none; place-items: center; background: var(--wa); color: #fff; border: var(--borde); box-shadow: var(--sombra-chica); transition: transform .15s var(--curva); }
+.wa-flotante:hover { transform: translate(-2px, -2px); }
+.wa-flotante .ico { width: 30px; height: 30px; }
+@media (min-width: 920px) { .barra { display: none; } .wa-flotante { display: grid; } }
+.aviso { position: fixed; left: 50%; bottom: calc(88px + env(safe-area-inset-bottom)); z-index: 70; transform: translate(-50%, 16px); opacity: 0; max-width: calc(100% - 32px); width: max-content; background: var(--cacao); color: var(--crema); padding: 12px 20px; border-radius: 18px; font-weight: 600; font-size: .95rem; line-height: 1.35; text-align: center; pointer-events: none; transition: opacity .25s, transform .25s var(--curva); }
+.aviso.visible { opacity: 1; transform: translate(-50%, 0); }
+@media (min-width: 920px) { .aviso { bottom: 32px; } }
+.lienzo-granas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 60; }
+.llama { transform-box: fill-box; transform-origin: 50% 100%; animation: llama 1.1s ease-in-out infinite alternate; }
+@keyframes llama { from { transform: rotate(-4deg) scale(1, 1); } to { transform: rotate(4deg) scale(.88, 1.1); } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .cinta__pista { animation: none; }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "name": "La Pastelería de Laurita",
+  "description": "Pastelería temática y creativa: tortas de buttercream, galletas decoradas, cupcakes y mesas dulces por encargo.",
+  "url": "https://pasteleria-de-laurita.vercel.app/",
+  "image": "https://pasteleria-de-laurita.vercel.app/img/og.jpg",
+  "telephone": "+54 9 11 2644-7641",
+  "areaServed": { "@type": "City", "name": "Ciudad Autónoma de Buenos Aires" },
+  "sameAs": ["https://www.instagram.com/lapasteleria.delaurita/"]
+}
+</script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-roseta" viewBox="0 0 48 48"><path d="M24 4.8A5.07 5.07 0 0 1 33.6 7.37A5.07 5.07 0 0 1 40.63 14.4A5.07 5.07 0 0 1 43.2 24A5.07 5.07 0 0 1 40.63 33.6A5.07 5.07 0 0 1 33.6 40.63A5.07 5.07 0 0 1 24 43.2A5.07 5.07 0 0 1 14.4 40.63A5.07 5.07 0 0 1 7.37 33.6A5.07 5.07 0 0 1 4.8 24A5.07 5.07 0 0 1 7.37 14.4A5.07 5.07 0 0 1 14.4 7.37A5.07 5.07 0 0 1 24 4.8Z" fill="#F4AED1" stroke="#2B1913" stroke-width="2.4" stroke-linejoin="round"/><path d="M24.6 22.6c1.9.4 2.3 2.9.8 4-2 1.5-5.1.1-5.3-2.4-.3-3.4 3.2-5.6 6.3-4.8 4.2 1.1 5.6 6.2 3.3 9.6-2.8 4.2-9 4.4-12 .6-3.1-3.9-1.6-9.9 2.8-12" fill="none" stroke="#2B1913" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3.3a8.7 8.7 0 0 0-7.5 13.1L3.3 20.7l4.4-1.2A8.7 8.7 0 1 0 12 3.3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path fill="currentColor" d="M9.2 7.7c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.4.8 1 1.5 1.7 2 .6.5 1.2.8 1.6 1 .2.1.4 0 .5-.1l.6-.8c.2-.2.4-.2.6-.1l1.7.8c.2.1.4.2.4.4 0 .5-.1 1.2-.6 1.6-.5.4-1.2.7-1.9.6-1-.1-2.4-.6-3.8-1.8-1.6-1.4-2.5-3-2.7-4-.2-.9.1-1.6.6-2.1.3-.3.6-.4.9-.4Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.6" y="3.6" width="16.8" height="16.8" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.2" cy="6.8" r="1.15" fill="currentColor"/></symbol>
+  <symbol id="i-reloj" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.6V12l3 2"/></g></symbol>
+  <symbol id="i-cruz" viewBox="0 0 14 14"><path d="M2.5 2.5l9 9M11.5 2.5l-9 9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-tilde" viewBox="0 0 24 24"><path d="M5 12.5l4.3 4.3L19 7.2" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<div class="cinta-muestra" role="note"><div class="contenedor">Página de muestra para Laurita · Precios y condiciones de ejemplo · Hasta el 30 de diciembre</div></div>
+
+<header class="cabecera">
+  <div class="contenedor cabecera__in">
+    <a class="marca" href="#inicio" aria-label="La Pastelería de Laurita, ir al inicio">
+      <svg class="marca__icono" aria-hidden="true"><use href="#i-roseta"/></svg>
+      <span class="marca__texto"><span class="marca__chico">La Pastelería de</span><span class="marca__nombre">Laurita</span></span>
+    </a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#que-hace">Qué hace</a>
+      <a href="#arma-tu-torta">Armá tu torta</a>
+      <a href="#mesa-dulce">Mesa dulce</a>
+      <a href="#como-pedir">Cómo pedir</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="boton boton--chico cabecera__cta" href="#arma-tu-torta">Armar mi torta</a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-movil" data-menu>
+      <span class="menu-boton__rayas" aria-hidden="true"><i></i><i></i><i></i></span>Menú
+    </button>
+  </div>
+  <div class="toldo" aria-hidden="true"></div>
+  <nav class="menu-movil" id="menu-movil" aria-label="Secciones" hidden>
+    <a href="#que-hace">Qué hace</a>
+    <a href="#arma-tu-torta">Armá tu torta</a>
+    <a href="#mesa-dulce">Mesa dulce</a>
+    <a href="#tu-pedido">Tu pedido</a>
+    <a href="#como-pedir">Cómo pedir</a>
+    <a href="#preguntas">Preguntas</a>
+    <a class="boton boton--wa" href="https://wa.me/5491126447641?text=Hola%20Laurita%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina.%20Quer%C3%ADa%20consultarte%20por%20una%20torta." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Escribirle por WhatsApp</a>
+  </nav>
+</header>
+
+<main id="contenido">
+  <section class="inicio" id="inicio">
+    <div class="contenedor inicio__grid">
+      <div class="inicio__texto">
+        <h1>Vos elegís la temática. Laurita hace <span class="manga">la torta.</span></h1>
+        <p class="inicio__bajada">Tortas de buttercream, galletas decoradas, cupcakes y mesas dulces por encargo en CABA. Le contás de qué es la fiesta y te la arma con los colores de la invitación.</p>
+        <div class="inicio__botones">
+          <a class="boton" href="#arma-tu-torta">Armar mi torta</a>
+          <a class="boton boton--claro" href="https://wa.me/5491126447641?text=Hola%20Laurita%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina.%20Quer%C3%ADa%20consultarte%20por%20una%20torta." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Escribirle a Laurita</a>
+        </div>
+        <p class="inicio__datos">
+          <span><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg>La siguen 54 mil personas en Instagram</span>
+          <span><svg class="ico" aria-hidden="true"><use href="#i-reloj"/></svg>Atiende por WhatsApp de 9 a 20 h</span>
+        </p>
+      </div>
+
+      <div class="escenario" data-escenario>
+        <div class="escenario__caja">
+          <svg class="escenario__fondo" viewBox="0 0 540 580" aria-hidden="true">
+            <defs>
+              <pattern id="esc-rayas" width="44" height="10" patternUnits="userSpaceOnUse" patternTransform="translate(-5 0)"><rect width="22" height="10" fill="#BFE2F4"/><rect x="22" width="22" height="10" fill="#FFFFFF"/></pattern>
+              <pattern id="esc-lunares" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="3" fill="#FFFFFF" opacity=".7"/><circle cx="19" cy="19" r="3" fill="#FFFFFF" opacity=".7"/></pattern>
+            </defs>
+            <path d="M48 470V252A222 222 0 0 1 492 252V470Z" fill="url(#esc-rayas)" stroke="#2B1913" stroke-width="3"/>
+            <path d="M64 470V252A206 206 0 0 1 476 252" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".8"/>
+            <path d="M70 132Q270 222 470 132" fill="none" stroke="#2B1913" stroke-width="2.5"/>
+            <g stroke="#2B1913" stroke-width="2.5" stroke-linejoin="round"><path d="M85.6 138.7L114.4 149.8L100 178.5Z" fill="#F4AED1"/><path d="M134.2 156.2L163 164.1L148.6 194.4Z" fill="#FFE6A6"/><path d="M182.7 168.4L211.5 173.2L197.1 205Z" fill="#C9EBDA"/><path d="M231.3 175.3L260.1 176.9L245.7 210.3Z" fill="#DCCDF5"/><path d="M279.8 176.9L308.6 175.3L294.2 210.3Z" fill="#F4AED1"/><path d="M328.4 173.2L357.2 168.4L342.8 205Z" fill="#FFE6A6"/><path d="M377 164.1L405.8 156.3L391.4 194.4Z" fill="#C9EBDA"/><path d="M425.5 149.8L454.3 138.8L439.9 178.5Z" fill="#DCCDF5"/></g>
+            <path d="M20 480H520V528a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0Z" fill="#F4AED1"/>
+            <path d="M20 480H520V528a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0a15.625 11 0 0 1-31.25 0Z" fill="url(#esc-lunares)" stroke="#2B1913" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="8" y="458" width="524" height="24" rx="10" fill="#FADDF2" stroke="#2B1913" stroke-width="3"/>
+          </svg>
+          <button class="escenario__torta" type="button" data-torta-inicio aria-label="Mostrar otra torta de ejemplo"></button>
+          <figure class="polaroid polaroid--inicio">
+            <img src="img/galletas-osito-640.webp" width="372" height="495" alt="Galleta decorada de un osito con un tarro de miel, hecha por Laurita" fetchpriority="high">
+            <figcaption>De una mesa de Laurita</figcaption>
+          </figure>
+          <div class="sello">
+            <div class="sello__aro"><div class="sello__foto"><img src="img/laurita-640.webp" width="359" height="359" alt="Laurita junto a una mesa dulce que armó"></div></div>
+            <span class="sello__nombre">Laurita</span>
+          </div>
+          <div class="escenario__pista" data-pista aria-hidden="true">
+            <span>Tocá la torta</span>
+            <svg viewBox="0 0 44 30"><path d="M4 4c10 2 22 8 30 20" fill="none" stroke="#2B1913" stroke-width="2.6" stroke-linecap="round"/><path d="M25 21.5l9.5 3.2.4-10" fill="none" stroke="#2B1913" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+        <div class="escenario__control">
+          <p class="escenario__nombre" data-preset-nombre aria-live="polite">Osito y miel · dos pisos</p>
+          <div class="puntos" role="group" aria-label="Tortas de ejemplo">
+            <button type="button" data-preset="0" aria-pressed="true" aria-label="Osito y miel"></button>
+            <button type="button" data-preset="1" aria-pressed="false" aria-label="Rosa con granas"></button>
+            <button type="button" data-preset="2" aria-pressed="false" aria-label="Jardín de flores"></button>
+            <button type="button" data-preset="3" aria-pressed="false" aria-label="Celeste con chocolate"></button>
+          </div>
+          <button class="enlace" type="button" data-quiero>Quiero una así</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cinta" aria-hidden="true">
+    <div class="cinta__pista">
+      <div class="cinta__grupo"><span>Tortas de buttercream</span><svg><use href="#i-roseta"/></svg><span>Galletas decoradas</span><svg><use href="#i-roseta"/></svg><span>Cupcakes</span><svg><use href="#i-roseta"/></svg><span>Mesas dulces</span><svg><use href="#i-roseta"/></svg><span>Temáticas a pedido</span><svg><use href="#i-roseta"/></svg><span>Pedidos por WhatsApp</span><svg><use href="#i-roseta"/></svg></div>
+      <div class="cinta__grupo"><span>Tortas de buttercream</span><svg><use href="#i-roseta"/></svg><span>Galletas decoradas</span><svg><use href="#i-roseta"/></svg><span>Cupcakes</span><svg><use href="#i-roseta"/></svg><span>Mesas dulces</span><svg><use href="#i-roseta"/></svg><span>Temáticas a pedido</span><svg><use href="#i-roseta"/></svg><span>Pedidos por WhatsApp</span><svg><use href="#i-roseta"/></svg></div>
+    </div>
+  </div>
+
+  <section class="seccion" id="que-hace">
+    <div class="contenedor">
+      <div class="seccion__cabeza">
+        <h2>Qué le podés pedir</h2>
+        <p>Todo se hace por encargo y con la temática que elijas. Los precios son de referencia: el final depende del diseño.</p>
+      </div>
+      <div class="productos">
+        <article class="producto">
+          <div class="producto__dibujo" style="--tono: var(--celeste)">
+            <svg viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="#2B1913" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+              <ellipse cx="60" cy="104" rx="44" ry="7.5" fill="#FFFFFF"/>
+              <path d="M26 58V96A34 8 0 0 0 94 96V58" fill="#F7B6D2"/>
+              <ellipse cx="60" cy="58" rx="34" ry="8" fill="#FCD3E6"/>
+              <path d="M26 58L26 61.5L29 64.8Q31.8 66 31.8 69L31.8 72.4A3.2 3.2 0 0 0 38.2 72.4L38.2 70.6Q38.2 67.6 40.7 68.1Q45.4 68.7 45.4 71.7L45.4 80.7A3.6 3.6 0 0 0 52.6 80.7L52.6 72.3Q52.6 69.3 55.1 69.4L58.1 69.5Q60.8 69.5 60.8 72.5L60.8 75.3A3.2 3.2 0 0 0 67.2 75.3L67.2 72.3Q67.2 69.3 69.7 69.2L72.7 68.9Q75.4 68.6 75.4 71.6L75.4 78A3.6 3.6 0 0 0 82.6 78L82.6 70.5Q82.6 67.5 85.1 66.9L88.1 66L91.1 64.7L94 61.5L94 58A34 8 0 0 0 26 58Z" fill="#C42D68"/>
+              <g fill="#F08DBB" stroke-width="2"><circle cx="91.4" cy="98.6" r="3.6"/><circle cx="83.6" cy="101.4" r="3.6"/><circle cx="74.6" cy="103" r="3.6"/><circle cx="65.2" cy="103.7" r="3.6"/><circle cx="54.8" cy="103.7" r="3.6"/><circle cx="45.4" cy="103" r="3.6"/><circle cx="36.4" cy="101.4" r="3.6"/><circle cx="28.6" cy="98.6" r="3.6"/></g>
+              <rect x="56.5" y="31" width="7" height="22" rx="2.5" fill="#FFFFFF"/>
+              <path d="M56.5 39l7-3.5M56.5 46l7-3.5" stroke="#C42D68" stroke-width="2.2"/>
+              <path d="M60 13c3.5 5 5 7.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-5 5-10z" fill="#FFC94A" stroke-width="2.4"/>
+            </svg>
+          </div>
+          <div class="producto__cuerpo">
+            <h3>Tortas de buttercream</h3>
+            <p>De uno a tres pisos, lisas, texturadas o con chorreado. Con cartelito, velitas o galletas arriba.</p>
+            <div class="producto__pie">
+              <p class="producto__precio numeros"><small>Desde</small>$55.000</p>
+              <a class="producto__ir" href="#arma-tu-torta">Armala acá</a>
+            </div>
+          </div>
+        </article>
+        <article class="producto">
+          <div class="producto__dibujo" style="--tono: var(--manteca)">
+            <svg viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="#2B1913" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+              <g transform="translate(46 54) rotate(-10)"><path d="M0 -31L9.4 -12.9L29.5 -9.6L15.2 4.9L18.2 25.1L0 16L-18.2 25.1L-15.2 4.9L-29.5 -9.6L-9.4 -12.9Z" fill="#F2C98A"/><path d="M0 -23.5L7.1 -9.7L22.3 -7.3L11.4 3.7L13.8 19L0 12L-13.8 19L-11.4 3.7L-22.3 -7.3L-7.1 -9.7Z" fill="#BFE2F4" stroke="none"/><g fill="#FFFFFF" stroke="none"><circle cx="-6" cy="-5" r="2.4"/><circle cx="7" cy="1" r="2.4"/><circle cx="-2" cy="8" r="2.4"/></g></g>
+              <g transform="translate(83 80) rotate(12) scale(.72)" stroke-width="4.2"><path d="M0 22C-6 16-30 2-30-12C-30-24-18-30-9-26C-4-24-1-20 0-17C1-20 4-24 9-26C18-30 30-24 30-12C30 2 6 16 0 22Z" fill="#F2C98A"/><path d="M0 22C-6 16-30 2-30-12C-30-24-18-30-9-26C-4-24-1-20 0-17C1-20 4-24 9-26C18-30 30-24 30-12C30 2 6 16 0 22Z" transform="translate(0 -1) scale(.74)" fill="#F4AED1" stroke="none"/></g>
+            </svg>
+          </div>
+          <div class="producto__cuerpo">
+            <h3>Galletas decoradas</h3>
+            <p>Con la forma y los personajes de tu temática, para la mesa o para regalar en la fiesta.</p>
+            <div class="producto__pie">
+              <p class="producto__precio numeros"><small>Desde, la docena</small>$28.000</p>
+              <a class="producto__ir" href="#mesa-dulce" data-ir-mesa="galletas">Sumalas a la mesa</a>
+            </div>
+          </div>
+        </article>
+        <article class="producto">
+          <div class="producto__dibujo" style="--tono: var(--menta)">
+            <svg viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="#2B1913" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+              <path d="M33 70H87L80 106H40Z" fill="#BFE2F4"/>
+              <path d="M45 70L48 106M56 70L57.5 106M64 70L62.5 106M75 70L72 106" stroke-width="2.3"/>
+              <rect x="28" y="58" width="64" height="17" rx="8.5" fill="#FCD3E6"/>
+              <rect x="36" y="45" width="48" height="17" rx="8.5" fill="#FCD3E6"/>
+              <rect x="45" y="32" width="30" height="16" rx="8" fill="#FCD3E6"/>
+              <path d="M64 25c2-6 6-8.5 10.5-9.5" stroke-width="2.6"/>
+              <circle cx="60" cy="27.5" r="6.5" fill="#C42D68"/>
+              <g stroke="none"><rect x="39" y="64" width="7.5" height="2.8" rx="1.4" fill="#E9B949" transform="rotate(-25 42.7 65.4)"/><rect x="58" y="66" width="7.5" height="2.8" rx="1.4" fill="#7FC1E6" transform="rotate(20 61.7 67.4)"/><rect x="74" y="62" width="7.5" height="2.8" rx="1.4" fill="#C42D68" transform="rotate(-35 77.7 63.4)"/><rect x="47" y="51" width="7.5" height="2.8" rx="1.4" fill="#7CCB9F" transform="rotate(30 50.7 52.4)"/><rect x="66" y="50" width="7.5" height="2.8" rx="1.4" fill="#E9B949" transform="rotate(-15 69.7 51.4)"/></g>
+            </svg>
+          </div>
+          <div class="producto__cuerpo">
+            <h3>Cupcakes</h3>
+            <p>Con frosting de buttercream y toppers de la temática, en los colores que elijas.</p>
+            <div class="producto__pie">
+              <p class="producto__precio numeros"><small>Desde, la docena</small>$30.000</p>
+              <a class="producto__ir" href="#mesa-dulce" data-ir-mesa="cupcakes">Sumalos a la mesa</a>
+            </div>
+          </div>
+        </article>
+        <article class="producto">
+          <div class="producto__dibujo" style="--tono: var(--lila)">
+            <svg viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="#2B1913" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+              <path d="M60 30V101"/>
+              <ellipse cx="60" cy="102" rx="44" ry="7" fill="#FFFFFF"/>
+              <g stroke-width="2.4"><rect x="20" y="91" width="18" height="7.5" rx="3.75" fill="#C9EBDA"/><rect x="20" y="82" width="18" height="7.5" rx="3.75" fill="#C9EBDA"/><rect x="21" y="88.3" width="16" height="3.4" rx="1.7" fill="#FFFFFF"/><rect x="38" y="91" width="18" height="7.5" rx="3.75" fill="#F4AED1"/><rect x="38" y="82" width="18" height="7.5" rx="3.75" fill="#F4AED1"/><rect x="39" y="88.3" width="16" height="3.4" rx="1.7" fill="#FFFFFF"/><rect x="64" y="91" width="18" height="7.5" rx="3.75" fill="#FFE6A6"/><rect x="64" y="82" width="18" height="7.5" rx="3.75" fill="#FFE6A6"/><rect x="65" y="88.3" width="16" height="3.4" rx="1.7" fill="#FFFFFF"/><rect x="82" y="91" width="18" height="7.5" rx="3.75" fill="#BFE2F4"/><rect x="82" y="82" width="18" height="7.5" rx="3.75" fill="#BFE2F4"/><rect x="83" y="88.3" width="16" height="3.4" rx="1.7" fill="#FFFFFF"/></g>
+              <ellipse cx="60" cy="63" rx="30" ry="5.5" fill="#FFFFFF"/>
+              <g stroke-width="2.4"><path d="M38 50H54L52 60H40Z" fill="#BFE2F4"/><rect x="36" y="43" width="20" height="9" rx="4.5" fill="#FCD3E6"/><rect x="40" y="37" width="12" height="8" rx="4" fill="#FCD3E6"/><circle cx="46" cy="35" r="3" fill="#C42D68"/><path d="M66 50H82L80 60H68Z" fill="#C9EBDA"/><rect x="64" y="43" width="20" height="9" rx="4.5" fill="#FFE6A6"/><rect x="68" y="37" width="12" height="8" rx="4" fill="#FFE6A6"/><circle cx="74" cy="35" r="3" fill="#C42D68"/></g>
+              <circle cx="60" cy="26" r="5" fill="#FFFFFF"/>
+            </svg>
+          </div>
+          <div class="producto__cuerpo">
+            <h3>Mesas dulces</h3>
+            <p>Torta, cupcakes, galletas, cakepops y bocaditos combinados. Calculá acá cuánto necesitás según los invitados.</p>
+            <div class="producto__pie">
+              <p class="producto__precio"><small>Se arma según</small>tus invitados</p>
+              <a class="producto__ir" href="#mesa-dulce">Calcular mi mesa</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion fondo-crema-2" id="arma-tu-torta">
+    <div class="contenedor">
+      <div class="seccion__cabeza">
+        <h2>Armá tu torta</h2>
+        <p>Elegí tamaño, sabor y decoración y mirá cómo va quedando. Después se la mandás a Laurita y ella te confirma precio y fecha.</p>
+      </div>
+      <div class="armador">
+        <aside class="vista" aria-label="Así va quedando tu torta">
+          <div class="vista__arriba">
+            <div class="vista__torta" data-vista-torta></div>
+            <div>
+              <p class="vista__titulo">Tu torta</p>
+              <p class="vista__tamano" data-vista-tamano>Dos pisos · 30 a 40 porciones</p>
+              <p class="vista__precio numeros" data-vista-precio>$139.000</p>
+              <p class="vista__nota">Precio de ejemplo</p>
+              <div class="vista__boton"><button class="boton" type="button" data-sumar-torta>Sumar al pedido</button></div>
+            </div>
+          </div>
+          <dl class="vista__lista" data-vista-lista></dl>
+          <p class="vista__aviso nota">Lo que cambies después se actualiza solo en el pedido.</p>
+        </aside>
+
+        <form class="pasos-armado" id="armador" novalidate>
+          <fieldset class="paso">
+            <legend><span class="paso__num">1</span>¿Para cuántas personas?</legend>
+            <div class="rango">
+              <div class="rango__fila"><label class="rango__valor numeros" for="a-invitados" data-invitados-valor>32 invitados</label></div>
+              <input id="a-invitados" type="range" name="invitados" min="6" max="80" step="1" value="32">
+              <div class="rango__extremos" aria-hidden="true"><span>6</span><span>80</span></div>
+              <p class="sugerencia" data-sugerencia aria-live="polite">Te alcanza con una torta de <b>dos pisos</b>.</p>
+            </div>
+          </fieldset>
+
+          <fieldset class="paso">
+            <legend><span class="paso__num">2</span>Tamaño</legend>
+            <div class="tamanos">
+              <label class="tamano"><input type="radio" name="tam" value="chica"><span class="tamano__caja"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 25V40A15 3.2 0 0 0 39 40V25"/><ellipse cx="24" cy="25" rx="15" ry="3.2"/></svg><b>Chica</b><small>1 piso · 10 a 15 porciones</small><span class="precio numeros">$55.000</span></span></label>
+              <label class="tamano"><input type="radio" name="tam" value="alta"><span class="tamano__caja"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 16V40A15 3.2 0 0 0 39 40V16"/><ellipse cx="24" cy="16" rx="15" ry="3.2"/></svg><b>Alta</b><small>1 piso alto · 20 a 25 porciones</small><span class="precio numeros">$75.000</span></span></label>
+              <label class="tamano"><input type="radio" name="tam" value="dos" checked><span class="tamano__caja"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 27V40A17 3.2 0 0 0 41 40V27"/><ellipse cx="24" cy="27" rx="17" ry="3.2"/><path d="M12 15V27A12 3.2 0 0 0 36 27V15"/><ellipse cx="24" cy="15" rx="12" ry="3.2"/></svg><b>Dos pisos</b><small>30 a 40 porciones</small><span class="precio numeros">$130.000</span></span></label>
+              <label class="tamano"><input type="radio" name="tam" value="tres"><span class="tamano__caja"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 30V40A19 3.2 0 0 0 43 40V30"/><ellipse cx="24" cy="30" rx="19" ry="3.2"/><path d="M9.5 20.5V30A14.5 3.2 0 0 0 38.5 30V20.5"/><ellipse cx="24" cy="20.5" rx="14.5" ry="3.2"/><path d="M14 11.5V20.5A10 3.2 0 0 0 34 20.5V11.5"/><ellipse cx="24" cy="11.5" rx="10" ry="3.2"/></svg><b>Tres pisos</b><small>50 a 70 porciones</small><span class="precio numeros">$210.000</span></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="paso">
+            <legend><span class="paso__num">3</span>Sabor</legend>
+            <p class="paso__sub">Bizcochuelo</p>
+            <div class="opciones">
+              <label class="opcion"><input type="radio" name="bizcochuelo" value="vainilla" checked><span>Vainilla</span></label>
+              <label class="opcion"><input type="radio" name="bizcochuelo" value="chocolate"><span>Chocolate</span></label>
+              <label class="opcion"><input type="radio" name="bizcochuelo" value="redvelvet"><span>Red velvet</span></label>
+              <label class="opcion"><input type="radio" name="bizcochuelo" value="limon"><span>Limón</span></label>
+            </div>
+            <p class="paso__sub" style="margin-top:18px">Relleno</p>
+            <div class="opciones">
+              <label class="opcion"><input type="radio" name="relleno" value="ddl" checked><span>Dulce de leche</span></label>
+              <label class="opcion"><input type="radio" name="relleno" value="chocolate"><span>Crema de chocolate</span></label>
+              <label class="opcion"><input type="radio" name="relleno" value="frutos"><span>Frutos rojos</span></label>
+              <label class="opcion"><input type="radio" name="relleno" value="avellanas"><span>Crema de avellanas</span></label>
+              <label class="opcion"><input type="radio" name="relleno" value="galletitas"><span>Crema con galletitas de chocolate</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="paso">
+            <legend><span class="paso__num">4</span>Cobertura y colores</legend>
+            <div class="opciones">
+              <label class="opcion"><input type="radio" name="cobertura" value="lisa" checked><span>Lisa</span></label>
+              <label class="opcion"><input type="radio" name="cobertura" value="texturada"><span>Texturada</span></label>
+              <label class="opcion"><input type="radio" name="cobertura" value="chorreado"><span>Con chorreado <small>+$8.000</small></span></label>
+            </div>
+            <p class="paso__sub" style="margin-top:20px">Color de la torta <span class="paso__valor" data-valor-color>Rosa</span></p>
+            <div class="muestras" role="radiogroup" aria-label="Color de la torta">
+              <label class="muestra"><input type="radio" name="color" value="rosa" aria-label="Rosa" checked><span style="--c:#F7B6D2"></span></label>
+              <label class="muestra"><input type="radio" name="color" value="celeste" aria-label="Celeste"><span style="--c:#BFE2F4"></span></label>
+              <label class="muestra"><input type="radio" name="color" value="menta" aria-label="Menta"><span style="--c:#C9EBDA"></span></label>
+              <label class="muestra"><input type="radio" name="color" value="manteca" aria-label="Manteca"><span style="--c:#FFE6A6"></span></label>
+              <label class="muestra"><input type="radio" name="color" value="lila" aria-label="Lila"><span style="--c:#DCCDF5"></span></label>
+              <label class="muestra"><input type="radio" name="color" value="durazno" aria-label="Durazno"><span style="--c:#FFCDB2"></span></label>
+              <label class="muestra"><input type="radio" name="color" value="blanco" aria-label="Blanco"><span style="--c:#FFFDF8"></span></label>
+              <label class="muestra"><input type="radio" name="color" value="chocolate" aria-label="Chocolate"><span style="--c:#8A5A44;--k:#FFFFFF"></span></label>
+            </div>
+            <p class="paso__sub" style="margin-top:20px">Color de los detalles <span class="paso__valor" data-valor-detalle>Frambuesa</span></p>
+            <div class="muestras" role="radiogroup" aria-label="Color de los detalles">
+              <label class="muestra"><input type="radio" name="detalle" value="frambuesa" aria-label="Frambuesa" checked><span style="--c:#C42D68;--k:#FFFFFF"></span></label>
+              <label class="muestra"><input type="radio" name="detalle" value="rosa" aria-label="Rosa"><span style="--c:#F08DBB"></span></label>
+              <label class="muestra"><input type="radio" name="detalle" value="celeste" aria-label="Celeste"><span style="--c:#7FC1E6"></span></label>
+              <label class="muestra"><input type="radio" name="detalle" value="dorado" aria-label="Dorado"><span style="--c:#E9B949"></span></label>
+              <label class="muestra"><input type="radio" name="detalle" value="blanco" aria-label="Blanco"><span style="--c:#FFFFFF"></span></label>
+              <label class="muestra"><input type="radio" name="detalle" value="chocolate" aria-label="Chocolate"><span style="--c:#5B3D31;--k:#FFFFFF"></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="paso">
+            <legend><span class="paso__num">5</span>Decoración</legend>
+            <div class="opciones">
+              <label class="opcion"><input type="checkbox" name="deco" value="granas" checked><span>Granas <small>+$3.000</small></span></label>
+              <label class="opcion"><input type="checkbox" name="deco" value="flores"><span>Flores de buttercream <small>+$10.000</small></span></label>
+              <label class="opcion"><input type="checkbox" name="deco" value="galletas"><span>Galletas arriba <small>+$12.000</small></span></label>
+              <label class="opcion"><input type="checkbox" name="deco" value="cartel" checked><span>Cartelito con nombre y edad <small>+$6.000</small></span></label>
+              <label class="opcion"><input type="checkbox" name="deco" value="velitas"><span>Velitas <small>+$2.500</small></span></label>
+            </div>
+            <div class="campos campos--doble campo--cartel" data-cartel>
+              <div class="campo"><label for="a-nombre">Nombre en el cartelito</label><input id="a-nombre" name="nombre" maxlength="12" autocomplete="off" placeholder="Ej.: Benja"></div>
+              <div class="campo"><label for="a-edad">Edad</label><input id="a-edad" name="edad" inputmode="numeric" maxlength="3" autocomplete="off" placeholder="Ej.: 5"></div>
+            </div>
+          </fieldset>
+
+          <fieldset class="paso">
+            <legend><span class="paso__num">6</span>Temática</legend>
+            <div class="campo"><label for="a-tematica">¿De qué es la fiesta?</label><input id="a-tematica" name="tematica" maxlength="80" autocomplete="off" placeholder="Ej.: osito y miel, fútbol, sirenas, unicornios"></div>
+            <label class="tilde"><input type="checkbox" name="invitacion">Le mando la invitación o una foto de referencia por WhatsApp</label>
+          </fieldset>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="mesa-dulce">
+    <div class="contenedor">
+      <div class="seccion__cabeza">
+        <h2>Calculá tu mesa dulce</h2>
+        <p>Poné cuántos invitados son y elegí qué querés en la mesa. Calculamos unas tres unidades por persona y después podés cambiar las cantidades.</p>
+      </div>
+      <div class="mesa" id="mesa">
+        <div class="mesa__panel">
+          <div class="rango">
+            <div class="rango__fila"><label class="rango__valor numeros" for="m-invitados" data-mesa-invitados>30 invitados</label></div>
+            <input id="m-invitados" type="range" name="invitados" min="10" max="120" step="1" value="30">
+            <div class="rango__extremos" aria-hidden="true"><span>10</span><span>120</span></div>
+          </div>
+          <div class="mesa__total" aria-live="polite">
+            <span data-mesa-unidades>9 docenas · 108 unidades</span>
+            <strong class="numeros" data-mesa-precio>$201.000</strong>
+            <span data-mesa-rinde>Unas 3,6 unidades por invitado</span>
+          </div>
+          <button class="boton boton--ancho" type="button" data-sumar-mesa>Sumar la mesa al pedido</button>
+          <p class="nota">Precios por docena, de ejemplo.</p>
+        </div>
+        <div class="mesa__items">
+          <div class="item" data-item="cupcakes">
+            <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#2B1913" stroke-width="2" stroke-linejoin="round"><path d="M12 22H28L26 34H14Z" fill="#BFE2F4"/><rect x="9.5" y="15" width="21" height="9" rx="4.5" fill="#FCD3E6"/><rect x="13.5" y="9" width="13" height="8" rx="4" fill="#FCD3E6"/><circle cx="20" cy="7.5" r="2.8" fill="#C42D68"/></svg>
+            <label class="item__nombre"><input type="checkbox" name="mesa" value="cupcakes">Cupcakes</label>
+            <span class="item__precio numeros">$30.000 la docena</span>
+            <div class="contador"><button type="button" data-menos aria-label="Una docena menos de cupcakes">−</button><output class="numeros" data-cant>0 docenas</output><button type="button" data-mas aria-label="Una docena más de cupcakes">+</button></div>
+          </div>
+          <div class="item" data-item="galletas">
+            <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#2B1913" stroke-width="2" stroke-linejoin="round"><path d="M20 6L24.5 14.9L34.3 16.4L27.2 23.3L28.8 33.1L20 28.6L11.2 33.1L12.8 23.3L5.7 16.4L15.5 14.9Z" fill="#F2C98A"/><path d="M20 10.5L23.2 16.6L30 17.8L25.1 22.7L26.2 29.5L20 26.4L13.8 29.5L14.9 22.7L10 17.8L16.8 16.6Z" fill="#F4AED1" stroke="none"/></svg>
+            <label class="item__nombre"><input type="checkbox" name="mesa" value="galletas">Galletas decoradas</label>
+            <span class="item__precio numeros">$28.000 la docena</span>
+            <div class="contador"><button type="button" data-menos aria-label="Una docena menos de galletas decoradas">−</button><output class="numeros" data-cant>0 docenas</output><button type="button" data-mas aria-label="Una docena más de galletas decoradas">+</button></div>
+          </div>
+          <div class="item" data-item="cakepops">
+            <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#2B1913" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M20 23V36"/><circle cx="20" cy="15" r="9" fill="#DCCDF5"/><path d="M12.5 12.5c2.5 2 4.5-1 7.5.8s5-1.2 7.5.6" stroke="#C42D68" stroke-width="2.2"/></svg>
+            <label class="item__nombre"><input type="checkbox" name="mesa" value="cakepops">Cakepops</label>
+            <span class="item__precio numeros">$24.000 la docena</span>
+            <div class="contador"><button type="button" data-menos aria-label="Una docena menos de cakepops">−</button><output class="numeros" data-cant>0 docenas</output><button type="button" data-mas aria-label="Una docena más de cakepops">+</button></div>
+          </div>
+          <div class="item" data-item="alfajorcitos">
+            <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#2B1913" stroke-width="2" stroke-linejoin="round"><rect x="7" y="22" width="26" height="8" rx="4" fill="#FBEBD0"/><rect x="7" y="11" width="26" height="8" rx="4" fill="#FBEBD0"/><rect x="8" y="17.6" width="24" height="5.4" rx="2.7" fill="#B9764A"/><g fill="#FFFFFF" stroke="none"><circle cx="9" cy="20.3" r="1.2"/><circle cx="31" cy="20.3" r="1.2"/></g></svg>
+            <label class="item__nombre"><input type="checkbox" name="mesa" value="alfajorcitos">Alfajorcitos de maicena</label>
+            <span class="item__precio numeros">$9.000 la docena</span>
+            <div class="contador"><button type="button" data-menos aria-label="Una docena menos de alfajorcitos de maicena">−</button><output class="numeros" data-cant>0 docenas</output><button type="button" data-mas aria-label="Una docena más de alfajorcitos de maicena">+</button></div>
+          </div>
+          <div class="item" data-item="vasitos">
+            <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#2B1913" stroke-width="2" stroke-linejoin="round"><path d="M12.4 24.5H27.6L26.9 34H13.1Z" fill="#8A5A44" stroke="none"/><path d="M12 19H28L27.6 24.5H12.4Z" fill="#FFF3D6" stroke="none"/><path d="M11.6 14.5H28.4L28 19H12Z" fill="#F7B6D2" stroke="none"/><path d="M11 10H29L27 34H13Z"/><circle cx="20" cy="10" r="3" fill="#C42D68"/></svg>
+            <label class="item__nombre"><input type="checkbox" name="mesa" value="vasitos">Vasitos de postre</label>
+            <span class="item__precio numeros">$26.000 la docena</span>
+            <div class="contador"><button type="button" data-menos aria-label="Una docena menos de vasitos de postre">−</button><output class="numeros" data-cant>0 docenas</output><button type="button" data-mas aria-label="Una docena más de vasitos de postre">+</button></div>
+          </div>
+          <div class="item" data-item="brownies">
+            <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#2B1913" stroke-width="2" stroke-linejoin="round"><path d="M7 17L20 12L33 17V28L20 33L7 28Z" fill="#6E4636"/><path d="M7 17L20 12L33 17L20 22Z" fill="#8A5A44"/><path d="M20 22V33"/><g fill="#FFFFFF" stroke="none"><circle cx="17" cy="16.5" r="1.1"/><circle cx="22.5" cy="15.5" r="1.1"/><circle cx="20.5" cy="18.8" r="1.1"/></g></svg>
+            <label class="item__nombre"><input type="checkbox" name="mesa" value="brownies">Bocaditos de brownie</label>
+            <span class="item__precio numeros">$18.000 la docena</span>
+            <div class="contador"><button type="button" data-menos aria-label="Una docena menos de bocaditos de brownie">−</button><output class="numeros" data-cant>0 docenas</output><button type="button" data-mas aria-label="Una docena más de bocaditos de brownie">+</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion fondo-rosa" id="tu-pedido">
+    <div class="contenedor">
+      <div class="seccion__cabeza">
+        <h2>Tu pedido</h2>
+        <p>Revisalo, completá tus datos y mandáselo por WhatsApp. Laurita te responde si tiene la fecha libre y cuánto sale el diseño final.</p>
+      </div>
+      <div class="pedido">
+        <div class="ticket-sombra">
+          <div class="ticket">
+            <div class="ticket__cabeza">
+              <span class="ticket__marca">Pedido para Laurita</span>
+              <span class="ticket__fecha" data-ticket-fecha>Fecha de la fiesta a definir</span>
+            </div>
+            <ul class="ticket__lineas" data-lineas aria-live="polite"></ul>
+            <p class="ticket__vacio" data-vacio>Todavía no sumaste nada. <a href="#arma-tu-torta">Armá tu torta</a> o <a href="#mesa-dulce">calculá tu mesa dulce</a> y aparece acá.</p>
+            <div class="ticket__total" data-total-fila hidden><span>Total estimado</span><strong class="numeros" data-total>$0</strong></div>
+            <div class="ticket__pie">
+              <p class="nota">Precios de ejemplo. Laurita te confirma el precio final según el diseño.</p>
+              <button class="enlace" type="button" data-vaciar hidden>Vaciar pedido</button>
+            </div>
+          </div>
+        </div>
+        <form class="datos" data-datos novalidate>
+          <h3>Tus datos</h3>
+          <div class="campo"><label for="p-nombre">Tu nombre</label><input id="p-nombre" name="nombre" maxlength="40" autocomplete="given-name"></div>
+          <div class="campo">
+            <label for="p-fecha">Fecha de la fiesta</label>
+            <input id="p-fecha" name="fecha" type="date" aria-describedby="p-fecha-ayuda">
+            <small id="p-fecha-ayuda" data-fecha-ayuda>Pedí con una semana de anticipación; en diciembre, con diez días.</small>
+          </div>
+          <fieldset class="campo">
+            <legend>¿Cómo lo recibís?</legend>
+            <div class="opciones">
+              <label class="opcion"><input type="radio" name="entrega" value="retiro" checked><span>Lo retiro</span></label>
+              <label class="opcion"><input type="radio" name="entrega" value="envio"><span>Envío a domicilio</span></label>
+            </div>
+          </fieldset>
+          <div class="campo" data-barrio hidden><label for="p-barrio">Barrio</label><input id="p-barrio" name="barrio" maxlength="40" autocomplete="address-level3" placeholder="Ej.: Caballito"></div>
+          <div class="campo"><label for="p-comentarios">Comentarios</label><textarea id="p-comentarios" name="comentarios" maxlength="400" placeholder="Alergias, horario de la fiesta, colores de la invitación"></textarea></div>
+          <button class="boton boton--wa boton--ancho" type="submit"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Mandar pedido por WhatsApp</button>
+          <p class="nota">Se abre WhatsApp con el pedido escrito. Lo revisás y lo mandás vos.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="como" id="como-pedir">
+    <div class="contenedor">
+      <div class="seccion__cabeza">
+        <h2>Así se encarga una torta</h2>
+        <p>Todo se arregla por WhatsApp, con Laurita del otro lado.</p>
+      </div>
+      <ol class="pasos">
+        <li><span class="pasos__num">1</span><h3>Le contás la idea</h3><p>Temática, fecha y para cuántos es. Si ya tenés la invitación, mandásela: de ahí salen los colores.</p></li>
+        <li><span class="pasos__num">2</span><h3>Te pasa el presupuesto</h3><p>Con el diseño charlado te dice el precio final y qué incluye.</p></li>
+        <li><span class="pasos__num">3</span><h3>Reservás con una seña</h3><p>Con el 50 % la fecha queda tomada. Conviene pedir con una semana de anticipación; en diciembre, con diez días.</p></li>
+        <li><span class="pasos__num">4</span><h3>Retirás o te la llevan</h3><p>Se coordina el retiro o el envío según tu barrio, en el horario que te quede cómodo.</p></li>
+      </ol>
+      <p class="como__nota">La seña y la anticipación son valores de ejemplo de esta muestra.</p>
+    </div>
+  </section>
+
+  <section class="seccion" id="laurita">
+    <div class="contenedor laurita__grid">
+      <div class="laurita__foto">
+        <svg viewBox="0 0 400 400" aria-hidden="true"><path d="M200 16A21.4 21.4 0 0 1 240.9 20.6A21.4 21.4 0 0 1 279.8 34.2A21.4 21.4 0 0 1 314.7 56.1A21.4 21.4 0 0 1 343.9 85.3A21.4 21.4 0 0 1 365.8 120.2A21.4 21.4 0 0 1 379.4 159.1A21.4 21.4 0 0 1 384 200A21.4 21.4 0 0 1 379.4 240.9A21.4 21.4 0 0 1 365.8 279.8A21.4 21.4 0 0 1 343.9 314.7A21.4 21.4 0 0 1 314.7 343.9A21.4 21.4 0 0 1 279.8 365.8A21.4 21.4 0 0 1 240.9 379.4A21.4 21.4 0 0 1 200 384A21.4 21.4 0 0 1 159.1 379.4A21.4 21.4 0 0 1 120.2 365.8A21.4 21.4 0 0 1 85.3 343.9A21.4 21.4 0 0 1 56.1 314.7A21.4 21.4 0 0 1 34.2 279.8A21.4 21.4 0 0 1 20.6 240.9A21.4 21.4 0 0 1 16 200A21.4 21.4 0 0 1 20.6 159.1A21.4 21.4 0 0 1 34.2 120.2A21.4 21.4 0 0 1 56.1 85.3A21.4 21.4 0 0 1 85.3 56.1A21.4 21.4 0 0 1 120.2 34.2A21.4 21.4 0 0 1 159.1 20.6A21.4 21.4 0 0 1 200 16Z" fill="#F4AED1" stroke="#2B1913" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="laurita__circulo"><img src="img/laurita-640.webp" width="359" height="359" alt="Laurita sonriendo junto a una mesa dulce con globos y un fondo a rayas" loading="lazy"></div>
+        <span class="laurita__etiqueta">Laurita</span>
+      </div>
+      <div class="laurita__texto">
+        <h2>Quién hace tu torta</h2>
+        <p>Laurita. Arma cada pedido a partir de la temática que le pasás: los colores de la invitación, el personaje, el nombre de quien cumple. Hace tortas de buttercream, galletas decoradas, cupcakes y mesas dulces completas.</p>
+        <p>En Instagram la siguen más de 54 mil personas y ahí muestra las mesas que va armando. Es la mejor forma de ver cómo trabaja antes de encargarle la tuya.</p>
+        <a class="boton boton--claro" href="https://www.instagram.com/lapasteleria.delaurita/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg>Ver su Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion fondo-crema-2" id="de-cerca">
+    <div class="contenedor">
+      <div class="seccion__cabeza">
+        <h2>Una mesa de Laurita, de cerca</h2>
+        <p>Galletas, cupcakes y bocaditos de una mesa con temática de osito y miel.</p>
+      </div>
+      <div class="galeria">
+        <figure class="polaroid g1"><img src="img/galletas-osito-640.webp" width="372" height="495" alt="Galleta decorada de un osito abrazando un tarro de miel, al lado de un cupcake" loading="lazy"><figcaption>El osito con su tarro de miel</figcaption></figure>
+        <figure class="polaroid g2"><img src="img/galletas-colmena-640.webp" width="369" height="515" alt="Galleta en forma de colmena con una abejita, delante de un cupcake" loading="lazy"><figcaption>La colmena con su abejita</figcaption></figure>
+        <figure class="polaroid g3"><img src="img/cupcakes-abejas-640.webp" width="360" height="200" alt="Bocaditos decorados con abejas de azúcar y un tarro de miel" loading="lazy"><figcaption>Abejas y tarro de miel</figcaption></figure>
+        <a class="ig-tarjeta" href="https://www.instagram.com/lapasteleria.delaurita/" target="_blank" rel="noopener">
+          <svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg>
+          <strong>Hay muchas más mesas en su Instagram</strong>
+          <span>@lapasteleria.delaurita · 54 mil seguidores</span>
+          <em>Ver publicaciones</em>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="preguntas">
+    <div class="contenedor">
+      <div class="seccion__cabeza seccion__cabeza--centro">
+        <h2>Preguntas frecuentes</h2>
+        <p>Lo que más se consulta antes de encargar.</p>
+      </div>
+      <div class="preguntas">
+        <details class="pregunta"><summary>¿Con cuánta anticipación tengo que pedir?</summary><p class="pregunta__resp">Una semana antes para tortas y mesas dulces; en diciembre, diez días. Si tu fiesta es antes, escribile igual: a veces le queda lugar.</p></details>
+        <details class="pregunta"><summary>¿Cómo se reserva la fecha?</summary><p class="pregunta__resp">Con una seña del 50 %. El resto se paga cuando retirás o cuando te llega el pedido.</p></details>
+        <details class="pregunta"><summary>¿Hacen envíos?</summary><p class="pregunta__resp">Se coordina según tu barrio: podés retirar o pedir envío, con un costo que depende de la zona.</p></details>
+        <details class="pregunta"><summary>¿Cómo guardo una torta de buttercream?</summary><p class="pregunta__resp">En la heladera, y sacala una hora antes de cortarla para que la crema esté suave. Que no le dé el sol ni quede en un lugar caluroso.</p></details>
+        <details class="pregunta"><summary>¿Hace temáticas que no están en la página?</summary><p class="pregunta__resp">Sí. La temática la elegís vos: personajes, deportes, colores, lo que diga la invitación. Mandale una foto de referencia y lo charlan.</p></details>
+        <details class="pregunta"><summary>¿Tiene opciones sin TACC o sin lactosa?</summary><p class="pregunta__resp">Consultale antes de encargar contándole qué necesitás, y te dice qué puede hacer.</p></details>
+        <details class="pregunta"><summary>¿Puedo pedir solo galletas o cupcakes?</summary><p class="pregunta__resp">Sí, se piden por docena. Con la calculadora de mesa dulce ves cuántas docenas te hacen falta.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion final">
+    <div class="contenedor">
+      <div class="final__caja">
+        <div>
+          <h2>¿Cuándo es la fiesta?</h2>
+          <p>Fijate si Laurita tiene la fecha libre. Te responde por WhatsApp.</p>
+        </div>
+        <form class="final__form" data-consulta novalidate>
+          <label class="solo-lector" for="c-fecha">Fecha de la fiesta</label>
+          <input id="c-fecha" name="fecha" type="date">
+          <button class="boton boton--wa" type="submit"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Consultar la fecha</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <div class="pie__grid">
+      <div>
+        <a class="marca" href="#inicio" aria-label="La Pastelería de Laurita, ir al inicio">
+          <svg class="marca__icono" aria-hidden="true"><use href="#i-roseta"/></svg>
+          <span class="marca__texto"><span class="marca__chico">La Pastelería de</span><span class="marca__nombre">Laurita</span></span>
+        </a>
+        <p>Pastelería temática y creativa. Tortas de buttercream, galletas, cupcakes y mesas dulces por encargo en CABA.</p>
+      </div>
+      <div>
+        <h2 class="pie__titulo">Pedidos</h2>
+        <ul>
+          <li><a href="https://wa.me/5491126447641?text=Hola%20Laurita%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina.%20Quer%C3%ADa%20consultarte%20por%20una%20torta." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>11 2644-7641</a></li>
+          <li><a href="https://www.instagram.com/lapasteleria.delaurita/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg>@lapasteleria.delaurita</a></li>
+          <li><span><svg class="ico" aria-hidden="true"><use href="#i-reloj"/></svg>Atiende de 9 a 20 h</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="pie__titulo">En esta página</h2>
+        <ul>
+          <li><a href="#arma-tu-torta">Armá tu torta</a></li>
+          <li><a href="#mesa-dulce">Mesa dulce</a></li>
+          <li><a href="#como-pedir">Cómo pedir</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="pie__legal">© 2026 La Pastelería de Laurita. Precios de referencia: el valor final lo confirma Laurita según el diseño.</p>
+  </div>
+</footer>
+
+<div class="barra" data-barra>
+  <div class="barra__texto" data-barra-texto><b>Tortas temáticas</b><small>Pedidos por WhatsApp</small></div>
+  <a class="boton" href="#arma-tu-torta" data-barra-boton>Armar mi torta</a>
+  <a class="barra__wa" href="https://wa.me/5491126447641?text=Hola%20Laurita%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina.%20Quer%C3%ADa%20consultarte%20por%20una%20torta." target="_blank" rel="noopener" aria-label="Escribirle a Laurita por WhatsApp"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></a>
+</div>
+<a class="wa-flotante" href="https://wa.me/5491126447641?text=Hola%20Laurita%2C%20te%20escribo%20desde%20tu%20p%C3%A1gina.%20Quer%C3%ADa%20consultarte%20por%20una%20torta." target="_blank" rel="noopener" aria-label="Escribirle a Laurita por WhatsApp"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></a>
+<div class="aviso" role="status" aria-live="polite" data-aviso></div>
+<canvas class="lienzo-granas" aria-hidden="true"></canvas>
+
+<script>
+(function () {
+  'use strict';
+
+  var WA = '5491126447641';
+  var CLAVE = 'laurita:pedido:v1';
+  var TRAZO = '#2B1913';
+  var reducido = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var pesos = function (n) { return '$' + Math.round(n).toLocaleString('es-AR'); };
+  var limitar = function (v, a, b) { return Math.min(b, Math.max(a, v)); };
+  var r1 = function (v) { return Math.round(v * 10) / 10; };
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  /* ---------- Datos (precios de ejemplo) ---------- */
+  var TAMANOS = {
+    chica: { n: 'Chica', d: 'chica de un piso', porciones: '10 a 15 porciones', max: 15, precio: 55000, pisos: [[192, 112]] },
+    alta: { n: 'Alta', d: 'alta de un piso', porciones: '20 a 25 porciones', max: 25, precio: 75000, pisos: [[192, 150]] },
+    dos: { n: 'Dos pisos', d: 'de dos pisos', porciones: '30 a 40 porciones', max: 40, precio: 130000, pisos: [[234, 104], [164, 90]] },
+    tres: { n: 'Tres pisos', d: 'de tres pisos', porciones: '50 a 70 porciones', max: 80, precio: 210000, pisos: [[254, 82], [194, 76], [136, 68]] }
+  };
+  var ORDEN_TAMANOS = ['chica', 'alta', 'dos', 'tres'];
+  var BIZCOCHUELOS = { vainilla: 'Vainilla', chocolate: 'Chocolate', redvelvet: 'Red velvet', limon: 'Limón' };
+  var RELLENOS = { ddl: 'Dulce de leche', chocolate: 'Crema de chocolate', frutos: 'Frutos rojos', avellanas: 'Crema de avellanas', galletitas: 'Crema con galletitas de chocolate' };
+  var COBERTURAS = { lisa: { n: 'Lisa', p: 0 }, texturada: { n: 'Texturada', p: 0 }, chorreado: { n: 'Con chorreado', p: 8000 } };
+  var COLORES = { rosa: { n: 'Rosa', c: '#F7B6D2' }, celeste: { n: 'Celeste', c: '#BFE2F4' }, menta: { n: 'Menta', c: '#C9EBDA' }, manteca: { n: 'Manteca', c: '#FFE6A6' }, lila: { n: 'Lila', c: '#DCCDF5' }, durazno: { n: 'Durazno', c: '#FFCDB2' }, blanco: { n: 'Blanco', c: '#FFFDF8' }, chocolate: { n: 'Chocolate', c: '#8A5A44' } };
+  var DETALLES = { frambuesa: { n: 'Frambuesa', c: '#C42D68', t: '#C42D68' }, rosa: { n: 'Rosa', c: '#F08DBB', t: '#C42D68' }, celeste: { n: 'Celeste', c: '#7FC1E6', t: '#2C7FB0' }, dorado: { n: 'Dorado', c: '#E9B949', t: '#A77714' }, blanco: { n: 'Blanco', c: '#FFFFFF', t: '#C42D68' }, chocolate: { n: 'Chocolate', c: '#5B3D31', t: '#5B3D31' } };
+  var DECOS = { granas: { n: 'Granas', p: 3000 }, flores: { n: 'Flores de buttercream', p: 10000 }, galletas: { n: 'Galletas arriba', p: 12000 }, cartel: { n: 'Cartelito con nombre y edad', p: 6000 }, velitas: { n: 'Velitas', p: 2500 } };
+  var ORDEN_DECOS = ['granas', 'flores', 'galletas', 'cartel', 'velitas'];
+  var MESA = { cupcakes: { n: 'Cupcakes', p: 30000 }, galletas: { n: 'Galletas decoradas', p: 28000 }, cakepops: { n: 'Cakepops', p: 24000 }, alfajorcitos: { n: 'Alfajorcitos de maicena', p: 9000 }, vasitos: { n: 'Vasitos de postre', p: 26000 }, brownies: { n: 'Bocaditos de brownie', p: 18000 } };
+  var ORDEN_MESA = ['cupcakes', 'galletas', 'cakepops', 'alfajorcitos', 'vasitos', 'brownies'];
+  var GRANAS = ['#C42D68', '#7FC1E6', '#E9B949', '#7CCB9F', '#FFFFFF', '#A98BE6', '#F08DBB'];
+  var PRESETS = [
+    { n: 'Osito y miel', torta: { tam: 'dos', bizcochuelo: 'vainilla', relleno: 'ddl', cobertura: 'chorreado', color: 'manteca', detalle: 'dorado', deco: ['galletas', 'cartel'], nombre: 'Benja', edad: '1', tematica: 'Osito y miel' } },
+    { n: 'Rosa con granas', torta: { tam: 'alta', bizcochuelo: 'chocolate', relleno: 'frutos', cobertura: 'lisa', color: 'rosa', detalle: 'frambuesa', deco: ['granas', 'cartel', 'velitas'], nombre: 'Mía', edad: '5', tematica: '' } },
+    { n: 'Jardín de flores', torta: { tam: 'tres', bizcochuelo: 'limon', relleno: 'frutos', cobertura: 'texturada', color: 'menta', detalle: 'rosa', deco: ['flores'], nombre: '', edad: '', tematica: 'Jardín de flores' } },
+    { n: 'Celeste con chocolate', torta: { tam: 'chica', bizcochuelo: 'chocolate', relleno: 'avellanas', cobertura: 'chorreado', color: 'celeste', detalle: 'chocolate', deco: ['granas', 'galletas', 'velitas'], nombre: '', edad: '', tematica: '' } }
+  ];
+
+  /* ---------- Motor de dibujo de la torta ---------- */
+  function hexRgb(h) { var n = parseInt(h.slice(1), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; }
+  function mezclar(a, b, t) { var A = hexRgb(a), B = hexRgb(b); return '#' + A.map(function (v, i) { return Math.round(v + (B[i] - v) * t).toString(16).padStart(2, '0'); }).join(''); }
+  function hash(str) { var h = 2166136261; for (var i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+  function azar(semilla) { var s = (semilla >>> 0) || 1; return function () { s ^= s << 13; s ^= s >>> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; }; }
+
+  function arcoPuntos(cx, cy, rx, ry, paso) {
+    var m = 160, pts = [[cx + rx, cy]], acum = [0], k, a, p, q;
+    for (k = 1; k <= m; k++) { a = Math.PI * k / m; p = [cx + rx * Math.cos(a), cy + ry * Math.sin(a)]; q = pts[k - 1]; acum.push(acum[k - 1] + Math.hypot(p[0] - q[0], p[1] - q[1])); pts.push(p); }
+    var total = acum[m], n = Math.max(4, Math.round(total / paso)), res = [], j = 0;
+    for (var i = 0; i <= n; i++) {
+      var obj = total * i / n;
+      while (j < m - 1 && acum[j + 1] < obj) j++;
+      var tramo = (acum[j + 1] - acum[j]) || 1, u = limitar((obj - acum[j]) / tramo, 0, 1);
+      res.push([pts[j][0] + (pts[j + 1][0] - pts[j][0]) * u, pts[j][1] + (pts[j + 1][1] - pts[j][1]) * u]);
+    }
+    return res;
+  }
+
+  function cuerpoPath(p) {
+    return 'M' + r1(p.x0) + ' ' + r1(p.yt) + 'V' + r1(p.yb) + 'A' + r1(p.rx) + ' ' + r1(p.ry) + ' 0 0 0 ' + r1(p.x1) + ' ' + r1(p.yb) + 'V' + r1(p.yt) + 'A' + r1(p.rx) + ' ' + r1(p.ry) + ' 0 0 0 ' + r1(p.x0) + ' ' + r1(p.yt) + 'Z';
+  }
+
+  function goteoPath(p, rnd) {
+    var CX = 180, rx = p.rx, ry = p.ry, yt = p.yt, x0 = CX - rx, x1 = CX + rx, banda = 6.5, paso = 4;
+    var ya = function (x) { var u = (x - CX) / rx; return yt + ry * Math.sqrt(Math.max(0, 1 - u * u)) + banda; };
+    var gotas = [], x = x0 + 8 + rnd() * 6;
+    while (x < x1 - 18) {
+      var dw = 4.2 + rnd() * 2.6, centro = 1 - Math.abs((x + dw - CX) / rx);
+      gotas.push([x + dw, dw, dw + 6 + rnd() * (8 + 26 * centro)]);
+      x += dw * 2 + 7 + rnd() * 15;
+    }
+    var d = 'M' + r1(x0) + ' ' + r1(yt) + 'L' + r1(x0) + ' ' + r1(ya(x0)), cur = x0, xx;
+    gotas.forEach(function (g) {
+      var a = g[0] - g[1], b = g[0] + g[1], fin = Math.max(ya(a), ya(b)) + g[2];
+      for (xx = cur + paso; xx < a - 3; xx += paso) d += 'L' + r1(xx) + ' ' + r1(ya(xx));
+      d += 'Q' + r1(a) + ' ' + r1(ya(a)) + ' ' + r1(a) + ' ' + r1(ya(a) + 3.5) + 'L' + r1(a) + ' ' + r1(fin - g[1]) + 'A' + r1(g[1]) + ' ' + r1(g[1]) + ' 0 0 0 ' + r1(b) + ' ' + r1(fin - g[1]) + 'L' + r1(b) + ' ' + r1(ya(b) + 3.5) + 'Q' + r1(b) + ' ' + r1(ya(b)) + ' ' + r1(b + 3) + ' ' + r1(ya(b + 3));
+      cur = b + 3;
+    });
+    for (xx = cur + paso; xx < x1; xx += paso) d += 'L' + r1(xx) + ' ' + r1(ya(xx));
+    return d + 'L' + r1(x1) + ' ' + r1(ya(x1)) + 'L' + r1(x1) + ' ' + r1(yt) + 'A' + r1(rx) + ' ' + r1(ry) + ' 0 0 0 ' + r1(x0) + ' ' + r1(yt) + 'Z';
+  }
+
+  function grana(x, y, ang, color) {
+    return '<rect x="-3.8" y="-1.3" width="7.6" height="2.6" rx="1.3" fill="' + color + '" transform="translate(' + r1(x) + ' ' + r1(y) + ') rotate(' + Math.round(ang) + ')"/>';
+  }
+
+  function roseta(x, y, r, color, giro, G) {
+    var d = '', n = 34, vueltas = 2.3;
+    for (var k = 0; k <= n; k++) {
+      var t = k / n, a = giro + t * vueltas * 2 * Math.PI, rr = r * 0.74 * t;
+      d += (k ? 'L' : 'M') + r1(x + rr * Math.cos(a)) + ' ' + r1(y + rr * Math.sin(a) * 0.86);
+    }
+    return '<circle cx="' + r1(x) + '" cy="' + r1(y) + '" r="' + r1(r) + '" fill="' + color + '" stroke="' + TRAZO + '" stroke-width="' + r1(G * 0.8) + '"/>' +
+      '<path d="' + d + '" fill="none" stroke="' + mezclar(color, TRAZO, 0.32) + '" stroke-width="' + r1(G * 0.55) + '" stroke-linecap="round" stroke-linejoin="round"/>';
+  }
+
+  function hoja(x, y, ang, G) {
+    return '<path d="M0 0q8-8 17-2q-8 8-17 2z" transform="translate(' + r1(x) + ' ' + r1(y) + ') rotate(' + ang + ')" fill="#8FD1B0" stroke="' + TRAZO + '" stroke-width="' + r1(G * 0.65) + '" stroke-linejoin="round"/>';
+  }
+
+  var ESTRELLA = 'M0 -31L9.4 -12.9L29.5 -9.6L15.2 4.9L18.2 25.1L0 16L-18.2 25.1L-15.2 4.9L-29.5 -9.6L-9.4 -12.9Z';
+  var ESTRELLA_GLASE = 'M0 -23.5L7.1 -9.7L22.3 -7.3L11.4 3.7L13.8 19L0 12L-13.8 19L-11.4 3.7L-22.3 -7.3L-7.1 -9.7Z';
+  var CORAZON = 'M0 22C-6 16-30 2-30-12C-30-24-18-30-9-26C-4-24-1-20 0-17C1-20 4-24 9-26C18-30 30-24 30-12C30 2 6 16 0 22Z';
+
+  function galleta(x, base, alto, forma, glase, G) {
+    var cy = base - alto - 14, e = 0.6;
+    var s = '<rect x="' + r1(x - 2) + '" y="' + r1(cy) + '" width="4" height="' + r1(alto + 14) + '" rx="2" fill="#FFFFFF" stroke="' + TRAZO + '" stroke-width="' + r1(G * 0.7) + '"/>';
+    s += '<g transform="translate(' + r1(x) + ' ' + r1(cy) + ') scale(' + e + ')" stroke="' + TRAZO + '" stroke-width="' + r1(G / e) + '" stroke-linejoin="round">';
+    if (forma === 'estrella') {
+      s += '<path d="' + ESTRELLA + '" fill="#F2C98A"/><path d="' + ESTRELLA_GLASE + '" fill="' + glase + '" stroke="none"/><g fill="#FFFFFF" stroke="none"><circle cx="-6" cy="-5" r="2.6"/><circle cx="7" cy="1" r="2.6"/><circle cx="-2" cy="8" r="2.6"/></g>';
+    } else {
+      s += '<path d="' + CORAZON + '" fill="#F2C98A"/><path d="' + CORAZON + '" transform="translate(0 -1) scale(.74)" fill="' + mezclar(glase, '#FFFFFF', 0.3) + '" stroke="none"/>';
+    }
+    return s + '</g>';
+  }
+
+  function velas(cx, base, n, color, G, h) {
+    var s = '';
+    for (var k = 0; k < n; k++) {
+      var x = cx + (k - (n - 1) / 2) * 17;
+      s += '<path d="M' + r1(x) + ' ' + r1(base - h) + 'v-5" stroke="' + TRAZO + '" stroke-width="' + r1(G * 0.6) + '" stroke-linecap="round"/>';
+      s += '<rect x="' + r1(x - 3.4) + '" y="' + r1(base - h) + '" width="6.8" height="' + h + '" rx="2.4" fill="#FFFFFF" stroke="' + TRAZO + '" stroke-width="' + r1(G * 0.75) + '"/>';
+      for (var j = 0; j < 3; j++) s += '<path d="M' + r1(x - 2.6) + ' ' + r1(base - h + 9 + j * 8) + 'l5.2 -3.4" stroke="' + color + '" stroke-width="2.6" stroke-linecap="round"/>';
+      s += '<path class="llama" d="M' + r1(x) + ' ' + r1(base - h - 22) + 'c4 6 6 9 6 12a6 6 0 0 1-12 0c0-3 2-6 6-12z" fill="#FFC94A" stroke="' + TRAZO + '" stroke-width="' + r1(G * 0.6) + '" stroke-linejoin="round"/>';
+    }
+    return s;
+  }
+
+  function textoCartel(t) { var txt = (String(t.nombre || '').trim() + ' ' + String(t.edad || '').trim()).trim(); return txt || 'Feliz cumple'; }
+
+  function cartel(cx, base, texto, color, palo, G) {
+    var alto = 38, ancho = limitar(texto.length * 12.5 + 40, 84, 176), top = base - palo - alto;
+    var s = '';
+    [cx - ancho / 2 + 16, cx + ancho / 2 - 20].forEach(function (x) { s += '<rect x="' + r1(x) + '" y="' + r1(top + alto - 6) + '" width="4" height="' + r1(palo + 6) + '" rx="2" fill="#FFFFFF" stroke="' + TRAZO + '" stroke-width="' + r1(G * 0.7) + '"/>'; });
+    s += '<rect x="' + r1(cx - ancho / 2) + '" y="' + r1(top) + '" width="' + r1(ancho) + '" height="' + alto + '" rx="' + alto / 2 + '" fill="#FFFFFF" stroke="' + TRAZO + '" stroke-width="' + r1(G) + '"/>';
+    var ajuste = texto.length * 11.6 > ancho - 26 ? ' textLength="' + r1(ancho - 26) + '" lengthAdjust="spacingAndGlyphs"' : '';
+    s += '<text x="' + cx + '" y="' + r1(top + alto / 2 + 1) + '" text-anchor="middle" dominant-baseline="central" font-family="Caprasimo, \'Cooper Black\', Georgia, serif" font-size="20" fill="' + color + '"' + ajuste + '>' + esc(texto) + '</text>';
+    return s;
+  }
+
+  function describirTorta(t) {
+    var partes = ['Torta ' + TAMANOS[t.tam].d, 'color ' + COLORES[t.color].n.toLowerCase(), 'cobertura ' + COBERTURAS[t.cobertura].n.toLowerCase()];
+    if (t.deco.length) partes.push('con ' + t.deco.map(function (d) { return DECOS[d].n.toLowerCase(); }).join(', '));
+    return partes.join(', ');
+  }
+
+  function tortaSVG(cfg, op) {
+    op = op || {};
+    var tam = TAMANOS[cfg.tam] || TAMANOS.chica;
+    var base = (COLORES[cfg.color] || COLORES.rosa).c;
+    var detalle = DETALLES[cfg.detalle] || DETALLES.frambuesa;
+    var det = detalle.c;
+    if (cfg.detalle === 'blanco' && cfg.color === 'blanco') det = DETALLES.rosa.c;
+    var deco = {}; (cfg.deco || []).forEach(function (d) { deco[d] = true; });
+    var G = 2.6, id = op.id || 'torta', CX = 180, PLATO = 318;
+    var rnd = azar(hash([cfg.tam, cfg.color, cfg.detalle, cfg.cobertura].join('|')));
+    var tapa = mezclar(base, '#FFFFFF', 0.32), lineaTex = mezclar(base, TRAZO, 0.22);
+    var colorFlor = (cfg.detalle === 'chocolate' || det === base) ? '#F08DBB' : det;
+    var colorVela = cfg.detalle === 'blanco' ? '#F08DBB' : det;
+
+    var yb = PLATO - 3, pisos = [];
+    tam.pisos.forEach(function (wh, i) {
+      var w = wh[0], h = wh[1];
+      var p = { i: i, w: w, h: h, rx: w / 2, ry: Math.max(9, w * 0.085), x0: CX - w / 2, x1: CX + w / 2, yb: yb, yt: yb - h };
+      pisos.push(p); yb = p.yt;
+    });
+    var arriba = pisos[pisos.length - 1];
+    var rxPlato = pisos[0].rx + 26, ryPlato = rxPlato * 0.17;
+
+    var aria = op.decorativa ? 'aria-hidden="true"' : 'role="img" aria-label="' + esc(describirTorta(cfg)) + '"';
+    var s = '<svg viewBox="0 0 360 400" xmlns="http://www.w3.org/2000/svg" ' + aria + ' focusable="false"><defs>';
+    s += '<linearGradient id="' + id + '-luz" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#2B1913" stop-opacity=".18"/><stop offset=".13" stop-color="#FFFFFF" stop-opacity=".38"/><stop offset=".3" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".72" stop-color="#2B1913" stop-opacity="0"/><stop offset="1" stop-color="#2B1913" stop-opacity=".2"/></linearGradient>';
+    pisos.forEach(function (p) { s += '<clipPath id="' + id + '-c' + p.i + '"><path d="' + cuerpoPath(p) + '"/></clipPath>'; });
+    s += '</defs>';
+
+    /* sombra, pie y plato */
+    s += '<ellipse cx="180" cy="391" rx="92" ry="6" fill="#2B1913" opacity=".13"/>';
+    s += '<ellipse cx="180" cy="382" rx="56" ry="9.5" fill="#FFFFFF" stroke="' + TRAZO + '" stroke-width="' + G + '"/>';
+    var ys = PLATO + ryPlato + 7;
+    s += '<path d="M164 ' + (PLATO + 4) + 'V' + r1(ys) + 'C164 ' + r1(ys + 14) + ' 150 368 144 380H216C210 368 196 ' + r1(ys + 14) + ' 196 ' + r1(ys) + 'V' + (PLATO + 4) + 'Z" fill="#FFFFFF" stroke="' + TRAZO + '" stroke-width="' + G + '" stroke-linejoin="round"/>';
+    s += '<ellipse cx="180" cy="' + (PLATO + 7) + '" rx="' + r1(rxPlato) + '" ry="' + r1(ryPlato) + '" fill="#EFE4D8" stroke="' + TRAZO + '" stroke-width="' + G + '"/>';
+    s += '<ellipse cx="180" cy="' + PLATO + '" rx="' + r1(rxPlato) + '" ry="' + r1(ryPlato) + '" fill="#FFFFFF" stroke="' + TRAZO + '" stroke-width="' + G + '"/>';
+
+    pisos.forEach(function (p) {
+      var c = cuerpoPath(p), k;
+      s += '<path d="' + c + '" fill="' + base + '"/>';
+      s += '<g clip-path="url(#' + id + '-c' + p.i + ')">';
+      if (cfg.cobertura === 'texturada') {
+        for (k = 1; k <= 3; k++) {
+          var yy = p.yt + p.h * k / 4 + p.ry * 0.25;
+          s += '<path d="M' + r1(p.x0) + ' ' + r1(yy) + 'A' + r1(p.rx) + ' ' + r1(p.ry) + ' 0 0 0 ' + r1(p.x1) + ' ' + r1(yy) + '" fill="none" stroke="' + lineaTex + '" stroke-width="' + r1(G * 0.85) + '" stroke-linecap="round" stroke-dasharray="' + r1(p.w * 0.3) + ' ' + r1(p.w * 0.05) + '"/>';
+        }
+      }
+      if (deco.granas) {
+        var cant = Math.round(p.w * p.h / 520);
+        for (k = 0; k < cant; k++) s += grana(p.x0 + 6 + rnd() * (p.w - 12), p.yt + p.ry * 0.7 + rnd() * (p.h + p.ry * 0.2), rnd() * 180, GRANAS[Math.floor(rnd() * GRANAS.length)]);
+      }
+      s += '<rect x="' + r1(p.x0) + '" y="' + r1(p.yt - p.ry) + '" width="' + p.w + '" height="' + r1(p.h + p.ry * 2 + 2) + '" fill="url(#' + id + '-luz)"/>';
+      s += '</g>';
+      s += '<path d="' + c + '" fill="none" stroke="' + TRAZO + '" stroke-width="' + G + '" stroke-linejoin="round"/>';
+      s += '<ellipse cx="' + CX + '" cy="' + r1(p.yt) + '" rx="' + r1(p.rx) + '" ry="' + r1(p.ry) + '" fill="' + tapa + '" stroke="' + TRAZO + '" stroke-width="' + G + '"/>';
+      if (p === arriba && deco.granas && cfg.cobertura !== 'chorreado') {
+        for (k = 0; k < 16; k++) { var ang = rnd() * Math.PI * 2, rad = Math.sqrt(rnd()) * 0.82; s += grana(CX + p.rx * rad * Math.cos(ang), p.yt + p.ry * rad * Math.sin(ang), rnd() * 180, GRANAS[Math.floor(rnd() * GRANAS.length)]); }
+      }
+      if (p === arriba && cfg.cobertura === 'chorreado') {
+        s += '<path d="' + goteoPath(p, rnd) + '" fill="' + det + '" stroke="' + TRAZO + '" stroke-width="' + G + '" stroke-linejoin="round"/>';
+        s += '<path d="M' + r1(CX - p.rx * 0.62) + ' ' + r1(p.yt - p.ry * 0.25) + 'Q' + r1(CX - p.rx * 0.2) + ' ' + r1(p.yt - p.ry * 0.78) + ' ' + r1(CX + p.rx * 0.18) + ' ' + r1(p.yt - p.ry * 0.62) + '" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="3.2" stroke-linecap="round"/>';
+        if (deco.granas) for (k = 0; k < 14; k++) { var a2 = rnd() * Math.PI * 2, r2 = Math.sqrt(rnd()) * 0.8; s += grana(CX + p.rx * r2 * Math.cos(a2), p.yt + p.ry * r2 * Math.sin(a2), rnd() * 180, GRANAS[Math.floor(rnd() * GRANAS.length)]); }
+      }
+      arcoPuntos(CX, p.yb, p.rx, p.ry, 10.5).forEach(function (pt) {
+        s += '<circle cx="' + r1(pt[0]) + '" cy="' + r1(pt[1] - 1) + '" r="5.3" fill="' + det + '" stroke="' + TRAZO + '" stroke-width="' + r1(G * 0.72) + '"/><circle cx="' + r1(pt[0] - 1.7) + '" cy="' + r1(pt[1] - 2.9) + '" r="1.5" fill="#FFFFFF" opacity=".75"/>';
+      });
+      if (deco.flores) {
+        var angulos = p === arriba ? [0.2, 0.35, 0.5, 0.65, 0.8] : [0.8, 0.9];
+        var rr = limitar(p.w * 0.052, 8, 11.5);
+        var puntos = angulos.map(function (a) { return [CX + p.rx * Math.cos(a * Math.PI), p.yt + p.ry * Math.sin(a * Math.PI)]; });
+        puntos.forEach(function (pt, i) { if (i < puntos.length - 1) { var m = [(pt[0] + puntos[i + 1][0]) / 2, (pt[1] + puntos[i + 1][1]) / 2]; s += hoja(m[0] - 8, m[1] + rr * 0.55, i % 2 ? 20 : -15, G); } });
+        puntos.forEach(function (pt) { s += roseta(pt[0], pt[1], rr, colorFlor, rnd() * 6.28, G); });
+      }
+    });
+
+    /* lo que va arriba */
+    var conCartel = !!deco.cartel, conVelas = !!deco.velitas, conGalletas = !!deco.galletas;
+    var glase = cfg.detalle === 'blanco' ? '#FFFFFF' : det;
+    if (conGalletas && !conCartel) {
+      s += galleta(CX - arriba.rx * 0.36, arriba.yt - arriba.ry * 0.1, 30, 'estrella', glase, G);
+      s += galleta(CX + arriba.rx * 0.36, arriba.yt - arriba.ry * 0.1, 22, 'corazon', glase, G);
+    }
+    if (conCartel) {
+      var palo = conVelas ? limitar(arriba.yt - 3 - 38 - 6, 24, 44) : 30;
+      s += cartel(CX, arriba.yt - arriba.ry * 0.25, textoCartel(cfg), detalle.t, palo, G);
+    }
+    if (conVelas) {
+      var edad = parseInt(cfg.edad, 10);
+      var nv = conCartel && edad > 0 ? limitar(edad, 1, 5) : 3;
+      s += velas(CX, arriba.yt + arriba.ry * (conCartel ? 0.45 : 0.32), nv, colorVela, G, conCartel ? 26 : 30);
+    }
+    if (conGalletas && conCartel) {
+      s += galleta(CX - arriba.rx * 0.6, arriba.yt + arriba.ry * 0.42, 16, 'estrella', glase, G);
+      s += galleta(CX + arriba.rx * 0.6, arriba.yt + arriba.ry * 0.42, 12, 'corazon', glase, G);
+    }
+    return s + '</svg>';
+  }
+  window.tortaSVG = tortaSVG;
+
+  /* ---------- Estado ---------- */
+  function estadoInicial() {
+    return {
+      torta: { tam: 'dos', invitados: 32, bizcochuelo: 'vainilla', relleno: 'ddl', cobertura: 'lisa', color: 'rosa', detalle: 'frambuesa', deco: ['granas', 'cartel'], nombre: '', edad: '', tematica: '', invitacion: false },
+      mesa: { invitados: 30, activos: ['cupcakes', 'galletas', 'alfajorcitos'], cant: { cupcakes: 3, galletas: 3, cakepops: 0, alfajorcitos: 3, vasitos: 0, brownies: 0 } },
+      pedido: { torta: false, mesa: false, nombre: '', fecha: '', entrega: 'retiro', barrio: '', comentarios: '' }
+    };
+  }
+  function sanear(e) {
+    var b = estadoInicial(); e = e || {};
+    var t = Object.assign({}, b.torta, e.torta || {}), m = Object.assign({}, b.mesa, e.mesa || {}), p = Object.assign({}, b.pedido, e.pedido || {});
+    if (!TAMANOS[t.tam]) t.tam = b.torta.tam;
+    if (!BIZCOCHUELOS[t.bizcochuelo]) t.bizcochuelo = b.torta.bizcochuelo;
+    if (!RELLENOS[t.relleno]) t.relleno = b.torta.relleno;
+    if (!COBERTURAS[t.cobertura]) t.cobertura = b.torta.cobertura;
+    if (!COLORES[t.color]) t.color = b.torta.color;
+    if (!DETALLES[t.detalle]) t.detalle = b.torta.detalle;
+    t.deco = Array.isArray(t.deco) ? ORDEN_DECOS.filter(function (d) { return t.deco.indexOf(d) > -1; }) : [];
+    t.invitados = limitar(parseInt(t.invitados, 10) || 32, 6, 80);
+    t.nombre = String(t.nombre || '').slice(0, 12);
+    t.edad = String(t.edad || '').replace(/\D/g, '').slice(0, 3);
+    t.tematica = String(t.tematica || '').slice(0, 80);
+    t.invitacion = !!t.invitacion;
+    m.invitados = limitar(parseInt(m.invitados, 10) || 30, 10, 120);
+    m.activos = Array.isArray(m.activos) ? ORDEN_MESA.filter(function (k) { return m.activos.indexOf(k) > -1; }) : [];
+    var cant = {}; ORDEN_MESA.forEach(function (k) { cant[k] = limitar(parseInt((m.cant || {})[k], 10) || 0, 0, 40); }); m.cant = cant;
+    p.torta = !!p.torta; p.mesa = !!p.mesa;
+    p.entrega = p.entrega === 'envio' ? 'envio' : 'retiro';
+    ['nombre', 'barrio'].forEach(function (k) { p[k] = String(p[k] || '').slice(0, 40); });
+    p.comentarios = String(p.comentarios || '').slice(0, 400);
+    p.fecha = /^\d{4}-\d{2}-\d{2}$/.test(p.fecha) ? p.fecha : '';
+    return { torta: t, mesa: m, pedido: p };
+  }
+  function cargar() {
+    try { var g = JSON.parse(localStorage.getItem(CLAVE) || 'null'); if (g && g.v === 1) return sanear(g.e); } catch (e) { /* sin almacenamiento */ }
+    return estadoInicial();
+  }
+  var estado = cargar();
+  var temporizadorGuardar = null;
+  function guardar() { try { localStorage.setItem(CLAVE, JSON.stringify({ v: 1, e: estado })); } catch (e) { /* sin almacenamiento */ } }
+  function guardarLuego() { clearTimeout(temporizadorGuardar); temporizadorGuardar = setTimeout(guardar, 250); }
+
+  function precioTorta(t) { var p = TAMANOS[t.tam].precio + COBERTURAS[t.cobertura].p; t.deco.forEach(function (d) { p += DECOS[d].p; }); return p; }
+  function itemsMesa() { var m = estado.mesa; return ORDEN_MESA.filter(function (k) { return m.activos.indexOf(k) > -1 && m.cant[k] > 0; }); }
+  function precioMesa() { var m = estado.mesa; return itemsMesa().reduce(function (s, k) { return s + m.cant[k] * MESA[k].p; }, 0); }
+  function docenas(n) { return n === 1 ? '1 docena' : n + ' docenas'; }
+  function sugerirTamano(n) { for (var i = 0; i < ORDEN_TAMANOS.length; i++) if (n <= TAMANOS[ORDEN_TAMANOS[i]].max) return ORDEN_TAMANOS[i]; return 'tres'; }
+  function invitadosPara(tam) { return { chica: 12, alta: 22, dos: 34, tres: 56 }[tam] || 32; }
+  function mayuscula(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+  function nombreDeco(d, t) { return d === 'cartel' ? 'cartelito «' + textoCartel(t) + '»' : DECOS[d].n.toLowerCase(); }
+
+  /* ---------- Fechas (hora de Buenos Aires) ---------- */
+  function hoyBA() {
+    try { return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Argentina/Buenos_Aires', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); }
+    catch (e) { return new Date().toISOString().slice(0, 10); }
+  }
+  function sumarDias(iso, n) { var a = iso.split('-').map(Number); return new Date(Date.UTC(a[0], a[1] - 1, a[2] + n)).toISOString().slice(0, 10); }
+  function fechaLarga(iso) {
+    var a = iso.split('-').map(Number);
+    return new Intl.DateTimeFormat('es-AR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(a[0], a[1] - 1, a[2]))).replace(',', '');
+  }
+  var HOY = hoyBA();
+  var DIAS_MIN = HOY.slice(5, 7) === '12' ? 10 : 7;
+  var FECHA_MIN = sumarDias(HOY, DIAS_MIN);
+
+  /* ---------- Utilidades de interfaz ---------- */
+  function irA(sel) { var el = $(sel); if (el) el.scrollIntoView({ behavior: reducido.matches ? 'auto' : 'smooth', block: 'start' }); }
+  var avisoEl = $('[data-aviso]'), avisoT = null;
+  function avisar(texto) { avisoEl.textContent = texto; avisoEl.classList.add('visible'); clearTimeout(avisoT); avisoT = setTimeout(function () { avisoEl.classList.remove('visible'); }, 2600); }
+  function abrirWhatsApp(texto) {
+    var url = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(texto);
+    var w = window.open(url, '_blank');
+    if (w) { try { w.opener = null; } catch (e) { /* nada */ } } else { window.location.href = url; }
+  }
+  function rangoPintar(input) { var min = +input.min, max = +input.max; input.style.setProperty('--p', ((input.value - min) / (max - min) * 100) + '%'); }
+
+  /* ---------- Granas que saltan ---------- */
+  var lienzo = $('.lienzo-granas'), ctx = null, piezas = [], animando = false;
+  function granasEn(x, y, cantidad) {
+    if (reducido.matches || !lienzo.getContext) return;
+    if (!ctx) ctx = lienzo.getContext('2d');
+    var dpr = Math.min(2, window.devicePixelRatio || 1), w = window.innerWidth, h = window.innerHeight;
+    if (lienzo.width !== Math.round(w * dpr) || lienzo.height !== Math.round(h * dpr)) { lienzo.width = Math.round(w * dpr); lienzo.height = Math.round(h * dpr); }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    for (var i = 0; i < (cantidad || 64); i++) {
+      var a = -Math.PI / 2 + (Math.random() - 0.5) * Math.PI * 1.25, v = 4 + Math.random() * 7.5;
+      piezas.push({ x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, g: 0.24 + Math.random() * 0.1, r: Math.random() * 6.28, vr: (Math.random() - 0.5) * 0.4, c: GRANAS[i % GRANAS.length], vida: 0, max: 60 + Math.random() * 40 });
+    }
+    if (!animando) { animando = true; requestAnimationFrame(cuadro); }
+  }
+  function cuadro() {
+    var w = window.innerWidth, h = window.innerHeight;
+    ctx.clearRect(0, 0, w, h);
+    piezas = piezas.filter(function (p) { return p.vida < p.max && p.y < h + 30; });
+    piezas.forEach(function (p) {
+      p.vida++; p.vy += p.g; p.vx *= 0.985; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+      ctx.save(); ctx.globalAlpha = 1 - Math.max(0, (p.vida - p.max * 0.7) / (p.max * 0.3));
+      ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.beginPath();
+      if (ctx.roundRect) ctx.roundRect(-5, -1.7, 10, 3.4, 1.7); else ctx.rect(-5, -1.7, 10, 3.4);
+      ctx.fillStyle = p.c; ctx.fill(); ctx.lineWidth = 1; ctx.strokeStyle = TRAZO; ctx.stroke(); ctx.restore();
+    });
+    if (piezas.length) requestAnimationFrame(cuadro); else { animando = false; ctx.clearRect(0, 0, w, h); }
+  }
+  function granasDesde(el) { var r = el.getBoundingClientRect(); granasEn(r.left + r.width / 2, r.top + r.height / 2, 54); }
+
+  /* ---------- Menú del celular ---------- */
+  var botonMenu = $('[data-menu]'), menu = $('#menu-movil');
+  function abrirMenu(si) { botonMenu.setAttribute('aria-expanded', String(si)); menu.hidden = !si; }
+  botonMenu.addEventListener('click', function () { abrirMenu(botonMenu.getAttribute('aria-expanded') !== 'true'); });
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) abrirMenu(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { abrirMenu(false); botonMenu.focus(); } });
+  document.addEventListener('click', function (e) { if (!menu.hidden && !e.target.closest('#menu-movil, [data-menu]')) abrirMenu(false); });
+
+  /* ---------- Escenario del inicio ---------- */
+  var escenario = $('[data-escenario]'), tortaInicio = $('[data-torta-inicio]'), pista = $('[data-pista]');
+  var iPreset = 0, pausaHasta = 0, inicioVisible = true;
+  function mostrarPreset(i, animar) {
+    iPreset = (i + PRESETS.length) % PRESETS.length;
+    var p = PRESETS[iPreset];
+    tortaInicio.innerHTML = tortaSVG(p.torta, { id: 'ini', decorativa: true });
+    if (animar && !reducido.matches) { tortaInicio.classList.remove('salta'); void tortaInicio.offsetWidth; tortaInicio.classList.add('salta'); }
+    $('[data-preset-nombre]').textContent = p.n + ' · ' + TAMANOS[p.torta.tam].n.toLowerCase();
+    $$('[data-preset]').forEach(function (b, k) { b.setAttribute('aria-pressed', String(k === iPreset)); });
+  }
+  tortaInicio.addEventListener('click', function (e) {
+    pausaHasta = Date.now() + 9000;
+    var r = tortaInicio.getBoundingClientRect();
+    granasEn(e.clientX || r.left + r.width / 2, e.clientY || r.top + r.height * 0.4, 70);
+    mostrarPreset(iPreset + 1, true);
+    pista.classList.add('oculta');
+  });
+  $$('[data-preset]').forEach(function (b) { b.addEventListener('click', function () { pausaHasta = Date.now() + 12000; mostrarPreset(+b.dataset.preset, true); }); });
+  $('[data-quiero]').addEventListener('click', function () {
+    var p = PRESETS[iPreset];
+    estado.torta = sanear({ torta: Object.assign({}, p.torta, { invitados: invitadosPara(p.torta.tam), invitacion: estado.torta.invitacion }) }).torta;
+    sincronizarArmador(); renderArmador(); renderPedido(); guardar();
+    irA('#arma-tu-torta');
+    avisar('Cargamos «' + p.n + '» en el armador. Cambiala como quieras.');
+  });
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { inicioVisible = es[0].isIntersecting; }).observe(escenario);
+  if (!reducido.matches) setInterval(function () { if (!inicioVisible || document.hidden || Date.now() < pausaHasta) return; mostrarPreset(iPreset + 1, true); }, 5200);
+
+  /* ---------- Armá tu torta ---------- */
+  var armador = $('#armador');
+  function sincronizarArmador() {
+    var t = estado.torta, el = armador.elements;
+    el.invitados.value = t.invitados;
+    el.tam.value = t.tam; el.bizcochuelo.value = t.bizcochuelo; el.relleno.value = t.relleno; el.cobertura.value = t.cobertura; el.color.value = t.color; el.detalle.value = t.detalle;
+    $$('input[name="deco"]', armador).forEach(function (c) { c.checked = t.deco.indexOf(c.value) > -1; });
+    el.nombre.value = t.nombre; el.edad.value = t.edad; el.tematica.value = t.tematica; el.invitacion.checked = t.invitacion;
+  }
+  function renderArmador() {
+    var t = estado.torta, tam = TAMANOS[t.tam];
+    $('[data-vista-torta]').innerHTML = tortaSVG(t, { id: 'arm' });
+    $('[data-vista-tamano]').textContent = tam.n + ' · ' + tam.porciones;
+    $('[data-vista-precio]').textContent = pesos(precioTorta(t));
+    var filas = [
+      ['Tamaño', tam.n + ', ' + tam.porciones],
+      ['Sabor', 'Bizcochuelo de ' + BIZCOCHUELOS[t.bizcochuelo].toLowerCase() + ', relleno de ' + RELLENOS[t.relleno].toLowerCase()],
+      ['Cobertura', COBERTURAS[t.cobertura].n + ', color ' + COLORES[t.color].n.toLowerCase() + ', detalles en ' + DETALLES[t.detalle].n.toLowerCase()],
+      ['Decoración', t.deco.length ? mayuscula(t.deco.map(function (d) { return nombreDeco(d, t); }).join(', ')) : 'Sin extras']
+    ];
+    if (t.tematica.trim()) filas.push(['Temática', t.tematica.trim()]);
+    $('[data-vista-lista]').innerHTML = filas.map(function (f) { return '<div><dt>' + f[0] + '</dt><dd>' + esc(f[1]) + '</dd></div>'; }).join('');
+    $('[data-invitados-valor]').textContent = t.invitados + ' invitados';
+    var sug = sugerirTamano(t.invitados);
+    $('[data-sugerencia]').innerHTML = sug === t.tam ? 'Te alcanza con una torta <b>' + TAMANOS[sug].d + '</b>.' : 'Para ' + t.invitados + ' invitados te sugerimos una torta <b>' + TAMANOS[sug].d + '</b>.';
+    rangoPintar(armador.elements.invitados);
+    $('[data-valor-color]').textContent = COLORES[t.color].n;
+    $('[data-valor-detalle]').textContent = DETALLES[t.detalle].n;
+    $('[data-cartel]').hidden = t.deco.indexOf('cartel') < 0;
+    var b = $('[data-sumar-torta]');
+    b.innerHTML = estado.pedido.torta ? '<svg class="ico" aria-hidden="true"><use href="#i-tilde"/></svg>Ver mi pedido' : 'Sumar al pedido';
+  }
+  function leerArmador(e) {
+    var el = e.target, t = estado.torta;
+    if (!el.name) return;
+    switch (el.name) {
+      case 'invitados':
+        t.invitados = +el.value;
+        var s = sugerirTamano(t.invitados);
+        if (s !== t.tam) { t.tam = s; armador.elements.tam.value = s; }
+        break;
+      case 'tam': case 'bizcochuelo': case 'relleno': case 'cobertura': case 'color': case 'detalle':
+        t[el.name] = el.value; break;
+      case 'deco':
+        t.deco = $$('input[name="deco"]:checked', armador).map(function (c) { return c.value; }); break;
+      case 'nombre': t.nombre = el.value.slice(0, 12); break;
+      case 'edad': var limpio = el.value.replace(/\D/g, '').slice(0, 3); if (limpio !== el.value) el.value = limpio; t.edad = limpio; break;
+      case 'tematica': t.tematica = el.value.slice(0, 80); break;
+      case 'invitacion': t.invitacion = el.checked; break;
+      default: return;
+    }
+    renderArmador(); renderPedido(); guardarLuego();
+  }
+  armador.addEventListener('input', leerArmador);
+  armador.addEventListener('change', leerArmador);
+  armador.addEventListener('submit', function (e) { e.preventDefault(); });
+  $('[data-sumar-torta]').addEventListener('click', function (e) {
+    if (estado.pedido.torta) { irA('#tu-pedido'); return; }
+    estado.pedido.torta = true;
+    renderArmador(); renderPedido(); guardar();
+    granasDesde(e.currentTarget);
+    avisar('Listo, la torta está en tu pedido.');
+  });
+
+  /* ---------- Mesa dulce ---------- */
+  var mesaRango = $('#m-invitados');
+  function sugerirMesa() {
+    var m = estado.mesa, n = m.activos.length;
+    ORDEN_MESA.forEach(function (k) { m.cant[k] = 0; });
+    if (!n) return;
+    var doc = Math.max(1, Math.round(m.invitados * 3 / 12 / n));
+    m.activos.forEach(function (k) { m.cant[k] = doc; });
+  }
+  function renderMesa() {
+    var m = estado.mesa;
+    mesaRango.value = m.invitados; rangoPintar(mesaRango);
+    $('[data-mesa-invitados]').textContent = m.invitados + ' invitados';
+    $$('[data-item]').forEach(function (el) {
+      var k = el.dataset.item, n = m.cant[k], activo = m.activos.indexOf(k) > -1 && n > 0;
+      el.classList.toggle('activo', activo);
+      $('input', el).checked = activo;
+      $('[data-cant]', el).textContent = docenas(n);
+      $('[data-menos]', el).disabled = n <= 0;
+      $('[data-mas]', el).disabled = n >= 40;
+    });
+    var items = itemsMesa(), doc = items.reduce(function (s, k) { return s + m.cant[k]; }, 0);
+    $('[data-mesa-unidades]').textContent = doc ? docenas(doc) + ' · ' + doc * 12 + ' unidades' : 'Elegí al menos una opción';
+    $('[data-mesa-precio]').textContent = pesos(precioMesa());
+    $('[data-mesa-rinde]').textContent = doc ? 'Unas ' + (doc * 12 / m.invitados).toFixed(1).replace('.', ',') + ' unidades por invitado' : '';
+    var b = $('[data-sumar-mesa]');
+    b.innerHTML = estado.pedido.mesa ? '<svg class="ico" aria-hidden="true"><use href="#i-tilde"/></svg>Ver mi pedido' : 'Sumar la mesa al pedido';
+  }
+  function activarItem(k) {
+    var m = estado.mesa;
+    if (m.activos.indexOf(k) < 0) { m.activos.push(k); m.activos = ORDEN_MESA.filter(function (x) { return m.activos.indexOf(x) > -1; }); }
+    sugerirMesa();
+  }
+  mesaRango.addEventListener('input', function () { estado.mesa.invitados = +mesaRango.value; sugerirMesa(); renderMesa(); renderPedido(); guardarLuego(); });
+  $$('[data-item]').forEach(function (el) {
+    var k = el.dataset.item;
+    $('input', el).addEventListener('change', function (e) {
+      var m = estado.mesa;
+      if (e.target.checked) activarItem(k); else { m.activos = m.activos.filter(function (x) { return x !== k; }); sugerirMesa(); }
+      renderMesa(); renderPedido(); guardarLuego();
+    });
+    $('[data-mas]', el).addEventListener('click', function () {
+      var m = estado.mesa;
+      if (m.activos.indexOf(k) < 0) { m.activos.push(k); m.activos = ORDEN_MESA.filter(function (x) { return m.activos.indexOf(x) > -1; }); m.cant[k] = 0; }
+      m.cant[k] = limitar(m.cant[k] + 1, 0, 40);
+      renderMesa(); renderPedido(); guardarLuego();
+    });
+    $('[data-menos]', el).addEventListener('click', function () {
+      var m = estado.mesa;
+      m.cant[k] = limitar(m.cant[k] - 1, 0, 40);
+      if (!m.cant[k]) m.activos = m.activos.filter(function (x) { return x !== k; });
+      renderMesa(); renderPedido(); guardarLuego();
+    });
+  });
+  $('[data-sumar-mesa]').addEventListener('click', function (e) {
+    if (estado.pedido.mesa) { irA('#tu-pedido'); return; }
+    if (!itemsMesa().length) { avisar('Elegí al menos una cosa para la mesa.'); return; }
+    estado.pedido.mesa = true;
+    renderMesa(); renderPedido(); guardar();
+    granasDesde(e.currentTarget);
+    avisar('Listo, la mesa dulce está en tu pedido.');
+  });
+  $$('[data-ir-mesa]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var k = a.dataset.irMesa;
+      if (estado.mesa.activos.indexOf(k) < 0) { activarItem(k); renderMesa(); renderPedido(); guardarLuego(); }
+    });
+  });
+
+  /* ---------- Tu pedido ---------- */
+  var datos = $('[data-datos]');
+  function lineasPedido() {
+    var L = [], t = estado.torta;
+    if (estado.pedido.torta) {
+      var extras = t.deco.length ? ' · ' + t.deco.map(function (d) { return nombreDeco(d, t); }).join(', ') : '';
+      L.push({ quitar: 'torta', titulo: 'Torta ' + TAMANOS[t.tam].d, detalle: BIZCOCHUELOS[t.bizcochuelo] + ' con ' + RELLENOS[t.relleno].toLowerCase() + ' · ' + COBERTURAS[t.cobertura].n.toLowerCase() + ', ' + COLORES[t.color].n.toLowerCase() + extras, precio: precioTorta(t) });
+    }
+    if (estado.pedido.mesa) itemsMesa().forEach(function (k) { var n = estado.mesa.cant[k]; L.push({ quitar: 'mesa:' + k, titulo: MESA[k].n, detalle: docenas(n) + ' · ' + n * 12 + ' unidades', precio: n * MESA[k].p }); });
+    return L;
+  }
+  function totalPedido() { return lineasPedido().reduce(function (s, l) { return s + l.precio; }, 0); }
+  function renderPedido() {
+    if (estado.pedido.mesa && !itemsMesa().length) estado.pedido.mesa = false;
+    var L = lineasPedido(), total = totalPedido();
+    $('[data-lineas]').innerHTML = L.map(function (l) {
+      return '<li class="linea"><div><b>' + esc(l.titulo) + '</b><span>' + esc(l.detalle) + '</span></div><strong class="numeros">' + pesos(l.precio) + '</strong><button type="button" data-quitar="' + l.quitar + '" aria-label="Quitar ' + esc(l.titulo.toLowerCase()) + ' del pedido"><svg aria-hidden="true"><use href="#i-cruz"/></svg></button></li>';
+    }).join('');
+    $('[data-vacio]').hidden = L.length > 0;
+    $('[data-total-fila]').hidden = !L.length;
+    $('[data-vaciar]').hidden = !L.length;
+    $('[data-total]').textContent = pesos(total);
+    var f = estado.pedido.fecha;
+    $('[data-ticket-fecha]').textContent = f ? 'Para el ' + fechaLarga(f) : 'Fecha de la fiesta a definir';
+    renderBarra(L, total);
+  }
+  $('[data-lineas]').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-quitar]'); if (!b) return;
+    var q = b.dataset.quitar;
+    if (q === 'torta') estado.pedido.torta = false;
+    else if (q.indexOf('mesa:') === 0) { var k = q.slice(5), m = estado.mesa; m.cant[k] = 0; m.activos = m.activos.filter(function (x) { return x !== k; }); }
+    renderArmador(); renderMesa(); renderPedido(); guardar();
+  });
+  $('[data-vaciar]').addEventListener('click', function () {
+    estado.pedido.torta = false; estado.pedido.mesa = false;
+    renderArmador(); renderMesa(); renderPedido(); guardar();
+    avisar('Vaciamos el pedido.');
+  });
+  function sincronizarDatos() {
+    var p = estado.pedido, el = datos.elements;
+    el.nombre.value = p.nombre; el.fecha.value = p.fecha; el.entrega.value = p.entrega; el.barrio.value = p.barrio; el.comentarios.value = p.comentarios;
+  }
+  function renderDatos() {
+    var p = estado.pedido;
+    $('[data-barrio]').hidden = p.entrega !== 'envio';
+    var ayuda = $('[data-fecha-ayuda]');
+    if (p.fecha && p.fecha < FECHA_MIN) ayuda.textContent = 'Es con menos de ' + DIAS_MIN + ' días. Mandalo igual: Laurita te dice si le queda lugar.';
+    else ayuda.textContent = 'Pedí con una semana de anticipación; en diciembre, con diez días.';
+  }
+  datos.elements.fecha.min = HOY;
+  datos.elements.fecha.max = sumarDias(HOY, 365);
+  datos.addEventListener('input', function (e) {
+    var el = e.target, p = estado.pedido;
+    if (el.name === 'nombre' || el.name === 'barrio') p[el.name] = el.value.slice(0, 40);
+    else if (el.name === 'comentarios') p.comentarios = el.value.slice(0, 400);
+    else if (el.name === 'fecha') { p.fecha = el.value; el.removeAttribute('aria-invalid'); }
+    else if (el.name === 'entrega') p.entrega = el.value;
+    else return;
+    renderDatos(); renderPedido(); guardarLuego();
+  });
+  datos.addEventListener('change', function (e) { if (e.target.name === 'entrega') { estado.pedido.entrega = e.target.value; renderDatos(); guardarLuego(); } });
+  function mensajePedido() {
+    var t = estado.torta, m = estado.mesa, p = estado.pedido, L = [];
+    L.push('Hola Laurita, te escribo desde tu página. Quiero hacerte un pedido.');
+    if (p.torta) {
+      var tam = TAMANOS[t.tam];
+      L.push('', '*Torta*');
+      L.push('- Tamaño: ' + tam.n.toLowerCase() + ' (' + tam.porciones + ')');
+      L.push('- Bizcochuelo de ' + BIZCOCHUELOS[t.bizcochuelo].toLowerCase() + ', relleno de ' + RELLENOS[t.relleno].toLowerCase());
+      L.push('- Cobertura ' + COBERTURAS[t.cobertura].n.toLowerCase() + ', color ' + COLORES[t.color].n.toLowerCase() + ', detalles en ' + DETALLES[t.detalle].n.toLowerCase());
+      if (t.deco.length) L.push('- Decoración: ' + t.deco.map(function (d) { return nombreDeco(d, t); }).join(', '));
+      if (t.tematica.trim()) L.push('- Temática: ' + t.tematica.trim());
+      if (t.invitacion) L.push('- Te mando la invitación por acá');
+      L.push('- Precio en la página: ' + pesos(precioTorta(t)));
+    }
+    if (p.mesa && itemsMesa().length) {
+      L.push('', '*Mesa dulce para ' + m.invitados + ' invitados*');
+      itemsMesa().forEach(function (k) { L.push('- ' + MESA[k].n + ': ' + docenas(m.cant[k]) + ' (' + pesos(m.cant[k] * MESA[k].p) + ')'); });
+    }
+    if (p.torta || p.mesa) L.push('', 'Total estimado: ' + pesos(totalPedido()));
+    L.push('');
+    L.push('Fecha de la fiesta: ' + (p.fecha ? fechaLarga(p.fecha) : 'a definir'));
+    L.push(p.entrega === 'envio' ? 'Entrega: envío' + (p.barrio.trim() ? ' a ' + p.barrio.trim() : '') : 'Entrega: lo retiro');
+    if (p.nombre.trim()) L.push('Mi nombre: ' + p.nombre.trim());
+    if (p.comentarios.trim()) L.push('Comentarios: ' + p.comentarios.trim());
+    L.push('', p.fecha ? '¿Tenés esa fecha libre?' : '¿Qué fechas tenés libres?');
+    return L.join('\n');
+  }
+  datos.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!estado.pedido.torta && !estado.pedido.mesa) {
+      avisar('Sumá una torta o una mesa dulce, o escribile directo por WhatsApp.');
+      irA('#arma-tu-torta');
+      return;
+    }
+    guardar();
+    var boton = $('button[type="submit"]', datos);
+    granasDesde(boton);
+    abrirWhatsApp(mensajePedido());
+  });
+
+  /* ---------- Consultar fecha ---------- */
+  var consulta = $('[data-consulta]');
+  consulta.elements.fecha.min = HOY;
+  consulta.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = consulta.elements.fecha.value;
+    abrirWhatsApp(f ? 'Hola Laurita, te escribo desde tu página. ¿Tenés lugar para una torta el ' + fechaLarga(f) + '?' : 'Hola Laurita, te escribo desde tu página. Quería consultarte por una torta.');
+  });
+
+  /* ---------- Barra del celular ---------- */
+  var barra = $('[data-barra]'), barraTexto = $('[data-barra-texto]'), barraBoton = $('[data-barra-boton]');
+  var pasoInicio = false, tapada = false;
+  function renderBarra(L, total) {
+    if (L.length) {
+      barraTexto.innerHTML = '<b class="numeros">' + pesos(total) + '</b><small>Tu pedido · ' + (L.length === 1 ? '1 cosa' : L.length + ' cosas') + '</small>';
+      barraBoton.textContent = 'Ver pedido'; barraBoton.setAttribute('href', '#tu-pedido');
+    } else {
+      barraTexto.innerHTML = '<b>Tortas temáticas</b><small>Pedidos por WhatsApp</small>';
+      barraBoton.textContent = 'Armar mi torta'; barraBoton.setAttribute('href', '#arma-tu-torta');
+    }
+  }
+  function actualizarBarra() { barra.classList.toggle('visible', pasoInicio && !tapada); }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { pasoInicio = !es[0].isIntersecting; actualizarBarra(); }).observe($('.inicio__botones'));
+    var vistos = new Map();
+    var obs = new IntersectionObserver(function (es) { es.forEach(function (x) { vistos.set(x.target, x.isIntersecting); }); tapada = Array.from(vistos.values()).some(Boolean); actualizarBarra(); });
+    [datos, $('.final__form'), $('.pie')].forEach(function (el) { obs.observe(el); });
+  }
+
+  /* ---------- Arranque ---------- */
+  sincronizarArmador();
+  sincronizarDatos();
+  mostrarPreset(0, false);
+  renderArmador();
+  renderMesa();
+  renderDatos();
+  renderPedido();
+})();
+</script>
+</body>
+</html>
