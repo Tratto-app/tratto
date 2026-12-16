@@ -112,6 +112,12 @@ Si aparece otra cuenta del mismo estilo, sumala a esta lista.
   5. Resultado: el 14/12 con mayoristas rindió 5 de 15 (el fundador). El 15/12 se probó
      con negocios de barrio (estética, barberías, tatuajes, pastelerías, talleres,
      veterinarias, quintas), que usan apps de turnos o Google Sites en vez de web propia.
-     Anotar acá cuántos sirvieron.
+     Anotar acá cuántos sirvieron. El 16/12 se mezclaron negocios de barrio (estética,
+     peluquerías, salones de fiestas, danza, tatuajes) con fabricantes y mayoristas de
+     calzado: de 59 Linktree sirvieron 15, sobre todo porque muchos eran de otras
+     provincias o de otros países. Conviene poner el barrio o la localidad en la búsqueda.
+  6. Ojo con el nombre repetido: `revisar-web.sh` encuentra webs de negocios homónimos
+     (otro país, otra provincia). Abrí la web y fijate que el teléfono o la dirección
+     coincidan antes de descartar.
 - **Lo que no se hace:** Instagram sin iniciar sesión muestra la pantalla de login.
   No se esquiva, y tampoco ningún captcha.
