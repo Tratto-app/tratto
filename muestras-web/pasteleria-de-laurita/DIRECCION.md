@@ -100,6 +100,19 @@ Está en un solo lugar del código, `SITIO`, al principio del JavaScript de
 (canonical, `og:url`, `og:image` y el JSON-LD): el navegador de WhatsApp lee
 el `<head>` sin correr el código.
 
+## Carga liviana
+
+Las secciones de más abajo (trabajos, qué hace, combos, mesa de cerca,
+adicionales, tu pedido, reseñas, cómo se encarga, el pie y, en celulares y
+tablets, la mini pastelería) llevan `content-visibility: auto`: el navegador
+no las arma hasta que se acercan a la pantalla. Cada una tiene un alto
+estimado (`contain-intrinsic-size`, sin el relleno de la sección) para
+celular, tablet y computadora. Antes de ir a una sección con un enlace, o si
+la página se abre con una sección en la dirección, el código pone la clase
+`armada` y se arman todas, así el desplazamiento llega justo. Si se agrega
+una sección o una cambia mucho de alto, ajustar esos números al final del
+CSS. El armador queda afuera porque su vista acompaña al bajar.
+
 ## Precios
 
 Están juntos en el bloque `Datos: productos y precios del catálogo de Laurita`

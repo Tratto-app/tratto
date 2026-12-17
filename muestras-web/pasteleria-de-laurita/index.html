@@ -22,7 +22,7 @@
 <meta property="og:image:alt" content="Logo de La Pastelería de Laurita junto a una torta rosa con un pulpo lila arriba, algas y caracolas">
 <meta property="og:url" content="https://pasteleria-de-laurita.vercel.app/">
 <meta name="twitter:card" content="summary_large_image">
-<script>document.documentElement.className += ' js';</script>
+<script>document.documentElement.className += ' js' + (location.hash.length > 1 ? ' armada' : '');</script>
 <link rel="preload" as="image" type="image/avif" imagesrcset="img/trabajos/torta-pulpo-rosa-caracolas-360.avif 360w, img/trabajos/torta-pulpo-rosa-caracolas-464.avif 464w" imagesizes="(min-width: 600px) 424px, 76vw" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -469,7 +469,6 @@ input[type="range"]:focus-visible::-moz-range-thumb { outline: 3px solid var(--a
 .laurita__texto .boton { margin-top: 28px; }
 
 /* Trabajos de Laurita: catálogo con filtros */
-.trabajos { content-visibility: auto; contain-intrinsic-size: auto 3400px; }
 .filtros { display: grid; gap: 20px; margin-bottom: 14px; }
 @media (min-width: 1280px) { .filtros { grid-template-columns: auto minmax(0, 1fr); align-items: end; gap: 28px 44px; } }
 .filtros__tipos { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -798,6 +797,57 @@ input[type="range"]:focus-visible::-moz-range-thumb { outline: 3px solid var(--a
   .trabajo:not(.trabajo--polaroid):hover { transform: none !important; }
   .trabajo--polaroid:hover { transform: rotate(-1.6deg) !important; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+/* Secciones de más abajo: el navegador no las arma hasta que se acercan a la pantalla, y la
+   página carga más liviana. El alto estimado es el del contenido, sin el relleno, y una vez
+   armadas recuerdan el alto verdadero («auto»). Antes de ir a una sección con un enlace se
+   arman todas (clase «armada», la pone el código), así el desplazamiento llega justo.
+   Quedan afuera las que tienen un panel que acompaña al bajar. */
+#trabajos, #que-hace, #combos, #mesa-de-cerca, #adicionales, #tu-pedido, #resenas, #como-pedir, .pie { content-visibility: auto; }
+@media (max-width: 919.98px) { #mesa-dulce { content-visibility: auto; } }
+.armada #trabajos, .armada #que-hace, .armada #combos, .armada #mesa-de-cerca, .armada #mesa-dulce, .armada #adicionales, .armada #tu-pedido, .armada #resenas, .armada #como-pedir, .armada .pie { content-visibility: visible; }
+#trabajos { contain-intrinsic-size: auto 5250px; }
+#que-hace { contain-intrinsic-size: auto 2500px; }
+#combos { contain-intrinsic-size: auto 3000px; }
+#mesa-de-cerca { contain-intrinsic-size: auto 1060px; }
+#mesa-dulce { contain-intrinsic-size: auto 4600px; }
+#adicionales { contain-intrinsic-size: auto 2600px; }
+#tu-pedido { contain-intrinsic-size: auto 1290px; }
+#resenas { contain-intrinsic-size: auto 1300px; }
+#como-pedir { contain-intrinsic-size: auto 1290px; }
+.pie { contain-intrinsic-size: auto 750px; }
+@media (min-width: 600px) {
+  #trabajos { contain-intrinsic-size: auto 4400px; }
+  #que-hace { contain-intrinsic-size: auto 1230px; }
+  #combos { contain-intrinsic-size: auto 2100px; }
+  #mesa-de-cerca { contain-intrinsic-size: auto 1030px; }
+  #mesa-dulce { contain-intrinsic-size: auto 2990px; }
+  #adicionales { contain-intrinsic-size: auto 1900px; }
+  #tu-pedido { contain-intrinsic-size: auto 1060px; }
+  #resenas { contain-intrinsic-size: auto 880px; }
+  #como-pedir { contain-intrinsic-size: auto 820px; }
+  .pie { contain-intrinsic-size: auto 545px; }
+}
+@media (min-width: 920px) {
+  #trabajos { contain-intrinsic-size: auto 3900px; }
+  #que-hace { contain-intrinsic-size: auto 1220px; }
+  #combos { contain-intrinsic-size: auto 1450px; }
+  #mesa-de-cerca { contain-intrinsic-size: auto 630px; }
+  #adicionales { contain-intrinsic-size: auto 1610px; }
+  #tu-pedido { contain-intrinsic-size: auto 850px; }
+  #resenas { contain-intrinsic-size: auto 725px; }
+  #como-pedir { contain-intrinsic-size: auto 805px; }
+  .pie { contain-intrinsic-size: auto 295px; }
+}
+@media (min-width: 1100px) {
+  #trabajos { contain-intrinsic-size: auto 3700px; }
+  #que-hace { contain-intrinsic-size: auto 720px; }
+  #combos { contain-intrinsic-size: auto 1210px; }
+  #mesa-de-cerca { contain-intrinsic-size: auto 700px; }
+  #adicionales { contain-intrinsic-size: auto 1160px; }
+  #tu-pedido { contain-intrinsic-size: auto 830px; }
+  #resenas { contain-intrinsic-size: auto 655px; }
+  #como-pedir { contain-intrinsic-size: auto 580px; }
 }
 </style>
 <script type="application/ld+json">
@@ -2166,7 +2216,13 @@ input[type="range"]:focus-visible::-moz-range-thumb { outline: 3px solid var(--a
   var FECHA_MIN = sumarDias(HOY, DIAS_MIN);
 
   /* ---------- Utilidades de interfaz ---------- */
-  function irA(sel) { var el = $(sel); if (el) el.scrollIntoView({ behavior: reducido.matches ? 'auto' : 'smooth', block: 'start' }); }
+  /* Antes de ir a una sección se arman todas las de abajo (ver «armada» en el CSS): así llega justo. */
+  function armarTodo() { document.documentElement.classList.add('armada'); }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (a && a.getAttribute('href').length > 1) armarTodo();
+  }, true);
+  function irA(sel) { var el = $(sel); if (el) { armarTodo(); el.scrollIntoView({ behavior: reducido.matches ? 'auto' : 'smooth', block: 'start' }); } }
   var avisoEl = $('[data-aviso]'), avisoT = null, avisoQuieto = false, trasCerrarVisor = null;
   /* View Transitions: si una se pisa con otra, el navegador la saltea. Se atajan esos avisos para que no ensucien la consola. */
   function conTransicion(fn) {
