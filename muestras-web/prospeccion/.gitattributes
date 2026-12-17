@@ -1,0 +1,4 @@
+# Dos chats suman líneas a estas listas a la vez: al unir ramas se quedan las de los dos.
+ya-contactados.txt merge=union
+descartados.txt merge=union
+reservas.txt merge=union

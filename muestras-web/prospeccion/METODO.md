@@ -45,12 +45,16 @@ Si aparece otra cuenta del mismo estilo, sumala a esta lista.
 
 ## Paso a paso
 
+Antes de empezar, traé lo último de la rama
+(`git fetch origin claude/peaceful-lovelace-hegmm5 && git merge --no-edit FETCH_HEAD`):
+hay otro chat que suma a estas mismas listas (ver "Otro chat con las mismas listas").
+
 1. **Reservas primero.** Usá lo que haya en `reservas.txt`.
 2. **Etiquetados de las cuentas de recorridos.** Traé las últimas publicaciones de
    esas cuentas y anotá los @ que etiquetan o mencionan en el texto. Algunas
    publicaciones traen también el teléfono escrito.
 3. **Filtrar.** Sacá los @ que ya están en `ya-contactados.txt` o en
-   `descartados.txt`.
+   `descartados.txt`, y los números que ya figuran en esas listas.
 4. **Revisar cada uno:**
    1. **Página propia.** Corré `bash muestras-web/prospeccion/revisar-web.sh nombre`
       con el nombre de la cuenta sin puntos ni guiones bajos, más el link de la bio
@@ -69,16 +73,31 @@ Si aparece otra cuenta del mismo estilo, sumala a esta lista.
    revisarlo: `@cuenta · tiene web`, `· inactivo`, `· sin número visible`,
    `· no es mayorista`, `· fuera de zona`.
 6. **Guardar lo que sobra** en `reservas.txt` (`@cuenta · 549... · nota`).
-7. **Entregar.**
+7. **Registrar, antes de entregar.**
+   - Sumá los entregados a `ya-contactados.txt` con su número: `@cuenta · 549...`
+     (desde el 17/12/2026, para cruzar también por número).
+   - Sacá de `reservas.txt` los que se usaron.
+   - Hacé el commit y subilo. Si el envío se rechaza porque el otro chat subió algo,
+     uní las ramas (las listas se unen solas) y fijate que ningún @ ni número
+     entregado haya quedado dos veces en `ya-contactados.txt`. Si quedó, ya lo tomó
+     el otro chat: reemplazalo por otro.
+8. **Entregar.**
    - Solo los enlaces `https://wa.me/549...`, sin nombres.
    - Separados en "Más seguros" y "Dudosos", con una línea por cada dudoso que diga
      por qué lo es.
    - Si pide separarlos en bloques (por ejemplo 13 y 7), hacelo.
-8. **Registrar.**
-   - Sumá los @ entregados a `ya-contactados.txt`.
-   - Sacá de `reservas.txt` los que se usaron.
-   - Hacé el commit para que no se pierda.
 9. **Avisar el gasto.** Al final, decí en una línea cuánto se gastó.
+
+## Otro chat con las mismas listas
+
+Desde el 17/12/2026 hay un segundo chat de Claude Code que trae números con este
+mismo método, para otra persona del equipo. Su pedido está en `PEDIDO-OTRO-CHAT.md`.
+
+- Usa solo lo gratis: Linktree, la búsqueda web y `curl`.
+- Sube sus cambios a esta misma rama, solo dentro de esta carpeta.
+- Si los dos chats suben a la vez, las listas se unen solas (`.gitattributes` con
+  `merge=union`).
+- Cada uno registra y sube antes de entregar, así el otro ya no los puede tomar.
 
 ## Herramientas y gasto
 
