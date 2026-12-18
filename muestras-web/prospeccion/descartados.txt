@@ -738,3 +738,4 @@ maps: Confitería Las Vegas (Banfield) · +541142420840 · número fijo (11 4...
 maps: Adora Pastelería (Banfield) · 5491131448643 · 19 reseñas y la más nueva de hace 7 meses
 maps: Panaderia Las Magnolias (Banfield) · sin teléfono en Maps
 maps: Vatochi (Banfield) · 5491130227501 · solo 14 reseñas y sin fecha de la última
+@cbuenavista · club de Buenavista, el número parece fijo (541157449202, sin el 9)
