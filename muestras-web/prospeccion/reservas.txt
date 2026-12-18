@@ -2,15 +2,50 @@
 # Se usan primero en la próxima búsqueda; al entregarlos, pasalos a ya-contactados.txt.
 @pasteleriabyiara_ · 5491140707969 · pastelería de La Matanza, sin web, Linktree tocado el 18/04/2026
 @lapiancaoficial · 5491135019942 · pastelería y café de Vicente López, su web lapianca.com.ar no responde, Linktree tocado el 18/12/2025
-@calzados.kamssvo · 5491121851914 · mayorista de calzado y artículos de temporada, sin web, Linktree tocado el 28/08/2026 (otro número: 5491151780519)
-@millerpeluqueriabarberia · 5491168548209 · peluquería y barbería de CABA (Miller 4299), turnos por Fresha, sin web, Linktree tocado el 07/07/2026
 @poli_ciudad_de_banfield · 5491122635734 · policonsultorio de Banfield (IOMA), turnos por una app, sin web, Linktree tocado el 11/09/2026
 @silversolarium · 5491136490899 · solárium con 3 sucursales (Adrogué, Lomas, Avellaneda), sin web, Linktree tocado el 03/09/2026
 @Modasami · 5491162104800 · jeans y ropa de mujer por mayor y menor, sin web, Linktree tocado el 01/07/2026
 @whim.estetica · 5491169684800 · estética, sin web, zona sin confirmar (característica 11), Linktree tocado el 20/08/2026
-@mayra.irrazabal · 5491144276587 · uñas (Entre Limas), sin web, su link de WhatsApp está mal armado, Linktree tocado el 27/08/2026
 @tuyen.textil · 5491167427889 · textil con muchas sucursales (casi cadena), su web tuyen.com.ar da error, Linktree tocado el 02/09/2026 (dudoso)
 @renova.derm · 5491134700525 · dermatología y medicina estética de Rafael Calzada y Adrogué, sin web, Linktree tocado el 15/06/2026 (dudoso por fecha)
 @santa.marta · 5491154292283 · negocio con 3 sucursales (Adrogué, Ing. Bunge, Claypole), rubro sin confirmar, Linktree tocado el 01/09/2026 (dudoso)
 @mora_gourmet · 5492216038181 · cocina, pastelería y eventos de La Plata, sin web, Linktree tocado el 18/09/2026 (dudoso por zona)
 @blestnailspa · 541149166036 · salón de uñas, turnos por Wonoma, sin web, Linktree tocado el 02/07/2026 (dudoso: el número parece fijo, por eso va sin el 9)
+# 18/12/2026 (Google Maps; teléfono, web y fecha de reseñas vistos el 18/12; las veterinarias salen de la lista de Maps sin abrir la ficha)
+maps: Suave Intenso Café de Especialidad (Banfield) · 5491168686359 · solo Instagram, 17 reseñas (4.6), la más nueva hace 3 meses, responde reseñas
+maps: Churros el 13 (Banfield) · 5491136495585 · sin web, 50 reseñas (5.0), la más nueva hace 2 meses
+maps: MONTOTO Café (Banfield) · 5491178183010 · solo Instagram, 29 reseñas (4.5), la más nueva hace 2 meses, responde reseñas (dudoso: número 11 5 o 7, puede ser fijo)
+maps: Makira Bakery (Ramos Mejía) · 5491153289622 · solo Instagram, 54 reseñas (5.0), la más nueva hace 2 meses (dudoso: número 11 5 o 7, puede ser fijo)
+maps: Vailinela (Ramos Mejía) · 5491167999069 · solo Instagram, 36 reseñas (5.0), la más nueva hace 1 mes, responde reseñas
+maps: Unica Tentación (Ramos Mejía) · 5491158438339 · turnos por unicatentacion.my.canva.site, 34 reseñas (4.9), la más nueva hace 1 mes, responde reseñas (dudoso: número 11 5 o 7, puede ser fijo)
+maps: Lilo Bakery (Ramos Mejía) · 5491135029275 · solo Instagram, 24 reseñas (5.0), la más nueva hace 3 meses, responde reseñas
+maps: Panaderia Roma Ramos (Ramos Mejía) · 5491126578839 · link tipo Linktree, 148 reseñas (4.4), la más nueva hace 3 meses
+maps: Luiggi - Estilista Masculino (Lanús) · 5491154088401 · solo Instagram, 100 reseñas (4.9), la más nueva hace 3 meses (dudoso: número 11 5 o 7, puede ser fijo)
+maps: Richard jimenez estilista (Lanús) · 5491153146015 · sin web, 34 reseñas (5.0), la más nueva hace 3 meses (dudoso: número 11 5 o 7, puede ser fijo)
+maps: Barbería y peluquería | HALL SALON (Lanús) · 5491131610249 · turnos por agora.red, 560 reseñas (5.0), la más nueva hace 1 mes
+maps: A//S Adrián Soria Estilista (Lanús) · 5491157425302 · sin web, 258 reseñas (4.7), la más nueva hace 1 mes (dudoso: número 11 5 o 7, puede ser fijo)
+maps: Celes • Beauty Salón (Lanús) · 5491132293797 · turnos por agora.red, 550 reseñas (4.6), la más nueva hace 1 mes, responde reseñas
+maps: Eli Aesthetics Lanus (Lanús) · 5491162792666 · turnos por eliaestheticlanus.site.agendapro.com, 26 reseñas (5.0), la más nueva hace 3 meses, responde reseñas
+maps: Peluquería FEARLESS y Barbería (Lanús) · 5491123888962 · solo Instagram, 77 reseñas (5.0), la más nueva hace 3 meses
+maps: Juan Carlos estilista unisex (Lanús) · 5491151212157 · sin web, 32 reseñas (4.6), la más nueva hace 2 meses, responde reseñas (dudoso: número 11 5 o 7, puede ser fijo)
+maps: Fernando Lovey Estilista Profesional (Lanús) · 5491154024040 · sin web, 48 reseñas (4.9), la más nueva hace 3 meses (dudoso: número 11 5 o 7, puede ser fijo)
+maps: BARBERIA FOCUS (Centro de profesionales) Focus barber (Lomas de Zamora) · 5491127921186 · solo Instagram, 42 reseñas (4.8), la más nueva hace 2 meses, responde reseñas
+maps: The Gentlemen's Salón (Lomas de Zamora) · 5491171586145 · turnos por turnosconqr.com, 66 reseñas (5.0), la más nueva hace 1 mes (dudoso: número 11 5 o 7, puede ser fijo)
+maps: MASTERBARBER (Lomas de Zamora) · 5491123229222 · turnos por agora.red, 47 reseñas (5.0), la más nueva hace 1 mes, responde reseñas
+maps: Rasgo Barberia (Lomas de Zamora) · 5491126261111 · turnos por rasgobarber.fontanasoftware.com.ar, 44 reseñas (5.0), la más nueva hace 1 mes
+maps: YAHWEH BARBER LOMAS (Lomas de Zamora) · 5491130514720 · solo Instagram, 115 reseñas (4.8), la más nueva hace 5 meses, responde reseñas
+maps: Imperial, panadería (Banfield) · 5491157275485 · solo Instagram, 1.393 reseñas (4.5), la más nueva hace 3 meses (dudoso: es grande y el número 11 5 puede ser fijo)
+maps: Dolcezza, pastelería (Banfield) · 5491138615098 · solo Instagram, 12 reseñas, la más nueva hace 3 meses (chica)
+maps: Herencia peluquería unisex (Lanús) · 5491122445421 · sin web, 129 reseñas (5.0) (falta ver si sigue activa: no cargaron las fechas de las reseñas)
+maps: Veterinaria Martín Fierro (Morón) · 5491131366170 · sin web, 331 reseñas (4.7), fecha de reseñas sin ver
+maps: America Veterinaria (Morón) · 5491168661113 · sin web, 608 reseñas (4.6), fecha de reseñas sin ver
+maps: Veterinaria de la Villa (Morón) · 5491169346918 · sin web, 99 reseñas (4.8), fecha de reseñas sin ver
+maps: Veterinaria Silvestre (Morón) · 5491166009903 · sin web, 165 reseñas (4.5), fecha de reseñas sin ver
+maps: Hiper Pet, peluquería de mascotas (Morón) · 5491133068467 · sin web, 351 reseñas (4.5), fecha de reseñas sin ver
+maps: Pet Shop Huellitas (Morón) · 5491124605589 · sin web, 141 reseñas (4.7), fecha de reseñas sin ver
+maps: Oeste Pet's Distribuidora (Morón) · 5491121144229 · sin web, 213 reseñas (4.8), fecha de reseñas sin ver
+maps: Veterinaria FAUNA (Morón) · 5491134176277 · sin web, 105 reseñas (4.3), fecha de reseñas sin ver
+maps: Veterinaria Gaia (Morón) · 5491123986534 · sin web, 28 reseñas (4.6), fecha de reseñas sin ver
+@mortys.burgers · 5491127957718 · hamburguesería de Quilmes, vende por PedidosYa, sin web, sumó un link a su Linktree hace poco
+@space.producciones · 5491122673671 · productora de eventos, sin web, Linktree con links nuevos
+@chinito.ba · 5491135900126 · eventos de Zona Oeste, sin web, Linktree con links nuevos

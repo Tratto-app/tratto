@@ -43,6 +43,34 @@ Cuentas de recorridos que ya funcionaron:
 
 Si aparece otra cuenta del mismo estilo, sumala a esta lista.
 
+## Negocios de barrio: Google Maps (18/12/2026)
+
+Para pastelerías, peluquerías, barberías, estética o veterinarias, lo que mejor
+funcionó fue Google Maps, gratis y sin iniciar sesión. Rinde más que Linktree porque
+las reseñas muestran si el negocio sigue abierto y con clientes.
+
+- **Rubros primero:** los que ya tienen muestra hecha (pastelería: la de Laurita;
+  peluquería). De ahí salieron los clientes que respondieron.
+- **Buscar** "rubro en localidad" (por ejemplo "pastelería en Banfield") y leer la
+  lista. Después abrir la ficha de cada uno, de a poco (de a dos), y cortar si Google
+  muestra la pantalla de tráfico inusual. El robots.txt de Google permite
+  `/maps/search/` y `/maps/place/`.
+- **Sirve si tiene todo esto:**
+  - celular: 11 2..., 11 3..., 11 6... o con +54 9 (el 11 4... es fijo y casi nunca
+    tiene WhatsApp; el 11 5... y el 11 7... pueden ser cualquiera de los dos);
+  - sin web propia (solo Instagram, Facebook, un Linktree o una app de turnos cuenta
+    como sin web);
+  - la reseña más nueva de los últimos 2 o 3 meses;
+  - 30 reseñas o más (menos, solo si el dueño responde reseñas);
+  - que no sea cadena.
+- **Suma puntos** que el dueño responda reseñas: le importa cómo lo ven en internet.
+- **Ojo:** las webs `negocio.site` de Google cerraron en 2024; si figura una, está
+  caída (sirve como argumento de venta).
+- **Antes de entregar,** buscar el nombre en la web para confirmar que no tenga
+  página que no puso en Maps.
+- Resultado del 18/12: de 90 fichas salieron 15 para entregar y 37 de reserva. Anotar
+  acá cuántos sirvieron.
+
 ## Paso a paso
 
 Antes de empezar, traé lo último de la rama
@@ -54,7 +82,10 @@ hay otro chat que suma a estas mismas listas (ver "Otro chat con las mismas list
    esas cuentas y anotá los @ que etiquetan o mencionan en el texto. Algunas
    publicaciones traen también el teléfono escrito.
 3. **Filtrar.** Sacá los @ que ya están en `ya-contactados.txt` o en
-   `descartados.txt`, y los números que ya figuran en esas listas.
+   `descartados.txt`, y los números que ya figuran en esas listas. Cruzá siempre
+   también por número: el 17/12 se repitieron 2 porque las listas viejas tenían solo
+   el @. Desde el 18/12 `ya-contactados.txt` tiene todos los números entregados desde
+   el 12/12.
 4. **Revisar cada uno:**
    1. **Página propia.** Corré `bash muestras-web/prospeccion/revisar-web.sh nombre`
       con el nombre de la cuenta sin puntos ni guiones bajos, más el link de la bio
@@ -138,5 +169,15 @@ mismo método, para otra persona del equipo. Su pedido está en `PEDIDO-OTRO-CHA
   6. Ojo con el nombre repetido: `revisar-web.sh` encuentra webs de negocios homónimos
      (otro país, otra provincia). Abrí la web y fijate que el teléfono o la dirección
      coincidan antes de descartar.
+  7. **La fecha de "última edición" engaña (18/12/2026).** Linktree tocó casi todas las
+     cuentas entre el 20/08 y el 30/09/2026 (y otra tanda el 29 y 30/10), así que esa
+     fecha no dice si el dueño sigue activo. Por eso los del 17/12 rindieron poco: 11 de
+     15 no agregaban un link desde 2021 a 2025. Lo que sí sirve es el número de cada
+     link, que crece con el tiempo: `python3 -I muestras-web/prospeccion/actividad.py
+     <carpeta con los html> usuario1 usuario2 ...` estima cuándo el dueño agregó su
+     último link. Sirve si es de los últimos 3 meses.
 - **Lo que no se hace:** Instagram sin iniciar sesión muestra la pantalla de login.
   No se esquiva, y tampoco ningún captcha.
+- **Lo que no sirvió (18/12/2026):** TikTok en el navegador pide captcha, la Biblioteca
+  de anuncios de Meta sin iniciar sesión no muestra anuncios y el catálogo de WhatsApp
+  no se ve desde afuera.
