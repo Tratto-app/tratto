@@ -458,3 +458,19 @@ maps: Tower Barbería (Lomas de Zamora) · 5491165541692
 @sebacoiffeuru · 5491154959391
 maps: Dulce Hora Ramos Norte, pastelería (Ramos Mejía) · 5491158930536
 maps: Pink and Blue Pastelería (Ramos Mejía) · 5491165515273
+# 21/12/2026 (catálogo de diciembre de Punta Mogote, La Salada: puesto activo este mes y WhatsApp publicado en el catálogo; más 2 mayoristas de Flores de Google Maps con la Tienda Nube suspendida)
+maps: Scasso Jeans (Flores, Av. Avellaneda 3232 local 41) · 5491125335825
+maps: Mica Shoes (Flores, galería de Av. Nazca 544 local 15) · 5491123801549
+pm: Universo Calzados (calzado, Punta Mogote, pasillo 6, puesto 2, planta alta) · 5491157503969
+pm: Pritans (calzado, Punta Mogote, pasillo 5, local 16, planta alta; @calzadospritans en IG) · 5491158567506
+pm: Jazmín a tu Estilo (ropa, Punta Mogote, pasillo 7, puesto 17, planta baja; @jazmin.a.tu.estilo en IG, @jazminatuestilo en TikTok) · 5491135064106
+pm: Dulce Mica (ropa infantil, Punta Mogote, pasillo 5, puesto 129, planta baja; @dulcemica_modakids en IG y TikTok) · 5491126305891
+pm: Creaciones Dayr (ropa, Punta Mogote, pasillo 9, puesto 194, planta baja; @crea_dayr en IG) · 5491133363613
+pm: Kamilyes (ropa importada, Punta Mogote, pasillo 8, puesto 2, planta baja; @kamilyes0806 en IG, @kamilyes.import en TikTok) · 5491138415258
+pm: Mayte Creaciones (ropa, Punta Mogote, pasillo 10, puesto 32, planta baja) · 5491136185203
+pm: Loira Jeans (jeans, Punta Mogote, pasillo 8, locales 50 y 53, planta baja; @loira_jeans en IG y TikTok) · 5491137726501
+pm: SC Oversize (ropa, Punta Mogote, pasillo 6, locales 46 y 71, planta baja; @sc.oversize8 en TikTok) · 5491166522116
+pm: Ambar VR (ropa mayorista, Punta Mogote, pasillo 8, local 52, planta baja; @ambarvrmayorista en IG) · 5491128357191
+pm: Harbak (ropa, Punta Mogote, pasillo 9, local 54, planta baja; @harbak_ind en IG, @harbak.original en TikTok) · 5491150191715
+pm: Yecok's (ropa, Punta Mogote, pasillo 8, local 135, planta baja; @yecoks.indumentaria en IG, @yecocks en TikTok) · 5491128516443
+pm: Onda Zero (ropa, Punta Mogote, pasillo 8, puesto 153, planta baja; @ondazero_oficial en IG, @ondazero26 en TikTok) · 5491132290129

@@ -43,11 +43,50 @@ Cuentas de recorridos que ya funcionaron:
 
 Si aparece otra cuenta del mismo estilo, sumala a esta lista.
 
+## La mejor fuente gratis: el catálogo de Punta Mogote (21/12/2026)
+
+Punta Mogote (La Salada) publica todos los meses un catálogo oficial en PDF con sus
+puestos. Es lo mismo que muestran las cuentas de recorridos, pero sin depender de
+Instagram ni de Composio.
+
+- **Dónde:** `https://puntamogote.com.ar/novedades/catalogos/AAAA/MM/indumentaria.pdf`
+  y `.../calzado.pdf` (en noviembre de 2026 era `calzado_accesorios.pdf`). La lista
+  está en https://puntamogote.com.ar/catalogos/. Su robots.txt lo permite.
+- **Qué trae:** una página por puesto con el nombre, el pasillo y el puesto o local,
+  la planta, el número con el ícono de WhatsApp y las cuentas de Instagram y TikTok.
+- **Por qué es la mejor:** el puesto está activo ese mes, es mayorista de La Salada,
+  paga por promocionarse y el número tiene WhatsApp seguro.
+- **Cómo leerlo:** el de diciembre son imágenes sin texto. `pdftoppm -r 110` página por
+  página, recortar arriba (nombre) y abajo (WhatsApp y cuentas) y leer las tiras con el
+  visor de imágenes, 12 por imagen. Leído a 50 dpi coincidió todo con 110 dpi, pero los
+  que se entregan se confirman a 110.
+- **Después:** cruzar por número, correr `revisar-web.sh` con el nombre sin espacios y
+  con cada cuenta, y ordenar así:
+  1. los que tuvieron Tienda Nube o Empretienda y la dieron de baja;
+  2. los que tienen local (no puesto) o dos locales;
+  3. los que tienen Instagram y TikTok activos.
+- **El mes siguiente:** bajar el catálogo nuevo y empezar por los puestos que no
+  estaban en el anterior.
+- Resultado del 21/12: de 59 puestos, 6 ya estaban contactados, 7 tienen tienda online
+  activa, se entregaron 13 y 33 quedaron en reservas. Anotar acá cuántos sirvieron.
+
+## Mayoristas de Flores en Google Maps (21/12/2026)
+
+De 98 fichas de mayoristas de ropa, jeans y calzado de Flores, casi todos tienen web
+propia que anda. Sirven solo los que la tienen caída o suspendida (el 21/12: Scasso
+Jeans y Mica Shoes) y los que no tienen; los demás quedaron en `descartados.txt` y
+`reservas.txt`. Para probar las webs en tanda, una línea por web:
+`curl -s -L -m 15 -o /dev/null -w "%{http_code}" URL` (000 = no anda).
+
 ## Negocios de barrio: Google Maps (18/12/2026)
 
-Para pastelerías, peluquerías, barberías, estética o veterinarias, lo que mejor
-funcionó fue Google Maps, gratis y sin iniciar sesión. Rinde más que Linktree porque
-las reseñas muestran si el negocio sigue abierto y con clientes.
+**No sirvieron.** El fundador dijo el 21/12/2026 "otra vez no sirvieron": los negocios
+de barrio (pastelerías, peluquerías, barberías) no sienten que necesitan una página.
+Lo que funciona son los mayoristas y fabricantes. Esta sección queda como registro.
+
+Para pastelerías, peluquerías, barberías, estética o veterinarias se usó Google Maps,
+gratis y sin iniciar sesión. Rinde más que Linktree porque las reseñas muestran si el
+negocio sigue abierto y con clientes.
 
 - **Rubros primero:** los que ya tienen muestra hecha (pastelería: la de Laurita;
   peluquería). De ahí salieron los clientes que respondieron.
@@ -68,8 +107,8 @@ las reseñas muestran si el negocio sigue abierto y con clientes.
   caída (sirve como argumento de venta).
 - **Antes de entregar,** buscar el nombre en la web para confirmar que no tenga
   página que no puso en Maps.
-- Resultado del 18/12: de 90 fichas salieron 15 para entregar y 37 de reserva. Anotar
-  acá cuántos sirvieron.
+- Resultado del 18/12: de 90 fichas salieron 15 para entregar y 37 de reserva. Según
+  el fundador (21/12), no sirvieron.
 
 ## Paso a paso
 
@@ -93,9 +132,16 @@ hay otro chat que suma a estas mismas listas (ver "Otro chat con las mismas list
       - Una Empretienda desactivada pesa unos 1,9 KB y dice "La tienda se encuentra
         momentaneamente desactivada".
       - Una Tienda Nube suspendida dice "La tienda fue momentáneamente suspendida"
-        o "A loja está temporariamente fora de serviço".
+        o "La tienda fue dada de baja".
+      - Si el aviso está en portugués ("A loja está temporariamente fora de
+        serviço") o la tienda tiene precios en R$, es una tienda de Brasil
+        (Nuvemshop) que se llama igual: no cuenta. El 21/12 pasó con Loira, Liz
+        Importados, Poma, AC Kids y Dual Shop.
+      - Una tienda con nombre genérico ("megusta", "malafama") no cuenta: puede ser
+        de cualquiera. El nombre tiene que coincidir con el del negocio completo.
       - Ojo con los dominios de otro negocio que se llama igual: abrí la página y
-        fijate que sea de ellos.
+        fijate que sea de ellos (el 21/12, flormartinez.com.ar era de un showroom de
+        Rosario, no del puesto de La Salada).
    2. **Número de WhatsApp.** Puede estar en la bio, en el botón de contacto o en las
       publicaciones.
    3. **Actividad.** Que haya publicado en el último mes.
@@ -178,6 +224,11 @@ mismo método, para otra persona del equipo. Su pedido está en `PEDIDO-OTRO-CHA
      último link. Sirve si es de los últimos 3 meses.
 - **Lo que no se hace:** Instagram sin iniciar sesión muestra la pantalla de login.
   No se esquiva, y tampoco ningún captcha.
+- **TikTok, Instagram y Facebook no se usan (21/12/2026).** Su robots.txt no permite
+  la entrada de los agentes de Claude: TikTok bloquea a ClaudeBot y a Claude-User,
+  Instagram a ClaudeBot y Facebook solo deja `/business`. Nada de `curl` a perfiles ni
+  a oEmbed. Sí se pueden usar Google Maps (`/maps/search/` y `/maps/place/`, de a
+  poco), Linktree, YouTube (no `/results`), Tienda Nube, Empretienda y Punta Mogote.
 - **Lo que no sirvió (18/12/2026):** TikTok en el navegador pide captcha, la Biblioteca
   de anuncios de Meta sin iniciar sesión no muestra anuncios y el catálogo de WhatsApp
   no se ve desde afuera.

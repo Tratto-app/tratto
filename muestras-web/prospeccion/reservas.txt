@@ -20,7 +20,7 @@ maps: Vailinela (Ramos Mejía) · 5491167999069 · solo Instagram, 36 reseñas (
 maps: Unica Tentación (Ramos Mejía) · 5491158438339 · turnos por unicatentacion.my.canva.site, 34 reseñas (4.9), la más nueva hace 1 mes, responde reseñas (dudoso: número 11 5 o 7, puede ser fijo)
 maps: Lilo Bakery (Ramos Mejía) · 5491135029275 · solo Instagram, 24 reseñas (5.0), la más nueva hace 3 meses, responde reseñas
 maps: Panaderia Roma Ramos (Ramos Mejía) · 5491126578839 · link tipo Linktree, 148 reseñas (4.4), la más nueva hace 3 meses
-maps: Luiggi - Estilista Masculino (Lanús) · 5491154088401 · solo Instagram, 100 reseñas (4.9), la más nueva hace 3 meses (dudoso: número 11 5 o 7, puede ser fijo)
+maps: Luiggi - Estilista Masculino (Lanús) · 5491154088401 · solo Instagram, 100 reseñas (4.9), la más nueva hace 3 meses (Google lo da con +54 9: es celular)
 maps: Richard jimenez estilista (Lanús) · 5491153146015 · sin web, 34 reseñas (5.0), la más nueva hace 3 meses (dudoso: número 11 5 o 7, puede ser fijo)
 maps: Barbería y peluquería | HALL SALON (Lanús) · 5491131610249 · turnos por agora.red, 560 reseñas (5.0), la más nueva hace 1 mes
 maps: A//S Adrián Soria Estilista (Lanús) · 5491157425302 · sin web, 258 reseñas (4.7), la más nueva hace 1 mes (dudoso: número 11 5 o 7, puede ser fijo)
@@ -30,7 +30,7 @@ maps: Peluquería FEARLESS y Barbería (Lanús) · 5491123888962 · solo Instagr
 maps: Juan Carlos estilista unisex (Lanús) · 5491151212157 · sin web, 32 reseñas (4.6), la más nueva hace 2 meses, responde reseñas (dudoso: número 11 5 o 7, puede ser fijo)
 maps: Fernando Lovey Estilista Profesional (Lanús) · 5491154024040 · sin web, 48 reseñas (4.9), la más nueva hace 3 meses (dudoso: número 11 5 o 7, puede ser fijo)
 maps: BARBERIA FOCUS (Centro de profesionales) Focus barber (Lomas de Zamora) · 5491127921186 · solo Instagram, 42 reseñas (4.8), la más nueva hace 2 meses, responde reseñas
-maps: The Gentlemen's Salón (Lomas de Zamora) · 5491171586145 · turnos por turnosconqr.com, 66 reseñas (5.0), la más nueva hace 1 mes (dudoso: número 11 5 o 7, puede ser fijo)
+maps: The Gentlemen's Salón (Lomas de Zamora) · 5491171586145 · turnos por turnosconqr.com, 66 reseñas (5.0), la más nueva hace 1 mes (Google lo da con +54 9: es celular)
 maps: MASTERBARBER (Lomas de Zamora) · 5491123229222 · turnos por agora.red, 47 reseñas (5.0), la más nueva hace 1 mes, responde reseñas
 maps: Rasgo Barberia (Lomas de Zamora) · 5491126261111 · turnos por rasgobarber.fontanasoftware.com.ar, 44 reseñas (5.0), la más nueva hace 1 mes
 maps: YAHWEH BARBER LOMAS (Lomas de Zamora) · 5491130514720 · solo Instagram, 115 reseñas (4.8), la más nueva hace 5 meses, responde reseñas
@@ -49,3 +49,56 @@ maps: Veterinaria Gaia (Morón) · 5491123986534 · sin web, 28 reseñas (4.6), 
 @mortys.burgers · 5491127957718 · hamburguesería de Quilmes, vende por PedidosYa, sin web, sumó un link a su Linktree hace poco
 @space.producciones · 5491122673671 · productora de eventos, sin web, Linktree con links nuevos
 @chinito.ba · 5491135900126 · eventos de Zona Oeste, sin web, Linktree con links nuevos
+# 21/12/2026: puestos del catálogo de diciembre de Punta Mogote (La Salada) sin web propia; número con WhatsApp publicado en el catálogo y confirmado a 110 dpi
+pm: Me Gusta (ropa, Punta Mogote, pasillo 2, puesto 71, planta baja; @megusta.2026 en TikTok) · 5491130772213 · sin web propia; las tiendas "megusta" suspendidas tienen nombre genérico, no se sabe si son suyas
+pm: La Garcia Rock (ropa, Punta Mogote, pasillo 4, puesto 58, planta baja; @lagarciarock en TikTok) · 5491164873844 · sin web propia encontrada
+pm: Poma (ropa infantil, Punta Mogote, pasillo 4, puesto 137, planta baja) · 5491164881711 · talles del 2 al 7, sin redes; la Tienda Nube "Poma" es de Brasil, no es suya
+pm: Indumentarias Lulu (ropa, Punta Mogote, pasillo 4, local 82, planta baja) · 5491169979584 · sin web propia encontrada
+pm: Chula (ropa, Punta Mogote, pasillo 5, puesto 37, planta baja; @chula_ba en IG) · 5491166253268 · sin web propia encontrada
+pm: Rulitos (ropa, Punta Mogote, pasillo 5, puesto 72, planta baja; @rulitos_h en IG, @rulitos_hh en TikTok) · 5491134471410 · sin web propia encontrada
+pm: Eli-Cam (ropa, Punta Mogote, pasillo 5, puesto 133, planta baja; @creaciones.elicam en TikTok) · 5491127990836 · sin web propia encontrada
+pm: Pimienta (ropa, Punta Mogote, pasillo 4, puesto 68, planta baja; @pimientapimientas en IG) · 5491127177627 · sin web propia encontrada
+pm: Creaciones Masterandina (ropa, Punta Mogote, pasillo 6, local 177, planta baja; @betty.canaza en TikTok) · 5491136232830 · sin web propia encontrada
+pm: Flor Martínez (ropa, Punta Mogote, pasillo 6, puesto 41, planta baja; @flor.martinez.26 en IG, @flormartinezoficial en TikTok) · 5491133462042 · ojo: flormartinez.com.ar es de un showroom de Rosario que se llama igual (otro WhatsApp); hay una Tienda Nube "FLOR MARTINEZ" dada de baja que puede ser del puesto
+pm: VSUR (ropa infantil, Punta Mogote, pasillo 6, puesto 133, planta baja; @vsur.kids en TikTok) · 5491150211415 · sin web propia encontrada
+pm: Papi Chingón (ropa, Punta Mogote, pasillo 7, puesto 155, planta baja) · 5491163822160 · sin web propia encontrada
+pm: Merce Importados (ropa importada, Punta Mogote, pasillo 8, puesto 95, planta baja) · 5491130235666 · sin web propia encontrada
+pm: Agua Azul Mala Fama (ropa, Punta Mogote, pasillo 8, local 130, planta baja) · 5491123890430 · sin redes; las tiendas "malafama" suspendidas tienen nombre genérico, no se sabe si son suyas
+pm: AC Kids (ropa infantil, Punta Mogote, pasillo 8, puesto 133, planta baja) · 5491131226176 · sin redes ni web propia; la tienda "ackids" es de Brasil
+pm: Eleghant Kids (ropa infantil, Punta Mogote, pasillo 8, puesto 85, planta baja; @eleghant.kids en TikTok) · 5491125057510 · sin web propia encontrada
+pm: Creaciones Milagros (ropa, Punta Mogote, pasillo 8, local 15, planta baja; @creaciones.milagros25 en TikTok) · 5491155973792 · creacionesmilagros.com dice "Próximamente" (puede estar armando web); la Tienda Nube suspendida es de una joyería que se llama igual
+pm: Mavi Li (ropa, Punta Mogote, pasillo 8, local 124, planta baja; @mavy..li en TikTok) · 5491132527580 · mavyli.com es otra marca (precios en dólares); sin web propia
+pm: Arcoiris (ropa, Punta Mogote, pasillo 9, puesto 122, planta baja) · 5491169146476 · sin web propia encontrada
+pm: Creaciones Lu (ropa, Punta Mogote, pasillo 9, puesto 150, planta baja) · 5491139226326 · sin web propia encontrada
+pm: Bonnie Kids (ropa infantil, Punta Mogote, pasillo 9, local 121, planta baja) · 5491137627748 · sin web propia encontrada
+pm: Fresh (ropa, Punta Mogote, pasillo 9, puesto 123, planta baja; @fresh.buenosaires en TikTok) · 5491124866028 · sin web propia encontrada
+pm: JYN (ropa, Punta Mogote, pasillo 9, local 98, planta baja) · 5491166775457 · sin web propia encontrada
+pm: Creaciones JT (ropa, Punta Mogote, pasillo 9, local 100, planta baja) · 5491158994394 · dudoso: creacionesjt.com.ar está activa y puede ser suya
+pm: Urban Start (ropa, Punta Mogote, pasillo 10, local 100, planta baja; @urban.start en TikTok) · 5491125802431 · sin web propia encontrada
+pm: DRB Importados (importados, Punta Mogote, pasillo 3, puesto 52, planta baja) · 5491128165756 · sin web propia encontrada
+pm: Ro y Dai (calzado, Punta Mogote, pasillo 6, local 18, planta alta; @roydai_16 en TikTok) · 5491125873624 · sin web propia encontrada
+pm: Calzados Sensation (calzado, Punta Mogote, pasillo 6, puesto 9, planta alta; @sensation_ok en IG) · 5491165009138 · sin web propia encontrada
+pm: Liz Importados (calzado importado, Punta Mogote, pasillo 7, puesto 51, planta alta) · 5491156157002 · sin redes ni web propia; la Tienda Nube "Liz Importados" suspendida es de Brasil, no es suya
+pm: Calzados Deyil (calzado, Punta Mogote, pasillo 8, puesto 33, planta alta; @calzados_deyil en TikTok) · 5491165192705 · sin web propia encontrada
+pm: Zapatos Amelie (calzado, Punta Mogote, pasillo 9, puesto 14, planta alta; @amelie.zapatoss en IG) · 5491161896945 · sin web propia encontrada
+pm: Marroquinería Buba (marroquinería, Punta Mogote, pasillo 10, puesto 8, planta alta) · 5491127944558 · sin web propia encontrada
+pm: Dual Shop (multirrubro, Punta Mogote, pasillo 10, puesto 41, planta baja; @dualshoop_multirrubro en IG, @dualshoop2 en TikTok) · 5491126629546 · sin web propia (dualshop.mitiendanube.com es de Brasil)
+# 21/12/2026: mayoristas de Flores y zona sur en Google Maps sin web o con la web caída (el número sale de Maps: celular, WhatsApp sin confirmar)
+maps: Huoky, mayorista de ropa (Flores, Av. Avellaneda 2978) · 5491120899353 · sin web, 604 reseñas (4.5), la más nueva hace 4 meses
+maps: Euro Confort, calzado por mayor (Flores, Argerich 680) · 5491136137920 · sin web, 90 reseñas (4.3), el dueño responde reseñas
+maps: Bakanas Shoes, calzado (Flores, Bogotá 2957) · 5491163783827 · sin web, 26 reseñas, la más nueva hace 1 mes
+maps: Yoko Calzados (Flores, Bogotá 2957) · 5491170545779 · solo Instagram (@yokocalzados), 25 reseñas, el dueño responde
+maps: Reinas Calzados (Flores, Bogotá) · 5491168142784 · sin web, 85 reseñas (3.9), la más nueva hace 2 meses
+maps: Distribuidora Libre, zapatillas por mayor (Flores, Emilio Lamarca 418) · 5491130783668 · solo una página gratis de Wix, 98 reseñas (4.2), la más nueva hace 1 mes
+maps: Le Mirta, fábrica y distribuidora de zapatos (Flores, Av. Rivadavia 7477 local 10) · 5491164805784 · solo Linktree, 114 reseñas (4.9), el dueño responde
+maps: Cuarto Project, jeans por mayor (Flores, Argerich 443) · 5491122933830 · solo Taplink, 31 reseñas, la más nueva hace 4 meses
+maps: KOK Denim, fábrica de jeans (Flores, Argerich 788) · 5491158607048 · catálogo en Pedix, 36 reseñas (4.8), el dueño responde (dudoso: número 11 5)
+maps: Maybe Zapatos (Flores, Helguera 345) · 5491154665737 · solo Instagram, la reseña más nueva hace 10 meses (dudoso: número 11 5)
+maps: Victoria Del Valle, ropa (Lanús, Av. 25 de Mayo 1295) · 5491137743553 · solo Instagram, 704 reseñas (4.4), la más nueva hace 1 mes
+maps: C. Jaque, ropa por mayor y menor (Lanús, Cnel. D'Elía 1601) · 5491138217971 · sin web, 21 reseñas, la más nueva hace 9 meses
+maps: Depósito M.A, ropa por mayor (Ingeniero Budge, Marsella 1794) · 5491131041366 · sin web, 24 reseñas, la más nueva hace 10 meses
+maps: Wuau Ropa de Mujer, mayorista (Flores, Av. Avellaneda 3177) · 5491176146758 · su web wuaumayorista.com.ar no anda, 33 reseñas, la más nueva hace 1 mes (dudoso: número 11 7)
+maps: Gianelli Textil (Flores, Aranguren 2850) · 5491139101061 · su web gianellitextil.com.ar no anda, 45 reseñas (5.0), la más nueva hace 7 meses, el dueño responde
+maps: Badalona Mayorista (Flores) · 5491136634028 · su web badalona.com.ar no anda, 183 reseñas (4.6), pero la más nueva hace 1 año (¿cerró?)
+maps: Nanaku Indumentaria (Flores) · 5491150518386 · Tienda Nube suspendida (nanaku.com.ar), 181 reseñas (4.9), pero la más nueva hace 1 año (¿cerró?; número 11 5)
+maps: Mahones Jeans (Flores, Av. Nazca 358) · 5491134650135 · Tienda Nube suspendida, pero la reseña más nueva hace 2 años (¿cerró?)
