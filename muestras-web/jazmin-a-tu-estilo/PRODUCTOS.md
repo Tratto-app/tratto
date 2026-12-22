@@ -1,6 +1,6 @@
 # Productos de Jazmín a tu estilo
 
-Inventario de la muestra, sacado de la grabación de su catálogo de WhatsApp Business (21/12/2026).
+Inventario de la página, sacado de la grabación de su catálogo de WhatsApp Business (21/12/2026) y de una segunda grabación con los pijamas (22/12/2026). Los segundos de esa segunda grabación dicen «segundo video».
 Una fila por producto, en el orden del catálogo. Los precios de la página salen de acá y de `PRODUCTOS` en `index.html`: tienen que coincidir.
 
 Reglas que usé: el precio por prenda es mayorista; el precio tachado no se usa nunca; si la descripción trae un precio, manda sobre el precio grande; si no trae precio, va el precio grande tal cual; la docena sin precio escrito se calcula (12 × precio por prenda) y queda para confirmar.
@@ -15,8 +15,8 @@ Fotos: todas las que van en la página son reales (prenda en el piso, en percha 
 | 1 | Bikini rosa con lunares | prenda $6.500 | del 1 al 4 | 2 | con foto |
 | 2 | Bikini celeste con lunares | prenda $6.500 | del 1 al 4 | 2 | con foto |
 | 3 | Bikini a rayas con culote | prenda $6.500 | del 1 al 4 | 2 | con foto |
-| 4 | Pijama corto estampado | prenda $5.499 | del 1 al 5 | 4 | con foto |
-| 5 | Pijama corto de cerezas | prenda $5.499 | del 1 al 5 | 0 | sin foto («Más modelos») |
+| 4 | Pijama corto estampado | prenda $5.499 | del 1 al 5 | 3 | con foto |
+| 5 | Pijama corto de cerezas | prenda $5.499 | del 1 al 5 | 1 | con foto |
 | 6 | Bikini a rayas blanco y negro | prenda $6.999 | del 1 al 4 | 3 | con foto |
 | 7 | Malla entera para señora | prenda $13.000 · suelta $15.000 | del 3 al 8 | 1 | con foto |
 | 8 | Bikini regulable negra | prenda $6.488 | del 1 al 5 | 2 | con foto |
@@ -38,7 +38,7 @@ Fotos: todas las que van en la página son reales (prenda en el piso, en percha 
 | 24 | Bikini leopardo dorado | prenda $6.499 · docena $77.988 (calculada) [CONFIRMAR] | del 1 al 5 | 2 | con foto |
 | 25 | Remera juvenil Argentina | prenda $2.500 · media docena $15.000 · suelta $5.000 | único | 0 | sin foto («Más modelos») |
 
-Con foto: 22 · sin foto: 3 · afuera: 0.
+Con foto: 23 · sin foto: 2 · afuera: 0.
 
 ## 1. Bikini rosa con lunares
 
@@ -106,15 +106,18 @@ Con foto: 22 · sin foto: 3 · afuera: 0.
 - **En la página:** prenda $5.499. Se vende: por prenda, a precio mayorista.
 - **De dónde sale cada número:** Prenda $5.499: precio grande (la descripción no trae precio). Talles: «pihamat1al t5».
 - **Talles:** del 1 al 5.
-- **Colores que se ven:** blanco, beige, negro.
+- **Colores que se ven:** beige, negro, blanco.
+- **Nota:** Segundo video (22/12/2026): la misma galería con las mismas fotos reales, y la pantalla Detalles en 4,00 s con el mismo precio y los mismos talles.
+- **Nota:** La foto real de cerezas en el perchero también está en esta galería (13,38 s del primer video; 0,00 y 12,50 s del segundo). La puse solo en el N.º 5, que es el pijama de cerezas, para no repetirla.
 - **Fotos que van:**
-  - `pijama-corto-1` · 13,38 s · Pijama corto blanco con estampa de cerezas, musculosa y short, colgado en un perchero de madera. Real. 1014×1356 px, nítida. Va (principal).
-  - `pijama-corto-2` · 12,75 s · Pijama corto beige con estampa de rosas rojas, musculosa y short con moño rojo, sobre un piso de madera. Real. 1174×1566 px, nítida. Va (secundaria).
+  - `pijama-corto-2` · 12,75 s · Pijama corto beige con estampa de rosas rojas, musculosa y short con moño rojo, sobre un piso de madera. Real. 1174×1566 px, nítida. Va (principal).
   - `pijama-corto-3` · 15,74 s · Pijama corto negro con corazones blancos, musculosa y short, sobre un piso de madera. Real. 1174×1566 px, nítida. Va (secundaria).
   - `pijama-corto-4` · 41,32 s · Pijama corto blanco con lunares negros, corazones rojos y la palabra LOVE estampada, con moño rojo, colgado en una percha de madera. Real. 1014×1357 px, nítida. Va (secundaria).
 - **Fotos que no van:**
   - 5,49 · 12,22 s · Modelo talle grande con pijama de rosas y el texto «Disponible talle grande y talle normal»: tiene texto y es IA.
   - 13,85 · 14,41 · 14,88 · 16,71 · 40,85 · 42,38 s · Modelos con pijamas de cerezas y corazones: son IA; hay fotos reales de sobra.
+  - Segundo video, 0,50 · 1,50 · 3,00 · 10,50 s · Modelos con pijamas de cerezas y de rosas (una con el texto «Disponible talle grande y talle normal»): son IA.
+  - Segundo video, 1,00 · 13,60 s · Primer plano de la tela con corazones y la palabra LOVE, puesta: no está claro si es foto real o IA; ante la duda, no va.
 - **Destino:** con foto.
 
 ## 5. Pijama corto de cerezas
@@ -127,13 +130,17 @@ Con foto: 22 · sin foto: 3 · afuera: 0.
 - **En la página:** prenda $5.499. Se vende: por prenda, a precio mayorista.
 - **De dónde sale cada número:** Prenda $5.499: precio grande. Talles: «pihama t1alt5».
 - **Talles:** del 1 al 5.
-- **Nota:** Sin foto: va en «Más modelos» con el botón «Pedí fotos por WhatsApp».
-- **Nota:** Pijamas: no los junté en un solo producto porque las fotos de cada uno muestran prendas distintas.
-- **Fotos que van:** ninguna.
+- **Nota:** Foto: la de cerezas en el perchero, de su propia galería (segundo video, 21,50 s). En el primer video la galería no llegó a esa foto y por eso estaba sin foto.
+- **Nota:** Segundo video: pantalla Detalles en 19,50 s, con el mismo precio y los mismos talles.
+- **Nota:** Pijamas: quedan como dos productos porque en el catálogo son dos publicaciones distintas («pihama» y «pihama pihama»).
+- **Fotos que van:**
+  - `pijama-cerezas-1` · 21,50 s del segundo video · Pijama corto blanco con estampa de cerezas, musculosa y short con moño rojo, colgado en un perchero de madera. Real. 1014×1356 px, nítida. Va (principal).
 - **Fotos que no van:**
   - 7,01 s · Modelo talle grande con pijama negro de cerezas: es IA y no hay foto real de esa prenda para comparar.
   - 9,60 · 9,89 s · Pijama blanco colgado con un personaje de dibujo animado de marca registrada estampado: la estampa es de una marca registrada: no va en ningún lado.
-- **Destino:** sin foto («Más modelos»).
+  - Segundo video, 20,00 s · La misma modelo con pijama negro de cerezas: es IA.
+  - Segundo video, 20,25 · 20,50 s · El mismo pijama con el personaje de marca registrada: no va en ningún lado.
+- **Destino:** con foto.
 
 ## 6. Bikini a rayas blanco y negro
 

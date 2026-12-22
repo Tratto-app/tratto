@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Jazmín a tu estilo · Bikinis y mallas por mayor</title>
 <meta name="description" content="Bikinis, mallas enteras, tankinis y pijamas por mayor, del talle 1 al 8. Armá tu pedido y mandalo por WhatsApp. Puesto en Punta Mogote, La Salada.">
-<meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#23402F">
+<link rel="canonical" href="https://jazminatuestilo.site/">
 <link rel="icon" href="img/icono.svg?v=1" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/icono-180.png?v=1">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_AR">
 <meta property="og:site_name" content="Jazmín a tu estilo">
 <meta property="og:title" content="Jazmín a tu estilo · Bikinis y mallas por mayor">
-<meta property="og:description" content="Por mayor, del talle 1 al 8. Armá tu pedido y mandalo por WhatsApp. Puesto en Punta Mogote, La Salada.">
-<meta property="og:url" content="https://jazmin-a-tu-estilo.vercel.app/">
-<meta property="og:image" content="https://jazmin-a-tu-estilo.vercel.app/img/og.jpg?v=1">
+<meta property="og:description" content="Por mayor, del talle 1 al 8. Armá tu pedido y mandalo por WhatsApp. Envíos por Vía Cargo y Correo Argentino. Puesto en Punta Mogote, La Salada.">
+<meta property="og:url" content="https://jazminatuestilo.site/">
+<meta property="og:image" content="https://jazminatuestilo.site/img/og.jpg?v=1">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,7 +23,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Jazmín a tu estilo · Bikinis y mallas por mayor">
 <meta name="twitter:description" content="Por mayor, del talle 1 al 8. Armá tu pedido y mandalo por WhatsApp.">
-<meta name="twitter:image" content="https://jazmin-a-tu-estilo.vercel.app/img/og.jpg?v=1">
+<meta name="twitter:image" content="https://jazminatuestilo.site/img/og.jpg?v=1">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ClothingStore","name":"Jazmín a tu estilo","description":"Bikinis, mallas enteras, tankinis y pijamas por mayor, del talle 1 al 8.","url":"https://jazminatuestilo.site/","image":"https://jazminatuestilo.site/img/og.jpg","logo":"https://jazminatuestilo.site/img/icono-180.png","telephone":"+54 9 11 3506-4106","address":{"@type":"PostalAddress","streetAddress":"Feria Punta Mogote, pasillo 7, puesto 17, planta baja","addressLocality":"Ingeniero Budge, Lomas de Zamora","addressRegion":"Buenos Aires","addressCountry":"AR"},"paymentAccepted":"Transferencia","sameAs":["https://www.instagram.com/jazmin.a.tu.estilo/","https://www.tiktok.com/@jazminatuestilo"]}</script>
 <link rel="preload" as="image" type="image/avif" imagesrcset="img/productos/bikini-cuadrille-1-480.avif 480w, img/productos/bikini-cuadrille-1-800.avif 800w, img/productos/bikini-cuadrille-1-1174.avif 1174w" imagesizes="(min-width: 900px) 260px, 47vw" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -98,8 +99,10 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,va
 .curva-consultar{font-size:13px;color:var(--tallo);font-weight:600}
 .curva-vacia span{background:var(--petalo)}
 
-/* Cinta de muestra y cabecera */
-.cinta{background:var(--noche);color:#F3EFE6;font-size:12.5px;line-height:1.4;text-align:center;padding:8px var(--margen)}
+/* Cinta de arriba (envíos y pago) y cabecera */
+.cinta{background:var(--noche);color:#F3EFE6;font-size:12.5px;line-height:1.4;text-align:center;padding:8px var(--margen);display:flex;flex-wrap:wrap;justify-content:center;gap:0 10px}
+.cinta-sep{color:#9FB0A4}
+@media (max-width:479px){.cinta>span:not(.cinta-sep){flex:0 0 100%}.cinta-sep{display:none}}
 .cabecera{position:sticky;top:0;z-index:40;background:rgba(250,247,240,.96);border-bottom:1px solid var(--linea);transition:transform .22s var(--ease)}
 @supports (backdrop-filter:blur(8px)){.cabecera{background:rgba(250,247,240,.86);backdrop-filter:blur(8px)}}
 .cabecera.oculta{transform:translateY(-100%)}
@@ -340,7 +343,7 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,va
 .pie a{display:inline-flex;min-height:44px;align-items:center}
 .pie ul{display:flex;flex-direction:column}
 .pie p{line-height:1.6}
-.pie .muestra{margin-top:36px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:13.5px;color:#AEB9B0}
+.pie .pie-legal{margin-top:36px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:13.5px;color:#AEB9B0}
 .pie .rama{position:absolute;right:max(8px,calc(50% - 620px));top:24px;width:96px;color:rgba(176,141,76,.75)}
 @media (min-width:820px){.pie-grid{grid-template-columns:1.2fr 1fr 1fr 1fr}}
 
@@ -537,11 +540,16 @@ body.con-barra .aviso-flotante{bottom:calc(84px + env(safe-area-inset-bottom))}
 @media (min-width:820px){.formas{grid-template-columns:repeat(2,minmax(0,1fr))}.formas>:nth-child(3){grid-column:1/-1}}@media (min-width:1100px){.formas{grid-template-columns:repeat(3,minmax(0,1fr))}.formas>:nth-child(3){grid-column:auto}}.forma .curva-grande span,.forma .ej-nums span{width:auto;flex:1 1 0;min-width:0;max-width:40px}
 @media (max-width:399px){.fila-herr .dos>.vistas button{padding-left:10px;padding-right:10px}}
 @media (max-width:359px){#buscar::placeholder{font-size:15px}}
+
+/* Envíos, pago y redes */
+.entrega-pago{margin:4px 0 0;max-width:52ch;border-top:1px solid rgba(250,247,240,.18)}.entrega-pago>div{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:14px;align-items:baseline;padding:11px 0;border-bottom:1px solid rgba(250,247,240,.18)}.entrega-pago dt{font-size:var(--t-xs);font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#C9D3CB}.entrega-pago dd{margin:0;font-weight:600;color:var(--jazmin)}
+.redes-bloque{margin-top:6px}.redes-bloque .redes{margin-top:6px;gap:10px}.puesto .redes a{min-height:44px;padding:0 16px;border:1px solid rgba(250,247,240,.55);border-radius:999px;text-decoration:none;font-size:15px}.puesto .redes a:hover{background:rgba(250,247,240,.08)}
+.menu-redes{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:10px}.menu-redes a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--hoja)}
 </style>
 </head>
 <body>
 <a class="saltar" href="#catalogo">Saltar al catálogo</a>
-<p class="cinta">Página de muestra para Jazmín a tu estilo · Precios de su catálogo de WhatsApp al 21/12/2026 · Hasta el 5 de enero de 2027</p>
+<p class="cinta"><span>Envíos por Vía Cargo y Correo Argentino</span><span class="cinta-sep" aria-hidden="true">·</span><span>Pago por transferencia</span></p>
 
 <header class="cabecera" id="cabecera">
   <div class="contenedor cab-in">
@@ -625,9 +633,9 @@ body.con-barra .aviso-flotante{bottom:calc(84px + env(safe-area-inset-bottom))}
       <p class="nota-local aparece">Si no querés elegir talles, marcá «Que lo surta el local» y lo armamos nosotros.</p>
       <ol class="pasos aparece">
         <li>Elegí el modelo y tus talles.</li>
-        <li>Armá tu pedido.</li>
-        <li>Mandalo por WhatsApp.</li>
-        <li>Te confirmamos stock, total y entrega.</li>
+        <li>Armá tu pedido y mandalo por WhatsApp.</li>
+        <li>Te confirmamos stock y total, y pagás por transferencia.</li>
+        <li>Lo retirás en el puesto o te lo mandamos por Vía Cargo o Correo Argentino.</li>
       </ol>
     </div>
   </section>
@@ -717,10 +725,17 @@ body.con-barra .aviso-flotante{bottom:calc(84px + env(safe-area-inset-bottom))}
           <a class="btn btn-sec" href="https://wa.me/5491135064106" data-wa="dias" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>Consultar qué días abre</a>
         </div>
         <p class="txt">Consultá por WhatsApp qué días abre el puesto.</p>
-        <p class="txt">Podés retirar tu pedido en el puesto. Si necesitás envío, consultanos por WhatsApp.</p>
-        <div class="redes">
-          <a href="https://www.instagram.com/jazmin.a.tu.estilo/" data-red="instagram" target="_blank" rel="noopener">Instagram @jazmin.a.tu.estilo</a>
-          <a href="https://www.tiktok.com/@jazminatuestilo" data-red="tiktok" target="_blank" rel="noopener">TikTok @jazminatuestilo</a>
+        <dl class="entrega-pago">
+          <div><dt>Retiro</dt><dd>En el puesto</dd></div>
+          <div><dt>Envíos</dt><dd>Por Vía Cargo o Correo Argentino</dd></div>
+          <div><dt>Pago</dt><dd>Por transferencia</dd></div>
+        </dl>
+        <div class="redes-bloque">
+          <p class="etiqueta">Seguinos</p>
+          <div class="redes">
+            <a href="https://www.instagram.com/jazmin.a.tu.estilo/" data-red="instagram" target="_blank" rel="noopener">Instagram @jazmin.a.tu.estilo</a>
+            <a href="https://www.tiktok.com/@jazminatuestilo" data-red="tiktok" target="_blank" rel="noopener">TikTok @jazminatuestilo</a>
+          </div>
         </div>
       </div>
     </div>
@@ -739,8 +754,8 @@ body.con-barra .aviso-flotante{bottom:calc(84px + env(safe-area-inset-bottom))}
         <details><summary>¿Puedo combinar modelos en una docena?</summary><p>En algunos modelos sí, con otros del mismo valor: lo dice su ficha. Anotalo en el pedido y te confirmamos.</p></details>
         <details><summary>¿Qué talles tienen?</summary><p>Del 1 al 8, según el modelo. La malla juvenil viene en 14, 16, 18 y 20.</p></details>
         <details><summary>¿Cómo sé mi talle?</summary><p>Mandanos tu medida de busto y de cadera por WhatsApp y te decimos cuál va.</p></details>
-        <details><summary>¿Cómo pago?</summary><p>Te lo confirmamos por WhatsApp junto con el total.</p></details>
-        <details><summary>¿Hacen envíos?</summary><p>Consultanos por WhatsApp. También podés retirar en el puesto.</p></details>
+        <details><summary>¿Cómo pago?</summary><p>Por transferencia. Cuando te confirmamos stock y total por WhatsApp, te pasamos los datos.</p></details>
+        <details><summary>¿Hacen envíos?</summary><p>Sí, por Vía Cargo o por Correo Argentino. Lo elegís en tu pedido y el envío lo coordinamos por WhatsApp. También podés retirarlo en el puesto.</p></details>
         <details><summary>¿Dónde está el puesto?</summary><p>En Punta Mogote, pasillo 7, puesto 17, planta baja. Consultá por WhatsApp qué días abre.</p></details>
         <details><summary>¿Los precios están actualizados?</summary><p>Son los de nuestro catálogo de WhatsApp al <span data-n="fechaPrecios">21/12/2026</span>. Antes de pagar te confirmamos el total.</p></details>
       </div>
@@ -769,7 +784,7 @@ body.con-barra .aviso-flotante{bottom:calc(84px + env(safe-area-inset-bottom))}
         <p><span data-n="feria">Feria Punta Mogote, La Salada</span><br><span data-n="puesto">Pasillo 7, puesto 17, planta baja</span><br><span data-n="zona">Ingeniero Budge, Lomas de Zamora</span></p>
       </div>
     </div>
-    <p class="muestra">Página de muestra para Jazmín a tu estilo. Precios de su catálogo de WhatsApp al 21/12/2026.</p>
+    <p class="pie-legal">© Jazmín a tu estilo · Precios de nuestro catálogo de WhatsApp al <span data-n="fechaPrecios">21/12/2026</span>.</p>
   </div>
 </footer>
 
@@ -816,7 +831,7 @@ body.con-barra .aviso-flotante{bottom:calc(84px + env(safe-area-inset-bottom))}
         <p class="aviso" id="p-aviso" hidden></p>
         <ul class="lineas" id="p-lineas"></ul>
         <div class="resumen" id="p-resumen"></div>
-        <p class="aviso-precios">Son los precios de nuestro catálogo al <span data-n="fechaPrecios">21/12/2026</span>. Antes de que pagues, te confirmamos stock y total.</p>
+        <p class="aviso-precios">Son los precios de nuestro catálogo al <span data-n="fechaPrecios">21/12/2026</span>. Antes de que pagues, te confirmamos stock y total. El pago es por transferencia.</p>
         <form class="datos" id="p-datos" autocomplete="on">
           <h3>Tus datos</h3>
           <label class="campo"><span>Nombre</span><input type="text" name="nombre" autocomplete="name" maxlength="80"></label>
@@ -824,7 +839,8 @@ body.con-barra .aviso-flotante{bottom:calc(84px + env(safe-area-inset-bottom))}
           <fieldset class="entrega">
             <legend>Cómo lo recibís</legend>
             <label><input type="radio" name="entrega" value="retiro" checked> Retiro en el puesto</label>
-            <label><input type="radio" name="entrega" value="envio"> Envío (lo coordinamos por WhatsApp)</label>
+            <label><input type="radio" name="entrega" value="via-cargo"> Envío por Vía Cargo</label>
+            <label><input type="radio" name="entrega" value="correo"> Envío por Correo Argentino</label>
           </fieldset>
           <label class="campo"><span>Comentarios</span><textarea name="comentarios" maxlength="500" rows="3"></textarea><small>Opcional.</small></label>
         </form>
@@ -850,6 +866,10 @@ body.con-barra .aviso-flotante{bottom:calc(84px + env(safe-area-inset-bottom))}
       <a href="#el-puesto" data-ir>El puesto</a>
       <a href="#preguntas" data-ir>Preguntas frecuentes</a>
     </nav>
+    <div class="menu-redes">
+      <a href="https://www.instagram.com/jazmin.a.tu.estilo/" data-red="instagram" target="_blank" rel="noopener">Instagram @jazmin.a.tu.estilo</a>
+      <a href="https://www.tiktok.com/@jazminatuestilo" data-red="tiktok" target="_blank" rel="noopener">TikTok @jazminatuestilo</a>
+    </div>
     <div class="acciones">
       <a class="btn btn-prim" href="https://wa.me/5491135064106" data-wa="consulta" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>WhatsApp</a>
       <button class="btn btn-sec" type="button" data-abrir-pedido>Tu pedido</button>
@@ -861,14 +881,16 @@ body.con-barra .aviso-flotante{bottom:calc(84px + env(safe-area-inset-bottom))}
 
 <script>
 /* ==========================================================================
-   Jazmín a tu estilo · página de muestra
+   Jazmín a tu estilo · https://jazminatuestilo.site/
    Para cambiar datos se tocan solo los primeros bloques: NEGOCIO (datos del
    negocio) y PRODUCTOS (el catálogo). Lo que sigue después es el
    funcionamiento de la página y no hace falta tocarlo.
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
-   NEGOCIO: datos de Jazmín a tu estilo.
+   NEGOCIO: datos de Jazmín a tu estilo. Si cambian el teléfono, el puesto o
+   las redes, también se cambian en el bloque application/ld+json del <head>
+   (son los datos que lee Google).
    -------------------------------------------------------------------------- */
 const NEGOCIO = {
   nombre: 'Jazmín a tu estilo',
@@ -881,17 +903,19 @@ const NEGOCIO = {
   instagram: 'jazmin.a.tu.estilo',
   tiktok: 'jazminatuestilo',
   fechaPrecios: '21/12/2026',              // fecha de los precios de su catálogo de WhatsApp
-  // Dirección de la página. Si mañana tiene dominio propio, se cambia acá
-  // (de acá salen los links de cada producto en el mensaje de WhatsApp) y en
-  // las etiquetas og:url, og:image y twitter:image del <head>.
-  pagina: 'https://jazmin-a-tu-estilo.vercel.app/',
+  // Dirección de la página, en su dominio (22/12/2026). De acá salen los links
+  // de cada producto en el mensaje de WhatsApp. Si cambia, también se cambia en
+  // el <head>: canonical, og:url, og:image, twitter:image y application/ld+json,
+  // y en robots.txt y sitemap.xml.
+  pagina: 'https://jazminatuestilo.site/',
 };
 
 /* [CONFIRMAR] Lo que falta confirmar con Jazmín a tu estilo. En la página no
    se lee nada de esto: hay frases neutras, como "Consultá por WhatsApp qué
    días abre el puesto".
+   Ya confirmado (22/12/2026): envíos por Vía Cargo y Correo Argentino, y pago
+   por transferencia.
    - Días y horarios del puesto.
-   - Formas de pago.
    - Cantidad mínima para precio mayorista en los modelos que no dicen "por docena".
    - N.º 1, 2 y 3 a $6.500, como dice su descripción (el precio grande dice $6.588 y $6.488).
    - La docena de los modelos a $6.499 sin precio de docena escrito (N.º 13, 14, 23 y 24):
@@ -900,7 +924,8 @@ const NEGOCIO = {
      y top V a $8.500 por prenda (el catálogo dice $101,00).
    - Talles del N.º 11 ("talles reales") y del conjunto Yoli: la página dice "Consultá talles".
    - Si el tankini se vende suelto (en el catálogo aparece $18.000 tachado).
-   - Si hacen envíos, a dónde y cómo.
+   - Envíos: a qué zonas llegan, cuánto cuestan y quién paga el envío (la página
+     solo dice que salen por Vía Cargo o Correo Argentino).
    - Si hacen cambios.
    - Las medidas de cada talle (no hay tabla en centímetros).
 */
@@ -1040,12 +1065,9 @@ const PRODUCTOS = [
     precioSuelta: null,
     talles: [1, 2, 3, 4, 5],
     surtido: '',
-    descripcion: 'Pijama de musculosa y short con moño. Estampas que se ven: cerezas, rosas rojas, corazones sobre negro y corazones con la palabra LOVE. Talles del 1 al 5.',
-    colores: [['#f4f1ea', 'blanco'], ['#c9a77c', 'beige'], ['#232323', 'negro']],
+    descripcion: 'Pijama de musculosa y short. Estampas que se ven: rosas rojas sobre beige, corazones blancos sobre negro y corazones rojos con la palabra LOVE sobre blanco. Talles del 1 al 5.',
+    colores: [['#c9a77c', 'beige'], ['#232323', 'negro'], ['#f4f1ea', 'blanco']],
     fotos: [
-      // 13,38 s del video. Foto real.
-      { archivo: 'pijama-corto-1', ancho: 1014, alto: 1356, anchos: [480, 800, 1014], foco: '50% 50%', color: '#998a79', avif: true, ia: false,
-        alt: 'Pijama corto blanco con estampa de cerezas, musculosa y short, colgado en un perchero de madera' },
       // 12,75 s del video. Foto real.
       { archivo: 'pijama-corto-2', ancho: 1174, alto: 1566, anchos: [480, 800, 1174], foco: '50% 50%', color: '#a18e7a', avif: true, ia: false,
         alt: 'Pijama corto beige con estampa de rosas rojas, musculosa y short con moño rojo, sobre un piso de madera' },
@@ -1070,9 +1092,13 @@ const PRODUCTOS = [
     precioSuelta: null,
     talles: [1, 2, 3, 4, 5],
     surtido: '',
-    descripcion: 'Pijama corto. Talles del 1 al 5.',
+    descripcion: 'Pijama blanco con estampa de cerezas: musculosa y short con moño rojo. Talles del 1 al 5.',
     colores: null,
-    fotos: [], // sin foto: va en «Más modelos»
+    fotos: [
+      // 21,50 s del segundo video. Foto real.
+      { archivo: 'pijama-cerezas-1', ancho: 1014, alto: 1356, anchos: [480, 800, 1014], foco: '50% 50%', color: '#998a79', avif: true, ia: false,
+        alt: 'Pijama corto blanco con estampa de cerezas, musculosa y short con moño rojo, colgado en un perchero de madera' },
+    ],
   },
   {
     // N.º 6 en el catálogo de WhatsApp: «rayada t1at4». Detalles en 44,78 · 49,01 s del video.
@@ -1927,6 +1953,11 @@ function completarNegocio() {
    Pedido (se guarda en el navegador)
    ========================================================================== */
 const CLAVE = 'jazmin:pedido:v1';
+/* Formas de entrega: el valor de cada botón del formulario y cómo se lee en el
+   mensaje. Si cambian, también se cambian en el HTML: la cinta de arriba,
+   "Cómo se compra", el puesto, las preguntas y el formulario del pedido. */
+const ENTREGAS = { retiro: 'retiro en el puesto', 'via-cargo': 'envío por Vía Cargo', correo: 'envío por Correo Argentino' };
+const esEntrega = v => typeof v === 'string' && Object.prototype.hasOwnProperty.call(ENTREGAS, v);
 const pedido = { numero: '', lineas: [], datos: { nombre: '', localidad: '', entrega: 'retiro', comentarios: '' }, avisos: [] };
 function guardar() {
   try { localStorage.setItem(CLAVE, JSON.stringify({ v: 1, numero: pedido.numero, lineas: pedido.lineas, datos: pedido.datos })); } catch (e) { /* sin guardado */ }
@@ -1990,12 +2021,19 @@ function cargarPedido() {
   if (!pedido.lineas.length) pedido.numero = '';
   const d = g.datos && typeof g.datos === 'object' ? g.datos : {};
   ['nombre', 'localidad', 'comentarios'].forEach(k => { if (typeof d[k] === 'string') pedido.datos[k] = d[k].slice(0, k === 'comentarios' ? 500 : 80); });
-  if (d.entrega === 'envio' || d.entrega === 'retiro') pedido.datos.entrega = d.entrega;
+  let entregaVieja = false;
+  if (esEntrega(d.entrega)) pedido.datos.entrega = d.entrega;
+  else if (d.entrega === 'envio') {
+    // Pedidos guardados antes de que se pudiera elegir la empresa de envío
+    pedido.datos.entrega = '';
+    entregaVieja = true;
+    if (pedido.lineas.length) pedido.avisos.push('Ahora el envío se elige: marcá si va por Vía Cargo o por Correo Argentino.');
+  }
   const n = (k, uno, varios) => k === 1 ? uno : k + ' ' + varios;
   if (faltan) pedido.avisos.push(`${faltan === 1 ? 'Un modelo de tu pedido ya no está' : faltan + ' modelos de tu pedido ya no están'} en el catálogo: ${plural(faltan, 'lo', 'los')} sacamos.`);
   if (cambios) pedido.avisos.push(`${n(cambios, 'Un modelo', 'modelos')} de tu pedido ya no se ${plural(cambios, 'vende', 'venden')} suelto: ${plural(cambios, 'lo', 'los')} sacamos.`);
   if (repartos) pedido.avisos.push(`Cambiaron los talles de ${n(repartos, 'un modelo', 'modelos')} de tu pedido: ${plural(repartos, 'lo', 'los')} dejamos «Surtido por el local». Si querés, editalo.`);
-  if (faltan || cambios || repartos) guardar();
+  if (faltan || cambios || repartos || entregaVieja) guardar();
 }
 function totales() {
   let prendas = 0, total = 0;
@@ -2016,9 +2054,9 @@ function mensajePedido() {
   const d = pedido.datos;
   if (d.nombre.trim()) r.push('Nombre: ' + d.nombre.trim());
   if (d.localidad.trim()) r.push('Localidad: ' + d.localidad.trim());
-  r.push('Entrega: ' + (d.entrega === 'envio' ? 'envío (lo coordinamos por WhatsApp)' : 'retiro en el puesto'));
+  r.push('Entrega: ' + (esEntrega(d.entrega) ? ENTREGAS[d.entrega] : 'envío, falta elegir Vía Cargo o Correo Argentino'));
   if (d.comentarios.trim()) r.push('Comentarios: ' + d.comentarios.trim().replace(/\s*\n\s*/g, ' '));
-  r.push('', '¿Me confirmás stock y cómo te pago?');
+  r.push('', '¿Me confirmás stock y me pasás los datos para la transferencia?');
   return r.join('\n');
 }
 function actualizarResumen() {

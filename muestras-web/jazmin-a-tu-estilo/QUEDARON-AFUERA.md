@@ -1,11 +1,13 @@
 # Lo que quedó afuera
 
-Fotos del catálogo que no van en la página, y por qué. No quedó afuera ningún producto: los 25 están en la página (22 con foto y 3 sin foto, en «Más modelos»).
+Fotos del catálogo que no van en la página, y por qué. No quedó afuera ningún producto: los 25 están en la página (23 con foto y 2 sin foto, en «Más modelos»).
+Salen de dos grabaciones del catálogo: la completa (21/12/2026) y una segunda con los pijamas (22/12/2026). Los segundos de la segunda dicen «segundo video».
 
 ## Nunca, en ningún lado
 
 - La portada del catálogo y la foto de perfil de WhatsApp: muestran la cara de la dueña.
 - Los segundos 100 y 101 del video: arriba aparece la notificación de un chat personal. No se usaron, no están en ninguna plancha y no se describen.
+- El final del segundo video (desde 22,5 s): es una pantalla del celular que no es del catálogo. No se usó y no se describe.
 - Imágenes con el nombre de otra marca o con personajes de marca registrada.
 - Imágenes hechas con IA: no usé ninguna. Las fotos reales alcanzaron en todos los productos que tienen foto.
 - Selfies en el espejo (N.º 6 y N.º 8): pueden ser de alguien del puesto; ante la duda, no van.
@@ -28,11 +30,15 @@ Fotos del catálogo que no van en la página, y por qué. No quedó afuera ning�
 
 - 5,49 · 12,22 s · Modelo talle grande con pijama de rosas y el texto «Disponible talle grande y talle normal»: tiene texto y es IA.
 - 13,85 · 14,41 · 14,88 · 16,71 · 40,85 · 42,38 s · Modelos con pijamas de cerezas y corazones: son IA; hay fotos reales de sobra.
+- Segundo video, 0,50 · 1,50 · 3,00 · 10,50 s · Modelos con pijamas de cerezas y de rosas (una con el texto «Disponible talle grande y talle normal»): son IA.
+- Segundo video, 1,00 · 13,60 s · Primer plano de la tela con corazones y la palabra LOVE, puesta: no está claro si es foto real o IA; ante la duda, no va.
 
 ### 5. Pijama corto de cerezas
 
 - 7,01 s · Modelo talle grande con pijama negro de cerezas: es IA y no hay foto real de esa prenda para comparar.
 - 9,60 · 9,89 s · Pijama blanco colgado con un personaje de dibujo animado de marca registrada estampado: la estampa es de una marca registrada: no va en ningún lado.
+- Segundo video, 20,00 s · La misma modelo con pijama negro de cerezas: es IA.
+- Segundo video, 20,25 · 20,50 s · El mismo pijama con el personaje de marca registrada: no va en ningún lado.
 
 ### 6. Bikini a rayas blanco y negro
 
@@ -136,7 +142,6 @@ Fotos del catálogo que no van en la página, y por qué. No quedó afuera ning�
 
 ## Sin foto en la página
 
-- N.º 5, Pijama corto de cerezas: la única foto real tiene un personaje de marca registrada; la otra es IA.
 - N.º 20, Bikini con tiras: solo hay imágenes de IA y un maniquí con letras.
 - N.º 25, Remera juvenil Argentina: la foto real tiene textos, un sello y la marca del celular encima de las remeras, y no se puede recortar sin cortarlas.
 
@@ -150,7 +155,7 @@ Van en el bloque «Más modelos», con nombre, precios y talles, y el botón «P
 
 ## Pijamas
 
-No los junté: el N.º 4 y el N.º 5 muestran prendas distintas en sus fotos. Quedan como dos productos.
+Quedan como dos productos porque en el catálogo son dos publicaciones distintas («pihama» y «pihama pihama»). La foto real de cerezas en el perchero aparece en las dos galerías: la puse solo en el N.º 5, que es el pijama de cerezas, para no repetirla. El N.º 4 queda con las otras tres fotos reales: rosas sobre beige, corazones sobre negro y corazones con LOVE.
 
 ## Remera juvenil Argentina
 

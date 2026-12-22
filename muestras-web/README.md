@@ -15,11 +15,11 @@ un proyecto de Vercel con raíz `muestras-web/<proyecto>` y se publica en
 | adonai-parfum | Adonai Parfum (Lanús Este) | https://adonai-parfum.vercel.app |
 | adictiva-jeans | Adictiva Jeans (Flores) | https://adictiva-jeans.vercel.app |
 | pasteleria-de-laurita | La Pastelería de Laurita (CABA) | https://pasteleria-de-laurita.vercel.app |
-| jazmin-a-tu-estilo | Jazmín a tu estilo (La Salada) | https://jazmin-a-tu-estilo.vercel.app |
+| jazmin-a-tu-estilo | Jazmín a tu estilo (La Salada) | https://jazminatuestilo.site (sitio entregado; también https://jazmin-a-tu-estilo.vercel.app) |
 
 Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cinta
 "Página de muestra" con vencimiento el 16/12/2026 y `noindex` para que Google no
-las muestre (la de Laurita vence el 30/12/2026; la de Jazmín a tu estilo, el 05/01/2027). Precios de ejemplo; logos provisorios. Adonai Parfum va con su
+las muestre (la de Laurita vence el 30/12/2026). La de Jazmín a tu estilo ya es su sitio definitivo, en su dominio jazminatuestilo.site: sin cinta ni vencimiento, y con `noindex` solo en las direcciones de Vercel. Precios de ejemplo; logos provisorios. Adonai Parfum va con su
 logo, sus fotos y sus precios por menor reales (sacados de su catálogo de
 WhatsApp); solo el precio por mayor es de ejemplo.
 
