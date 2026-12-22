@@ -1,0 +1,8 @@
+# Propio de esta muestra: con este archivo Vercel no aplica el .vercelignore
+# de la raíz del repo (que excluye muestras-web del sitio de Tratto).
+README.md
+PEDIDO-CODEX.md
+PEDIDO-CLAUDE.md
+PRODUCTOS.md
+QUEDARON-AFUERA.md
+marca/
