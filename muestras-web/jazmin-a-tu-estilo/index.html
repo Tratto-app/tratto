@@ -531,6 +531,12 @@ body.con-barra .aviso-flotante{bottom:calc(84px + env(safe-area-inset-bottom))}
 }
 [tabindex="-1"]:focus:not(:focus-visible),h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,h3[tabindex="-1"]:focus{outline:none}
 .mensaje:empty{display:none}
+/* Textos cortados (cortes.js) */
+.fila-herr .dos>.campo{flex:1 1 auto;min-width:0}.fila-herr .dos>.vistas{flex:0 0 auto}.fila-herr .dos>.vistas button{flex:1 0 auto}#orden{padding-right:32px}@media (max-width:359px){.fila-herr .dos{flex-wrap:wrap}.fila-herr .dos>.campo,.fila-herr .dos>.vistas{flex:1 1 100%}}@media (min-width:820px){#orden{min-width:216px}}
+.curva-chica:not(.curva-unico){min-width:0;max-width:100%}.curva-chica:not(.curva-unico) span{flex:0 1 17px;min-width:0}.t-nombre{display:block;overflow:visible;-webkit-line-clamp:none;min-height:2.6em}
+@media (min-width:820px){.formas{grid-template-columns:repeat(2,minmax(0,1fr))}.formas>:nth-child(3){grid-column:1/-1}}@media (min-width:1100px){.formas{grid-template-columns:repeat(3,minmax(0,1fr))}.formas>:nth-child(3){grid-column:auto}}.forma .curva-grande span,.forma .ej-nums span{width:auto;flex:1 1 0;min-width:0;max-width:40px}
+@media (max-width:399px){.fila-herr .dos>.vistas button{padding-left:10px;padding-right:10px}}
+@media (max-width:359px){#buscar::placeholder{font-size:15px}}
 </style>
 </head>
 <body>
@@ -651,7 +657,7 @@ body.con-barra .aviso-flotante{bottom:calc(84px + env(safe-area-inset-bottom))}
           </fieldset>
         </div>
         <div class="fila-herr">
-          <label class="campo"><span class="sr">Buscar en el catálogo</span><input type="search" id="buscar" placeholder="Buscá un modelo, color o estampado" autocomplete="off" enterkeyhint="search"></label>
+          <label class="campo"><span class="sr">Buscar en el catálogo</span><input type="search" id="buscar" placeholder="Buscá modelo, color o estampado" autocomplete="off" enterkeyhint="search"></label>
           <div class="dos">
             <label class="campo"><span class="sr">Ordenar por</span>
               <select id="orden">
