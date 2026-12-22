@@ -8,7 +8,10 @@ for n in "$@"; do
     r=$(curl -s -L -m 8 -o "$tmp" -w "%{http_code}" "$u" 2>/dev/null)
     if [ "$r" = "200" ]; then
       t=$(grep -oi '<title>[^<]*' "$tmp" | head -1 | cut -c8-90)
-      echo "$n  $u  $(wc -c < "$tmp") bytes  $t"
+      v=""
+      grep -q -i 'Producto de ejemplo' "$tmp" && v="  [VACÍA: abierta con los productos de ejemplo, cuenta como sin web]"
+      grep -q -i 'Estamos renovando la tienda' "$tmp" && v="  [EN ARREGLO: dice que están renovando la tienda]"
+      echo "$n  $u  $(wc -c < "$tmp") bytes  $t$v"
     fi
   done
 done

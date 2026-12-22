@@ -826,3 +826,7 @@ maps: NÚMERO INDUMENTARIA MAYORISTA (Flores) · 541144387382 · número fijo (1
 maps: Martina Mendez Lanús Oeste (Lanús) · 541141961655 · número fijo (11 4...), seguro sin WhatsApp
 maps: Fiorella Perazzo, calzado (Flores) · 5491161800837 · sin reseñas nuevas hace 2 años, puede haber cerrado
 maps: Del Pilar calzados (Flores, Argerich 447) · 5491170338881 · seguramente el mismo negocio que @calzados.delpilar (ya contactado)
+# 22/12/2026: puestos de los catálogos de octubre y noviembre de Punta Mogote con tienda online que anda
+pm: Monnt's (ropa de hombre, Punta Mogote, pasillo 4, local 69, planta baja; @monntshombres en IG, @monnts.hombres en TikTok) · 5491162148285 · tiene web (monnts.mitiendanube.com, con productos)
+pm: Calzados Pibe (calzado, Punta Mogote, pasillo 8, puesto 48, planta alta) · 5491139011877 · tiene web (calzadospibe.mitiendanube.com, con su WhatsApp)
+pm: Calzados A y V (calzado, Punta Mogote, pasillo 7, puesto 40, planta alta) · 5491162955472 · tiene web (ayvcalzados.mitiendanube.com, con productos; parece suya)

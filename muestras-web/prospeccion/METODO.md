@@ -68,7 +68,41 @@ Instagram ni de Composio.
 - **El mes siguiente:** bajar el catálogo nuevo y empezar por los puestos que no
   estaban en el anterior.
 - Resultado del 21/12: de 59 puestos, 6 ya estaban contactados, 7 tienen tienda online
-  activa, se entregaron 13 y 33 quedaron en reservas. Anotar acá cuántos sirvieron.
+  activa, se entregaron 13 y 33 quedaron en reservas. Respondieron por lo menos 2
+  (Jazmín a tu Estilo y Kamilyes) y se les armó muestra. Los dos habían tenido tienda
+  online y la habían dado de baja (una Tienda Nube suspendida y una Empretienda
+  desactivada): eso confirma que ese grupo va primero.
+
+### Catálogos de meses anteriores (22/12/2026)
+
+Cuando el catálogo del mes ya se usó, seguí con los de los meses anteriores (están en
+la misma lista) y quedate con los puestos que no figuran en el del mes.
+
+- **Leerlo más rápido:** `pdftoppm -r 72 -jpeg` da cada página en su tamaño real
+  (1024 x 1460; a más resolución no se ve más). Después,
+  `python3 -I muestras-web/prospeccion/catalogo-pm.py tiras ...` arma las tiras de a 12 y
+  `... confirmar ...` muestra al doble los números elegidos, para confirmarlos antes de
+  entregar. Las instrucciones están arriba de todo en el script.
+- **Primero los que salen en dos catálogos:** siguen pagando para aparecer.
+- **Tienda abierta y vacía:** hay Tiendas Nube que andan pero tienen los "Producto de
+  ejemplo" (siempre los mismos precios: $12.000, $1.220, $3.200...). La abrieron y
+  nunca cargaron nada, así que cuenta como sin web y va en el primer grupo, junto con
+  las suspendidas. `revisar-web.sh` ahora las marca como VACÍA. Para estar seguro de
+  que es del puesto, fijate que el Instagram del pie de la tienda sea el del catálogo.
+- **Tienda en arreglo:** si dice "Estamos renovando la tienda", tienen web y la están
+  arreglando. Va al final (`revisar-web.sh` la marca como EN ARREGLO).
+- **Mismo puesto, otra marca:** el pasillo 6, puesto 2, planta alta salió con tres
+  marcas distintas en tres meses (Universo Calzados, Calzados Morena y Mathea). Puede
+  ser el mismo dueño, así que no se entregan dos marcas del mismo puesto. Lo mismo con
+  números casi iguales (11-2630-5891 de Dulce Mica y 11-2630-5950 de Baby Luu): pueden
+  ser de la misma familia.
+- **Tiendas de otro lado:** además de las de Brasil, aparecieron tiendas con el mismo
+  nombre de Tucumán (código 381) y de Mar del Plata (223). Fijate el teléfono del pie.
+- Resultado del 22/12: de 133 páginas de octubre y noviembre salieron 63 puestos que no
+  estaban en diciembre. De esos, 10 ya estaban en las listas, 3 tienen tienda que anda,
+  se entregaron 15 y 35 quedaron en reservas. De los 15, 13 tuvieron tienda y la
+  dieron de baja o la dejaron vacía; en los otros 2 hay una tienda con su nombre, pero
+  no se sabe si es suya. Anotar acá cuántos sirvieron.
 
 ## Mayoristas de Flores en Google Maps (21/12/2026)
 
