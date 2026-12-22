@@ -1768,9 +1768,9 @@ function htmlPorPrenda(p) {
 }
 
 /* ---------- dibujo de los packs ---------- */
-const TINTA_15 = 'rgba(18,18,18,.15)';
+const GRIS_PACK = 'rgba(18,18,18,.38)'; // sin colores en su catálogo: gris neutro, no un color inventado
 const colorDe = nombre => COLORES[nombre] || '#9c9ea6';
-const coloresPack = p => (p && p.colores && p.colores.length) ? p.colores.map(colorDe) : [TINTA_15];
+const coloresPack = p => (p && p.colores && p.colores.length) ? p.colores.map(colorDe) : [GRIS_PACK];
 const M = { w: 10, h: 7, g: 3, r: 1.8 };
 const marca = (f, c, color, extra = '') =>
   `<rect x="${c * (M.w + M.g)}" y="${f * (M.h + M.g)}" width="${M.w}" height="${M.h}" rx="${M.r}" fill="${color}"${extra}/>`;
