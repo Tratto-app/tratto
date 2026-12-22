@@ -26,6 +26,7 @@
 <meta name="twitter:image" content="https://jazminatuestilo.site/img/og.jpg?v=1">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ClothingStore","name":"Jazmín a tu estilo","description":"Bikinis, mallas enteras, tankinis y pijamas por mayor, del talle 1 al 8.","url":"https://jazminatuestilo.site/","image":"https://jazminatuestilo.site/img/og.jpg","logo":"https://jazminatuestilo.site/img/icono-180.png","telephone":"+54 9 11 3506-4106","address":{"@type":"PostalAddress","streetAddress":"Feria Punta Mogote, pasillo 7, puesto 17, planta baja","addressLocality":"Ingeniero Budge, Lomas de Zamora","addressRegion":"Buenos Aires","addressCountry":"AR"},"paymentAccepted":"Transferencia","sameAs":["https://www.instagram.com/jazmin.a.tu.estilo/","https://www.tiktok.com/@jazminatuestilo"]}</script>
 <link rel="preload" as="image" type="image/avif" imagesrcset="img/productos/bikini-cuadrille-1-480.avif 480w, img/productos/bikini-cuadrille-1-800.avif 800w, img/productos/bikini-cuadrille-1-1174.avif 1174w" imagesizes="(min-width: 900px) 260px, 47vw" fetchpriority="high">
+<link rel="preload" href="/api/catalogo" as="fetch" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&amp;family=Host+Grotesk:wght@400..700&amp;display=swap" media="print" onload="this.media='all'">
@@ -264,6 +265,15 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,va
 .t-precio strong{font-size:clamp(17px,1vw + 13px,21px);font-weight:700;letter-spacing:-.01em}
 .t-precio .pp{white-space:nowrap}
 .t-precio2{font-size:12.5px;color:var(--tallo);margin-top:-4px}
+/* Oferta y agotado (se cargan en la planilla) */
+.t-etiqueta{position:absolute;top:10px;left:10px;z-index:1;padding:4px 10px;border-radius:999px;font:600 12px/1.25 "Host Grotesk",sans-serif;letter-spacing:.02em}
+.t-etiqueta.oferta{background:var(--rosa);color:var(--noche)}
+.t-etiqueta.agotado{background:var(--noche);color:#fff}
+.mas-item .t-etiqueta,.f-etiqueta .t-etiqueta{position:static;align-self:flex-start}
+.antes{color:var(--tallo);font-weight:400;font-size:.95em;margin-left:4px;white-space:nowrap}
+.tarjeta.agotada .t-foto img{opacity:.55}
+.agotada .t-precio strong{color:var(--tallo)}
+.f-etiqueta{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--tallo);margin-bottom:-4px}
 .t-elegir{width:100%;margin-top:4px}
 @media (min-width:720px){.t-cuerpo{padding:14px 16px 16px}}
 .vacio{margin-top:28px;padding:32px;border:1px dashed var(--tallo);border-radius:10px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
@@ -644,7 +654,7 @@ body.con-barra .aviso-flotante{bottom:calc(84px + env(safe-area-inset-bottom))}
     <div class="contenedor">
       <div class="cat-cabeza">
         <h2 class="seccion-tit" id="t-catalogo" tabindex="-1">Catálogo</h2>
-        <p class="precios-al">Precios por mayor de nuestro catálogo de WhatsApp, al <span data-n="fechaPrecios">21/12/2026</span>.</p>
+        <p class="precios-al">Precios por mayor al <span data-n="fechaPrecios">21/12/2026</span>.</p>
       </div>
       <noscript>
         <div class="noscript">
@@ -757,7 +767,7 @@ body.con-barra .aviso-flotante{bottom:calc(84px + env(safe-area-inset-bottom))}
         <details><summary>¿Cómo pago?</summary><p>Por transferencia. Cuando te confirmamos stock y total por WhatsApp, te pasamos los datos.</p></details>
         <details><summary>¿Hacen envíos?</summary><p>Sí, por Vía Cargo o por Correo Argentino. Lo elegís en tu pedido y el envío lo coordinamos por WhatsApp. También podés retirarlo en el puesto.</p></details>
         <details><summary>¿Dónde está el puesto?</summary><p>En Punta Mogote, pasillo 7, puesto 17, planta baja. Consultá por WhatsApp qué días abre.</p></details>
-        <details><summary>¿Los precios están actualizados?</summary><p>Son los de nuestro catálogo de WhatsApp al <span data-n="fechaPrecios">21/12/2026</span>. Antes de pagar te confirmamos el total.</p></details>
+        <details><summary>¿Los precios están actualizados?</summary><p>Son los precios al <span data-n="fechaPrecios">21/12/2026</span>. Antes de pagar te confirmamos el total.</p></details>
       </div>
     </div>
   </section>
@@ -784,7 +794,7 @@ body.con-barra .aviso-flotante{bottom:calc(84px + env(safe-area-inset-bottom))}
         <p><span data-n="feria">Feria Punta Mogote, La Salada</span><br><span data-n="puesto">Pasillo 7, puesto 17, planta baja</span><br><span data-n="zona">Ingeniero Budge, Lomas de Zamora</span></p>
       </div>
     </div>
-    <p class="pie-legal">© Jazmín a tu estilo · Precios de nuestro catálogo de WhatsApp al <span data-n="fechaPrecios">21/12/2026</span>.</p>
+    <p class="pie-legal">© Jazmín a tu estilo · Precios al <span data-n="fechaPrecios">21/12/2026</span>.</p>
   </div>
 </footer>
 
@@ -882,9 +892,10 @@ body.con-barra .aviso-flotante{bottom:calc(84px + env(safe-area-inset-bottom))}
 <script>
 /* ==========================================================================
    Jazmín a tu estilo · https://jazminatuestilo.site/
-   Para cambiar datos se tocan solo los primeros bloques: NEGOCIO (datos del
-   negocio) y PRODUCTOS (el catálogo). Lo que sigue después es el
-   funcionamiento de la página y no hace falta tocarlo.
+   Los productos, los precios, las ofertas y el stock se cambian desde la
+   planilla (https://jazminatuestilo.site/gestion, con el enlace de edición).
+   Acá se tocan solo los datos del negocio (NEGOCIO). Lo que sigue después es
+   el funcionamiento de la página y no hace falta tocarlo.
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
@@ -902,7 +913,7 @@ const NEGOCIO = {
   mapa: 'https://www.google.com/maps/search/?api=1&query=Feria+Punta+Mogote',
   instagram: 'jazmin.a.tu.estilo',
   tiktok: 'jazminatuestilo',
-  fechaPrecios: '21/12/2026',              // fecha de los precios de su catálogo de WhatsApp
+  fechaPrecios: '21/12/2026',              // fecha de los precios; si se cambia algo en la planilla, se ve la del último cambio
   // Dirección de la página, en su dominio (22/12/2026). De acá salen los links
   // de cada producto en el mensaje de WhatsApp. Si cambia, también se cambia en
   // el <head>: canonical, og:url, og:image, twitter:image y application/ld+json,
@@ -952,11 +963,10 @@ const ESTAMPADOS = [
 ];
 
 /* --------------------------------------------------------------------------
-   PRODUCTOS: el catálogo. Cada producto es un bloque { ... }.
-   - Cambiar un precio: tocá precioPrenda, precioPack o precioSuelta de ese bloque.
-   - Sacar un producto: borrá su bloque entero, desde la llave { hasta la llave },.
-   - Agregar uno: copiá un bloque, cambiale el id (sin tildes ni espacios) y los datos,
-     y poné sus fotos en img/productos/.
+   PRODUCTOS: el catálogo con que se armó la página. Se ve apenas abre (y si no
+   hay conexión), pero la página pide enseguida el catálogo al día a
+   /api/catalogo, que es el que se cambia desde la planilla, y lo reemplaza.
+   Para cambiar precios o productos se usa la planilla, no este bloque.
    Campos:
      id            no cambia nunca: es el link del producto (#producto-id) y lo que
                    guarda el pedido en el navegador.
@@ -966,8 +976,8 @@ const ESTAMPADOS = [
      estampados    lunares, rayas, cuadrille, animal, floreado o lisos (puede tener varios).
      venta         'prenda', 'docena' o 'mediaDocena'.
      precioPrenda  precio mayorista por prenda, en pesos, sin puntos.
-     precioPack    precio de la docena o media docena, solo si el negocio lo escribió.
-                   Si es null, la página calcula 12 × precioPrenda (o 6 ×).
+     precioPack    precio de la docena o media docena (12 × o 6 × precioPrenda).
+                   Si es null, la página lo calcula.
      precioSuelta  precio por unidad, si también se vende suelta. Si no, null.
      talles        lista de talles, ['único'], o null si no se conocen ("Consultá talles").
      surtido       lo que dice el negocio sobre surtir ('' si no dice nada).
@@ -978,6 +988,11 @@ const ESTAMPADOS = [
                    queda a la vista al recortar), color de fondo mientras carga, avif (si
                    hay versión AVIF), ia (false: todas son fotos reales) y texto
                    alternativo. El comentario dice de qué segundo del video sale.
+                   Las fotos subidas desde la planilla traen src y srcChica en lugar
+                   de archivo.
+     agotado       true si en la planilla el stock está en 0 (solo en el catálogo al día).
+     oferta        { antes, antesPack, hasta } si hay una oferta vigente; precioPrenda y
+                   precioPack ya traen el precio de oferta (solo en el catálogo al día).
    -------------------------------------------------------------------------- */
 const PRODUCTOS = [
   {
@@ -1588,6 +1603,10 @@ const PRODUCTOS = [
    ========================================================================== */
 (() => {
 'use strict';
+/* El catálogo al día se pide apenas carga la página (ver «Catálogo al día»). */
+const catalogoPedido = /^https?:$/.test(location.protocol) && typeof fetch === 'function'
+  ? fetch('/api/catalogo').then(r => (r.ok ? r.json() : null)).catch(() => null)
+  : Promise.resolve(null);
 
 /* ---------- Íconos y adornos ---------- */
 const ICONO_WA = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>';
@@ -1616,7 +1635,7 @@ const conModificador = e => e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftK
 
 const porId = Object.create(null);
 PRODUCTOS.forEach(p => { porId[p.id] = p; });
-const enOrden = PRODUCTOS.slice().sort((a, b) => a.orden - b.orden);
+let enOrden = PRODUCTOS.slice().sort((a, b) => a.orden - b.orden);
 const categoria = id => CATEGORIAS.find(c => c.id === id) || { id, nombre: id, enlace: id };
 const estampado = id => ESTAMPADOS.find(e => e.id === id) || { id, nombre: id };
 
@@ -1725,6 +1744,10 @@ const srcset = (f, ext) => f.anchos.map(w => `${RUTA}${f.archivo}-${w}.${ext} ${
 function imgHTML(f, o) {
   o = o || {};
   const alt = o.alt != null ? o.alt : f.alt;
+  if (f.src) {                             // foto subida desde la planilla
+    return `<img src="${esc(f.srcChica)}" srcset="${esc(f.srcChica)} ${f.anchoChica}w, ${esc(f.src)} ${f.ancho}w" sizes="${o.sizes}" width="${f.ancho}" height="${f.alto}" alt="${esc(alt || '')}"` +
+      `${o.clase ? ` class="${o.clase}"` : ''}${o.lazy === false ? '' : ' loading="lazy"'} decoding="async">`;
+  }
   const avif = f.avif ? `<source type="image/avif" srcset="${srcset(f, 'avif')}" sizes="${o.sizes}">` : '';
   return `<picture>${avif}<img src="${RUTA}${f.archivo}-${f.anchos[0]}.webp" srcset="${srcset(f, 'webp')}" sizes="${o.sizes}" width="${f.ancho}" height="${f.alto}" alt="${esc(alt)}"` +
     `${o.clase ? ` class="${o.clase}"` : ''}${o.lazy === false ? '' : ' loading="lazy"'} decoding="async" style="object-position:${f.foco || '50% 50%'}"></picture>`;
@@ -1767,6 +1790,13 @@ function ordenar(ps) {
   return r;
 }
 const hayFiltros = () => !!(filtro.cat || filtro.talles.size || filtro.est.size || filtro.q);
+const fechaCorta = iso => { const d = String(iso || '').split('-'); return d.length === 3 ? Number(d[2]) + '/' + Number(d[1]) : ''; };
+const antesHTML = p => p.oferta ? ` <s class="antes"><span class="sr">antes </span>${pesos(p.oferta.antes)}</s>` : '';
+const precioHTML = p => `<p class="t-precio"><strong>${pesos(p.precioPrenda)}</strong> <span class="pp">por prenda</span>${antesHTML(p)}</p>`;
+function etiquetaHTML(p) {
+  if (p.agotado) return '<span class="t-etiqueta agotado">Agotado</span>';
+  return p.oferta ? '<span class="t-etiqueta oferta">Oferta</span>' : '';
+}
 
 function puntosHTML(p) {
   if (!p.colores || p.colores.length < 2) return '';
@@ -1779,25 +1809,27 @@ function tallesTarjetaHTML(p) {
 function tarjetaHTML(p) {
   const f = p.fotos[0];
   const ap = apaisada(f);
-  return `<article class="tarjeta" data-id="${p.id}">` +
+  return `<article class="tarjeta${p.agotado ? ' agotada' : ''}" data-id="${p.id}">` +
     `<a class="t-foto" href="#producto-${p.id}" data-abrir="${p.id}" tabindex="-1" style="--c:${ap ? 'var(--arena)' : f.color}">` +
-    imgHTML(f, { sizes: SIZES_TARJETA, clase: ap ? 't-foto1 apaisada' : 't-foto1' }) + '</a>' +
+    imgHTML(f, { sizes: SIZES_TARJETA, clase: ap ? 't-foto1 apaisada' : 't-foto1' }) + etiquetaHTML(p) + '</a>' +
     `<div class="t-cuerpo"><h3 class="t-nombre"><a href="#producto-${p.id}" data-abrir="${p.id}">${esc(p.nombre)}</a></h3>` +
-    tallesTarjetaHTML(p) + puntosHTML(p) +
-    `<p class="t-precio"><strong>${pesos(p.precioPrenda)}</strong> <span class="pp">por prenda</span></p>` +
+    tallesTarjetaHTML(p) + puntosHTML(p) + precioHTML(p) +
     `<p class="t-precio2">${esc(segundaLinea(p))}</p>` +
-    `<button class="btn btn-sec t-elegir" type="button" data-abrir="${p.id}">Elegir talles<span class="sr"> de ${esc(p.nombre)}</span></button>` +
+    (p.agotado
+      ? `<button class="btn btn-ter t-elegir" type="button" data-abrir="${p.id}">Agotado<span class="sr">: ver ${esc(p.nombre)}</span></button>`
+      : `<button class="btn btn-sec t-elegir" type="button" data-abrir="${p.id}">Elegir talles<span class="sr"> de ${esc(p.nombre)}</span></button>`) +
     '</div></article>';
 }
 function masHTML(p) {
-  return `<article class="mas-item" data-id="${p.id}"><h4>${esc(p.nombre)}</h4>` + tallesTarjetaHTML(p) +
-    `<p class="t-precio"><strong>${pesos(p.precioPrenda)}</strong> <span class="pp">por prenda</span></p><p class="t-precio2">${esc(segundaLinea(p))}</p>` +
-    `<div class="mas-acc"><a class="btn btn-sec" href="${esc(wa(msgFotos(p)))}" target="_blank" rel="noopener">${ICONO_WA}Pedí fotos por WhatsApp</a>` +
-    `<button class="btn btn-ter" type="button" data-abrir="${p.id}">Elegir talles<span class="sr"> de ${esc(p.nombre)}</span></button></div></article>`;
+  return `<article class="mas-item${p.agotado ? ' agotada' : ''}" data-id="${p.id}"><h4>${esc(p.nombre)}</h4>` + etiquetaHTML(p) + tallesTarjetaHTML(p) +
+    precioHTML(p) + `<p class="t-precio2">${esc(segundaLinea(p))}</p>` +
+    (p.agotado ? '' : `<div class="mas-acc"><a class="btn btn-sec" href="${esc(wa(msgFotos(p)))}" target="_blank" rel="noopener">${ICONO_WA}Pedí fotos por WhatsApp</a>` +
+    `<button class="btn btn-ter" type="button" data-abrir="${p.id}">Elegir talles<span class="sr"> de ${esc(p.nombre)}</span></button></div>`) + '</article>';
 }
 function filaListaHTML(p) {
   const tc = esc(tallesCorto(p));
   return `<tr><td><a href="#producto-${p.id}" data-abrir="${p.id}">${esc(p.nombre)}</a>` +
+    (p.agotado ? '<span class="sub">Agotado</span>' : p.oferta ? `<span class="sub">Oferta${p.oferta.hasta ? ' hasta el ' + fechaCorta(p.oferta.hasta) : ''}, antes ${pesos(p.oferta.antes)}</span>` : '') +
     (p.fotos.length ? '' : '<span class="sub">Sin foto en la página</span>') +
     `<span class="sub solo-movil">${tc}</span><span class="sub solo-movil">${esc(segundaLinea(p))}</span></td>` +
     `<td class="col-como">${tc}</td><td class="num">${pesos(p.precioPrenda)}</td>` +
@@ -1809,7 +1841,7 @@ function listaHTML(ps) {
     '<th scope="col">Modelo</th><th scope="col" class="col-como">Talles</th><th scope="col">Por prenda</th>' +
     '<th scope="col" class="col-como">Docena o media</th><th scope="col" class="col-como">Suelta</th></tr></thead>' +
     `<tbody>${gs.map(filaListaHTML).join('')}</tbody></table></div>`).join('') +
-    `<div class="lp-pie"><p>Precios de nuestro catálogo de WhatsApp al ${esc(NEGOCIO.fechaPrecios)}. Antes de que pagues, te confirmamos stock y total.</p>` +
+    `<div class="lp-pie"><p>Precios al ${esc(NEGOCIO.fechaPrecios)}. Antes de que pagues, te confirmamos stock y total.</p>` +
     '<button class="btn btn-sec" type="button" id="imprimir">Imprimir lista</button></div>';
 }
 function textoResultado(n) {
@@ -1824,7 +1856,8 @@ function textoResultado(n) {
   return n + ' ' + plural(n, 'producto', 'productos') + (partes.length ? ' ' + partes.join(', ') : '');
 }
 function render() {
-  const res = ordenar(PRODUCTOS.filter(coincide));
+  const ordenados = ordenar(PRODUCTOS.filter(coincide));
+  const res = ordenados.filter(p => !p.agotado).concat(ordenados.filter(p => p.agotado));   // los agotados, al final
   const conFoto = res.filter(p => p.fotos.length), sinFoto = res.filter(p => !p.fotos.length);
   const enLista = filtro.vista === 'lista';
   const grilla = $('#grilla'), lp = $('#lista-precios'), mas = $('#mas-modelos');
@@ -1904,7 +1937,7 @@ function pintarPortada() {
   }).join('');
   $('#accesos').innerHTML = CATEGORIAS.map(c => [c, PRODUCTOS.filter(p => p.categoria === c.id).length]).filter(x => x[1])
     .map(([c, n]) => `<a href="#categoria-${c.enlace}">${esc(c.nombre)} · ${n}</a>`).join('');
-  $('#sueltas').innerHTML = enOrden.filter(p => p.precioSuelta != null)
+  $('#sueltas').innerHTML = enOrden.filter(p => p.precioSuelta != null && !p.agotado)
     .map(p => `<li><a href="#producto-${p.id}" data-abrir="${p.id}">${esc(p.nombre)}</a><span>${pesos(p.precioSuelta)}</span></li>`).join('');
 }
 function tallesTablaHTML() {
@@ -1935,11 +1968,11 @@ function imprimibleHTML() {
     const ps = enOrden.filter(p => p.categoria === c.id);
     if (!ps.length) return '';
     return `<h2>${esc(c.nombre)}</h2><table><thead><tr><th>Modelo</th><th>Talles</th><th>Por prenda</th><th>Docena o media docena</th><th>Suelta</th></tr></thead><tbody>` +
-      ps.map(p => `<tr><td>${esc(p.nombre)}</td><td>${esc(tallesCorto(p))}</td><td class="num">${pesos(p.precioPrenda)}</td>` +
+      ps.map(p => `<tr><td>${esc(p.nombre)}${p.agotado ? ' (agotado)' : p.oferta ? ' (oferta)' : ''}</td><td>${esc(tallesCorto(p))}</td><td class="num">${pesos(p.precioPrenda)}</td>` +
         `<td>${esc(textoPack(p))}</td><td class="num">${p.precioSuelta != null ? pesos(p.precioSuelta) : ''}</td></tr>`).join('') + '</tbody></table>';
   }).join('');
   const web = NEGOCIO.pagina.replace(/^https?:\/\//, '').replace(/\/$/, '');
-  return cab + tablas + `<p class="imp-pie">Son los precios de nuestro catálogo de WhatsApp al ${esc(NEGOCIO.fechaPrecios)}. Antes de que pagues, te confirmamos stock y total. ${esc(web)}</p>`;
+  return cab + tablas + `<p class="imp-pie">Son los precios al ${esc(NEGOCIO.fechaPrecios)}. Antes de que pagues, te confirmamos stock y total. ${esc(web)}</p>`;
 }
 function completarNegocio() {
   $$('[data-wa]').forEach(a => { const m = MENSAJES[a.dataset.wa]; a.href = wa(m ? m() : ''); });
@@ -1959,8 +1992,11 @@ const CLAVE = 'jazmin:pedido:v1';
 const ENTREGAS = { retiro: 'retiro en el puesto', 'via-cargo': 'envío por Vía Cargo', correo: 'envío por Correo Argentino' };
 const esEntrega = v => typeof v === 'string' && Object.prototype.hasOwnProperty.call(ENTREGAS, v);
 const pedido = { numero: '', lineas: [], datos: { nombre: '', localidad: '', entrega: 'retiro', comentarios: '' }, avisos: [] };
+let pedidoCargado = false;             // hasta leer el pedido guardado, no se pisa
+let pendientes = [];                  // líneas de modelos que esta página todavía no conoce: esperan el catálogo al día
 function guardar() {
-  try { localStorage.setItem(CLAVE, JSON.stringify({ v: 1, numero: pedido.numero, lineas: pedido.lineas, datos: pedido.datos })); } catch (e) { /* sin guardado */ }
+  if (!pedidoCargado) return;
+  try { localStorage.setItem(CLAVE, JSON.stringify({ v: 1, numero: pedido.numero, lineas: pedido.lineas.concat(pendientes), datos: pedido.datos })); } catch (e) { /* sin guardado */ }
 }
 let tGuardar = 0;
 const guardarLuego = () => { clearTimeout(tGuardar); tGuardar = setTimeout(guardar, 300); };
@@ -1978,6 +2014,7 @@ function normalizarLinea(x) {
   if (!x || typeof x !== 'object') return { linea: null, aviso: null };
   const p = porId[x.id];
   if (!p) return { linea: null, aviso: 'falta' };
+  if (p.agotado) return { linea: null, aviso: 'agotado' };
   const modo = x.modo === 'suelta' ? 'suelta' : 'mayor';
   if (modo === 'suelta' && p.precioSuelta == null) return { linea: null, aviso: 'cambio' };
   const texto = (v, n) => typeof v === 'string' ? v.slice(0, n) : '';
@@ -2006,16 +2043,65 @@ function normalizarLinea(x) {
   if (esUnico(p)) l.local = false;
   return { linea: l, aviso };
 }
-function cargarPedido() {
+function avisosPedido(c) {
+  const n = (k, uno, varios) => k === 1 ? uno : k + ' ' + varios;
+  if (c.falta) pedido.avisos.push(`${c.falta === 1 ? 'Un modelo de tu pedido ya no está' : c.falta + ' modelos de tu pedido ya no están'} en el catálogo: ${plural(c.falta, 'lo', 'los')} sacamos.`);
+  if (c.agotado) pedido.avisos.push(`${c.agotado === 1 ? 'Un modelo de tu pedido se agotó' : c.agotado + ' modelos de tu pedido se agotaron'}: ${plural(c.agotado, 'lo', 'los')} sacamos.`);
+  if (c.cambio) pedido.avisos.push(`${n(c.cambio, 'Un modelo', 'modelos')} de tu pedido ya no se ${plural(c.cambio, 'vende', 'venden')} suelto: ${plural(c.cambio, 'lo', 'los')} sacamos.`);
+  if (c.reparto) pedido.avisos.push(`Cambiaron los talles de ${n(c.reparto, 'un modelo', 'modelos')} de tu pedido: ${plural(c.reparto, 'lo', 'los')} dejamos «Surtido por el local». Si querés, editalo.`);
+  return !!(c.falta || c.agotado || c.cambio || c.reparto);
+}
+function normalizarLineas(lista) {
+  const cuenta = { falta: 0, agotado: 0, cambio: 0, reparto: 0 }, lineas = [];
+  lista.forEach(x => {
+    const r = normalizarLinea(x);
+    if (r.aviso) cuenta[r.aviso]++;
+    if (r.linea) lineas.push(r.linea);
+  });
+  return { lineas, cuenta };
+}
+function cargarPedido(provisorio) {
+  const sumadas = pedido.lineas.splice(0);     // las que se sumaron mientras cargaba la página
+  leerPedido(provisorio);
+  pedidoCargado = true;
+  if (sumadas.length) {
+    pedido.lineas.push.apply(pedido.lineas, sumadas);
+    if (!pedido.numero) pedido.numero = nuevoNumero();
+    guardar();
+  }
+}
+/* Si el catálogo al día llega tarde, suma las líneas de modelos nuevos que esperaban. */
+function resolverPendientes() {
+  if (!pendientes.length) return;
+  const r = normalizarLineas(pendientes);
+  pendientes = [];
+  pedido.lineas.push.apply(pedido.lineas, r.lineas);
+  if (pedido.lineas.length && !pedido.numero) pedido.numero = nuevoNumero();
+  avisosPedido(r.cuenta);
+  guardar();
+  actualizarResumen();
+  if (CAPAS.pedido.open) renderPedido();
+}
+/* Si el catálogo cambia con la página abierta, el pedido se revisa de nuevo. */
+function revisarPedido() {
+  if (!pedidoCargado || !pedido.lineas.length) return;
+  const r = normalizarLineas(pedido.lineas);
+  pedido.lineas = r.lineas;
+  if (!pedido.lineas.length) pedido.numero = '';
+  if (avisosPedido(r.cuenta)) guardar();
+}
+function leerPedido(provisorio) {
   let g = null;
   try { const t = localStorage.getItem(CLAVE); g = t ? JSON.parse(t) : null; } catch (e) { g = null; }
   if (!g || typeof g !== 'object') return;
-  let faltan = 0, cambios = 0, repartos = 0;
-  (Array.isArray(g.lineas) ? g.lineas.slice(0, 60) : []).forEach(x => {
-    const r = normalizarLinea(x);
-    if (r.aviso === 'falta') faltan++; else if (r.aviso === 'cambio') cambios++; else if (r.aviso === 'reparto') repartos++;
-    if (r.linea) pedido.lineas.push(r.linea);
-  });
+  let lista = Array.isArray(g.lineas) ? g.lineas.slice(0, 60) : [];
+  if (provisorio) {          // sin el catálogo al día, los modelos que no conocemos quedan guardados, sin mostrarse
+    const desconocida = x => !!x && typeof x === 'object' && typeof x.id === 'string' && /^[a-z0-9-]{1,60}$/.test(x.id) && !porId[x.id];
+    pendientes = lista.filter(desconocida);
+    lista = lista.filter(x => !desconocida(x));
+  }
+  const leidas = normalizarLineas(lista);
+  pedido.lineas.push.apply(pedido.lineas, leidas.lineas);
   pedido.numero = typeof g.numero === 'string' && /^JAZ-\d{4}-\d{4}$/.test(g.numero) ? g.numero : '';
   if (pedido.lineas.length && !pedido.numero) pedido.numero = nuevoNumero();
   if (!pedido.lineas.length) pedido.numero = '';
@@ -2029,11 +2115,8 @@ function cargarPedido() {
     entregaVieja = true;
     if (pedido.lineas.length) pedido.avisos.push('Ahora el envío se elige: marcá si va por Vía Cargo o por Correo Argentino.');
   }
-  const n = (k, uno, varios) => k === 1 ? uno : k + ' ' + varios;
-  if (faltan) pedido.avisos.push(`${faltan === 1 ? 'Un modelo de tu pedido ya no está' : faltan + ' modelos de tu pedido ya no están'} en el catálogo: ${plural(faltan, 'lo', 'los')} sacamos.`);
-  if (cambios) pedido.avisos.push(`${n(cambios, 'Un modelo', 'modelos')} de tu pedido ya no se ${plural(cambios, 'vende', 'venden')} suelto: ${plural(cambios, 'lo', 'los')} sacamos.`);
-  if (repartos) pedido.avisos.push(`Cambiaron los talles de ${n(repartos, 'un modelo', 'modelos')} de tu pedido: ${plural(repartos, 'lo', 'los')} dejamos «Surtido por el local». Si querés, editalo.`);
-  if (faltan || cambios || repartos || entregaVieja) guardar();
+  const huboCambios = avisosPedido(leidas.cuenta);
+  if (huboCambios || entregaVieja) { pedidoCargado = true; guardar(); }
 }
 function totales() {
   let prendas = 0, total = 0;
@@ -2045,12 +2128,12 @@ function mensajePedido() {
   const r = [`Hola, ${NEGOCIO.nombre}. Te hago este pedido desde la página:`, '', `*Pedido ${pedido.numero}*`, ''];
   pedido.lineas.forEach((l, i) => {
     const p = porId[l.id];
-    r.push(`${i + 1}. ${p.nombre}${p.fotos.length ? '' : ' (sin foto en la página)'} — ${textoCantidad(l, p)} — ${pesos(subtotalLinea(l, p))}`);
+    r.push(`${i + 1}. ${p.nombre}${p.fotos.length ? '' : ' (sin foto en la página)'}${p.oferta ? ' (precio de oferta)' : ''} — ${textoCantidad(l, p)} — ${pesos(subtotalLinea(l, p))}`);
     r.push('   ' + textoTalles(l, p));
     if (l.color) r.push('   Preferencia: ' + l.color);
     r.push('   ' + urlProducto(p));
   });
-  r.push('', `*Total: ${pesos(total)}* · ${prendas} ${plural(prendas, 'prenda', 'prendas')}`, `(Precios de tu catálogo de WhatsApp al ${NEGOCIO.fechaPrecios})`, '');
+  r.push('', `*Total: ${pesos(total)}* · ${prendas} ${plural(prendas, 'prenda', 'prendas')}`, `(Precios de tu página al ${NEGOCIO.fechaPrecios})`, '');
   const d = pedido.datos;
   if (d.nombre.trim()) r.push('Nombre: ' + d.nombre.trim());
   if (d.localidad.trim()) r.push('Localidad: ' + d.localidad.trim());
@@ -2348,11 +2431,14 @@ function armadoHTML() {
 function fichaHTML() {
   const p = F.p;
   return `<h2 id="f-nombre" tabindex="-1">${esc(p.nombre)}</h2>` +
-    `<p class="f-precio"><strong>${pesos(p.precioPrenda)}</strong> por prenda</p>` +
+    (p.agotado ? '<p class="f-etiqueta"><span class="t-etiqueta agotado">Agotado</span></p>'
+      : p.oferta ? `<p class="f-etiqueta"><span class="t-etiqueta oferta">Oferta</span>${p.oferta.hasta ? ` hasta el ${fechaCorta(p.oferta.hasta)}` : ''}</p>` : '') +
+    `<p class="f-precio"><strong>${pesos(p.precioPrenda)}</strong> por prenda${antesHTML(p)}</p>` +
     preciosFicha(p).map(t => `<p class="f-precio2">${esc(t)}</p>`).join('') +
     `<div class="f-talles">${curvaHTML(p, 'media')}${p.talles ? `<span class="txt" aria-hidden="true">${esc(tallesLargo(p))}</span>` : ''}</div>` +
     (p.surtido ? `<p class="f-surtido">${esc(p.surtido)}</p>` : '') +
     `<p class="f-desc">${esc(p.descripcion)}</p>` +
+    (p.agotado ? agotadoHTML(p) :
     '<section class="armar" aria-labelledby="t-armar"><h3 id="t-armar">Armá tu pedido de este modelo</h3>' +
     (F.editando ? '<p class="nota-min">Estás cambiando este modelo de tu pedido.</p>' : '') +
     (p.precioSuelta != null ? modosHTML(p) : '') +
@@ -2362,6 +2448,12 @@ function fichaHTML() {
     '<div class="f-acciones">' +
     `<button class="btn btn-prim" type="button" id="f-sumar" aria-describedby="f-mensaje">${F.editando ? 'Guardar cambios' : 'Sumar al pedido'}</button>` +
     `<a class="btn btn-sec" href="${esc(wa(msgProducto(p)))}" target="_blank" rel="noopener">${ICONO_WA}Preguntar por este modelo</a>` +
+    '<button class="btn btn-ter" type="button" id="f-compartir">Compartir</button></div></section>');
+}
+function agotadoHTML(p) {
+  return '<section class="armar" aria-labelledby="t-armar"><h3 id="t-armar">Este modelo está agotado</h3>' +
+    '<p>Por ahora no lo podés sumar al pedido. Si querés saber si vuelve a entrar, preguntanos por WhatsApp.</p>' +
+    `<div class="f-acciones"><a class="btn btn-sec" href="${esc(wa(msgProducto(p)))}" target="_blank" rel="noopener">${ICONO_WA}Preguntar por este modelo</a>` +
     '<button class="btn btn-ter" type="button" id="f-compartir">Compartir</button></div></section>';
 }
 function lineaDesdeF() {
@@ -2452,8 +2544,7 @@ function pintarFicha() {
   $('#f-categoria').textContent = categoria(p.categoria).nombre;
   $('#f-fotos').innerHTML = galeriaHTML(p);
   $('#f-datos').innerHTML = fichaHTML();
-  $('#f-armado').innerHTML = armadoHTML();
-  actualizarArmado();
+  if (!p.agotado) { $('#f-armado').innerHTML = armadoHTML(); actualizarArmado(); }
   ['#ficha-scroll', '#ficha-col-datos', '#f-fotos'].forEach(s => { const el = $(s); if (el) el.scrollTop = 0; });
   prepararGaleria();
 }
@@ -2739,6 +2830,76 @@ function prepararAparicion() {
   $$('.aparece, .rama.por-dibujar').filter(el => !el.closest('dialog')).forEach(observar);
 }
 
+/* ---------- Catálogo al día ---------- */
+/* La página trae adentro el catálogo con que se armó y lo muestra enseguida.
+   El de /api/catalogo es el que se cambia desde la planilla: si es distinto,
+   lo reemplaza y vuelve a dibujar todo. */
+const esLista = (v, f) => Array.isArray(v) && v.every(f);
+const esPrecio = v => Number.isInteger(v) && v > 0;
+const esFecha = v => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v);
+const esColor = v => typeof v === 'string' && /^#[0-9a-f]{6}$/i.test(v);
+const esFoto = v => typeof v === 'string' && /^\/api\/foto\?id=[a-f0-9]{64}$/.test(v);
+function fotoValida(f) {
+  if (!f || !(f.ancho > 0) || !(f.alto > 0) || !esColor(f.color)) return false;
+  if (f.src) return esFoto(f.src) && esFoto(f.srcChica) && f.anchoChica > 0;
+  return typeof f.archivo === 'string' && /^[a-z0-9-]+$/.test(f.archivo) && esLista(f.anchos, n => n > 0) && f.anchos.length > 0 &&
+    (f.foco == null || /^\d{1,3}% \d{1,3}%$/.test(f.foco));
+}
+function productoValido(p) {
+  return !!p && typeof p === 'object' && typeof p.id === 'string' && /^[a-z0-9-]{1,60}$/.test(p.id) &&
+    typeof p.nombre === 'string' && p.nombre.length > 0 && CATEGORIAS.some(c => c.id === p.categoria) &&
+    Number.isFinite(p.orden) && esLista(p.estampados, e => typeof e === 'string') &&
+    ['prenda', 'docena', 'mediaDocena'].indexOf(p.venta) >= 0 && esPrecio(p.precioPrenda) &&
+    (p.precioPack == null || esPrecio(p.precioPack)) && (p.precioSuelta == null || esPrecio(p.precioSuelta)) &&
+    (p.talles == null || (Array.isArray(p.talles) && p.talles.length > 0 && p.talles.every(t => t === 'único' || (Number.isInteger(t) && t > 0 && t < 40)))) &&
+    typeof p.surtido === 'string' && typeof p.descripcion === 'string' &&
+    (p.colores == null || esLista(p.colores, c => Array.isArray(c) && esColor(c[0]) && typeof c[1] === 'string')) &&
+    esLista(p.fotos, fotoValida) &&
+    (p.oferta == null || (esPrecio(p.oferta.antes) && (p.oferta.hasta == null || esFecha(p.oferta.hasta))));
+}
+const firma = p => JSON.stringify([p.id, p.nombre, p.categoria, p.orden, p.estampados, p.venta, p.precioPrenda, p.precioPack == null ? null : p.precioPack,
+  p.precioSuelta, p.talles, p.surtido, p.descripcion, p.colores, p.fotos, !!p.agotado, p.oferta || null]);
+function aplicarCatalogo(datos) {             // devuelve false si no hay catálogo al día que sirva
+  if (!datos || !Array.isArray(datos.productos)) return false;
+  const nuevos = datos.productos.filter(productoValido);
+  if (nuevos.length < datos.productos.length) return false;  // algo vino raro: queda el catálogo de la página
+  const igual = nuevos.length === PRODUCTOS.length && nuevos.every((p, i) => firma(p) === firma(PRODUCTOS[i]));
+  const fecha = esFecha(datos.actualizado) ? datos.actualizado.split('-').reverse().join('/') : '';
+  if (fecha && fecha !== NEGOCIO.fechaPrecios) {
+    NEGOCIO.fechaPrecios = fecha;
+    completarNegocio();
+    if (igual) { $('#imprimible').innerHTML = imprimibleHTML(); if (filtro.vista === 'lista') render(); }
+  }
+  if (igual) return true;
+  PRODUCTOS.length = 0;
+  nuevos.forEach(p => PRODUCTOS.push(p));
+  Object.keys(porId).forEach(k => { delete porId[k]; });
+  PRODUCTOS.forEach(p => { porId[p.id] = p; });
+  enOrden = PRODUCTOS.slice().sort((a, b) => a.orden - b.orden);
+  busqueda.clear();
+  pintarPortada();
+  construirFiltros();
+  syncUI();
+  $('#talles-tabla').innerHTML = tallesTablaHTML();
+  $$('#talles-tabla .aparece').forEach(observar);
+  $('#imprimible').innerHTML = imprimibleHTML();
+  render();
+  revisarPedido();
+  actualizarResumen();
+  if (CAPAS.pedido.open) renderPedido();
+  if (CAPAS.ficha.open && F) {
+    const p = porId[F.p.id];
+    if (!p) {
+      cerrarCapa();
+      mostrarAviso('Este modelo ya no está en el catálogo.');
+    } else if (firma(p) !== firma(F.p)) {                   // cambió: se vuelve a dibujar con los datos nuevos
+      F = nuevoEstado(p, F.editando ? pedido.lineas.find(l => l.uid === F.editando) : null);
+      pintarFicha();
+    }
+  }
+  return true;
+}
+
 /* ---------- Arranque ---------- */
 function aplicarHashInicial() {
   let h = location.hash || '';
@@ -2748,16 +2909,34 @@ function aplicarHashInicial() {
   if (h === '#tu-pedido') { abrirPedido({ directo: true }); return; }
   if (aplicarHashFiltro(h)) requestAnimationFrame(() => irA('#catalogo', false));
 }
+const esHashFiltro = () => /^#(talle|categoria)-/.test(location.hash);
 completarNegocio();
 pintarPortada();
 construirFiltros();
 $('#talles-tabla').innerHTML = tallesTablaHTML();
 $('#imprimible').innerHTML = imprimibleHTML();
-cargarPedido();
 actualizarResumen();
 render();
 prepararAparicion();
-aplicarHashInicial();
+if (esHashFiltro()) aplicarHashInicial();
+/* El pedido guardado y el link a un modelo esperan el catálogo al día (como
+   mucho 3 segundos), para no perder modelos nuevos. */
+let arrancado = false;
+function arrancar(provisorio) {
+  if (arrancado) return;
+  arrancado = true;
+  cargarPedido(provisorio);
+  actualizarResumen();
+  if (!esHashFiltro()) aplicarHashInicial();
+}
+catalogoPedido.then(datos => {
+  const tarde = arrancado, alDia = aplicarCatalogo(datos);
+  if (!tarde) { arrancar(!alDia); return; }
+  if (!alDia) return;
+  resolverPendientes();                                    // llegó tarde: suma lo que esperaba
+  if (!algunaAbierta() && /^#producto-/.test(location.hash)) aplicarHashInicial();
+});
+setTimeout(() => arrancar(true), 3000);
 })();
 </script>
 </body>

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#FAF7F0">
+  <title>Planilla de productos | Jazmín a tu estilo</title>
+  <link rel="icon" href="/img/icono.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/icono-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&amp;family=Host+Grotesk:wght@400..700&amp;display=swap">
+  <link rel="stylesheet" href="/gestion.css">
+  <script type="module" src="/gestion.js"></script>
+</head>
+<body>
+  <header class="cabecera">
+    <div class="marco cabecera-in">
+      <a class="marca" href="/" target="_blank" rel="noopener"><img src="/img/logo-corto.svg" alt="Jazmín a tu estilo" width="161" height="40"></a>
+      <nav class="cabecera-nav" aria-label="Planilla">
+        <a href="/" target="_blank" rel="noopener">Ver tienda<span class="sr"> (se abre en otra pestaña)</span></a>
+        <a class="btn btn-ter" href="/gestion" id="vista-publica" hidden>Vista pública</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="marco">
+    <p id="arranque" class="arranque" role="status">Cargando la planilla…</p>
+
+    <section id="tablero" hidden aria-labelledby="titulo">
+      <div class="encabezado">
+        <div>
+          <h1 id="titulo">Productos</h1>
+          <p id="bajada">Productos y precios publicados en la tienda.</p>
+        </div>
+        <button class="btn btn-prim" id="nuevo" type="button" hidden><span aria-hidden="true">+</span> Nuevo producto</button>
+      </div>
+
+      <div class="resumen" id="resumen" aria-label="Resumen del catálogo"></div>
+
+      <div class="panel">
+        <div class="herramientas">
+          <label class="buscar"><span class="sr">Buscar producto</span><input type="search" id="buscar" placeholder="Buscar por nombre o categoría…" autocomplete="off"></label>
+          <label class="sr" for="filtro-estado">Filtrar por estado</label>
+          <select id="filtro-estado">
+            <option value="">Todos los estados</option>
+            <option value="publicado">Publicados</option>
+            <option value="agotado">Agotados</option>
+            <option value="oculto" id="opcion-ocultos" hidden>Ocultos</option>
+            <option value="oferta">Con oferta</option>
+          </select>
+          <label class="sr" for="filtro-categoria">Filtrar por categoría</label>
+          <select id="filtro-categoria"><option value="">Todas las categorías</option></select>
+          <button type="button" id="actualizar" class="btn btn-ter">Actualizar</button>
+          <button type="button" id="descargar" class="btn btn-ter">Descargar para Excel</button>
+        </div>
+        <div class="tabla-caja">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Producto</th>
+                <th scope="col">Precio</th>
+                <th scope="col">Oferta</th>
+                <th scope="col" id="col-stock" hidden>Stock</th>
+                <th scope="col">Estado</th>
+                <th scope="col" id="col-editar" hidden><span class="sr">Editar</span></th>
+              </tr>
+            </thead>
+            <tbody id="filas"></tbody>
+          </table>
+        </div>
+        <div class="pie-tabla">
+          <p id="cuenta" aria-live="polite"></p>
+          <div class="paginas"><button id="anterior" type="button">Anterior</button><button id="siguiente" type="button">Siguiente</button></div>
+        </div>
+      </div>
+      <p class="aviso" id="aviso" role="status"></p>
+    </section>
+  </main>
+
+  <dialog id="ficha" class="ficha" aria-labelledby="titulo-ficha">
+    <form id="formulario" novalidate>
+      <header class="ficha-cab">
+        <h2 id="titulo-ficha">Editar producto</h2>
+        <button class="cerrar" id="cerrar" type="button" aria-label="Cerrar">×</button>
+      </header>
+      <div class="campos">
+        <fieldset>
+          <legend>Fotos</legend>
+          <p class="ayuda" id="ayuda-fotos">Hasta 8 fotos. La primera es la portada: es la que se ve en el catálogo. Si no tiene fotos, aparece en «Más modelos», con el botón para pedirlas por WhatsApp.</p>
+          <div class="fotos" id="fotos"></div>
+          <label for="foto" class="sumar-foto"><span aria-hidden="true">+</span> Agregar fotos<input type="file" id="foto" class="sr" accept="image/*" multiple aria-describedby="ayuda-fotos"></label>
+          <p class="ayuda" id="cuenta-fotos" role="status"></p>
+        </fieldset>
+
+        <label class="campo" for="nombre">Nombre<input id="nombre" maxlength="80" required autocomplete="off"></label>
+
+        <div class="dos">
+          <label class="campo" for="categoria">Categoría<select id="categoria" required></select></label>
+          <label class="campo" for="venta">Cómo se vende<select id="venta"></select></label>
+        </div>
+
+        <div class="dos">
+          <label class="campo" for="precio">Precio por prenda<input id="precio" inputmode="numeric" autocomplete="off" placeholder="Ej.: 6500" required aria-describedby="resumen-precio"></label>
+          <label class="campo" for="suelta"><span>Precio suelta <small>(opcional)</small></span><input id="suelta" inputmode="numeric" autocomplete="off" placeholder="No se vende suelta" aria-describedby="ayuda-suelta"></label>
+        </div>
+        <p class="ayuda" id="resumen-precio" aria-live="polite"></p>
+        <p class="ayuda" id="ayuda-suelta">Completalo solo si también la vendés por unidad, a precio minorista.</p>
+
+        <fieldset>
+          <legend>Talles</legend>
+          <div class="tipos-talle" id="tipos-talle">
+            <label class="check"><input type="radio" name="tipo-talle" value="numeros"> Del 1 al 8</label>
+            <label class="check"><input type="radio" name="tipo-talle" value="juveniles"> Juveniles (14 a 20)</label>
+            <label class="check"><input type="radio" name="tipo-talle" value="unico"> Talle único</label>
+            <label class="check"><input type="radio" name="tipo-talle" value="consultar"> A consultar</label>
+          </div>
+          <div class="chips" id="talles-numeros" aria-label="Talles del 1 al 8"></div>
+          <div class="chips" id="talles-juveniles" aria-label="Talles juveniles"></div>
+          <p class="ayuda">Marcá los talles que tenés: son los que se pueden elegir al armar el pedido.</p>
+          <label class="campo" for="surtido"><span>Surtido <small>(opcional)</small></span><input id="surtido" maxlength="120" list="surtidos" autocomplete="off" placeholder="Ej.: Podés surtir talles y colores."></label>
+          <datalist id="surtidos">
+            <option value="Podés surtir talles y colores.">
+            <option value="Podés surtir con otros artículos.">
+            <option value="Podés surtir con otros artículos del mismo valor.">
+          </datalist>
+        </fieldset>
+
+        <label class="campo" for="descripcion">Descripción<textarea id="descripcion" rows="3" maxlength="1000"></textarea></label>
+
+        <label class="campo" for="colores"><span>Colores <small>(opcional)</small></span><input id="colores" maxlength="300" autocomplete="off" placeholder="Ej.: negro, rojo, verde agua" aria-describedby="ayuda-colores"></label>
+        <p class="ayuda" id="ayuda-colores">Separalos con comas. Con dos o más, la tarjeta muestra un puntito de cada color.</p>
+
+        <fieldset>
+          <legend>Estampado</legend>
+          <div class="chips" id="estampados"></div>
+          <p class="ayuda">Sirve para los filtros de la tienda. Podés marcar más de uno o ninguno.</p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Oferta</legend>
+          <label class="campo" for="oferta">Precio de oferta por prenda<input id="oferta" inputmode="numeric" autocomplete="off" placeholder="Sin oferta"></label>
+          <div class="dos">
+            <label class="campo" for="desde">Desde<input id="desde" type="date"></label>
+            <label class="campo" for="hasta">Hasta<input id="hasta" type="date"></label>
+          </div>
+          <p class="ayuda">Las fechas son opcionales: sin fechas, la oferta sigue hasta que borres el precio de oferta. En la docena y la media docena, la tienda calcula el pack con el precio de oferta.</p>
+        </fieldset>
+
+        <label class="campo" for="stock"><span>Stock <small>(opcional)</small></span><input id="stock" inputmode="numeric" autocomplete="off" placeholder="Sin controlar" aria-describedby="ayuda-stock"></label>
+        <p class="ayuda" id="ayuda-stock">Con stock 0, el producto figura como agotado y no se puede sumar al pedido. Dejalo vacío si no llevás la cuenta.</p>
+
+        <label class="check" for="activo"><input id="activo" type="checkbox"> Mostrar en la tienda</label>
+        <p class="ayuda">Desmarcalo para ocultarlo un tiempo; después lo volvés a publicar desde acá. Para borrarlo del todo, usá «Eliminar producto».</p>
+
+        <button class="btn eliminar" id="eliminar" type="button" hidden>Eliminar producto</button>
+        <p id="error" class="error" role="alert"></p>
+      </div>
+      <footer class="ficha-pie">
+        <button class="btn btn-ter" id="cancelar" type="button">Cancelar</button>
+        <button class="btn btn-prim" type="submit" id="guardar">Guardar cambios</button>
+      </footer>
+    </form>
+  </dialog>
+</body>
+</html>

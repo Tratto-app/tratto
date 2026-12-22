@@ -1,0 +1,1441 @@
+[
+ {
+  "id": "bikini-rosa-con-lunares",
+  "nombre": "Bikini rosa con lunares",
+  "categoria": "bikinis",
+  "orden": 1,
+  "estampados": [
+   "lunares"
+  ],
+  "venta": "prenda",
+  "precioPrenda": 6500,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "surtido": "",
+  "descripcion": "Bikini triángulo con tiras para atar, rosa con lunares marrones. Talles del 1 al 4.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "bikini-rosa-lunares-1",
+    "ancho": 1166,
+    "alto": 1558,
+    "anchos": [
+     480,
+     800,
+     1166
+    ],
+    "foco": "50% 45%",
+    "color": "#9a727b",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikinis triángulo rosa con lunares marrones y tiras marrones para atar, apiladas sobre un piso de madera gris"
+   },
+   {
+    "archivo": "bikini-rosa-lunares-2",
+    "ancho": 1174,
+    "alto": 1528,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 35%",
+    "color": "#b79c91",
+    "avif": true,
+    "ia": false,
+    "alt": "Modelo con el bikini triángulo rosa con lunares marrones y tiras para atar, frente a una pared blanca"
+   }
+  ]
+ },
+ {
+  "id": "bikini-celeste-con-lunares",
+  "nombre": "Bikini celeste con lunares",
+  "categoria": "bikinis",
+  "orden": 2,
+  "estampados": [
+   "lunares"
+  ],
+  "venta": "prenda",
+  "precioPrenda": 6500,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "surtido": "",
+  "descripcion": "Bikini triángulo con tiras para atar, celeste con lunares oscuros. Talles del 1 al 4.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "bikini-celeste-lunares-1",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 45%",
+    "color": "#617a8a",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikinis triángulo celestes con lunares oscuros y tiras marrones para atar, apiladas sobre un piso de madera gris"
+   },
+   {
+    "archivo": "bikini-celeste-lunares-2",
+    "ancho": 1168,
+    "alto": 1528,
+    "anchos": [
+     480,
+     800,
+     1168
+    ],
+    "foco": "50% 35%",
+    "color": "#a8968c",
+    "avif": true,
+    "ia": false,
+    "alt": "Modelo con el bikini triángulo celeste con lunares y tiras para atar, frente a una pared blanca"
+   }
+  ]
+ },
+ {
+  "id": "bikini-a-rayas-con-culote",
+  "nombre": "Bikini a rayas con culote",
+  "categoria": "bikinis",
+  "orden": 3,
+  "estampados": [
+   "rayas",
+   "floreado"
+  ],
+  "venta": "prenda",
+  "precioPrenda": 6500,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "surtido": "",
+  "descripcion": "Bikini triángulo con bombacha culote. En la foto se ven rayas azules, rayas blanco y negro, floreado bordó y floreado gris. Talles del 1 al 4.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "bikini-rayas-culote-1",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#7e7d78",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikinis triángulo apiladas en rayas azules, floreado bordó, floreado gris y rayas blanco y negro, con una bombacha culote a rayas, sobre un piso de madera gris"
+   },
+   {
+    "archivo": "bikini-rayas-culote-2",
+    "ancho": 1174,
+    "alto": 1560,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 35%",
+    "color": "#b0988c",
+    "avif": true,
+    "ia": false,
+    "alt": "Modelo con el bikini triángulo a rayas blanco y negro y bombacha culote, frente a una pared blanca"
+   }
+  ]
+ },
+ {
+  "id": "pijama-corto-estampado",
+  "nombre": "Pijama corto estampado",
+  "categoria": "pijamas",
+  "orden": 4,
+  "estampados": [
+   "floreado"
+  ],
+  "venta": "prenda",
+  "precioPrenda": 5499,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "surtido": "",
+  "descripcion": "Pijama de musculosa y short. Estampas que se ven: rosas rojas sobre beige, corazones blancos sobre negro y corazones rojos con la palabra LOVE sobre blanco. Talles del 1 al 5.",
+  "colores": [
+   [
+    "#c9a77c",
+    "beige"
+   ],
+   [
+    "#232323",
+    "negro"
+   ],
+   [
+    "#f4f1ea",
+    "blanco"
+   ]
+  ],
+  "fotos": [
+   {
+    "archivo": "pijama-corto-2",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#a18e7a",
+    "avif": true,
+    "ia": false,
+    "alt": "Pijama corto beige con estampa de rosas rojas, musculosa y short con moño rojo, sobre un piso de madera"
+   },
+   {
+    "archivo": "pijama-corto-3",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#7d7b7a",
+    "avif": true,
+    "ia": false,
+    "alt": "Pijama corto negro con corazones blancos, musculosa y short, sobre un piso de madera"
+   },
+   {
+    "archivo": "pijama-corto-4",
+    "ancho": 1014,
+    "alto": 1357,
+    "anchos": [
+     480,
+     800,
+     1014
+    ],
+    "foco": "50% 50%",
+    "color": "#b3ada3",
+    "avif": true,
+    "ia": false,
+    "alt": "Pijama corto blanco con lunares negros, corazones rojos y la palabra LOVE estampada, con moño rojo, colgado en una percha de madera"
+   }
+  ]
+ },
+ {
+  "id": "pijama-corto-de-cerezas",
+  "nombre": "Pijama corto de cerezas",
+  "categoria": "pijamas",
+  "orden": 5,
+  "estampados": [],
+  "venta": "prenda",
+  "precioPrenda": 5499,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "surtido": "",
+  "descripcion": "Pijama blanco con estampa de cerezas: musculosa y short con moño rojo. Talles del 1 al 5.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "pijama-cerezas-1",
+    "ancho": 1014,
+    "alto": 1356,
+    "anchos": [
+     480,
+     800,
+     1014
+    ],
+    "foco": "50% 50%",
+    "color": "#998a79",
+    "avif": true,
+    "ia": false,
+    "alt": "Pijama corto blanco con estampa de cerezas, musculosa y short con moño rojo, colgado en un perchero de madera"
+   }
+  ]
+ },
+ {
+  "id": "bikini-a-rayas-blanco-y-negro",
+  "nombre": "Bikini a rayas blanco y negro",
+  "categoria": "bikinis",
+  "orden": 6,
+  "estampados": [
+   "rayas"
+  ],
+  "venta": "prenda",
+  "precioPrenda": 6999,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "surtido": "Podés surtir con otros artículos.",
+  "descripcion": "Bikini triángulo con tiras para atar, a rayas blanco y negro. Talles del 1 al 4.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "bikini-rayas-bn-1",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#807e7b",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikini triángulo a rayas blanco y negro con tiras negras para atar, sobre un piso de madera gris"
+   },
+   {
+    "archivo": "bikini-rayas-bn-2",
+    "ancho": 1174,
+    "alto": 1412,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#938a7e",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikini triángulo a rayas blanco y negro colgada en una percha de madera, frente a una pared clara"
+   },
+   {
+    "archivo": "bikini-rayas-bn-3",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#797a79",
+    "avif": true,
+    "ia": false,
+    "alt": "Pila de bikinis triángulo a rayas blanco y negro con tiras negras, sobre un piso de madera gris"
+   }
+  ]
+ },
+ {
+  "id": "malla-entera-para-senora",
+  "nombre": "Malla entera para señora",
+  "categoria": "enteras",
+  "orden": 7,
+  "estampados": [
+   "floreado",
+   "animal"
+  ],
+  "venta": "prenda",
+  "precioPrenda": 13000,
+  "precioPack": null,
+  "precioSuelta": 15000,
+  "talles": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "surtido": "",
+  "descripcion": "Malla entera negra con el busto estampado: floreado, tropical o leopardo. Talles del 3 al 8.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "malla-entera-senora-1",
+    "ancho": 1081,
+    "alto": 1394,
+    "anchos": [
+     480,
+     800,
+     1081
+    ],
+    "foco": "50% 45%",
+    "color": "#928f8d",
+    "avif": true,
+    "ia": false,
+    "alt": "Mallas enteras negras apiladas, con el busto en floreado bordó, tropical verde, leopardo y floreado rosa, sobre fondo blanco"
+   }
+  ]
+ },
+ {
+  "id": "bikini-regulable-negra",
+  "nombre": "Bikini regulable negra",
+  "categoria": "bikinis",
+  "orden": 8,
+  "estampados": [
+   "lisos"
+  ],
+  "venta": "prenda",
+  "precioPrenda": 6488,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "surtido": "",
+  "descripcion": "Bikini triángulo negra regulable, con un dije dorado de sol entre las copas. Talles del 1 al 5.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "bikini-regulable-negra-1",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 45%",
+    "color": "#797975",
+    "avif": true,
+    "ia": false,
+    "alt": "Pila de bikinis triángulo negras con un dije dorado de sol, sobre un piso de madera gris"
+   },
+   {
+    "archivo": "bikini-regulable-negra-2",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#494a49",
+    "avif": true,
+    "ia": false,
+    "alt": "Detalle de las bikinis negras con el dije dorado de sol entre las copas"
+   }
+  ]
+ },
+ {
+  "id": "tankini",
+  "nombre": "Tankini",
+  "categoria": "enteras",
+  "orden": 9,
+  "estampados": [
+   "animal",
+   "floreado"
+  ],
+  "venta": "prenda",
+  "precioPrenda": 14000,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "surtido": "",
+  "descripcion": "Tankini negro con el busto estampado, leopardo o tropical, y bombacha negra de tiro alto. Talles del 4 al 8.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "tankini-1",
+    "ancho": 1174,
+    "alto": 1852,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 40%",
+    "color": "#8f8d8f",
+    "avif": true,
+    "ia": false,
+    "alt": "Tankinis negros con el busto en leopardo y estampa tropical, con bombacha negra de tiro alto, sobre un piso gris"
+   },
+   {
+    "archivo": "tankini-2",
+    "ancho": 1166,
+    "alto": 1852,
+    "anchos": [
+     480,
+     800,
+     1166
+    ],
+    "foco": "50% 40%",
+    "color": "#818082",
+    "avif": true,
+    "ia": false,
+    "alt": "Tankini negro con busto de leopardo y bombacha negra de tiro alto, más de cerca, sobre un piso gris"
+   }
+  ]
+ },
+ {
+  "id": "bikini-cuadrille",
+  "nombre": "Bikini cuadrillé",
+  "categoria": "bikinis",
+  "orden": 10,
+  "estampados": [
+   "cuadrille"
+  ],
+  "venta": "prenda",
+  "precioPrenda": 6995,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "surtido": "",
+  "descripcion": "Bikini triángulo cuadrillé con tiras blancas para atar, moñito y dije dorado. Colores que se ven: verde, negro y bordó. Talles del 1 al 5.",
+  "colores": [
+   [
+    "#7fb79a",
+    "verde"
+   ],
+   [
+    "#2b2b2b",
+    "negro"
+   ],
+   [
+    "#7a2234",
+    "bordó"
+   ]
+  ],
+  "fotos": [
+   {
+    "archivo": "bikini-cuadrille-1",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 45%",
+    "color": "#707c6c",
+    "avif": true,
+    "ia": false,
+    "alt": "Pila de bikinis triángulo cuadrillé verde y blanco con moñitos y tiras blancas para atar, sobre un piso de madera"
+   },
+   {
+    "archivo": "bikini-cuadrille-2",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 45%",
+    "color": "#797771",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikinis triángulo cuadrillé blanco y negro con tiras blancas, sobre un piso de madera"
+   },
+   {
+    "archivo": "bikini-cuadrille-3",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 45%",
+    "color": "#81716d",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikinis triángulo cuadrillé bordó y blanco con tiras blancas, sobre un piso de madera"
+   }
+  ]
+ },
+ {
+  "id": "bikini-marron-con-lunares-rosa",
+  "nombre": "Bikini marrón con lunares rosa",
+  "categoria": "bikinis",
+  "orden": 11,
+  "estampados": [
+   "lunares"
+  ],
+  "venta": "prenda",
+  "precioPrenda": 6888,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": null,
+  "surtido": "",
+  "descripcion": "Bikini triángulo marrón con lunares rosa, tiras rosa y volado rosa en la bombacha.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "bikini-marron-lunares-1",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 45%",
+    "color": "#816f6d",
+    "avif": true,
+    "ia": false,
+    "alt": "Pila de bikinis triángulo marrón con lunares rosa y tiras rosa para atar, sobre un piso de madera gris"
+   },
+   {
+    "archivo": "bikini-marron-lunares-2",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#8f827d",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikini triángulo marrón con lunares rosa, tiras rosa y volado rosa en la bombacha, sobre un piso de madera gris"
+   },
+   {
+    "archivo": "bikini-marron-lunares-3",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 35%",
+    "color": "#a99085",
+    "avif": true,
+    "ia": false,
+    "alt": "Modelo con el bikini marrón con lunares rosa y volado rosa en la bombacha, frente a una pared blanca"
+   }
+  ]
+ },
+ {
+  "id": "bombacha-tiro-alto-con-frunce",
+  "nombre": "Bombacha tiro alto con frunce",
+  "categoria": "bombachas",
+  "orden": 12,
+  "estampados": [
+   "lisos"
+  ],
+  "venta": "docena",
+  "precioPrenda": 5000,
+  "precioPack": 60000,
+  "precioSuelta": null,
+  "talles": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "surtido": "",
+  "descripcion": "Bombacha negra de tiro alto con frunce a los costados. Talles del 3 al 7.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "bombacha-tiro-alto-1",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#797c7a",
+    "avif": true,
+    "ia": false,
+    "alt": "Bombachas negras de tiro alto con frunce a los costados, apiladas sobre un piso de madera gris"
+   },
+   {
+    "archivo": "bombacha-tiro-alto-2",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#848581",
+    "avif": true,
+    "ia": false,
+    "alt": "Bombacha negra de tiro alto con frunce, sobre un piso de madera gris"
+   },
+   {
+    "archivo": "bombacha-tiro-alto-3",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#868781",
+    "avif": true,
+    "ia": false,
+    "alt": "Otra bombacha negra de tiro alto con frunce a los costados, sobre un piso de madera gris"
+   }
+  ]
+ },
+ {
+  "id": "bikini-regulable-verde",
+  "nombre": "Bikini regulable verde",
+  "categoria": "bikinis",
+  "orden": 13,
+  "estampados": [
+   "lisos"
+  ],
+  "venta": "docena",
+  "precioPrenda": 6499,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "surtido": "",
+  "descripcion": "Bikini triángulo regulable verde salvia, con textura. Talles del 1 al 5.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "bikini-regulable-verde-1",
+    "ancho": 1174,
+    "alto": 1188,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#858d83",
+    "avif": true,
+    "ia": false,
+    "alt": "Pila de bikinis triángulo verde salvia con textura y tiras para atar, sobre un piso de madera"
+   }
+  ]
+ },
+ {
+  "id": "bikini-regulable-lila-texturada",
+  "nombre": "Bikini regulable lila texturada",
+  "categoria": "bikinis",
+  "orden": 14,
+  "estampados": [
+   "lisos"
+  ],
+  "venta": "docena",
+  "precioPrenda": 6499,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "surtido": "Podés surtir con otros artículos del mismo valor.",
+  "descripcion": "Bikini triángulo regulable lila, texturada. Talles del 1 al 5.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "bikini-regulable-lila-1",
+    "ancho": 1174,
+    "alto": 840,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#807d8b",
+    "avif": true,
+    "ia": false,
+    "alt": "Corpiños triángulo lila con textura y tiras para atar, apilados sobre un piso de madera"
+   }
+  ]
+ },
+ {
+  "id": "malla-entera-juvenil",
+  "nombre": "Malla entera juvenil",
+  "categoria": "enteras",
+  "orden": 15,
+  "estampados": [
+   "lisos"
+  ],
+  "venta": "docena",
+  "precioPrenda": 9000,
+  "precioPack": 108000,
+  "precioSuelta": 10000,
+  "talles": [
+   14,
+   16,
+   18,
+   20
+  ],
+  "surtido": "",
+  "descripcion": "Malla entera juvenil con textura. Colores que se ven: lila, negro, celeste y verde. Talles 14, 16, 18 y 20.",
+  "colores": [
+   [
+    "#c3b6dc",
+    "lila"
+   ],
+   [
+    "#232323",
+    "negro"
+   ],
+   [
+    "#b9d3e6",
+    "celeste"
+   ],
+   [
+    "#9bb79a",
+    "verde"
+   ]
+  ],
+  "fotos": [
+   {
+    "archivo": "malla-entera-juvenil-1",
+    "ancho": 1174,
+    "alto": 780,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#a79e96",
+    "avif": true,
+    "ia": false,
+    "alt": "Cuatro mallas enteras juveniles con textura, lila, negra, celeste y verde, colgadas en perchas de madera"
+   }
+  ]
+ },
+ {
+  "id": "bikini-estampado-tropical",
+  "nombre": "Bikini estampado tropical",
+  "categoria": "bikinis",
+  "orden": 16,
+  "estampados": [
+   "floreado"
+  ],
+  "venta": "docena",
+  "precioPrenda": 6500,
+  "precioPack": 78000,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "surtido": "Podés surtir talles y colores.",
+  "descripcion": "Bikini triángulo con estampa tropical y tiras verde agua con cuentas. Talles del 1 al 5.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "bikini-tropical-1",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 45%",
+    "color": "#8a8c80",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikini triángulo con estampa tropical verde y amarilla y tiras verde agua para atar, sobre un piso de madera gris"
+   },
+   {
+    "archivo": "bikini-tropical-2",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 35%",
+    "color": "#a18777",
+    "avif": true,
+    "ia": false,
+    "alt": "Modelo con el bikini de estampa tropical y tiras verde agua con cuentas, frente a una pared clara"
+   }
+  ]
+ },
+ {
+  "id": "bikini-leopardo-rosa",
+  "nombre": "Bikini leopardo rosa",
+  "categoria": "bikinis",
+  "orden": 17,
+  "estampados": [
+   "animal"
+  ],
+  "venta": "docena",
+  "precioPrenda": 6500,
+  "precioPack": 78000,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "surtido": "Podés surtir talles y colores.",
+  "descripcion": "Bikini triángulo leopardo rosa con tiras negras y cuentas. Talles del 1 al 5.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "bikini-leopardo-rosa-1",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 45%",
+    "color": "#827c77",
+    "avif": true,
+    "ia": false,
+    "alt": "Pila de bikinis triángulo en leopardo rosa con tiras negras, sobre un piso de madera gris"
+   },
+   {
+    "archivo": "bikini-leopardo-rosa-2",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#908c88",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikini triángulo leopardo rosa con tiras negras para atar, sobre un piso de madera gris"
+   },
+   {
+    "archivo": "bikini-leopardo-rosa-3",
+    "ancho": 1171,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1171
+    ],
+    "foco": "50% 35%",
+    "color": "#b0917a",
+    "avif": true,
+    "ia": false,
+    "alt": "Modelo con el bikini triángulo leopardo rosa, frente a una pared clara"
+   }
+  ]
+ },
+ {
+  "id": "conjunto-yoli-colaless",
+  "nombre": "Conjunto Yoli colaless",
+  "categoria": "bikinis",
+  "orden": 18,
+  "estampados": [
+   "animal",
+   "floreado"
+  ],
+  "venta": "docena",
+  "precioPrenda": 11500,
+  "precioPack": 138000,
+  "precioSuelta": null,
+  "talles": null,
+  "surtido": "Podés surtir talles y colores.",
+  "descripcion": "Conjunto de corpiño estampado y bombacha negra de tiro alto con costados estampados. Estampas que se ven: leopardo, leopardo rosa y floreado.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "conjunto-yoli-1",
+    "ancho": 1174,
+    "alto": 1842,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 45%",
+    "color": "#6a6864",
+    "avif": true,
+    "ia": false,
+    "alt": "Conjuntos apilados de corpiño estampado y bombacha negra con costados estampados, en leopardo, leopardo rosa y floreado, sobre un piso gris"
+   },
+   {
+    "archivo": "conjunto-yoli-2",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#88867d",
+    "avif": true,
+    "ia": false,
+    "alt": "Conjunto con corpiño leopardo y bombacha negra de tiro alto con costados de leopardo, sobre un piso de madera"
+   },
+   {
+    "archivo": "conjunto-yoli-3",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#868581",
+    "avif": true,
+    "ia": false,
+    "alt": "Conjunto con corpiño floreado y bombacha negra de tiro alto con costados floreados, sobre un piso de madera"
+   }
+  ]
+ },
+ {
+  "id": "bikini-triangulo-negra-con-animal-print",
+  "nombre": "Bikini triángulo negra con animal print",
+  "categoria": "bikinis",
+  "orden": 19,
+  "estampados": [
+   "animal"
+  ],
+  "venta": "prenda",
+  "precioPrenda": 6499,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "surtido": "",
+  "descripcion": "Bikini triángulo negra con detalles y tiras en animal print. Talles del 1 al 5.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "bikini-triangulo-animal-1",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#757570",
+    "avif": true,
+    "ia": false,
+    "alt": "Pila de bikinis triángulo negras con detalles y tiras en animal print, sobre un piso de madera"
+   },
+   {
+    "archivo": "bikini-triangulo-animal-2",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#848782",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikinis triángulo negras con detalles en animal print y una bombacha negra, sobre un piso de madera"
+   }
+  ]
+ },
+ {
+  "id": "bikini-con-tiras",
+  "nombre": "Bikini con tiras",
+  "categoria": "bikinis",
+  "orden": 20,
+  "estampados": [],
+  "venta": "prenda",
+  "precioPrenda": 6499,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "surtido": "",
+  "descripcion": "Bikini con tiras. Talles del 1 al 5.",
+  "colores": null,
+  "fotos": []
+ },
+ {
+  "id": "bikini-con-estrella-de-strass",
+  "nombre": "Bikini con estrella de strass",
+  "categoria": "bikinis",
+  "orden": 21,
+  "estampados": [
+   "lisos"
+  ],
+  "venta": "prenda",
+  "precioPrenda": 6499,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "surtido": "",
+  "descripcion": "Bikini triángulo con una estrella de strass en la copa. Colores que se ven: rojo, violeta, azul y negro. Talles del 1 al 5.",
+  "colores": [
+   [
+    "#d8322b",
+    "rojo"
+   ],
+   [
+    "#6b3fa0",
+    "violeta"
+   ],
+   [
+    "#2546b8",
+    "azul"
+   ],
+   [
+    "#1f1f1f",
+    "negro"
+   ]
+  ],
+  "fotos": [
+   {
+    "archivo": "bikini-estrella-1",
+    "ancho": 1086,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1086
+    ],
+    "foco": "50% 45%",
+    "color": "#7a7a76",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikini triángulo negra con una estrella de strass en una copa, sobre un piso de madera gris"
+   },
+   {
+    "archivo": "bikini-estrella-2",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 45%",
+    "color": "#878084",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikinis con estrella de strass en rojo, violeta, azul y negro, en fila sobre un piso de madera"
+   }
+  ]
+ },
+ {
+  "id": "bikini-top-v-con-aro-dorado",
+  "nombre": "Bikini top V con aro dorado",
+  "categoria": "bikinis",
+  "orden": 22,
+  "estampados": [
+   "lisos"
+  ],
+  "venta": "docena",
+  "precioPrenda": 8500,
+  "precioPack": 102000,
+  "precioSuelta": null,
+  "talles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "surtido": "",
+  "descripcion": "Bikini con top de escote en V y aro dorado, con textura. Colores que se ven: verde oliva, negro y bordó. Talles del 2 al 5.",
+  "colores": [
+   [
+    "#4f5a2a",
+    "verde oliva"
+   ],
+   [
+    "#1f1f1f",
+    "negro"
+   ],
+   [
+    "#6e1f2c",
+    "bordó"
+   ]
+  ],
+  "fotos": [
+   {
+    "archivo": "bikini-top-v-1",
+    "ancho": 1174,
+    "alto": 1852,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 45%",
+    "color": "#7a696c",
+    "avif": true,
+    "ia": false,
+    "alt": "Tops con escote en V y aro dorado en verde oliva, negro y bordó, con una bombacha bordó, sobre un piso gris"
+   },
+   {
+    "archivo": "bikini-top-v-2",
+    "ancho": 1153,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1153
+    ],
+    "foco": "50% 50%",
+    "color": "#86877e",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikini verde oliva con top en V y aro dorado, sobre un piso de madera gris"
+   },
+   {
+    "archivo": "bikini-top-v-3",
+    "ancho": 1156,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1156
+    ],
+    "foco": "50% 50%",
+    "color": "#918782",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikini bordó con top en V y aro dorado, sobre un piso de madera gris"
+   },
+   {
+    "archivo": "bikini-top-v-4",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 50%",
+    "color": "#878882",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikini negra con top en V y aro dorado, sobre un piso de madera gris"
+   }
+  ]
+ },
+ {
+  "id": "bikini-animal-print-azul",
+  "nombre": "Bikini animal print azul",
+  "categoria": "bikinis",
+  "orden": 23,
+  "estampados": [
+   "animal"
+  ],
+  "venta": "docena",
+  "precioPrenda": 6499,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "surtido": "Podés surtir talles y colores.",
+  "descripcion": "Bikini triángulo en animal print turquesa y violeta, con tiras verde agua y cuentas de madera. Talles del 1 al 5.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "bikini-animal-azul-1",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 45%",
+    "color": "#758384",
+    "avif": true,
+    "ia": false,
+    "alt": "Pila de bikinis triángulo en animal print turquesa y violeta, con tiras verde agua y cuentas, sobre un piso de madera"
+   },
+   {
+    "archivo": "bikini-animal-azul-2",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 45%",
+    "color": "#7d8887",
+    "avif": true,
+    "ia": false,
+    "alt": "Bikinis triángulo en animal print turquesa y violeta con tiras verde agua, vistas desde arriba sobre un piso de madera"
+   },
+   {
+    "archivo": "bikini-animal-azul-3",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 40%",
+    "color": "#9f8274",
+    "avif": true,
+    "ia": false,
+    "alt": "Modelo sentada con el bikini animal print turquesa y violeta, frente a una pared clara"
+   }
+  ]
+ },
+ {
+  "id": "bikini-leopardo-dorado",
+  "nombre": "Bikini leopardo dorado",
+  "categoria": "bikinis",
+  "orden": 24,
+  "estampados": [
+   "animal",
+   "floreado"
+  ],
+  "venta": "docena",
+  "precioPrenda": 6499,
+  "precioPack": null,
+  "precioSuelta": null,
+  "talles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "surtido": "",
+  "descripcion": "Bikini triángulo en leopardo dorado con flores, con tiras negras. Talles del 1 al 5.",
+  "colores": null,
+  "fotos": [
+   {
+    "archivo": "bikini-leopardo-dorado-1",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 45%",
+    "color": "#867e6d",
+    "avif": true,
+    "ia": false,
+    "alt": "Pila de bikinis triángulo en leopardo dorado con flores y tiras negras, sobre un piso de madera"
+   },
+   {
+    "archivo": "bikini-leopardo-dorado-2",
+    "ancho": 1174,
+    "alto": 1566,
+    "anchos": [
+     480,
+     800,
+     1174
+    ],
+    "foco": "50% 40%",
+    "color": "#a98872",
+    "avif": true,
+    "ia": false,
+    "alt": "Modelo con el bikini triángulo leopardo dorado y tiras negras, frente a una pared clara"
+   }
+  ]
+ },
+ {
+  "id": "remera-juvenil-argentina",
+  "nombre": "Remera juvenil Argentina",
+  "categoria": "remeras",
+  "orden": 25,
+  "estampados": [],
+  "venta": "mediaDocena",
+  "precioPrenda": 2500,
+  "precioPack": 15000,
+  "precioSuelta": 5000,
+  "talles": [
+   "único"
+  ],
+  "surtido": "",
+  "descripcion": "Remera juvenil negra con estampa ARGENTINA, tres estrellas y sol. Talle único.",
+  "colores": null,
+  "fotos": []
+ }
+]

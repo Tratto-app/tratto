@@ -1,7 +1,8 @@
 # Productos de Jazmín a tu estilo
 
 Inventario de la página, sacado de la grabación de su catálogo de WhatsApp Business (21/12/2026) y de una segunda grabación con los pijamas (22/12/2026). Los segundos de esa segunda grabación dicen «segundo video».
-Una fila por producto, en el orden del catálogo. Los precios de la página salen de acá y de `PRODUCTOS` en `index.html`: tienen que coincidir.
+Una fila por producto, en el orden del catálogo. Los precios de la página salen de acá y de `PRODUCTOS` en `public/index.html` (y `lib/catalogo-inicial.json`): tienen que coincidir.
+Desde el 22/12/2026 la dueña cambia productos y precios desde su planilla (`/gestion`, ver `GESTION.md`): lo que cambie ahí manda sobre esta tabla, que queda como el catálogo con que arrancó la página.
 
 Reglas que usé: el precio por prenda es mayorista; el precio tachado no se usa nunca; si la descripción trae un precio, manda sobre el precio grande; si no trae precio, va el precio grande tal cual; la docena sin precio escrito se calcula (12 × precio por prenda) y queda para confirmar.
 Cada precio lo confirmé en dos lugares: la lista del catálogo (cuadros de 30,15 · 44,15 · 71,41 · 120,23 · 152,69 · 184,26 y 204,91 s) y la pantalla Detalles de cada producto. Coinciden todos.
