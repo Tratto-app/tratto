@@ -510,3 +510,19 @@ pm: Anexo (ropa, Punta Mogote, pasillo 5, local 40, planta baja, al lado de La F
 pm: The Prins (calzado, Punta Mogote, pasillo 8, local 30, planta alta; catálogo de abril; ya contactado el 22/12 por otro número) · 5491122852520
 pm: Creaciones Casandra (calzado, Punta Mogote, pasillo 6, local 11, planta alta; @casandra.creaciones en IG; catálogo de abril; ya contactado el 22/12 por otro número) · 5491137654218
 pm: Lugui (ropa, Punta Mogote, pasillo 4, local 128, planta baja; @lugui.ok en IG; catálogo de mayo; ya contactado por otro número) · 5491160202274
+# 23/12/2026, tanda extra (catálogos de abril a junio de Punta Mogote, La Salada: puestos que no estaban en los de octubre a diciembre; se entregan con su página de muestra ya publicada)
+pm: Brujita (ropa para chicos, Punta Mogote, pasillo 4, local 108, planta baja; @ropita_brujitaok en IG; catálogo de mayo; muestra https://ropita-brujita.vercel.app) · 5491131218956
+pm: Good Wind (ropa, Punta Mogote, pasillo 7, local 79, planta baja; @goodwind.oficial en IG; catálogo de mayo; muestra https://goodwind-oficial.vercel.app) · 5491170845964
+pm: Creaciones Fernanda (calzado, Punta Mogote, pasillo 9, local 30, planta alta; @cf_byfernanda en TikTok; catálogo de abril; muestra https://creaciones-fernanda.vercel.app) · 5491158782267
+pm: Creaciones Isabella (ropa de mujer en talles especiales, Punta Mogote, pasillo 6, local 181, planta baja; catálogo de mayo; muestra https://creaciones-isabella.vercel.app) · 5491127679181
+pm: Morocha (ropa de mujer, Punta Mogote, pasillo 6, local 99, planta baja; catálogo de junio; muestra https://morocha-indumentaria.vercel.app) · 5491162701248
+pm: You Caps (gorras y accesorios, Punta Mogote, pasillo 5, local 16 y 17, planta baja; @you_caps.new en IG; catálogo de junio; muestra https://you-caps.vercel.app) · 5491150100224
+pm: JC Importados (camperas, Punta Mogote, pasillo 8, local 35, planta baja; catálogo de junio; muestra https://jc-camperas.vercel.app) · 5491151130017
+pm: Athenas Clothes (ropa deportiva, Punta Mogote, pasillo 6, local 203, planta baja; @athen4s.clothes en IG; catálogo de mayo; muestra https://athenas-clothes.vercel.app) · 5491153498180
+pm: Su Moon (ropa para nenas, Punta Mogote, pasillo 9, local 174, planta baja; @sumoon571 en TikTok; catálogo de mayo; muestra https://su-moon-kids.vercel.app) · 5491164197949
+pm: Ramay (ropa, Punta Mogote, pasillo 10, local 169, planta baja; @ramay.5 en TikTok; catálogo de mayo; muestra https://ramay-indumentaria.vercel.app) · 5491154675981
+pm: Gitana Jacoba (ropa de mujer, Punta Mogote, pasillo 6, local 106, planta baja; @gitana.jacoba en IG; catálogo de mayo; muestra https://gitana-jacoba.vercel.app) · 5491161338553
+pm: Calzados Tomás (calzado de mujer, Punta Mogote, pasillo 7, local 20, planta alta; @calzados.tomas en TikTok; catálogo de abril; muestra https://calzados-tomas.vercel.app) · 5491135571418
+pm: Deltha Jeans (jeans, Punta Mogote, pasillo 7, local 180, planta baja; @delthajeans en IG; catálogo de mayo; muestra https://deltha-jeans.vercel.app) · 5491168081446
+pm: Black (ropa, Punta Mogote, pasillo 8, local 40, planta baja; @blackxbsas en IG; catálogo de mayo; muestra https://black-x-bsas.vercel.app) · 5491123198331
+pm: Poma (ropa, Punta Mogote, pasillo 10, local 46, planta baja; @creacionespoma en TikTok; catálogo de junio; muestra https://creaciones-poma.vercel.app) · 5491166195584

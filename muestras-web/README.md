@@ -45,6 +45,21 @@ un proyecto de Vercel con raíz `muestras-web/<proyecto>` y se publica en
 | lova-bodys | Lova (Punta Mogote) | https://lova-bodys.vercel.app |
 | sovo-oficial | Sovo (Punta Mogote) | https://sovo-oficial.vercel.app |
 | importaciones-el-rey | Importaciones El Rey (Punta Mogote) | https://importaciones-el-rey.vercel.app |
+| ropita-brujita | Brujita (Punta Mogote) | https://ropita-brujita.vercel.app |
+| goodwind-oficial | Good Wind (Punta Mogote) | https://goodwind-oficial.vercel.app |
+| creaciones-fernanda | Creaciones Fernanda (Punta Mogote) | https://creaciones-fernanda.vercel.app |
+| creaciones-isabella | Creaciones Isabella (Punta Mogote) | https://creaciones-isabella.vercel.app |
+| morocha-indumentaria | Morocha (Punta Mogote) | https://morocha-indumentaria.vercel.app |
+| you-caps | You Caps (Punta Mogote) | https://you-caps.vercel.app |
+| jc-camperas | JC Importados (Punta Mogote) | https://jc-camperas.vercel.app |
+| athenas-clothes | Athenas Clothes (Punta Mogote) | https://athenas-clothes.vercel.app |
+| su-moon-kids | Su Moon (Punta Mogote) | https://su-moon-kids.vercel.app |
+| ramay-indumentaria | Ramay (Punta Mogote) | https://ramay-indumentaria.vercel.app |
+| gitana-jacoba | Gitana Jacoba (Punta Mogote) | https://gitana-jacoba.vercel.app |
+| calzados-tomas | Calzados Tomás (Punta Mogote) | https://calzados-tomas.vercel.app |
+| deltha-jeans | Deltha Jeans (Punta Mogote) | https://deltha-jeans.vercel.app |
+| black-x-bsas | Black (Punta Mogote) | https://black-x-bsas.vercel.app |
+| creaciones-poma | Poma (Punta Mogote) | https://creaciones-poma.vercel.app |
 
 Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cinta
 "Página de muestra" con vencimiento el 16/12/2026 y `noindex` para que Google no

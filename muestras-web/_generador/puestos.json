@@ -2072,5 +2072,984 @@
     "detalle": "Con detalle a los costados"
    }
   ]
+ },
+ {
+  "slug": "ropita-brujita",
+  "nombre": "Brujita",
+  "marca": [
+   "Brujita",
+   ""
+  ],
+  "tema": "calzado",
+  "colores": {
+   "acc": "#6B3FA0",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#6B3FA0",
+   "acc_soft": "#E6DCF3"
+  },
+  "wa": "5491131218956",
+  "pasillo": "4",
+  "local": "108",
+  "planta": "baja",
+  "ig": "ropita_brujitaok",
+  "tiktok": "",
+  "rubro": "Ropa para chicos",
+  "titular": "Ropa para chicos",
+  "bajada": "Pantalones cargo, camisas y remeras para chicos. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Pantalones cargo",
+   "Camisas",
+   "Para chicos"
+  ],
+  "cinta": [
+   "Pantalones cargo",
+   "Camisas",
+   "Remeras",
+   "Para chicos",
+   "Pasillo 4 · Local 108"
+  ],
+  "hero_alt": "Nene con pantalón cargo de jean",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-51",
+    "cajas": [
+     [
+      676,
+      515,
+      1018,
+      880
+     ],
+     [
+      676,
+      900,
+      1018,
+      1285
+     ]
+    ],
+    "tapas": [
+     [
+      851,
+      535,
+      984,
+      600
+     ],
+     [
+      855,
+      929,
+      986,
+      995
+     ]
+    ]
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Camisa con capucha",
+    "detalle": "Cuadrillé"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Pantalón cargo",
+    "detalle": "Color camel"
+   }
+  ]
+ },
+ {
+  "slug": "goodwind-oficial",
+  "nombre": "Good Wind",
+  "marca": [
+   "Good Wind",
+   ""
+  ],
+  "tema": "urbano",
+  "colores": {
+   "acc": "#6E3B1F",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#6E3B1F",
+   "acc_soft": "#EEDFD3"
+  },
+  "wa": "5491170845964",
+  "pasillo": "7",
+  "local": "79",
+  "planta": "baja",
+  "ig": "goodwind.oficial",
+  "tiktok": "",
+  "rubro": "Ropa",
+  "titular": "Remeras y buzos con estampa propia",
+  "bajada": "Remeras y buzos de Good Wind. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Remeras",
+   "Buzos",
+   "Estampas"
+  ],
+  "cinta": [
+   "Remeras",
+   "Buzos",
+   "Estampas",
+   "Pasillo 7 · Local 79"
+  ],
+  "hero_alt": "Remera marrón con estampa de Goodwind",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-19"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Remera blanca",
+    "detalle": "Con detalle al frente"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Buzo azul",
+    "detalle": "Con estampa chica"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Buzo azul marino",
+    "detalle": "Con estampa al frente"
+   }
+  ]
+ },
+ {
+  "slug": "creaciones-fernanda",
+  "nombre": "Creaciones Fernanda",
+  "marca": [
+   "Fernanda",
+   "Creaciones"
+  ],
+  "tema": "calzado",
+  "colores": {
+   "acc": "#F29A2E",
+   "acc_ink": "#141414",
+   "acc_text": "#9A5A0C",
+   "acc_soft": "#FDE6C6"
+  },
+  "wa": "5491158782267",
+  "pasillo": "9",
+  "local": "30",
+  "planta": "alta",
+  "ig": "",
+  "tiktok": "cf_byfernanda",
+  "rubro": "Calzado",
+  "titular": "Borcegos del 17 al 34",
+  "bajada": "Borcegos negros con tachas y con puño animal print, en talles del 17 al 34. Escribinos y te pasamos precio y números.",
+  "consulta": "precio y números",
+  "chips": [
+   "Borcegos",
+   "Talles del 17 al 34"
+  ],
+  "cinta": [
+   "Borcegos",
+   "Negros",
+   "Con tachas",
+   "Talles del 17 al 34",
+   "Planta alta · Local 30"
+  ],
+  "hero_alt": "Borcegos negros con jeans",
+  "fuentes": [
+   {
+    "pagina": "2026-04-calzado/p-20",
+    "caja_hero": [
+     58,
+     226,
+     968,
+     1080
+    ]
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "caja": [
+     236,
+     760,
+     586,
+     1110
+    ],
+    "nombre": "Borcegos con tachas",
+    "detalle": "Negros, con hebillas"
+   },
+   {
+    "f": 0,
+    "caja": [
+     556,
+     770,
+     906,
+     1120
+    ],
+    "nombre": "Borcegos con puño",
+    "detalle": "Negros, puño animal print"
+   }
+  ],
+  "ar": "1/1",
+  "extra": [
+   "Talles del 17 al 34",
+   "Preguntá por tu número"
+  ]
+ },
+ {
+  "slug": "creaciones-isabella",
+  "nombre": "Creaciones Isabella",
+  "marca": [
+   "Isabella",
+   "Creaciones"
+  ],
+  "tema": "femenino",
+  "colores": {
+   "acc": "#B0285A",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#B0285A",
+   "acc_soft": "#F6D9E4"
+  },
+  "wa": "5491127679181",
+  "pasillo": "6",
+  "local": "181",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Ropa de mujer en talles especiales",
+  "titular": "Ropa de mujer en talles especiales",
+  "bajada": "Remeras, sweaters y pantalones en talles especiales. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Talles especiales",
+   "Remeras",
+   "Sweaters",
+   "Pantalones"
+  ],
+  "cinta": [
+   "Talles especiales",
+   "Remeras",
+   "Sweaters",
+   "Pantalones",
+   "Pasillo 6 · Local 181"
+  ],
+  "hero_alt": "Remera negra con árbol estampado",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-16"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Pantalón bordó",
+    "detalle": "Con cintura elástica"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Sweater fucsia",
+    "detalle": "Manga larga"
+   }
+  ],
+  "extra": [
+   "Talles especiales",
+   "Consultá por tu talle"
+  ]
+ },
+ {
+  "slug": "morocha-indumentaria",
+  "nombre": "Morocha",
+  "marca": [
+   "Morocha",
+   ""
+  ],
+  "tema": "elegante",
+  "colores": {
+   "acc": "#5A4636",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#5A4636",
+   "acc_soft": "#EAE0D7"
+  },
+  "wa": "5491162701248",
+  "pasillo": "6",
+  "local": "99",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Ropa de mujer",
+  "titular": "Sweaters, camperas y camisas",
+  "bajada": "Sweaters con brillo, camperas y camisas de jean. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Sweaters",
+   "Camperas",
+   "Camisas"
+  ],
+  "cinta": [
+   "Sweaters",
+   "Camperas",
+   "Chalecos",
+   "Camisas",
+   "Pasillo 6 · Local 99"
+  ],
+  "hero_alt": "Mujer con sweater blanco con brillos",
+  "fuentes": [
+   {
+    "pagina": "2026-06-abrigos/p-12"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Chaleco beige",
+    "detalle": "Con cuello alto"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Campera blanca",
+    "detalle": "Con tachas"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Camisa de jean",
+    "detalle": "Con estampa de flores"
+   }
+  ]
+ },
+ {
+  "slug": "you-caps",
+  "nombre": "You Caps",
+  "marca": [
+   "You Caps",
+   ""
+  ],
+  "tema": "invierno",
+  "colores": {
+   "acc": "#2F4F7F",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#2F4F7F",
+   "acc_soft": "#DCE4F0"
+  },
+  "wa": "5491150100224",
+  "pasillo": "5",
+  "local": "16 y 17",
+  "planta": "baja",
+  "ig": "you_caps.new",
+  "tiktok": "",
+  "rubro": "Gorras y accesorios",
+  "titular": "Gorras, gorros, bufandas y guantes",
+  "bajada": "Boinas, gorros tejidos, bufandas y guantes. Escribinos y te pasamos precio y colores.",
+  "consulta": "precio y colores",
+  "chips": [
+   "Gorros",
+   "Boinas",
+   "Bufandas",
+   "Guantes"
+  ],
+  "cinta": [
+   "Gorras",
+   "Gorros",
+   "Boinas",
+   "Bufandas",
+   "Guantes",
+   "Pasillo 5 · Local 16 y 17"
+  ],
+  "hero_alt": "Mujer con bufanda a cuadros",
+  "fuentes": [
+   {
+    "pagina": "2026-06-abrigos/p-04"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Boina",
+    "detalle": "Gris oscuro"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Gorro tejido",
+    "detalle": "Negro"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Guantes de invierno",
+    "detalle": "Azules"
+   }
+  ]
+ },
+ {
+  "slug": "jc-camperas",
+  "nombre": "JC Importados",
+  "marca": [
+   "JC",
+   "Importados"
+  ],
+  "tema": "denim",
+  "colores": {
+   "acc": "#3F6B3A",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#3F6B3A",
+   "acc_soft": "#DDE8D9"
+  },
+  "wa": "5491151130017",
+  "pasillo": "8",
+  "local": "35",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Camperas",
+  "titular": "Camperas para chicos y grandes",
+  "bajada": "Camperas inflables y rompevientos para niños y adultos. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Camperas inflables",
+   "Rompevientos",
+   "Niños y adultos"
+  ],
+  "cinta": [
+   "Camperas",
+   "Inflables",
+   "Rompevientos",
+   "Niños y adultos",
+   "Pasillo 8 · Local 35"
+  ],
+  "hero_alt": "Chico con campera inflable azul",
+  "fuentes": [
+   {
+    "pagina": "2026-06-abrigos/p-18"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Campera inflable",
+    "detalle": "Verde, con capucha"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Campera rompeviento",
+    "detalle": "Mostaza y gris, con capucha"
+   }
+  ],
+  "extra": [
+   "Camperas de niños y adultos",
+   "Para toda la familia"
+  ]
+ },
+ {
+  "slug": "athenas-clothes",
+  "nombre": "Athenas Clothes",
+  "marca": [
+   "Athenas",
+   "Clothes"
+  ],
+  "tema": "sport",
+  "colores": {
+   "acc": "#E0679A",
+   "acc_ink": "#141414",
+   "acc_text": "#F08DB6",
+   "acc_soft": "#3A2230",
+   "dark": "#E0679A",
+   "dark_ink": "#141414"
+  },
+  "wa": "5491153498180",
+  "pasillo": "6",
+  "local": "203",
+  "planta": "baja",
+  "ig": "athen4s.clothes",
+  "tiktok": "",
+  "rubro": "Ropa deportiva",
+  "titular": "Ropa deportiva para mujer",
+  "bajada": "Enteritos, vestidos deportivos, joggings y polleras. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Enteritos",
+   "Vestidos",
+   "Joggings",
+   "Polleras"
+  ],
+  "cinta": [
+   "Enteritos",
+   "Vestidos deportivos",
+   "Joggings",
+   "Polleras",
+   "Pasillo 6 · Local 203"
+  ],
+  "hero_alt": "Mujer con enterito deportivo celeste",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-18"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Vestido deportivo",
+    "detalle": "Negro"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Pantalón jogging",
+    "detalle": "Rosa"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Pollera short",
+    "detalle": "Rosa"
+   }
+  ]
+ },
+ {
+  "slug": "su-moon-kids",
+  "nombre": "Su Moon",
+  "marca": [
+   "Su Moon",
+   ""
+  ],
+  "tema": "suave",
+  "colores": {
+   "acc": "#1D9BA6",
+   "acc_ink": "#141414",
+   "acc_text": "#13707A",
+   "acc_soft": "#D3F0F2"
+  },
+  "wa": "5491164197949",
+  "pasillo": "9",
+  "local": "174",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "sumoon571",
+  "rubro": "Ropa para nenas",
+  "titular": "Calzas y buzos para nenas",
+  "bajada": "Calzas estampadas y buzos para nenas. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Calzas",
+   "Buzos",
+   "Estampados"
+  ],
+  "cinta": [
+   "Calzas",
+   "Buzos",
+   "Estampados",
+   "Pasillo 9 · Local 174"
+  ],
+  "hero_alt": "Nena con calza celeste estampada con moños",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-44"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Buzo con mariposa",
+    "detalle": "Gris"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Calza estampada",
+    "detalle": "Multicolor"
+   }
+  ]
+ },
+ {
+  "slug": "ramay-indumentaria",
+  "nombre": "Ramay",
+  "marca": [
+   "Ramay",
+   ""
+  ],
+  "tema": "suave",
+  "colores": {
+   "acc": "#33435C",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#33435C",
+   "acc_soft": "#DEE3EC"
+  },
+  "wa": "5491154675981",
+  "pasillo": "10",
+  "local": "169",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "ramay.5",
+  "rubro": "Ropa",
+  "titular": "Buzos y conjuntos",
+  "bajada": "Buzos con capucha y conjuntos de jogging. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Buzos",
+   "Conjuntos",
+   "Joggings"
+  ],
+  "cinta": [
+   "Buzos",
+   "Conjuntos",
+   "Joggings",
+   "Pasillo 10 · Local 169"
+  ],
+  "hero_alt": "Hombre con buzo y jogging beige",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-49"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Buzo con capucha",
+    "detalle": "Azul"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Buzo con capucha bicolor",
+    "detalle": "Blanco y azul marino"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Conjunto deportivo",
+    "detalle": "Azul marino"
+   }
+  ]
+ },
+ {
+  "slug": "gitana-jacoba",
+  "nombre": "Gitana Jacoba",
+  "marca": [
+   "Gitana",
+   "Jacoba"
+  ],
+  "tema": "cuero",
+  "colores": {
+   "acc": "#A0522D",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#8E4826",
+   "acc_soft": "#F1DCCD"
+  },
+  "wa": "5491161338553",
+  "pasillo": "6",
+  "local": "106",
+  "planta": "baja",
+  "ig": "gitana.jacoba",
+  "tiktok": "",
+  "rubro": "Ropa de mujer",
+  "titular": "Sweaters, camisas y camperas",
+  "bajada": "Sweaters tejidos, camisas y camperas para mujer. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Sweaters",
+   "Camisas",
+   "Camperas"
+  ],
+  "cinta": [
+   "Sweaters",
+   "Camisas",
+   "Camperas",
+   "Pasillo 6 · Local 106"
+  ],
+  "hero_alt": "Mujer con sweater tejido blanco",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-13"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Campera marrón",
+    "detalle": "Con calados"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Camisa bordó",
+    "detalle": "Manga larga"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Camisa camel",
+    "detalle": "Manga larga"
+   }
+  ]
+ },
+ {
+  "slug": "calzados-tomas",
+  "nombre": "Calzados Tomás",
+  "marca": [
+   "Tomás",
+   "Calzados"
+  ],
+  "tema": "calzado",
+  "colores": {
+   "acc": "#5B3A29",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#5B3A29",
+   "acc_soft": "#EADFD6"
+  },
+  "wa": "5491135571418",
+  "pasillo": "7",
+  "local": "20",
+  "planta": "alta",
+  "ig": "",
+  "tiktok": "calzados.tomas",
+  "rubro": "Calzado de mujer",
+  "titular": "Botinetas y zapatos de mujer",
+  "bajada": "Botinetas y zapatos con taco bajo, con tachas y hebillas. Escribinos y te pasamos precio y números.",
+  "consulta": "precio y números",
+  "chips": [
+   "Botinetas",
+   "Zapatos",
+   "Taco bajo"
+  ],
+  "cinta": [
+   "Botinetas",
+   "Zapatos",
+   "Con tachas",
+   "Con hebillas",
+   "Planta alta · Local 20"
+  ],
+  "hero_alt": "Botinetas negras de taco",
+  "fuentes": [
+   {
+    "pagina": "2026-04-calzado/p-13"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Zapato con tachas",
+    "detalle": "Negro, con cierre"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Botineta con hebilla",
+    "detalle": "Camel"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Botineta con tachas",
+    "detalle": "Negra"
+   }
+  ]
+ },
+ {
+  "slug": "deltha-jeans",
+  "nombre": "Deltha Jeans",
+  "marca": [
+   "Deltha",
+   "Jeans"
+  ],
+  "tema": "denim",
+  "colores": {
+   "acc": "#1F6F5C",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#1F6F5C",
+   "acc_soft": "#D5ECE5"
+  },
+  "wa": "5491168081446",
+  "pasillo": "7",
+  "local": "180",
+  "planta": "baja",
+  "ig": "delthajeans",
+  "tiktok": "",
+  "rubro": "Jeans",
+  "titular": "Jeans rectos, anchos y con roturas",
+  "bajada": "Jeans de mujer en varios cortes y lavados. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Rectos",
+   "Anchos",
+   "Con roturas"
+  ],
+  "cinta": [
+   "Jeans",
+   "Rectos",
+   "Anchos",
+   "Con roturas",
+   "Pasillo 7 · Local 180"
+  ],
+  "hero_alt": "Jean ancho celeste con roturas",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-20"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Jean recto",
+    "detalle": "Azul medio"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Jean ancho",
+    "detalle": "Celeste"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Jean con roturas",
+    "detalle": "Celeste"
+   }
+  ]
+ },
+ {
+  "slug": "black-x-bsas",
+  "nombre": "Black",
+  "marca": [
+   "Black",
+   ""
+  ],
+  "tema": "sport",
+  "colores": {
+   "acc": "#F2F2F2",
+   "acc_ink": "#111111",
+   "acc_text": "#F2F2F2",
+   "acc_soft": "#2A2A2A",
+   "dark": "#F2F2F2",
+   "dark_ink": "#111111"
+  },
+  "wa": "5491123198331",
+  "pasillo": "8",
+  "local": "40",
+  "planta": "baja",
+  "ig": "blackxbsas",
+  "tiktok": "",
+  "rubro": "Ropa",
+  "titular": "Buzos y remeras con el logo de Black",
+  "bajada": "Buzos con capucha y remeras con el logo de Black X. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Buzos",
+   "Remeras",
+   "Con logo"
+  ],
+  "cinta": [
+   "Buzos",
+   "Remeras",
+   "Con capucha",
+   "Pasillo 8 · Local 40"
+  ],
+  "hero_alt": "Buzo negro con capucha y el logo de Black X",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-25"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Remera verde",
+    "detalle": "Con logo chico"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Buzo con capucha",
+    "detalle": "Gris claro, con logo"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Remera negra",
+    "detalle": "Con logo chico"
+   }
+  ]
+ },
+ {
+  "slug": "creaciones-poma",
+  "nombre": "Poma",
+  "marca": [
+   "Poma",
+   "Creaciones"
+  ],
+  "tema": "urbano",
+  "colores": {
+   "acc": "#9C6B3C",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#85592F",
+   "acc_soft": "#F1E3D3"
+  },
+  "wa": "5491166195584",
+  "pasillo": "10",
+  "local": "46",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "creacionespoma",
+  "rubro": "Ropa",
+  "titular": "Camperas, chalecos y buzos",
+  "bajada": "Camperas con capucha, chalecos inflables y buzos. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Camperas",
+   "Chalecos",
+   "Buzos"
+  ],
+  "cinta": [
+   "Camperas",
+   "Chalecos",
+   "Buzos",
+   "Pasillo 10 · Local 46"
+  ],
+  "hero_alt": "Mujer con campera con capucha color camel",
+  "fuentes": [
+   {
+    "pagina": "2026-06-abrigos/p-10"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Campera con capucha",
+    "detalle": "Gris"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Chaleco inflable",
+    "detalle": "Gris oscuro, con capucha"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Campera con capucha",
+    "detalle": "Azul"
+   },
+   {
+    "f": 0,
+    "n": 4,
+    "nombre": "Buzo medio cierre",
+    "detalle": "Beige"
+   }
+  ]
  }
 ]
