@@ -69,3 +69,11 @@ navegador (escritorio y celular, fotos de celular, CSV) y la tienda con el
 catálogo al día (precio nuevo, producto nuevo con foto, oferta, agotado, oculto,
 eliminado, pedido guardado y conexión lenta o caída). Las 128 pruebas de la
 tienda de antes siguen dando bien.
+
+## Guía para la clienta
+
+`entrega/guia-planilla.pdf`: paso a paso en tamaño celular (entrar, cambiar un
+precio, cargar un producto, ofertas, agotados, ocultar o eliminar, ver la
+tienda y qué hacer con cada aviso), con capturas de la planilla sacadas en
+local, sin tocar la tienda. No tiene el link de edición: el link se manda
+aparte, por WhatsApp. No se publica en la página (está en `.vercelignore`).
