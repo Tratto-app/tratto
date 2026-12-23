@@ -103,6 +103,23 @@ la misma lista) y quedate con los puestos que no figuran en el del mes.
   se entregaron 15 y 35 quedaron en reservas. De los 15, 13 tuvieron tienda y la
   dieron de baja o la dejaron vacía; en los otros 2 hay una tienda con su nombre, pero
   no se sabe si es suya. Anotar acá cuántos sirvieron.
+- **Mismo negocio, otro número:** en los catálogos viejos algunos ya contactados salen
+  con otro número (The Prins, Creaciones Casandra, Lugui, Arcoiris). El cruce por número
+  no los agarra: cruzá también por nombre y puesto, y anotá el número nuevo para no
+  volver a escribirles.
+- **Locales pegados:** "Anexo" (pasillo 5, local 40) está al lado de La Fábrica del Jean
+  (local 41). Un nombre así puede ser del mismo dueño: si se entregan los dos, el
+  segundo va como dudoso.
+- **Más tiendas con el mismo nombre que no son suyas:** de La Pampa (2954), Corrientes
+  (379), la Costa Atlántica (2257) y España. Una Empretienda también puede decir "Tienda
+  bloqueada": cuenta como dada de baja.
+- Resultado del 23/12: de los catálogos de abril a agosto (145 páginas) salieron 59
+  puestos que no estaban en las listas ni en los catálogos de octubre a diciembre. Se
+  entregaron 15, todos con tienda online dada de baja, suspendida o vacía; 43 quedaron en
+  reservas y 1 en descartados (sin número). Los de julio (día del niño) y abril
+  (accesorios) figuran en la lista pero no bajan: la web devuelve una página en vez del
+  PDF. Para otros días quedan los de enero y febrero de 2026 y los de 2025. Anotar acá
+  cuántos sirvieron.
 
 ## Mayoristas de Flores en Google Maps (21/12/2026)
 
