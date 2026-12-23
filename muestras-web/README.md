@@ -15,12 +15,32 @@ un proyecto de Vercel con raíz `muestras-web/<proyecto>` y se publica en
 | adonai-parfum | Adonai Parfum (Lanús Este) | https://adonai-parfum.vercel.app |
 | adictiva-jeans | Adictiva Jeans (Flores) | https://adictiva-jeans.vercel.app |
 | pasteleria-de-laurita | La Pastelería de Laurita (CABA) | https://pasteleria-de-laurita.vercel.app |
+| calzados-lemon | Calzados Lemon (Punta Mogote) | https://calzados-lemon.vercel.app |
+| indumentaria-aitana | Indumentaria Aitana (Punta Mogote) | https://indumentaria-aitana.vercel.app |
+| rc-indumentaria | RC Indumentaria (Punta Mogote) | https://rc-indumentaria.vercel.app |
+| jh-sport | JH Sport (Punta Mogote) | https://jh-sport.vercel.app |
+| kira-gorras | Kira (Punta Mogote) | https://kira-gorras.vercel.app |
+| mil-temporadas | Mil Temporadas (Punta Mogote) | https://mil-temporadas.vercel.app |
+| flow-bakany | Flow Bakany (Punta Mogote) | https://flow-bakany.vercel.app |
+| la-fabrica-del-jean | La Fábrica del Jean (Punta Mogote) | https://la-fabrica-del-jean.vercel.app |
+| oriana-creaciones | Oriana Creaciones (Punta Mogote) | https://oriana-creaciones.vercel.app |
+| bayres-calzados | Bayres Calzados (Punta Mogote) | https://bayres-calzados.vercel.app |
+| salvaje-abril | Salvaje Abril (Punta Mogote) | https://salvaje-abril.vercel.app |
+| mistico-jeans | Místico Jeans (Punta Mogote) | https://mistico-jeans.vercel.app |
+| bajo-tus-alas | Bajo Tus Alas (Punta Mogote) | https://bajo-tus-alas.vercel.app |
+| paganas-shop | Paganas Shop (Punta Mogote) | https://paganas-shop.vercel.app |
+| anexo-remeras | Anexo (Punta Mogote) | https://anexo-remeras.vercel.app |
 
 Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cinta
 "Página de muestra" con vencimiento el 16/12/2026 y `noindex` para que Google no
 las muestre (la de Laurita vence el 30/12/2026). Precios de ejemplo; logos provisorios. Adonai Parfum va con su
 logo, sus fotos y sus precios por menor reales (sacados de su catálogo de
 WhatsApp); solo el precio por mayor es de ejemplo.
+
+Las 15 de Punta Mogote (La Salada) se arman con `_generador/`: toma la página de cada
+puesto en el catálogo de la feria, recorta la foto principal y los productos, tapa los
+precios viejos con "Consultá" y arma la página con uno de nueve estilos según el rubro.
+No muestran precios y vencen el 15/01/2027. Cómo sumar puestos: `prospeccion/METODO.md`.
 
 ## Números de posibles clientes
 

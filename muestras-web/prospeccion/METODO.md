@@ -117,9 +117,15 @@ la misma lista) y quedate con los puestos que no figuran en el del mes.
   puestos que no estaban en las listas ni en los catálogos de octubre a diciembre. Se
   entregaron 15, todos con tienda online dada de baja, suspendida o vacía; 43 quedaron en
   reservas y 1 en descartados (sin número). Los de julio (día del niño) y abril
-  (accesorios) figuran en la lista pero no bajan: la web devuelve una página en vez del
-  PDF. Para otros días quedan los de enero y febrero de 2026 y los de 2025. Anotar acá
-  cuántos sirvieron.
+  (accesorios) figuran en la lista pero ese día no bajaron: la web mostraba una página de
+  espera ("One moment, please...") en vez del PDF. Es una protección contra robots: no
+  forzarla, probar otro día. Para otros días quedan los de enero y febrero de 2026 y los
+  de 2025. Anotar acá cuántos sirvieron.
+- Muestras armadas para los 15 del 23/12 (`muestras-web/_generador/`): una página por
+  puesto con las fotos de su página del catálogo, recortadas y con los precios viejos
+  tapados por "Consultá". Para sumar puestos: agregarlos en `puestos.json`, correr
+  `python3 generar.py <carpeta de páginas>` y `node og.cjs`, y publicar cada carpeta en
+  Vercel como las otras muestras.
 
 ## Mayoristas de Flores en Google Maps (21/12/2026)
 

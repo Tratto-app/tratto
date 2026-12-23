@@ -1,0 +1,246 @@
+[
+  {
+    "slug": "calzados-lemon", "nombre": "Calzados Lemon", "marca": ["Lemon", "Calzados"], "tema": "calzado",
+    "wa": "5491157292947", "pasillo": "8", "local": "19", "planta": "alta", "ig": "calzadoslemon", "tiktok": "",
+    "rubro": "Calzado", "titular": "Mocasines, zapatillas y botinetas",
+    "bajada": "Calzado para el día a día en Punta Mogote. Escribinos y te pasamos precio y números disponibles.",
+    "consulta": "precio y números", "chips": ["Mocasines", "Zapatillas", "Botinetas"],
+    "cinta": ["Mocasines", "Zapatillas", "Botinetas", "Planta alta · Local 19"],
+    "hero_alt": "Mocasines negros de Calzados Lemon",
+    "fuentes": [{"pagina": "2026-04-calzado/p-14"}],
+    "productos": [
+      {"f": 0, "n": 1, "nombre": "Mocasines animal print", "detalle": "Estampa de leopardo"},
+      {"f": 0, "n": 2, "nombre": "Zapatillas urbanas", "detalle": "Negras, con cordones"},
+      {"f": 0, "n": 3, "nombre": "Botinetas con elástico", "detalle": "Marrones, elástico al costado"}
+    ]
+  },
+  {
+    "slug": "indumentaria-aitana", "nombre": "Indumentaria Aitana", "marca": ["Aitana", "Indumentaria"], "tema": "cuero",
+    "wa": "5491133374193", "pasillo": "10", "local": "23", "planta": "baja", "ig": "__indumentariaaitana", "tiktok": "indumentariaaitana1",
+    "rubro": "Camperas", "titular": "Camperas que hacen el look",
+    "bajada": "Cortas, cruzadas, clásicas y con parches. Escribinos y te pasamos precio, talles y colores.",
+    "consulta": "precio y talles", "chips": ["Cortas", "Cruzadas", "Con parches", "Clásicas"],
+    "cinta": ["Camperas", "Cortas", "Cruzadas", "Con parches", "Pasillo 10 · Local 23"],
+    "hero_alt": "Modelo con campera negra con cuello de piel",
+    "fuentes": [{"pagina": "2026-08-indumentaria/p-27"}],
+    "productos": [
+      {"f": 0, "n": 1, "nombre": "Campera motoquera con parches", "detalle": "Negra, con cierres y parches"},
+      {"f": 0, "n": 2, "nombre": "Campera corta con bolsillos", "detalle": "Negra, bolsillos al frente"},
+      {"f": 0, "n": 3, "nombre": "Campera cruzada", "detalle": "Cierre cruzado y cuello solapa"},
+      {"f": 0, "n": 4, "nombre": "Campera clásica", "detalle": "Negra, con cierre"}
+    ]
+  },
+  {
+    "slug": "rc-indumentaria", "nombre": "RC Indumentaria", "marca": ["RC", "Indumentaria"], "tema": "elegante",
+    "wa": "5491136612434", "pasillo": "10", "local": "52", "planta": "baja", "ig": "rc_indumentaria13", "tiktok": "rc_indumentaria",
+    "rubro": "Vestidos", "titular": "Vestidos para cada salida",
+    "bajada": "Cortos, largos, con brillo o lisos. Escribinos y te pasamos precio, talles y colores.",
+    "consulta": "precio y talles", "chips": ["Cortos", "Largos", "Con brillo", "Fruncidos"],
+    "cinta": ["Vestidos", "Cortos", "Largos", "Con brillo", "Pasillo 10 · Local 52"],
+    "hero_alt": "Modelo con vestido gris fruncido al costado",
+    "fuentes": [{"pagina": "2026-05-indumentaria/p-50"}],
+    "productos": [
+      {"f": 0, "n": 1, "nombre": "Vestido corto con brillo", "detalle": "Escote en V y mangas largas"},
+      {"f": 0, "n": 2, "nombre": "Vestido largo fruncido", "detalle": "Negro, con breteles"},
+      {"f": 0, "n": 3, "nombre": "Vestido rojo suelto", "detalle": "Con lazos en las mangas"}
+    ]
+  },
+  {
+    "slug": "jh-sport", "nombre": "JH Sport", "marca": ["JH Sport", ""], "tema": "sport",
+    "wa": "5491126470849", "pasillo": "7", "local": "27", "planta": "baja", "ig": "indumentaria.urban.sport", "tiktok": "",
+    "rubro": "Ropa deportiva", "titular": "Ropa deportiva para entrenar",
+    "bajada": "Shorts, remeras y musculosas para el gimnasio o para correr. Escribinos y te pasamos precio, talles y colores.",
+    "consulta": "precio y talles", "chips": ["Shorts", "Remeras", "Musculosas"],
+    "cinta": ["Shorts", "Remeras", "Musculosas", "Pasillo 7 · Local 27"],
+    "hero_alt": "Modelo con musculosa deportiva azul",
+    "fuentes": [{"pagina": "2026-08-indumentaria/p-08"}],
+    "productos": [
+      {"f": 0, "n": 1, "nombre": "Short deportivo gris", "detalle": "Con cordón en la cintura"},
+      {"f": 0, "n": 2, "nombre": "Remera deportiva azul", "detalle": "Manga corta, cuello redondo"},
+      {"f": 0, "n": 3, "nombre": "Short deportivo negro", "detalle": "Con cordón en la cintura"}
+    ]
+  },
+  {
+    "slug": "kira-gorras", "nombre": "Kira", "marca": ["Kira", ""], "tema": "invierno",
+    "wa": "5491166225017", "pasillo": "3", "local": "68", "planta": "baja", "ig": "", "tiktok": "kira.gorras",
+    "rubro": "Ruanas, cuellos y gorros", "titular": "Ruanas, cuellos y gorros",
+    "bajada": "Abrigo para el frío en Punta Mogote. Las ruanas van por docena: pedí la lista de precios por WhatsApp.",
+    "consulta": "precio y colores", "chips": ["Ruanas por docena", "Cuellos", "Gorros"],
+    "extra": ["Ruanas por docena", "Pedí la lista de precios"],
+    "wa_texto": "Hola! Vi la página de Kira y quiero la lista de precios.", "boton": "Pedir precios",
+    "cinta": ["Ruanas", "Cuellos", "Gorros", "Pasillo 3 · Local 68"],
+    "hero_alt": "Modelo con ruana marrón",
+    "fuentes": [{"pagina": "2026-06-abrigos/p-11"}],
+    "productos": [
+      {"f": 0, "n": 1, "nombre": "Cuello de polar", "detalle": "Negro"},
+      {"f": 0, "n": 2, "nombre": "Gorro tejido", "detalle": "Crudo, con doblez"},
+      {"f": 0, "n": 3, "nombre": "Cuello de peluche", "detalle": "Gris"},
+      {"f": 0, "n": 4, "nombre": "Cuello estampado", "detalle": "Con la bandera argentina"}
+    ]
+  },
+  {
+    "slug": "mil-temporadas", "nombre": "Mil Temporadas", "marca": ["Mil Temporadas", ""], "tema": "invierno",
+    "colores": {"acc": "#3E5B47", "acc_text": "#3E5B47", "acc_soft": "#D9E2DA", "bg": "#F3F1EB", "bg2": "#E6E5DC", "ink": "#1E2420", "muted": "#59625B", "line": "#DAD9CE", "dark": "#1E2420", "dark_ink": "#F3F1EB"},
+    "wa": "5491132474375", "pasillo": "10", "local": "16", "planta": "baja", "ig": "miltemporadas", "tiktok": "",
+    "rubro": "Accesorios para el frío", "titular": "Boinas, bufandas y gorros",
+    "bajada": "Accesorios para el frío en Punta Mogote. Escribinos y te pasamos precio y colores.",
+    "consulta": "precio y colores", "chips": ["Boinas", "Bufandas", "Guantes", "Gorros"],
+    "cinta": ["Boinas", "Bufandas", "Guantes", "Gorros", "Pasillo 10 · Local 16"],
+    "hero_alt": "Hombre con boina y campera",
+    "fuentes": [{"pagina": "2026-06-abrigos/p-15"}],
+    "productos": [
+      {"f": 0, "n": 1, "nombre": "Bufanda con flecos", "detalle": "Color camel"},
+      {"f": 0, "n": 2, "nombre": "Guantes", "detalle": "Negros"},
+      {"f": 0, "n": 3, "nombre": "Gorro de peluche", "detalle": "Negro"}
+    ]
+  },
+  {
+    "slug": "flow-bakany", "nombre": "Flow Bakany", "marca": ["Flow Bakany", ""], "tema": "urbano",
+    "wa": "5491179009798", "pasillo": "9", "local": "31", "planta": "baja", "ig": "", "tiktok": "flowbakany23",
+    "rubro": "Ropa urbana", "titular": "Ropa urbana con flow",
+    "bajada": "Pantalones, buzos y bermudas. Escribinos y te pasamos precio, talles y colores.",
+    "consulta": "precio y talles", "chips": ["Pantalones", "Buzos", "Bermudas"],
+    "cinta": ["Pantalones", "Buzos", "Bermudas", "Pasillo 9 · Local 31"],
+    "hero_alt": "Modelo con pantalón deportivo negro con vivos",
+    "fuentes": [{"pagina": "2026-05-indumentaria/p-38"}],
+    "productos": [
+      {"f": 0, "n": 1, "nombre": "Buzo medio cierre", "detalle": "Azul marino con franja celeste"},
+      {"f": 0, "n": 2, "nombre": "Bermuda negra", "detalle": "Lisa"},
+      {"f": 0, "n": 3, "nombre": "Pantalón cargo negro", "detalle": "Con bolsillos al costado"}
+    ]
+  },
+  {
+    "slug": "la-fabrica-del-jean", "nombre": "La Fábrica del Jean", "marca": ["La Fábrica del Jean", ""], "tema": "denim",
+    "wa": "5491168391486", "pasillo": "5", "local": "41", "planta": "baja", "ig": "fabrica.scarpino", "tiktok": "",
+    "rubro": "Jeans y camperas", "titular": "Jeans y camperas",
+    "bajada": "Jeans rectos, anchos y oxford, y camperas inflables. Escribinos y te pasamos precio y talles.",
+    "consulta": "precio y talles", "chips": ["Jeans rectos", "Anchos", "Oxford", "Camperas inflables"],
+    "cinta": ["Jeans", "Rectos", "Anchos", "Oxford", "Camperas", "Pasillo 5 · Local 41"],
+    "hero_alt": "Modelo con jean ancho celeste y campera verde",
+    "fuentes": [{"pagina": "2026-06-abrigos/p-05"}, {"pagina": "2026-05-indumentaria/p-10"}],
+    "productos": [
+      {"f": 1, "n": 1, "nombre": "Jean recto", "detalle": "Azul clásico"},
+      {"f": 1, "n": 2, "nombre": "Jean oxford", "detalle": "Azul oscuro"},
+      {"f": 0, "n": 3, "nombre": "Jean ancho", "detalle": "Celeste claro"},
+      {"f": 0, "n": 1, "nombre": "Campera inflable negra", "detalle": "Con capucha"},
+      {"f": 0, "n": 2, "nombre": "Campera inflable beige", "detalle": "Capucha con piel"},
+      {"f": 1, "n": 3, "nombre": "Campera inflable bordó", "detalle": "Capucha con piel"},
+      {"f": 1, "n": 4, "nombre": "Campera rompeviento", "detalle": "Bicolor, con capucha"}
+    ],
+    "destacado": {"f": 1, "ojal": "Jeans", "titulo": "Rectos, anchos y oxford", "texto": "Preguntá por talles y lavados. Te respondemos por WhatsApp.", "alt": "Modelo con jean ancho azul"}
+  },
+  {
+    "slug": "oriana-creaciones", "nombre": "Oriana Creaciones", "marca": ["Oriana", "Creaciones"], "tema": "suave",
+    "wa": "5491161920420", "pasillo": "8", "local": "176", "planta": "baja", "ig": "", "tiktok": "",
+    "rubro": "Joggings y pantalones", "titular": "Joggings y pantalones del 1 al 5",
+    "bajada": "Varios colores en talles del 1 al 5. Escribinos y te pasamos precio y stock.",
+    "consulta": "precio y talles", "chips": ["Talles del 1 al 5", "Joggings", "Pantalones rectos"],
+    "extra": ["Talles del 1 al 5", "Preguntá por tu talle"],
+    "cinta": ["Joggings", "Pantalones", "Talles del 1 al 5", "Pasillo 8 · Local 176"],
+    "hero_alt": "Modelo con pantalón jogging negro",
+    "fuentes": [{"pagina": "2026-05-indumentaria/p-43"}],
+    "productos": [
+      {"f": 0, "n": 1, "nombre": "Jogging con puño", "detalle": "Gris"},
+      {"f": 0, "n": 2, "nombre": "Pantalón recto", "detalle": "Azul"},
+      {"f": 0, "n": 3, "nombre": "Pantalón recto", "detalle": "Color terracota"}
+    ]
+  },
+  {
+    "slug": "bayres-calzados", "nombre": "Bayres Calzados", "marca": ["Bayres", "Calzados"], "tema": "calzado",
+    "colores": {"acc": "#7A2E2A", "acc_ink": "#FFFFFF", "acc_text": "#7A2E2A", "acc_soft": "#EFD8D3", "bg": "#F7F3EF", "bg2": "#EEE5DD", "ink": "#231815", "muted": "#6B5D56", "line": "#E5DAD1", "dark": "#231815", "dark_ink": "#F7F3EF"},
+    "wa": "5491160003431", "pasillo": "7", "local": "19", "planta": "alta", "ig": "bayrescalzadosxmayor", "tiktok": "",
+    "rubro": "Botas por mayor", "titular": "Botas por mayor",
+    "bajada": "Botas largas, de taco y con peluche. Pedí la lista de precios por mayor por WhatsApp.",
+    "consulta": "precio y números", "mayor": true, "chips": ["Venta por mayor", "Botas largas", "Taco aguja", "Con peluche"],
+    "extra": ["Venta por mayor", "Pedí la lista de precios"],
+    "cinta": ["Botas", "Por mayor", "Botas largas", "Planta alta · Local 19"],
+    "hero_alt": "Botas largas marrones puestas",
+    "fuentes": [{"pagina": "2026-04-calzado/p-11"}],
+    "productos": [
+      {"f": 0, "n": 1, "nombre": "Bota larga bordó", "detalle": "Brillante, con taco ancho"},
+      {"f": 0, "n": 2, "nombre": "Bota larga de taco aguja", "detalle": "Marrón, de punta"},
+      {"f": 0, "n": 3, "nombre": "Bota con peluche", "detalle": "Negra, de punta"}
+    ]
+  },
+  {
+    "slug": "salvaje-abril", "nombre": "Salvaje Abril", "marca": ["Salvaje Abril", ""], "tema": "femenino",
+    "wa": "5491135899534", "pasillo": "6", "local": "102", "planta": "baja", "ig": "salvajeabrilmayorista", "tiktok": "",
+    "rubro": "Buzos y tejidos por mayor", "titular": "Buzos y tejidos por mayor",
+    "bajada": "Rayados, lisos y con cierre. Pedí la lista de precios por mayor por WhatsApp.",
+    "consulta": "precio y talles", "mayor": true, "chips": ["Venta por mayor", "Buzos", "Suéteres", "Camperas de hilo"],
+    "extra": ["Venta por mayor", "Pedí la lista de precios"],
+    "cinta": ["Buzos", "Suéteres", "Por mayor", "Pasillo 6 · Local 102"],
+    "hero_alt": "Modelo con buzo bordó con franjas blancas en las mangas",
+    "fuentes": [{"pagina": "2026-05-indumentaria/p-42"}],
+    "productos": [
+      {"f": 0, "n": 1, "nombre": "Buzo rayado con cuello", "detalle": "Celeste, bordó y blanco"},
+      {"f": 0, "n": 2, "nombre": "Suéter corto", "detalle": "Celeste"},
+      {"f": 0, "n": 3, "nombre": "Campera de hilo con cierre", "detalle": "Rosa viejo"}
+    ]
+  },
+  {
+    "slug": "mistico-jeans", "nombre": "Místico Jeans", "marca": ["Místico", "Jeans"], "tema": "denim",
+    "colores": {"fuentes": "family=Anton&family=Archivo:wght@400;500;600;700;800", "fd": "'Anton', Impact, sans-serif", "fdc": "uppercase", "fdt": "0.01em", "acc": "#34548F", "acc_text": "#34548F", "bg": "#F0F1F2", "bg2": "#E3E5E8", "ink": "#121417", "dark": "#121417", "dark_ink": "#F0F1F2", "serif": false},
+    "wa": "5491139187216", "pasillo": "9", "local": "66", "planta": "baja", "ig": "", "tiktok": "misticojeans.oficial",
+    "rubro": "Jeans", "titular": "Jeans del 28 al 48",
+    "bajada": "Claros, oscuros, con roturas y con estampa. Escribinos y te pasamos precio y talles.",
+    "consulta": "precio y talles", "chips": ["Talles del 28 al 48", "Claros", "Oscuros", "Con roturas"],
+    "extra": ["Talles del 28 al 48", "Preguntá por tu talle"],
+    "cinta": ["Jeans", "Del 28 al 48", "Claros", "Oscuros", "Pasillo 9 · Local 66"],
+    "hero_alt": "Modelo con jean celeste con roturas",
+    "fuentes": [{"pagina": "2026-05-indumentaria/p-36"}],
+    "productos": [
+      {"f": 0, "n": 1, "nombre": "Jean con estampa", "detalle": "Gris oscuro, con letras"},
+      {"f": 0, "n": 2, "nombre": "Jean celeste con roturas", "detalle": "Lavado claro"},
+      {"f": 0, "n": 3, "nombre": "Jean gris con roturas", "detalle": "Lavado oscuro"}
+    ]
+  },
+  {
+    "slug": "bajo-tus-alas", "nombre": "Bajo Tus Alas", "marca": ["Bajo Tus Alas", ""], "tema": "femenino",
+    "colores": {"fuentes": "family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700", "fd": "'Fraunces', Georgia, serif", "fdw": "600", "acc": "#9A3B33", "acc_text": "#9A3B33", "acc_soft": "#F2DDD5", "bg": "#FAF5EF", "bg2": "#F1E6DA", "ink": "#2E1D18", "muted": "#72605A", "dark": "#2E1D18", "dark_ink": "#FAF5EF"},
+    "wa": "5491166368031", "pasillo": "7", "local": "84", "planta": "baja", "ig": "", "tiktok": "",
+    "rubro": "Suéteres, buzos y remeras", "titular": "Tejidos y buzos con detalles",
+    "bajada": "Suéteres con moños, remeras con volados y buzos con capucha. Escribinos y te pasamos precio, talles y colores.",
+    "consulta": "precio y talles", "chips": ["Suéteres", "Buzos", "Remeras"],
+    "cinta": ["Suéteres", "Buzos", "Remeras", "Pasillo 7 · Local 84"],
+    "hero_alt": "Modelo con suéter bordó con moños",
+    "fuentes": [{"pagina": "2026-05-indumentaria/p-22"}],
+    "productos": [
+      {"f": 0, "n": 1, "nombre": "Remera con volados", "detalle": "Blanca, manga larga"},
+      {"f": 0, "n": 2, "nombre": "Buzo con capucha", "detalle": "Color camel"},
+      {"f": 0, "n": 3, "nombre": "Suéter rayado con bordado", "detalle": "Bordó y crema, con flores"}
+    ]
+  },
+  {
+    "slug": "paganas-shop", "nombre": "Paganas Shop", "marca": ["Paganas", "Shop"], "tema": "urbano",
+    "colores": {"acc": "#B3262E", "acc_text": "#B3262E", "acc_soft": "#F3D2D3", "bg": "#F2EFEA", "bg2": "#E7E2DA", "ink": "#141313", "muted": "#5F5A54", "line": "#DCD6CC", "dark": "#141313", "dark_ink": "#F2EFEA"},
+    "wa": "5491140780988", "pasillo": "3", "local": "20", "planta": "alta", "ig": "paganas.shop", "tiktok": "",
+    "rubro": "Botas", "titular": "Botas del 36 al 40",
+    "bajada": "Texanas, con tachas y con suela blanca. Escribinos y te pasamos precio y números.",
+    "consulta": "precio y números", "chips": ["Talles del 36 al 40", "Texanas", "Con tachas"],
+    "extra": ["Talles del 36 al 40", "Preguntá por tu número"],
+    "cinta": ["Botas", "Texanas", "Del 36 al 40", "Planta alta · Local 20"],
+    "hero_alt": "Botas texanas negras con argollas",
+    "fuentes": [{"pagina": "2026-04-calzado/p-02"}],
+    "productos": [
+      {"f": 0, "n": 1, "nombre": "Botita con suela blanca", "detalle": "Negra, con correa"},
+      {"f": 0, "n": 2, "nombre": "Bota corta con tachas", "detalle": "Negra, caña doblada"}
+    ]
+  },
+  {
+    "slug": "anexo-remeras", "nombre": "Anexo", "marca": ["Anexo", ""], "tema": "urbano",
+    "colores": {"acc": "#FF5B1F", "acc_ink": "#111111", "acc_text": "#B83C0E", "acc_soft": "#FFE1D3"},
+    "wa": "5491134904999", "pasillo": "5", "local": "40", "planta": "baja", "ig": "anexo_uryx", "tiktok": "",
+    "rubro": "Remeras", "titular": "Remeras lisas y estampadas",
+    "bajada": "Negras, blancas y con estampa. Escribinos y te pasamos precio y talles.",
+    "consulta": "precio y talles", "chips": ["Remeras", "Lisas", "Estampadas"],
+    "cinta": ["Remeras", "Lisas", "Estampadas", "Pasillo 5 · Local 40"],
+    "hero_alt": "Remeras negras y una blanca colgadas en un perchero",
+    "fuentes": [{"pagina": "2026-05-indumentaria/p-11", "caja_hero": [58, 224, 966, 1074]}],
+    "ar": "3/4",
+    "productos": [
+      {"f": 0, "caja": [200, 330, 620, 890], "nombre": "Remeras negras y blancas", "detalle": "Lisas y con estampa"},
+      {"f": 0, "caja": [540, 330, 960, 890], "nombre": "Remeras estampadas", "detalle": "Negras, con estampa grande"}
+    ]
+  }
+]
