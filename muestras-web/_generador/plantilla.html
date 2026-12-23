@@ -213,7 +213,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3
   <section class="hero">
     <div class="envase">
       <div class="hero-texto">
-        <p class="ojal">Punta Mogote · Pasillo {{ n.pasillo }} · Local {{ n.local }}</p>
+        <p class="ojal">Punta Mogote · Pasillo {{ n.pasillo }} · {{ n.Lugar }} {{ n.local }}</p>
         <h1>{{ n.titular }}</h1>
         <p class="bajada">{{ n.bajada }}</p>
         <div class="acciones">
@@ -226,7 +226,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3
       </div>
       <figure class="hero-foto">
         <img src="img/hero.webp" width="{{ hero_w }}" height="{{ hero_h }}" alt="{{ n.hero_alt }}" fetchpriority="high">
-        <figcaption class="sello"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Pasillo {{ n.pasillo }} · Local {{ n.local }}</strong><span>Planta {{ n.planta }} · Punta Mogote</span></div></figcaption>
+        <figcaption class="sello"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Pasillo {{ n.pasillo }} · {{ n.Lugar }} {{ n.local }}</strong><span>Planta {{ n.planta }} · Punta Mogote</span></div></figcaption>
       </figure>
     </div>
   </section>
@@ -295,7 +295,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3
     <div class="envase">
       <div>
         <p class="ojal">Dónde estamos</p>
-        <h2>Pasillo {{ n.pasillo }}, local {{ n.local }}</h2>
+        <h2>Pasillo {{ n.pasillo }}, {{ n.lugar }} {{ n.local }}</h2>
         <p class="donde-dir">Planta {{ n.planta }} de Punta Mogote. Rivera Sur 2986, Ingeniero Budge (La Salada).</p>
         <ul class="lista-info">
           <li><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg><div><strong>Días de feria</strong><span>Lunes, miércoles y sábados de 7 a 14 h, también los feriados.</span></div></li>
@@ -336,7 +336,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3
       {% if n.marca[1] %}<span class="marca-chica">{{ n.marca[1] }}</span>{% endif %}
       <span class="marca-grande">{{ n.marca[0] }}</span>
     </div>
-    <p>Punta Mogote · Pasillo {{ n.pasillo }} · Local {{ n.local }} · Planta {{ n.planta }}<br>WhatsApp {{ wa_fmt }}</p>
+    <p>Punta Mogote · Pasillo {{ n.pasillo }} · {{ n.Lugar }} {{ n.local }} · Planta {{ n.planta }}<br>WhatsApp {{ wa_fmt }}</p>
     <p class="pie-chico">Página de muestra hecha para {{ n.nombre }}.<br>Los textos, las fotos y los colores se pueden cambiar.</p>
   </div>
 </footer>

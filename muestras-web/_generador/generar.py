@@ -10,6 +10,11 @@ La carpeta tiene las páginas de los catálogos como <catálogo>/p-NN.jpg
 Los datos de cada puesto están en puestos.json y los estilos en temas.json.
 Después de generar, `node og.cjs <slug ...>` arma la tarjeta para WhatsApp
 y el ícono de cada muestra.
+
+Campos opcionales de cada puesto: "tipo": "puesto" (si en el catálogo dice puesto y no local);
+en cada fuente, "cajas" (los productos marcados a mano, cuando la detección parte uno alto en dos)
+y "tapas" (precios que no se detectan solos, por ejemplo encima de un producto del mismo color).
+Todas las coordenadas son de la página de 1024 x 1460.
 """
 import json
 import re
@@ -101,7 +106,7 @@ def generar(p, paginas, env):
     for i, f in enumerate(p['fuentes']):
         ruta = paginas / f"{f['pagina']}.jpg"
         recortes.recortar(str(ruta), acc, acc_ink, str(tmp / f'h{i}.webp'), str(tmp / f'f{i}-p{{n}}.webp'),
-                          caja_hero=f.get('caja_hero'))
+                          caja_hero=f.get('caja_hero'), cajas_prod=f.get('cajas'), tapas=f.get('tapas'))
         heroes.append(tmp / f'h{i}.webp')
     shutil.copy(heroes[p.get('hero', 0)], img / 'hero.webp')
     hero_w, hero_h = Image.open(img / 'hero.webp').size
@@ -138,10 +143,12 @@ def generar(p, paginas, env):
     wa_fmt = f'11-{d[:4]}-{d[4:]}'
 
     n = dict(p)
+    lug = p.get('tipo', 'local')
+    n['lugar'], n['Lugar'] = lug, lug.capitalize()
     n.setdefault('boton', 'Pedir lista de precios' if mayor else 'Consultar por WhatsApp')
-    n.setdefault('descripcion', f"{p['rubro']} en Punta Mogote (La Salada): pasillo {p['pasillo']}, local {p['local']}, "
+    n.setdefault('descripcion', f"{p['rubro']} en Punta Mogote (La Salada): pasillo {p['pasillo']}, {lug} {p['local']}, "
                                 f"planta {p['planta']}. {p['bajada']}")
-    n.setdefault('og_desc', f"{p['bajada']} Pasillo {p['pasillo']}, local {p['local']}, planta {p['planta']} de Punta Mogote.")
+    n.setdefault('og_desc', f"{p['bajada']} Pasillo {p['pasillo']}, {lug} {p['local']}, planta {p['planta']} de Punta Mogote.")
     n.setdefault('titulo_productos', 'Algunos de nuestros productos')
     n.setdefault('texto_productos', f'Tocá el que te guste y consultanos por WhatsApp. Te respondemos con {larga(consulta)}.')
     n.setdefault('cierre_titulo', '¿Viste algo que te guste?')
@@ -150,7 +157,7 @@ def generar(p, paginas, env):
     n['consulta_corta'] = 'precio'
 
     datos = [
-        {'ico': 'i-pin', 'titulo': f"Pasillo {p['pasillo']}, local {p['local']}", 'texto': f"Planta {p['planta']} de Punta Mogote"},
+        {'ico': 'i-pin', 'titulo': f"Pasillo {p['pasillo']}, {lug} {p['local']}", 'texto': f"Planta {p['planta']} de Punta Mogote"},
         {'ico': 'i-cal', 'titulo': 'Lunes, miércoles y sábados', 'texto': 'Días de feria, de 7 a 14 h'},
         {'ico': 'i-wa', 'titulo': wa_fmt, 'texto': 'Consultas por WhatsApp'},
     ]

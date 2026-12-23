@@ -251,8 +251,12 @@ def _parche(crop, caja, acento, texto_color, texto='Consultá'):
     return out.convert('RGB')
 
 
-def recortar(ruta_pagina, acento, texto_color, salida_hero, salida_prod, lienzo=(420, 360), fondo=(255, 255, 255), caja_hero=None):
+def recortar(ruta_pagina, acento, texto_color, salida_hero, salida_prod, lienzo=(420, 360), fondo=(255, 255, 255), caja_hero=None,
+             cajas_prod=None, tapas=None):
     img = Image.open(ruta_pagina).convert('RGB')
+    # tapas: precios que la detección no encuentra (por ejemplo, encima de un producto del mismo color)
+    for t in tapas or []:
+        img = _parche(img, t, acento, texto_color)
     banda = color_banda(img)
     caja = foto_principal(img, banda)
     etiqueta = color_etiqueta(img, banda)
@@ -267,21 +271,35 @@ def recortar(ruta_pagina, acento, texto_color, salida_hero, salida_prod, lienzo=
     hero = img.crop((x0 + 2, y0 + 2, x1 - 2, y_fin))
     hero.save(salida_hero, 'WEBP', quality=84, method=6)
     info = {'banda': banda, 'etiqueta': etiqueta, 'hero': (x0, y0, x1, y_fin), 'tope': tope, 'productos': []}
-    for i, c in enumerate(productos(img, banda, etiqueta)):
+    # cajas_prod: cajas a mano (cuando la detección parte un producto alto en dos o junta dos)
+    for i, c in enumerate(cajas_prod or productos(img, banda, etiqueta)):
         cx0, cy0, cx1, cy1 = c
-        pad = 10
+        pad = 0 if cajas_prod else 10
         cr = img.crop((max(0, cx0 - pad), max(0, cy0 - pad - 6), min(img.width, cx1 + pad), min(img.height, cy1 + pad + 4)))
-        badge, prot = None, None
+        badge, prot, otros = None, None, []
         if etiqueta is not None:
             cands = _etiquetas_en(np.asarray(cr), etiqueta)
             if cands:
                 badge = cands[0][1:]
+                h0 = badge[3] - badge[1]
+                # otros precios del mismo tamaño (no partes del producto que tengan el mismo color)
+                otros = [cd[1:] for cd in cands[1:] if 0.6 * h0 <= cd[4] - cd[2] <= 1.5 * h0 and cd[0] <= 1.5 * cands[0][0]]
                 prot = np.zeros((cr.height, cr.width), dtype=bool)
                 bx0, by0, bx1, by1 = badge
                 prot[max(0, by0 - 5):by1 + 6, max(0, bx0 - 5):bx1 + 6] = True
         cr = _relleno_fondo(cr, banda, prot)
+        if otros:
+            # si hay más de un precio en el recorte, se tapa el primero y se borran los demás
+            d = ImageDraw.Draw(cr)
+            for ox0, oy0, ox1, oy1 in otros:
+                d.rectangle((ox0 - 5, oy0 - 5, ox1 + 5, oy1 + 5), fill=(255, 255, 255))
         if badge is not None:
             cr = _parche(cr, badge, acento, texto_color)
+        if cajas_prod:
+            nb = ~(_dist(np.asarray(cr), (255, 255, 255)) < 14)
+            ys, xs = np.where(nb)
+            if len(xs):
+                cr = cr.crop((max(0, xs.min() - 10), max(0, ys.min() - 10), min(cr.width, xs.max() + 11), min(cr.height, ys.max() + 11)))
         lw, lh = lienzo
         lz = Image.new('RGB', (lw, lh), fondo)
         esc = min((lw - 28) / cr.width, (lh - 28) / cr.height)

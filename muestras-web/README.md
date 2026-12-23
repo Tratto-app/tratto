@@ -30,6 +30,21 @@ un proyecto de Vercel con raíz `muestras-web/<proyecto>` y se publica en
 | bajo-tus-alas | Bajo Tus Alas (Punta Mogote) | https://bajo-tus-alas.vercel.app |
 | paganas-shop | Paganas Shop (Punta Mogote) | https://paganas-shop.vercel.app |
 | anexo-remeras | Anexo (Punta Mogote) | https://anexo-remeras.vercel.app |
+| murano-industry | Murano (Punta Mogote) | https://murano-industry.vercel.app |
+| lethians-jeans | Lethians (Punta Mogote) | https://lethians-jeans.vercel.app |
+| niquito-baby | Niquito Baby (Punta Mogote) | https://niquito-baby.vercel.app |
+| franci-lenceria | Franci (Punta Mogote) | https://franci-lenceria.vercel.app |
+| hilaria-shoes | Hilaria Shoes (Punta Mogote) | https://hilaria-shoes.vercel.app |
+| the-prins-calzados | The Prins (Punta Mogote) | https://the-prins-calzados.vercel.app |
+| casandra-creaciones | Casandra Creaciones (Punta Mogote) | https://casandra-creaciones.vercel.app |
+| indumentaria-vicky | Indumentaria Vicky (Punta Mogote) | https://indumentaria-vicky.vercel.app |
+| creaciones-maay | Creaciones Maay (Punta Mogote) | https://creaciones-maay.vercel.app |
+| calzados-jhanna | Calzados Jhanna (Punta Mogote) | https://calzados-jhanna.vercel.app |
+| jeans-porta | Jeans Porta (Punta Mogote) | https://jeans-porta.vercel.app |
+| lobster-ks | Lobster (Punta Mogote) | https://lobster-ks.vercel.app |
+| lova-bodys | Lova (Punta Mogote) | https://lova-bodys.vercel.app |
+| sovo-oficial | Sovo (Punta Mogote) | https://sovo-oficial.vercel.app |
+| importaciones-el-rey | Importaciones El Rey (Punta Mogote) | https://importaciones-el-rey.vercel.app |
 
 Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cinta
 "Página de muestra" con vencimiento el 16/12/2026 y `noindex` para que Google no
@@ -37,7 +52,7 @@ las muestre (la de Laurita vence el 30/12/2026). Precios de ejemplo; logos provi
 logo, sus fotos y sus precios por menor reales (sacados de su catálogo de
 WhatsApp); solo el precio por mayor es de ejemplo.
 
-Las 15 de Punta Mogote (La Salada) se arman con `_generador/`: toma la página de cada
+Las de Punta Mogote (La Salada) se arman con `_generador/`: toma la página de cada
 puesto en el catálogo de la feria, recorta la foto principal y los productos, tapa los
 precios viejos con "Consultá" y arma la página con uno de nueve estilos según el rubro.
 No muestran precios y vencen el 15/01/2027. Cómo sumar puestos: `prospeccion/METODO.md`.
