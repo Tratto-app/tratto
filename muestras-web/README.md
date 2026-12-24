@@ -80,6 +80,14 @@ un proyecto de Vercel con raíz `muestras-web/<proyecto>` y se publica en
 | yuma-camperas | Yuma (Punta Mogote) | https://yuma-camperas.vercel.app |
 | roan-calzado | Roan (Punta Mogote) | https://roan-calzado.vercel.app |
 | celzur-indumentaria | Celzur (Punta Mogote) | https://celzur-indumentaria.vercel.app |
+| calzados-an | Calzados AN (Punta Mogote) | https://calzados-an.vercel.app |
+| mathea-calzados | Mathea (Punta Mogote) | https://mathea-calzados.vercel.app |
+| ro-y-dai | Ro & Dai (Punta Mogote) | https://ro-y-dai.vercel.app |
+| calzados-morena | Calzados Morena (Punta Mogote) | https://calzados-morena.vercel.app |
+| tym-calzados | TYM (Punta Mogote) | https://tym-calzados.vercel.app |
+| calzados-pys | Calzados PYS (Punta Mogote) | https://calzados-pys.vercel.app |
+| creaciones-sayly | Creaciones Sayly (Punta Mogote) | https://creaciones-sayly.vercel.app |
+| wene-bebes | Wene (Punta Mogote) | https://wene-bebes.vercel.app |
 
 Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cinta
 "Página de muestra" con vencimiento el 16/12/2026 y `noindex` para que Google no

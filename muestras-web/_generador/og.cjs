@@ -62,7 +62,7 @@ body{width:1200px;height:630px;overflow:hidden;background:${t.bg};font-family:${
 .prods img{width:100%;height:100%;object-fit:${cubre ? 'cover' : 'contain'}}
 .pill{margin-top:24px;align-self:flex-start;background:${t.acc};color:${t.acc_ink};font-weight:800;font-size:23px;padding:15px 26px;border-radius:999px}
 </style></head><body><div class="og"><div class="foto"></div><div class="tx">
-<div class="ojal">Punta Mogote · Pasillo ${esc(p.pasillo)} · Local ${esc(p.local)}</div>
+<div class="ojal">Punta Mogote · Pasillo ${esc(p.pasillo)} · ${p.tipo === 'puesto' ? 'Puesto' : 'Local'} ${esc(p.local)}</div>
 ${p.marca[1] ? `<div class="chica">${esc(p.marca[1])}</div>` : ''}<div class="grande${p.marca[1] ? '' : ' sinchica'}">${esc(p.marca[0])}</div>
 <div class="tit">${esc(p.titular)}</div>
 <div class="prods">${prods.map((f) => `<div><img src="file://${dir}/${f}"></div>`).join('')}</div>

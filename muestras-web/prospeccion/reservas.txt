@@ -76,7 +76,6 @@ pm: JYN (ropa, Punta Mogote, pasillo 9, local 98, planta baja) · 5491166775457 
 pm: Creaciones JT (ropa, Punta Mogote, pasillo 9, local 100, planta baja) · 5491158994394 · dudoso: creacionesjt.com.ar está activa y puede ser suya
 pm: Urban Start (ropa, Punta Mogote, pasillo 10, local 100, planta baja; @urban.start en TikTok) · 5491125802431 · sin web propia encontrada
 pm: DRB Importados (importados, Punta Mogote, pasillo 3, puesto 52, planta baja) · 5491128165756 · sin web propia encontrada
-pm: Ro y Dai (calzado, Punta Mogote, pasillo 6, local 18, planta alta; @roydai_16 en TikTok) · 5491125873624 · sin web propia encontrada
 pm: Calzados Sensation (calzado, Punta Mogote, pasillo 6, puesto 9, planta alta; @sensation_ok en IG) · 5491165009138 · sin web propia encontrada
 pm: Liz Importados (calzado importado, Punta Mogote, pasillo 7, puesto 51, planta alta) · 5491156157002 · sin redes ni web propia; la Tienda Nube "Liz Importados" suspendida es de Brasil, no es suya
 pm: Calzados Deyil (calzado, Punta Mogote, pasillo 8, puesto 33, planta alta; @calzados_deyil en TikTok) · 5491165192705 · sin web propia encontrada
@@ -103,10 +102,7 @@ maps: Badalona Mayorista (Flores) · 5491136634028 · su web badalona.com.ar no 
 maps: Nanaku Indumentaria (Flores) · 5491150518386 · Tienda Nube suspendida (nanaku.com.ar), 181 reseñas (4.9), pero la más nueva hace 1 año (¿cerró?; número 11 5)
 maps: Mahones Jeans (Flores, Av. Nazca 358) · 5491134650135 · Tienda Nube suspendida, pero la reseña más nueva hace 2 años (¿cerró?)
 # 22/12/2026: puestos de los catálogos de octubre y noviembre de Punta Mogote (La Salada) que no estaban en el de diciembre, sin web propia que ande. Número del catálogo, con WhatsApp; antes de entregarlo, confirmalo ampliado
-pm: TYM (calzado, Punta Mogote, pasillo 8, puestos 38 y 40, planta alta; @calzadostym1 en TikTok; catálogo de octubre) · 5491126414528 · dos puestos; hay una Empretienda "T y M" desactivada que puede ser suya
 pm: Calzados Aaron (calzado, Punta Mogote, pasillo 7, puesto 45, planta alta; catálogo de octubre) · 5491141413834 · tuvo dos Tienda Nube ("Calzados AARON" y "Aaron Calzados"), las dos suspendidas (dudoso: número 11 4, puede ser fijo)
-pm: Calzados Morena (calzado, Punta Mogote, pasillo 6, puesto 2, planta alta; @morena_calzados_mc en IG; catálogos de octubre y noviembre) · 5491157725594 · Tienda Nube suspendida y dos Empretienda desactivadas; estaba en descartados porque no se veía el número (dudoso: mismo puesto que Universo Calzados, entregado el 21/12, puede ser el mismo dueño)
-pm: Mathea (calzado, Punta Mogote, pasillo 6, puesto 2, planta alta; @calzadosmathea en IG y TikTok; catálogo de octubre) · 5491133306673 · Tienda Nube "Calzados Mathea" dada de baja (dudoso: mismo puesto que Universo Calzados, entregado el 21/12, puede ser el mismo dueño)
 pm: Baby Luu (ropa de bebé, Punta Mogote, pasillo 10, puesto 149, planta baja; catálogo de octubre) · 5491126305950 · Tienda Nube y Empretienda dadas de baja (dudoso: número casi igual al de Dulce Mica, entregado el 21/12; puede ser la misma familia)
 pm: Los Gemelos (calzado, Punta Mogote, pasillo 7, puesto 17, planta alta; @calzadoslosgemelos en TikTok; catálogo de octubre) · 5491136002054 · Tienda Nube "Los gemelos" suspendida (nombre común, puede no ser suya)
 pm: Marbellas (ropa, Punta Mogote, pasillo 10, puesto 148, planta baja; @marbellas148 en IG; catálogo de octubre) · 5491130711571 · hay una Tienda Nube "Marbellas" abierta y vacía que puede no ser suya; la Empretienda Marbellas es de Mar del Plata
@@ -120,14 +116,11 @@ pm: Kaiak Kids y Creaciones Belinda (ropa infantil, fábrica, Punta Mogote, pasi
 pm: Calzados Bredyti (calzado, Punta Mogote, pasillo 7, puesto 21, planta alta; @calzados.bredyti en TikTok; catálogos de octubre y noviembre) · 5491156359325 · sin web
 pm: Laika (ropa, talles 1 al 5, Punta Mogote, pasillo 6, puesto 47, planta baja; catálogos de octubre y noviembre) · 5491135152233 · sin web propia (las tiendas "Laika" dadas de baja tienen nombre común)
 pm: Bella Sol (ropa, Punta Mogote, pasillo 9, puesto 187, planta baja; @bellasol00 en TikTok; catálogo de noviembre) · 5491168840455 · sin web (la Tienda Nube "Bella Sol" es de Brasil)
-pm: Calzados PYS (calzado, Punta Mogote, pasillo 10, puesto 47, planta alta; @pyscalzados en TikTok; catálogo de noviembre) · 5491131421413 · sin web propia (hay una Empretienda "PyS" desactivada, nombre común)
 pm: Mia Kids (ropa infantil, Punta Mogote, pasillo 8, local 180, planta baja; catálogo de noviembre) · 5491124436888 · sin web propia (hay una Empretienda "Mia kids" desactivada, nombre común; la Tienda Nube es de Brasil)
 pm: Eleven (ropa, Punta Mogote, pasillo 9, puesto 126, planta baja; catálogo de noviembre) · 5491168392704 · sin web propia (hay una Empretienda "ELEVEN" desactivada, nombre común)
 pm: Julio (ropa, Punta Mogote, pasillo 4, local 155, planta baja; catálogo de noviembre) · 5491164552902 · sin web propia
 pm: Rouge Glam (ropa, Punta Mogote, pasillo 5, local 49, planta baja; catálogo de noviembre) · 5491166048513 · sin web ni redes
-pm: Creaciones Sayly (calzado, Punta Mogote, pasillo 10, puesto 34, planta alta; catálogo de noviembre) · 5491153175758 · sin web ni redes
 pm: Calzados Paso y Quiero (calzado, Punta Mogote, pasillo 6, local 16, planta alta; catálogo de noviembre) · 5491162212523 · sin web ni redes
-pm: Calzados AN (calzado, talles 36 al 40, Punta Mogote, pasillo 4, local 4, planta alta; catálogo de noviembre) · 5491156547961 · sin web ni redes
 pm: M.R. Sport (ropa deportiva, Punta Mogote, pasillo 10, puesto 202, planta baja; @m.r.sport1 en IG; catálogo de octubre) · 5491166139303 · sin web (la Tienda Nube "MR sport" es de Brasil)
 pm: Li Modas (ropa, Punta Mogote, pasillo 10, puesto 118, planta baja; @lymoda83 en TikTok; catálogo de octubre) · 5491149282022 · sin web (dudoso: número 11 4, puede ser fijo)
 pm: Creaciones SM (ropa, Punta Mogote, pasillo 3, puesto 69, planta baja; catálogo de octubre) · 5491130918682 · sin web propia (la Tienda Nube "Creaciones SM" es de Tucumán)
@@ -139,47 +132,11 @@ pm: Creaciones JyJ (productos para mascotas, Punta Mogote, pasillo A, puesto 1, 
 pm: Blanquería Ari Car (blanquería, Punta Mogote, pasillo 4, puesto 40, planta baja; @blanco.aricar en TikTok; catálogo de octubre) · 5491139147191 · sin web
 pm: Blanquería Fanny (blanquería, Punta Mogote, Termas, puesto 7; catálogo de octubre) · 5491131739101 · sin web propia (las tiendas "Fanny" dadas de baja tienen nombre común)
 # 23/12/2026: puestos de los catálogos de abril a agosto de Punta Mogote (La Salada) que no estaban en los de octubre a diciembre, sin web propia que ande. Número del catálogo, con WhatsApp; antes de entregarlo, confirmalo ampliado. Primero los que tuvieron tienda y la dieron de baja
-pm: Brujita (ropa infantil, Punta Mogote, pasillo 4, local 108, planta baja; @ropita_brujitaok en IG; catálogo de mayo) · 5491131218956 · Tienda Nube "Brujita" suspendida y Empretienda "Brujita" desactivada (nombre común: no es seguro que sean suyas)
-pm: Good Wind (ropa, Punta Mogote, pasillo 7, local 79, planta baja; @goodwind.oficial en IG; catálogo de mayo) · 5491170845964 · Tienda Nube "Good Wind" suspendida
-pm: Creaciones Fernanda (calzado infantil, talles 17 al 34, Punta Mogote, pasillo 9, local 30, planta alta; @cf_byfernanda en TikTok; catálogo de abril) · 5491158782267 · Tienda Nube "Creaciones Fernanda" suspendida
-pm: Creaciones Isabella (ropa de talles especiales, Punta Mogote, pasillo 6, local 181, planta baja; catálogo de mayo) · 5491127679181 · Tienda Nube "Creaciones Isabella" suspendida
-pm: Calzados Tomás (calzado, Punta Mogote, pasillo 7, local 20, planta alta; @calzados.tomas en TikTok; catálogo de abril) · 5491135571418 · Tienda Nube "Calzados Tomás" suspendida (calzadostomas.com es de una zapatería de España, no es suya)
-pm: Deltha Jeans (jeans, Punta Mogote, pasillo 7, local 180, planta baja; @delthajeans en IG; catálogo de mayo) · 5491168081446 · Tienda Nube "deltha" suspendida (deltha.com.ar es un sistema de gestión, no es suya)
-pm: Alex Kids (ropa infantil, Punta Mogote, pasillo 8, local 170, planta baja; catálogo de mayo) · 5491158944790 · Empretienda "Alex Kids" desactivada
-pm: Ramay (ropa, Punta Mogote, pasillo 10, local 169, planta baja; @ramay.5 en TikTok; catálogo de mayo) · 5491154675981 · Tienda Nube "Ramay" abierta y vacía (productos de ejemplo)
-pm: Su Moon (ropa, Punta Mogote, pasillo 9, local 174, planta baja; @sumoon571 en TikTok; catálogo de mayo) · 5491164197949 · Tienda Nube "Sumoon" abierta y vacía (productos de ejemplo)
-pm: Morocha (camperas, Punta Mogote, pasillo 6, local 99, planta baja; catálogo de junio) · 5491162701248 · Tienda Nube "Morocha" suspendida y Empretienda desactivada (nombre común: no es seguro que sean suyas)
-pm: JC Importados (camperas de niños y adultos, Punta Mogote, pasillo 8, local 35, planta baja; catálogo de junio) · 5491151130017 · Empretienda "JC Importados" desactivada (la Tienda Nube con ese nombre es de Brasil)
-pm: Roan (calzado, talles 35 al 43, Punta Mogote, pasillo 8, local 27, planta alta; catálogo de abril) · 5491141456761 · Tienda Nube "roan" suspendida (dudoso: número 11 4, puede ser fijo)
 pm: Roca Kids (ropa infantil, Punta Mogote, pasillo 9, local 131, planta baja; catálogo de agosto) · 5491149726944 · hay una Tienda Nube "Rocakids" sin productos, con otro número (dudoso: número 11 4, puede ser fijo)
-pm: Athenas Clothes (ropa, Punta Mogote, pasillo 6, local 203, planta baja; @athen4s.clothes en IG; catálogo de mayo) · 5491153498180 · sin web confirmada (la Tienda Nube "Athena" vacía tiene otro Instagram)
 pm: Armillon (ropa infantil, Punta Mogote, pasillo 9, local 50, planta baja; @thiago.armillon en TikTok; catálogo de agosto) · 5491141735545 · hay una Tienda Nube "ARMILLON" activa con otro número y ropa de adulto: puede ser suya (dudoso: número 11 4, puede ser fijo)
-pm: Creaciones Yesy (ropa infantil, talles 4 al 16 y 1 al 7, Punta Mogote, dos locales: pasillo 3, local 79, y pasillo 7, local 70, planta baja; catálogo de junio) · 5491134303218 · sin web encontrada
-pm: You Caps (gorras, Punta Mogote, pasillo 5, locales 16 y 17, planta baja; @you_caps.new en IG; catálogo de junio) · 5491150100224 · sin web propia (la Tienda Nube "You Caps" es de Brasil)
-pm: Lucky Nay (ropa, Punta Mogote, pasillo 10, locales 150 y 152, planta baja; catálogo de mayo) · 5491135164368 · sin web encontrada
-pm: Sister Style (camperas, Punta Mogote, pasillo 3, local 82, planta baja; catálogos de mayo y junio) · 5491124078810 · sin web propia (la Tienda Nube "Sister Style" es de mochilas, de otro negocio)
 pm: GC Importados (camperas importadas, Punta Mogote, pasillo 4, local 125, planta baja; @gc.indumentariaimportada en IG; catálogo de junio) · 5491155765250 · sin web propia (gcimportados.com y la Tienda Nube con ese nombre son de Brasil)
-pm: Yuma (camperas de hombre y de dama, Punta Mogote, pasillo 6, local 48, planta baja; @yuma_ind en IG; catálogo de junio) · 5491155801270 · sin web propia (la Empretienda "Yuma" es de accesorios, de otro negocio)
 pm: Creaciones BYA (ropa, Punta Mogote, pasillo 8, local 90, planta baja; @soniacs29 en TikTok; catálogo de agosto) · 5491138433733 · sin web encontrada; otro número del catálogo: 5491123192575
-pm: Gigantes del Reino (camperas, Punta Mogote, pasillo 6, local 186 C, planta baja; @gigantes.del.reino en TikTok; catálogo de junio) · 5491128012679 · sin web encontrada
-pm: EAP Importados (camperas importadas, Punta Mogote, pasillo 8, local 174, planta baja; @eap.importados en TikTok; catálogo de junio) · 5491125630149 · sin web encontrada
-pm: Luqui Importados (ropa importada, Punta Mogote, pasillo 5, local 108, planta baja; @luquiimportados en IG; catálogo de mayo) · 5491122691762 · sin web encontrada
-pm: Celzur (ropa, Punta Mogote, pasillo 3, local 109, planta baja; @celzurindumentaria en IG; catálogo de mayo) · 5491150643300 · sin web encontrada
-pm: Vimuz (ropa, Punta Mogote, pasillo 6, local 83, planta baja; @vimuz.indumentaria en TikTok; catálogo de mayo) · 5491128528500 · sin web encontrada
-pm: Her-Lau (ropa, Punta Mogote, pasillo 7, local 200, planta baja; @creaciones.herlans en TikTok; catálogo de mayo) · 5491156660947 · sin web encontrada
-pm: Black (ropa, Punta Mogote, pasillo 8, local 40, planta baja; @blackxbsas en IG; catálogo de mayo) · 5491123198331 · sin web encontrada
 pm: Biankyteens (ropa, Punta Mogote, pasillo 9, local 204, planta baja; @biankyteens.0 en TikTok; catálogo de mayo) · 5491137604030 · sin web encontrada
-pm: Buffalo Dorado (ropa, Punta Mogote, pasillo 8, local 56, planta baja; @buffalo.dorado en TikTok; catálogo de mayo) · 5491176196220 · sin web encontrada
-pm: Calzados Angie (calzado, Punta Mogote, pasillo 5, local 45, planta alta; @calzadosangieJM en IG; catálogo de abril) · 5491138035741 · sin web encontrada
-pm: Deyge (calzado, Punta Mogote, pasillo 5, local 15, planta alta; @deyge15 en TikTok; catálogo de abril) · 5491161729708 · sin web encontrada
-pm: Elisa Calzados (calzado, Punta Mogote, pasillo 7, local 57, planta alta; @calzadoselisa en TikTok; catálogo de abril) · 5491136113211 · sin web encontrada
-pm: Wene (ropa, Punta Mogote, pasillo 7, local 132, planta baja; catálogo de mayo) · 5491168342920 · sin web propia (la Tienda Nube "wene" es de Brasil)
 pm: Moriatino & Kids (ropa infantil, Punta Mogote, pasillo 8, local 121, planta baja; catálogo de agosto) · 5491158759444 · sin web ni redes
 pm: Barlic Star Kids (ropa infantil, Punta Mogote, pasillo 10, local 113, planta baja; catálogo de agosto) · 5491163996400 · sin web ni redes
-pm: Alicia Mayorista (ropa, talles 24 al 48, Punta Mogote, pasillo 3, local 18, planta alta; catálogo de junio) · 5491156468792 · sin web ni redes
-pm: JR (ropa, Punta Mogote, pasillo 8, local 27, planta baja; catálogo de mayo) · 5491165847329 · sin redes (el nombre es muy corto para buscarle web)
-pm: Creaciones Doble A (ropa, Punta Mogote, pasillo 9, local 113, planta baja; catálogo de mayo) · 5491165547452 · sin web ni redes
-pm: Calzados Valeria (calzado, Punta Mogote, pasillo 9, local 32, planta alta; catálogo de abril) · 5491123069678 · sin web ni redes
-pm: Creaciones Poma (camperas, Punta Mogote, pasillo 10, local 46, planta baja; @creacionespoma en TikTok; catálogo de junio) · 5491166195584 · sin web encontrada (dudoso: puede ser la misma Poma de diciembre, pasillo 4, puesto 137, que está en reservas con otro número)
 pm: Arcoiris (ropa infantil, talles 4 al 16, Punta Mogote, pasillo 9, local 122, planta baja; @arco.iris007 en TikTok; catálogo de agosto) · 5491169716457 · mismo puesto que la reserva del 21/12 (5491169146476): es otro número del mismo negocio
-pm: Gitana Jacoba (ropa, Punta Mogote, pasillo 6, local 106, planta baja; @gitana.jacoba en IG; catálogo de mayo) · 5491161338553 · su Tienda Nube dice "Estamos renovando la tienda" (tiene web en arreglo): va al final

@@ -140,6 +140,15 @@ la misma lista) y quedate con los puestos que no figuran en el del mes.
   marca deportiva; Wene, porque sus productos chicos se pisan con los precios y no se
   pueden recortar bien. A Celzur se le sacó el sweater a rayas celestes y blancas con
   "Argentina" bordado. El número de Roan empieza con 4: si WhatsApp no lo encuentra, es un fijo.
+- Sexta tanda (24/12/2026): cuando no se puede bajar un catálogo nuevo, sirven los viejos que sí
+  bajan. El de abril trae el texto (`pdftotext`), así que se cruzaron sus números con las reservas
+  de octubre a diciembre: salieron Calzados AN, Mathea, Ro & Dai, Calzados Morena, TYM, Calzados
+  PYS y Creaciones Sayly, y se armaron con esas fotos (ubicación del catálogo más nuevo). Calzados
+  Vanely y Piscis ya estaban contactados por su Instagram; Piscis además vende zapatillas con la
+  "S" de una marca. A PYS se le sacaron unas zapatillas con tres tiras y otras con dibujos de
+  personaje. Con el tema oscuro (`sport`), `acc_soft` va oscuro y `acc_text` claro, y conviene
+  fijar `dark` con el color de la marca (si no, la cinta de arriba queda azul). La tarjeta de
+  WhatsApp ahora dice "Puesto" cuando el puesto tiene `"tipo": "puesto"`.
 
 ## Mayoristas de Flores en Google Maps (21/12/2026)
 

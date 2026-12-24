@@ -4306,5 +4306,556 @@
     "detalle": "Lila"
    }
   ]
+ },
+ {
+  "slug": "calzados-an",
+  "nombre": "Calzados AN",
+  "marca": [
+   "AN",
+   "Calzados"
+  ],
+  "tema": "cuero",
+  "colores": {
+   "acc": "#7A4A2A",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#7A4A2A",
+   "acc_soft": "#F1E4DA"
+  },
+  "wa": "5491156547961",
+  "pasillo": "4",
+  "local": "4",
+  "planta": "alta",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Calzado de mujer",
+  "titular": "Botas y botinetas, del 36 al 40",
+  "bajada": "Botas texanas de caña arrugada y botinetas con tachas, con hebilla y con cierre, en talles del 36 al 40. Escribinos y te pasamos precio y números.",
+  "consulta": "precio y números",
+  "chips": [
+   "Botas texanas",
+   "Botinetas",
+   "Del 36 al 40"
+  ],
+  "cinta": [
+   "Botas texanas",
+   "Botinetas",
+   "Con tachas",
+   "Talles del 36 al 40",
+   "Planta alta · Local 4"
+  ],
+  "hero_alt": "Botas texanas marrones de caña arrugada",
+  "fuentes": [
+   {
+    "pagina": "2026-04-calzado/p-03"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Botineta con tachas",
+    "detalle": "Negra, con taco"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Botineta con hebilla",
+    "detalle": "Bordó, con cierre"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Botineta con cierre",
+    "detalle": "Color camel"
+   },
+   {
+    "f": 0,
+    "n": 4,
+    "nombre": "Bota de caña arrugada",
+    "detalle": "Negra"
+   }
+  ],
+  "extra": [
+   "Talles del 36 al 40",
+   "Preguntá por tu número"
+  ]
+ },
+ {
+  "slug": "mathea-calzados",
+  "nombre": "Mathea",
+  "marca": [
+   "Mathea",
+   "Calzados"
+  ],
+  "tema": "urbano",
+  "colores": {
+   "acc": "#33404D",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#33404D",
+   "acc_soft": "#DFE4EA"
+  },
+  "wa": "5491133306673",
+  "pasillo": "6",
+  "local": "2",
+  "tipo": "puesto",
+  "planta": "alta",
+  "ig": "calzadosmathea",
+  "tiktok": "calzadosmathea",
+  "rubro": "Calzado de mujer",
+  "titular": "Botinetas con plataforma",
+  "bajada": "Botinetas con plataforma, texanas y de caña arrugada, en negro. Escribinos y te pasamos precio y números.",
+  "consulta": "precio y números",
+  "chips": [
+   "Botinetas",
+   "Plataforma",
+   "Texanas"
+  ],
+  "cinta": [
+   "Botinetas",
+   "Con plataforma",
+   "Texanas",
+   "Planta alta · Puesto 2"
+  ],
+  "hero_alt": "Botineta negra con plataforma, hebilla y cierre",
+  "fuentes": [
+   {
+    "pagina": "2026-04-calzado/p-08"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Botineta con elástico",
+    "detalle": "Negra, con plataforma"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Botineta texana",
+    "detalle": "Negra, con taco"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Botineta de caña arrugada",
+    "detalle": "Negra"
+   }
+  ]
+ },
+ {
+  "slug": "ro-y-dai",
+  "nombre": "Ro & Dai",
+  "marca": [
+   "Ro & Dai",
+   ""
+  ],
+  "tema": "sport",
+  "colores": {
+   "acc": "#9C4A1F",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#F2A375",
+   "acc_soft": "#3B2417",
+   "dark": "#9C4A1F",
+   "dark_ink": "#FFFFFF"
+  },
+  "wa": "5491125873624",
+  "pasillo": "6",
+  "local": "18",
+  "planta": "alta",
+  "ig": "roydai16",
+  "tiktok": "roydai_16",
+  "rubro": "Calzado",
+  "titular": "Borcegos y zapatillas",
+  "bajada": "Borcegos con cordones, zapatillas urbanas y zapatillas con abrojo. Escribinos y te pasamos precio y números.",
+  "consulta": "precio y números",
+  "chips": [
+   "Borcegos",
+   "Zapatillas",
+   "Con abrojo"
+  ],
+  "cinta": [
+   "Borcegos",
+   "Zapatillas urbanas",
+   "Con abrojo",
+   "Planta alta · Local 18"
+  ],
+  "hero_alt": "Borcegos color suela con cordones",
+  "fuentes": [
+   {
+    "pagina": "2026-04-calzado/p-09"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Zapatillas urbanas",
+    "detalle": "Negras, puntera plateada"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Zapatillas con abrojo",
+    "detalle": "Blancas"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Zapatillas urbanas",
+    "detalle": "Blancas y negras"
+   }
+  ]
+ },
+ {
+  "slug": "calzados-morena",
+  "nombre": "Calzados Morena",
+  "marca": [
+   "Morena",
+   "Calzados"
+  ],
+  "tema": "cuero",
+  "colores": {
+   "acc": "#6E2C3B",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#6E2C3B",
+   "acc_soft": "#F2DEE2"
+  },
+  "wa": "5491157725594",
+  "pasillo": "6",
+  "local": "2",
+  "tipo": "puesto",
+  "planta": "alta",
+  "ig": "morena_calzados_mc",
+  "tiktok": "",
+  "rubro": "Calzado de mujer",
+  "titular": "Botas y borcegos de mujer",
+  "bajada": "Botas texanas de caña alta, botas con hebillas y borcegos con plataforma. Escribinos y te pasamos precio y números.",
+  "consulta": "precio y números",
+  "chips": [
+   "Botas texanas",
+   "Borcegos",
+   "Plataforma"
+  ],
+  "cinta": [
+   "Botas texanas",
+   "Borcegos",
+   "Con hebillas",
+   "Planta alta · Puesto 2"
+  ],
+  "hero_alt": "Borcegos marrones con plataforma",
+  "fuentes": [
+   {
+    "pagina": "2026-04-calzado/p-10"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Botas texanas",
+    "detalle": "Negras, caña alta"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Botas con hebillas",
+    "detalle": "Negras, con plataforma"
+   }
+  ]
+ },
+ {
+  "slug": "tym-calzados",
+  "nombre": "TYM",
+  "marca": [
+   "TYM",
+   "Calzados"
+  ],
+  "tema": "calzado",
+  "colores": {
+   "acc": "#6F4E25",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#6F4E25",
+   "acc_soft": "#EFE6DA"
+  },
+  "wa": "5491126414528",
+  "pasillo": "8",
+  "local": "38 y 40",
+  "planta": "alta",
+  "ig": "",
+  "tiktok": "calzadostym1",
+  "rubro": "Calzado de mujer",
+  "titular": "Botas con flecos, texanas y borcegos",
+  "bajada": "Botas de gamuza con flecos, texanas y borcegos con plataforma. Escribinos y te pasamos precio y números.",
+  "consulta": "precio y números",
+  "chips": [
+   "Botas con flecos",
+   "Texanas",
+   "Borcegos"
+  ],
+  "cinta": [
+   "Botas con flecos",
+   "Texanas",
+   "Borcegos",
+   "Planta alta · Locales 38 y 40"
+  ],
+  "hero_alt": "Botas de gamuza marrón con flecos",
+  "fuentes": [
+   {
+    "pagina": "2026-04-calzado/p-19"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Borcego con plataforma",
+    "detalle": "Negro, con dije de estrella"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Bota texana",
+    "detalle": "Negra"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Bota con flecos",
+    "detalle": "Beige"
+   }
+  ],
+  "extra": [
+   "Dos locales en el pasillo 8",
+   "Locales 38 y 40, planta alta"
+  ]
+ },
+ {
+  "slug": "calzados-pys",
+  "nombre": "Calzados PYS",
+  "marca": [
+   "PYS",
+   "Calzados"
+  ],
+  "tema": "suave",
+  "colores": {
+   "acc": "#A63D63",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#A63D63",
+   "acc_soft": "#F6DFE8"
+  },
+  "wa": "5491131421413",
+  "pasillo": "10",
+  "local": "47",
+  "tipo": "puesto",
+  "planta": "alta",
+  "ig": "",
+  "tiktok": "pyscalzados",
+  "rubro": "Calzado para chicos",
+  "titular": "Botitas y zapatillas para chicos",
+  "bajada": "Botitas con cordones y dijes de peluche, y zapatillas para chicos. Escribinos y te pasamos precio y números.",
+  "consulta": "precio y números",
+  "chips": [
+   "Botitas",
+   "Zapatillas",
+   "Para chicos"
+  ],
+  "cinta": [
+   "Botitas",
+   "Zapatillas",
+   "Para chicos",
+   "Planta alta · Puesto 47"
+  ],
+  "hero_alt": "Botitas rosas con ovejita de peluche",
+  "fuentes": [
+   {
+    "pagina": "2026-04-calzado/p-23"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "caja": [
+     150,
+     770,
+     610,
+     1078
+    ],
+    "nombre": "Botitas con ovejita",
+    "detalle": "Rosas, con cordones"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Botitas con osito",
+    "detalle": "Negras, con cordones"
+   }
+  ]
+ },
+ {
+  "slug": "creaciones-sayly",
+  "nombre": "Creaciones Sayly",
+  "marca": [
+   "Sayly",
+   "Creaciones"
+  ],
+  "tema": "elegante",
+  "colores": {
+   "acc": "#5A2433",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#5A2433",
+   "acc_soft": "#F0DDE2"
+  },
+  "wa": "5491153175758",
+  "pasillo": "10",
+  "local": "34",
+  "tipo": "puesto",
+  "planta": "alta",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Calzado de mujer",
+  "titular": "Botas y botinetas con cadenas",
+  "bajada": "Botas altas y botinetas de caña arrugada con cadenas, en negro y bordó. Escribinos y te pasamos precio y números.",
+  "consulta": "precio y números",
+  "chips": [
+   "Botas altas",
+   "Botinetas",
+   "Con cadenas"
+  ],
+  "cinta": [
+   "Botas altas",
+   "Botinetas",
+   "Con cadenas",
+   "Planta alta · Puesto 34"
+  ],
+  "hero_alt": "Botas negras con hebilla y plataforma",
+  "fuentes": [
+   {
+    "pagina": "2026-04-calzado/p-24",
+    "cajas": [
+     [
+      699,
+      218,
+      982,
+      467
+     ],
+     [
+      691,
+      525,
+      977,
+      847
+     ],
+     [
+      688,
+      890,
+      985,
+      1300
+     ]
+    ]
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Botineta de caña arrugada",
+    "detalle": "Negra, con cadena"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Botineta de caña arrugada",
+    "detalle": "Bordó, con cadena"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Bota alta de caña arrugada",
+    "detalle": "Negra, con cadena"
+   }
+  ]
+ },
+ {
+  "slug": "wene-bebes",
+  "nombre": "Wene",
+  "marca": [
+   "Wene",
+   "Bebés"
+  ],
+  "tema": "suave",
+  "colores": {
+   "acc": "#3B6A88",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#3B6A88",
+   "acc_soft": "#DEEAF2"
+  },
+  "wa": "5491168342920",
+  "pasillo": "7",
+  "local": "132",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Ropa de bebé",
+  "titular": "Ajuares y ropa de bebé",
+  "bajada": "Ajuares de algodón, conjuntos de saquito y ranita y toallones con capucha para bebés. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Ajuares",
+   "Toallones",
+   "Para bebés"
+  ],
+  "cinta": [
+   "Ajuares",
+   "Toallones con capucha",
+   "Ropa de bebé",
+   "Pasillo 7 · Local 132"
+  ],
+  "hero_alt": "Ajuar de bebé: saquito blanco, ranita roja y gorrito",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-23",
+    "etiqueta": "celeste",
+    "cajas": [
+     [
+      690,
+      300,
+      955,
+      625
+     ],
+     [
+      681,
+      639,
+      1002,
+      969
+     ],
+     [
+      696,
+      975,
+      982,
+      1244
+     ]
+    ]
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Conjunto saquito y ranita",
+    "detalle": "Estampado, celeste"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Toallón con capucha y babero",
+    "detalle": "Blanco, ribete lila"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Toallón con capucha",
+    "detalle": "Blanco, con osito"
+   }
+  ]
  }
 ]
