@@ -4,7 +4,8 @@ import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
-const raiz = fileURLToPath(new URL('../../', import.meta.url));
+// PAGINAS=<carpeta>/ sirve borradores armados fuera del repo.
+const raiz = process.env.PAGINAS || fileURLToPath(new URL('../../', import.meta.url));
 const puerto = Number(process.argv[2] || 3000);
 const planilla = process.argv[3] || 'http://127.0.0.1:8787';
 const TIPOS = { html: 'text/html; charset=utf-8', css: 'text/css', js: 'text/javascript', svg: 'image/svg+xml', webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', json: 'application/json', woff2: 'font/woff2' };

@@ -832,3 +832,9 @@ pm: Calzados Pibe (calzado, Punta Mogote, pasillo 8, puesto 48, planta alta) · 
 pm: Calzados A y V (calzado, Punta Mogote, pasillo 7, puesto 40, planta alta) · 5491162955472 · tiene web (ayvcalzados.mitiendanube.com, con productos; parece suya)
 # 23/12/2026: puestos de los catálogos de abril a agosto de Punta Mogote
 pm: Belfort (camperas importadas, Punta Mogote, pasillo 6, local 173, planta baja; @belfort.importados en IG; catálogo de junio) · sin número visible
+# 24/12/2026: negocios con página gratis de Wix
+web: Distribuidora EyC (ropa de trabajo, Serrano 400, Banfield) · 5491124680916 y 5491164599658 · tiene web nueva (distribuidora-eyc.vercel.app)
+web: Borgia (ropa de mujer importada, Paso 685, Once; @borgia.ropa en IG) · 5491169116915 · tiene web (borgiaropa.mitiendanube.com, con productos y precios)
+web: RCL / Todosogas (sogas) · tiene web (rclsogas.com)
+web: Borcal (textil) · tiene dominio propio (borcal.com.ar)
+web: Javina (ropa por mayor) · inactivo: la página muestra la temporada 2021

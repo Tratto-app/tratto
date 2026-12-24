@@ -1,0 +1,764 @@
+{
+ "slug": "gogobe",
+ "nombre": "Gogobe",
+ "rubro": "Ropa de mujer por mayor",
+ "zona": "Av. Avellaneda 3671, Flores",
+ "wa": "5491170631016",
+ "fuente": "https://gogobe.wixsite.com/shop",
+ "leido": "2026-12-24",
+ "tema": "moda",
+ "titulo": "Gogobe · Ropa de mujer por mayor en Flores",
+ "descripcion": "Blusas, tops, musculosas y remeras por mayor en Av. Avellaneda. Compra mínima $60.000, envíos a toda Argentina.",
+ "logo": {
+  "f": "bed8cc_2b1a82e7fdce48c88abd48bc86efff4d~mv2.jpg",
+  "alfa": "#F44E26",
+  "fondo": "#FEE9E6",
+  "alto": 30
+ },
+ "heroe": "trio",
+ "hero": [
+  "bed8cc_be1ee023e246483c8021cf211507f3cc~mv2.jpeg",
+  "bed8cc_bc5984222192430eb90b660869b9a7e3~mv2.jpeg",
+  "bed8cc_bcad9f1d5f9a43138709207f572cd962~mv2.jpeg"
+ ],
+ "hero_alt": "Musculosa de gasa con bordados de Gogobe",
+ "lugar": "Av. Avellaneda 3671, Flores",
+ "titular": "Blusas, tops y remeras para llenar tu local",
+ "bajada": "Ropa de mujer por mayor. Elegís los modelos, los colores y los talles, y mandás el pedido por WhatsApp.",
+ "boton": "Pedir por WhatsApp",
+ "boton2": "Ver precios",
+ "cinta": [
+  "Blusas",
+  "Musculosas",
+  "Tops",
+  "Remeras",
+  "Shorts"
+ ],
+ "datos": [
+  [
+   "etiqueta",
+   "Compra mínima $60.000",
+   "En el local, desde 3 prendas"
+  ],
+  [
+   "tarjeta",
+   "10% menos en efectivo",
+   "También por transferencia"
+  ],
+  [
+   "camion",
+   "Envíos a toda Argentina",
+   "El transporte lo elegís vos"
+  ],
+  [
+   "reloj",
+   "Lunes a viernes de 9 a 18",
+   "Sábados de 9 a 13:30"
+  ]
+ ],
+ "cats_titulo": "Qué estás buscando",
+ "cats": [
+  [
+   "Blusas",
+   "bed8cc_81592c7b9bbf4e0c9e192757db0ab1bc~mv2.jpg"
+  ],
+  [
+   "Musculosas y tops",
+   "bed8cc_93db05c30c814e07a0a144d30835d246~mv2.jpeg"
+  ],
+  [
+   "Remeras",
+   "bed8cc_aa9b896dde864cfaa92e13ea85307457~mv2.jpg"
+  ],
+  [
+   "Shorts",
+   "bed8cc_fde4736149354c6bbc36ad91dc9448c3~mv2.jpeg"
+  ]
+ ],
+ "productos_titulo": "Elegí y armá tu pedido",
+ "productos_texto": "Precios por mayor, sin IVA. Tocá una prenda para ver los colores, las medidas y lo que queda.",
+ "cols": 4,
+ "ar": "3/4",
+ "unidad": [
+  "modelo",
+  "modelos"
+ ],
+ "bandas": [
+  {
+   "f": "bed8cc_ff1d74229d464b0480d26159e4502465~mv2.jpg",
+   "alt": "Blusas cuadrillé de Gogobe en verde agua y amarillo",
+   "clara": 1,
+   "titulo": "Un talle que estira de 27 a 52 cm",
+   "texto": "Las blusas de manga princesa tienen todo el torso elastizado: el mismo modelo se adapta a cuerpos distintos, así que con pocas prendas armás un perchero completo.",
+   "lista": [
+    "Cuadrillé, en 7 colores",
+    "Lunares, en seda",
+    "Lisas, en tela cey"
+   ],
+   "boton": "Pedir las blusas",
+   "wa_texto": "Hola! Vi en la página las blusas de manga princesa y quiero hacer un pedido."
+  }
+ ],
+ "pasos_titulo": "Cómo comprar",
+ "pasos": [
+  [
+   "Elegí las prendas",
+   "Sumá modelos, colores y talles desde esta página hasta llegar a los $60.000."
+  ],
+  [
+   "Mandá el pedido por WhatsApp",
+   "Te confirmamos el stock. Se abona dentro de las 24 horas hábiles o se reserva con una seña del 30%."
+  ],
+  [
+   "Retiralo o te lo despachamos",
+   "Despachamos de lunes a viernes con el transporte que elijas. Para retirar en el local se deja una seña de $20.000."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Cuál es la compra mínima?",
+   "Online, $60.000. En el local, 3 prendas, todos los días."
+  ],
+  [
+   "¿Los precios tienen IVA?",
+   "No, los precios publicados son sin IVA."
+  ],
+  [
+   "¿Cómo se paga?",
+   "En efectivo, con 10% de descuento, o por transferencia bancaria. El pedido se arma cuando se recibe el pago, y hay 24 horas hábiles para abonarlo."
+  ],
+  [
+   "¿Puedo reservar un pedido?",
+   "Sí, con una seña del 30%. El total se completa dentro de los 10 días hábiles; pasado ese plazo el pedido se cancela y la seña no se reintegra."
+  ],
+  [
+   "¿Cómo son los envíos?",
+   "Despachamos de lunes a viernes a toda Argentina, con el transporte que vos elijas, una vez que el pedido está pago en su totalidad."
+  ],
+  [
+   "¿Se pueden cambiar las prendas?",
+   "Dentro de los 3 días, por falla de fábrica y con el ticket. Si fue un envío, hace falta el video del momento en que abrís el paquete. Las prendas en oferta no tienen cambio."
+  ]
+ ],
+ "donde": {
+  "titulo": "Estamos en Av. Avellaneda",
+  "dir": "Av. Avellaneda 3671, Flores, Ciudad de Buenos Aires",
+  "info": [
+   [
+    "reloj",
+    "Lunes a viernes de 9 a 18",
+    "Sábados de 9 a 13:30"
+   ],
+   [
+    "tienda",
+    "Compra en el local",
+    "Desde 3 prendas, todos los días"
+   ],
+   [
+    "mail",
+    "gogobeindumentaria@gmail.com",
+    "Para consultas por mail"
+   ]
+  ],
+  "mapa": "Av. Avellaneda 3671, C1406 Ciudad de Buenos Aires"
+ },
+ "cierre": {
+  "titulo": "¿Armamos tu pedido?",
+  "texto": "Decinos qué modelos te gustaron y te confirmamos colores, talles y stock.",
+  "boton": "Escribir a Gogobe"
+ },
+ "pie": "Av. Avellaneda 3671, Flores · Ropa de mujer por mayor",
+ "orden": [
+  "datos",
+  "cats",
+  "productos",
+  "banda0",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "cats",
+  "productos",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "ajustes": {
+  "minimo": 60000
+ },
+ "pide": "¿Qué talle y color?",
+ "ejemplo": "Ej.: M, negro",
+ "productos": [
+  {
+   "n": "Blusa cuadrillé manga globo",
+   "c": "Blusas",
+   "d": "Talle único elastizado",
+   "x": "Blusa elastizada de manga princesa en tela cuadrillé. Ancho de 27 a 52 cm (estira), largo 52 cm, manga 35 cm.",
+   "p": 19500,
+   "o": 12000,
+   "s": 11,
+   "col": [
+    "Beige",
+    "Amarillo",
+    "Celeste",
+    "Rojo",
+    "Negro",
+    "Azul",
+    "Pistacho"
+   ],
+   "f": [
+    "bed8cc_81592c7b9bbf4e0c9e192757db0ab1bc~mv2.jpg",
+    "bed8cc_fe37ca3fe0d14ad6af6781b20a7f1ac0~mv2.jpg",
+    "bed8cc_6178d5ae89b94724a0380ed7a289c0bd~mv2.jpg",
+    "bed8cc_ff1d74229d464b0480d26159e4502465~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Musculosa de gasa con bordados",
+   "c": "Musculosas y tops",
+   "d": "Talle único · se transparenta",
+   "x": "Musculosa de gasa con flores bordadas. La tela se transparenta. Ancho 45 cm, largo 55 cm.",
+   "p": 14000,
+   "s": 8,
+   "col": [
+    "Blanco",
+    "Visón",
+    "Chocolate",
+    "Negro"
+   ],
+   "f": [
+    "bed8cc_4b6c3cb4b268497b9e4ded61fe7dffa3~mv2.jpeg",
+    "bed8cc_be1ee023e246483c8021cf211507f3cc~mv2.jpeg",
+    "bed8cc_c2e08e2633cb4ac7a7a4645ca1701514~mv2.jpeg",
+    "bed8cc_49b1fb0ee8034bf79cce2988d94637a1~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Remera escote U Prima",
+   "c": "Remeras",
+   "d": "Morley prima",
+   "x": "Remera escote U en morley prima, de alta elasticidad. Contorno de busto: M de 86 a 89 cm, L de 90 a 93 cm.",
+   "p": 7500,
+   "t": [
+    [
+     "M",
+     24
+    ],
+    [
+     "L",
+     26
+    ]
+   ],
+   "col": [
+    "Blanco",
+    "Beige",
+    "Rosa",
+    "Celeste",
+    "Negro"
+   ],
+   "f": [
+    "bed8cc_256d0d7a79b04516be86247ec068b191~mv2.jpg",
+    "bed8cc_f369987110484c17afff73e43af92c30~mv2.jpg",
+    "bed8cc_e43fb82bb97d43db946fb072fca7ff3e~mv2.jpg",
+    "bed8cc_be46a50e3f8d419dae6a43faed60d514~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Musculosa bambula cuadros",
+   "c": "Musculosas y tops",
+   "d": "Talle único · mucha elasticidad",
+   "x": "Musculosa de bambula con textura de cuadros, de alta elasticidad. Ancho 45 cm, largo 55 cm.",
+   "p": 9900,
+   "s": 11,
+   "col": [
+    "Blanco",
+    "Negro"
+   ],
+   "f": [
+    "bed8cc_bc5984222192430eb90b660869b9a7e3~mv2.jpeg",
+    "bed8cc_0ee808434bde432b9515a32b1174d7de~mv2.jpeg",
+    "bed8cc_288e2eaa62de4094bf9b209475cd142c~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Mini short de lino con volados",
+   "c": "Shorts",
+   "d": "Lino elastizado",
+   "x": "Mini short de lino elastizado con doble volado. Cintura: M de 72 a 76 cm, L de 77 a 81 cm. Cadera: M de 97 a 101 cm, L de 102 a 106 cm.",
+   "p": 15900,
+   "t": [
+    [
+     "M",
+     4
+    ],
+    [
+     "L",
+     3
+    ]
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ],
+   "f": [
+    "bed8cc_4a9e70b4ed014ed48423406b97742e46~mv2.jpeg",
+    "bed8cc_fde4736149354c6bbc36ad91dc9448c3~mv2.jpeg",
+    "bed8cc_27185b2655e44fd3aa89b29b7b659fbe~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Blusa elastizada con lentejuelas",
+   "c": "Blusas",
+   "d": "Talle único · símil lino",
+   "x": "Blusa sin mangas con hilo elástico, en tela símil lino con bordados y lentejuelas. Ancho de 30 a 50 cm (estira), largo 45 cm.",
+   "p": 21000,
+   "s": 5,
+   "col": [
+    "Blanco",
+    "Beige",
+    "Chocolate",
+    "Negro"
+   ],
+   "f": [
+    "bed8cc_765d75b41c304c34b0b17e1c230d4096~mv2.jpeg",
+    "bed8cc_73a7f4e597a349ac8a60164287473462~mv2.jpeg",
+    "bed8cc_740cc558c52d43ef87ce573a19de67f4~mv2.jpeg",
+    "bed8cc_73096ba7d31b4c20bba24c39c577d395~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Musculosa con encaje y bretel fino",
+   "c": "Musculosas y tops",
+   "d": "Talle único · bretel regulable",
+   "x": "Musculosa de seda importada con encaje en el escote y bretel regulable. Ancho 50 cm, largo 60 cm.",
+   "p": 21000,
+   "s": 4,
+   "col": [
+    "Blanco"
+   ],
+   "f": [
+    "bed8cc_e9dc686ae40e411493f54b9c2775fbc5~mv2.jpeg",
+    "bed8cc_3f2acb2756ec4156a6c761b65c3049be~mv2.jpeg",
+    "bed8cc_84be877345cd47cc86c4733382740c89~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Remera sin manga Prima",
+   "c": "Remeras",
+   "d": "Morley prima, frunce al costado",
+   "x": "Remera sin manga con elástico en los costados, en morley prima de alta elasticidad. Contorno de busto: M de 86 a 89 cm, L de 90 a 93 cm.",
+   "p": 7900,
+   "t": [
+    [
+     "M",
+     14
+    ],
+    [
+     "L",
+     20
+    ]
+   ],
+   "col": [
+    "Blanco",
+    "Beige",
+    "Rosa",
+    "Celeste",
+    "Negro"
+   ],
+   "f": [
+    "bed8cc_239f34c4356a449a86789f8cc41cdd9f~mv2.jpg",
+    "bed8cc_d319030852474491a61a85aab685fcd9~mv2.jpg",
+    "bed8cc_8e9333ffc99d44fd886731eadb4d5342~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Blusa corset con botones y lazo",
+   "c": "Blusas",
+   "d": "Talle único · punto suizo",
+   "x": "Blusa con cintura elastizada estilo corset, botones y lazo, en punto suizo. Ancho 42 cm, largo 45 cm, manga 15 cm.",
+   "p": 25000,
+   "s": 8,
+   "col": [
+    "Blanco",
+    "Chocolate",
+    "Negro"
+   ],
+   "f": [
+    "bed8cc_03e354ac9ea243bdaceaa103a8bb1c3c~mv2.jpg",
+    "bed8cc_2ae304fcbcca47e5929fabe67b53bd00~mv2.jpg",
+    "bed8cc_6e039f9303b24bcab7d540a01cca47f6~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Musculosa escote V con puntillas",
+   "c": "Musculosas y tops",
+   "d": "Tejido calado",
+   "x": "Musculosa caladita con escote en V y puntillas. Contorno de busto: M de 86 a 89 cm, L de 90 a 93 cm.",
+   "p": 10500,
+   "t": [
+    [
+     "M",
+     6
+    ],
+    [
+     "L",
+     6
+    ]
+   ],
+   "col": [
+    "Blanco",
+    "Negro",
+    "Chocolate"
+   ],
+   "f": [
+    "bed8cc_93db05c30c814e07a0a144d30835d246~mv2.jpeg",
+    "bed8cc_eaa2674372704f8599881b579d97d2f8~mv2.jpeg",
+    "bed8cc_2e59bd4bde134945a21ee3b8063656b5~mv2.jpeg",
+    "bed8cc_00f77ece88dd4f408fa38f8882e4592f~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Remera escote V hombros broderie",
+   "c": "Remeras",
+   "d": "Talle único · algodón y lycra",
+   "x": "Remera de algodón y lycra con escote en V y hombros de broderie. Ancho 45 cm, largo 55 cm.",
+   "p": 14000,
+   "s": 5,
+   "col": [
+    "Blanco"
+   ],
+   "f": [
+    "bed8cc_6e84c1824ec74984824518f6b0b94a3d~mv2.jpeg",
+    "bed8cc_dcb19412e9aa41dcbe1501e4d6d80d9c~mv2.jpeg",
+    "bed8cc_3f61041c41f8456990c18b252c4a1c47~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Blusa lunares de seda",
+   "c": "Blusas",
+   "d": "Talle único elastizado",
+   "x": "Blusa elastizada de manga princesa con doble volado, en seda estampada. Ancho de 27 a 52 cm (estira), largo 52 cm, manga 35 cm.",
+   "p": 20500,
+   "o": 15000,
+   "s": 7,
+   "col": [
+    "Blanco con chocolate",
+    "Celeste",
+    "Negro"
+   ],
+   "f": [
+    "bed8cc_3207253e36be434fb509bf5e05eaa8e3~mv2.jpg",
+    "bed8cc_a046e856b4af47d2b51b2bc9583b6516~mv2.jpg",
+    "bed8cc_04d05c28e2884c0aa15dabac25671e58~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Top bambula ondas",
+   "c": "Musculosas y tops",
+   "d": "Talle único · bretel fino",
+   "x": "Top de bambula con textura de ondas y bretel fino. Ancho 35 cm, largo 50 cm.",
+   "p": 8500,
+   "s": 4,
+   "col": [
+    "Blanco"
+   ],
+   "f": [
+    "bed8cc_6712adbe95f24e2bb9142d504159b613~mv2.jpeg",
+    "bed8cc_bcad9f1d5f9a43138709207f572cd962~mv2.jpeg",
+    "bed8cc_0cf300dd8ef04f12911e0d70ad398750~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Top morley rib Gold",
+   "c": "Musculosas y tops",
+   "d": "Talle único · aplique dorado",
+   "x": "Top de morley rib con aplique dorado en un hombro. Ancho 35 cm, largo 50 cm.",
+   "p": 11000,
+   "s": 6,
+   "col": [
+    "Visón",
+    "Negro"
+   ],
+   "f": [
+    "bed8cc_2fd0c6d438114669a282833da5b1ffdc~mv2.jpeg",
+    "bed8cc_54b211236b4643a782e1c4cd13b0af71~mv2.jpeg",
+    "bed8cc_1cd58bc01cac4f838ec9bc62b31e86e5~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Blusa manga princesa cey",
+   "c": "Blusas",
+   "d": "Talle único elastizado",
+   "x": "Blusa elastizada de manga princesa en tela cey. Ancho de 27 a 52 cm (estira), largo 52 cm, manga 35 cm.",
+   "p": 12000,
+   "s": 11,
+   "col": [
+    "Blanco",
+    "Beige",
+    "Amarillo",
+    "Celeste",
+    "Rosa"
+   ],
+   "f": [
+    "bed8cc_a1dc66de18bc48f7bb6ada96e2b89ce7~mv2.jpg",
+    "bed8cc_06dc1d92af9840b18f7bb735739c8d9c~mv2.jpg",
+    "bed8cc_f2eed6652b67463f91459e0def48f788~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Top morley con manga broderie",
+   "c": "Musculosas y tops",
+   "d": "Talle único · morley soft",
+   "x": "Top de morley soft con manga de broderie con volados. Ancho 35 cm, largo 50 cm.",
+   "p": 12500,
+   "s": 7,
+   "col": [
+    "Blanco",
+    "Negro"
+   ],
+   "f": [
+    "bed8cc_7c7e8295eb1d42f0927575eb1652412a~mv2.jpeg",
+    "bed8cc_0ef9aeb786404cc2a81d0f5e50ab7713~mv2.jpeg",
+    "bed8cc_cd1604abb2b84bc488250db775e7f5e1~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Musculosa cuello U con puntillas",
+   "c": "Musculosas y tops",
+   "d": "Tejido calado",
+   "x": "Musculosa caladita con escote en U y puntillas. Contorno de busto: M de 86 a 89 cm, L de 90 a 93 cm.",
+   "p": 12000,
+   "t": [
+    [
+     "M",
+     4
+    ],
+    [
+     "L",
+     5
+    ]
+   ],
+   "col": [
+    "Blanco",
+    "Negro"
+   ],
+   "f": [
+    "bed8cc_42a2ce96fafb4af7b8cc02431c6caa9e~mv2.jpeg",
+    "bed8cc_ede6a57972ae4e15bf801e218d7aa187~mv2.jpeg",
+    "bed8cc_82c34c44f3a9469cbafbb6df3031a569~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Remera rib con puntillas",
+   "c": "Remeras",
+   "d": "Talle único · morley prima",
+   "x": "Remera de morley prima rib con puntillas en el escote. Ancho 40 cm, largo 50 cm, manga 15 cm.",
+   "p": 6900,
+   "s": 8,
+   "col": [
+    "Blanco",
+    "Negro",
+    "Chocolate",
+    "Beige"
+   ],
+   "f": [
+    "bed8cc_3825c6f9e6cc408680fc0d875e01777b~mv2.jpg",
+    "bed8cc_9ab78a62ac9a4b1384a5537e591e69bd~mv2.jpg",
+    "bed8cc_f29c78c6d6194e70bf6bc7f27b2b11cb~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Musculosa bretel ancho con strass",
+   "c": "Musculosas y tops",
+   "d": "Talle único · baby rib",
+   "x": "Musculosa de baby rib con strass y bretel ancho, de alta elasticidad. Ancho 35 cm, largo 50 cm.",
+   "p": 12500,
+   "s": 9,
+   "col": [
+    "Blanco",
+    "Chocolate",
+    "Negro"
+   ],
+   "f": [
+    "bed8cc_46ed616d1ca34b4e8253f724264a4b8f~mv2.jpeg",
+    "bed8cc_f3643e83d3c14a0892af2dae64d256a7~mv2.jpeg",
+    "bed8cc_68996f6dd9e54c68995c788b2e0ea440~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Musculosa florcitas elastizada",
+   "c": "Musculosas y tops",
+   "d": "Talle único elastizado",
+   "x": "Top con elástico largo que se adapta al cuerpo. Ancho de 26 a 58 cm (estira), largo de 50 a 60 cm.",
+   "p": 13500,
+   "o": 10000,
+   "s": 7,
+   "col": [
+    "Blanco",
+    "Crema",
+    "Gris",
+    "Azul",
+    "Negro"
+   ],
+   "f": [
+    "bed8cc_d5389756b5fa47f1b35316273a71ea3a~mv2.jpg",
+    "bed8cc_645cf72c433b4577a31339cccc5fa4b6~mv2.jpg",
+    "bed8cc_a21c955de48141b69761dda7610bc519~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Blusa florcitas con lazo",
+   "c": "Blusas",
+   "d": "Bambula arrugada",
+   "x": "Blusa con volados y lazo en la espalda, en bambula arrugada con trama de florcitas.",
+   "p": 13500,
+   "s": 7,
+   "col": [
+    "Blanco",
+    "Beige",
+    "Rosa"
+   ],
+   "f": [
+    "bed8cc_515ebf49eb3d4f6db538b78e384099d8~mv2.jpg",
+    "bed8cc_013aceda15604ebfb1465b52b69d82be~mv2.jpg",
+    "bed8cc_d649ae32fa4f499b8301d00ec5096a40~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Musculosa halter bordada",
+   "c": "Musculosas y tops",
+   "d": "Talle único · algodón",
+   "x": "Musculosa halter con el delantero de algodón bordado y la espalda de algodón y lycra. Ancho 45 cm, largo 55 cm.",
+   "p": 14000,
+   "s": 7,
+   "col": [
+    "Blanco"
+   ],
+   "f": [
+    "bed8cc_30725c62415f4cc69cb42febb5d6b9b0~mv2.jpeg",
+    "bed8cc_dbda0b53d905439abe23813f03cd2e62~mv2.jpeg",
+    "bed8cc_b87f731510434f4cbaaacf25052616be~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Musculosa morley con puntillas",
+   "c": "Musculosas y tops",
+   "d": "Morley rib, corte U",
+   "x": "Musculosa de morley rib con corte en U en el escote y la espalda. Contorno de busto: M de 86 a 89 cm, L de 90 a 93 cm.",
+   "p": 12500,
+   "t": [
+    [
+     "M",
+     5
+    ],
+    [
+     "L",
+     3
+    ]
+   ],
+   "col": [
+    "Blanco",
+    "Negro"
+   ],
+   "f": [
+    "bed8cc_48250571af884cd086edd8e97fa9c4b9~mv2.jpeg",
+    "bed8cc_c14a25e04ae14e619c77813c6d20a561~mv2.jpeg",
+    "bed8cc_18071ee0f2d44e53b99840da2e8fb9d9~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Musculosa bretel fino con encaje",
+   "c": "Musculosas y tops",
+   "d": "Rib de alta elasticidad",
+   "x": "Musculosa de bretel fino en rib de alta elasticidad, combinada con encaje. Contorno de busto: M de 86 a 89 cm, L de 90 a 93 cm.",
+   "p": 12000,
+   "t": [
+    [
+     "M",
+     1
+    ],
+    [
+     "L",
+     2
+    ]
+   ],
+   "col": [
+    "Blanco",
+    "Negro"
+   ],
+   "f": [
+    "bed8cc_e7e9bcf35fcf4c0dac89a42c26b5e080~mv2.jpeg",
+    "bed8cc_a7f75baf200d4c41aa5439a2d14c573d~mv2.jpeg",
+    "bed8cc_6eb9bfcf08304357a352219c26e26a5a~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Remera hombros broderie",
+   "c": "Remeras",
+   "d": "Talle único · morley soft",
+   "x": "Remera sin manga de morley soft con volados de broderie. Ancho 39 cm, largo 51 cm.",
+   "p": 15000,
+   "s": 5,
+   "col": [
+    "Blanco"
+   ],
+   "f": [
+    "bed8cc_456c03eec6a5419abff6f4f699a1b744~mv2.jpg",
+    "bed8cc_9c563e66bdd147b988f4e9f1962195c6~mv2.jpeg",
+    "bed8cc_7b7fbe4e3c784422aa739607e69e5708~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Musculosa con broderie en el escote",
+   "c": "Musculosas y tops",
+   "d": "Talle único · crepe arrugado",
+   "x": "Musculosa de bretel fino con broderie en el escote, en crepe arrugado. Ancho 50 cm, largo 60 cm.",
+   "p": 12500,
+   "s": 1,
+   "col": [
+    "Blanco"
+   ],
+   "f": [
+    "bed8cc_e6b0b60f2c1248c2a7cc640bc150dcd0~mv2.jpeg",
+    "bed8cc_e37107fb4d8b49d1a6745f50d634cdd5~mv2.jpeg",
+    "bed8cc_8ad9ba76ad6944abaa184af76f139541~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Musculosa bambula Lola",
+   "c": "Musculosas y tops",
+   "d": "Talle único · bretel fino",
+   "x": "Musculosa de bretel fino con aplique de gasa, en crepe arrugado. Ancho 50 cm, largo 60 cm.",
+   "p": 12500,
+   "s": 5,
+   "col": [
+    "Blanco",
+    "Negro"
+   ],
+   "f": [
+    "bed8cc_66c61103634847b7bd60d1f6a5f838a8~mv2.jpeg",
+    "bed8cc_26bf151dd37d439fad4fd567203f4b59~mv2.jpeg",
+    "bed8cc_058dbf5ce2b84ea98e83eeb2f3dc554c~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Top tiritas textura ondas",
+   "c": "Musculosas y tops",
+   "d": "Talle único · bambula y morley",
+   "x": "Top de tiritas con el delantero de bambula y la espalda de morley y lycra. Ancho 33 cm, largo 45 cm.",
+   "p": 6900,
+   "s": 0,
+   "col": [
+    "Chocolate",
+    "Negro",
+    "Blanco"
+   ],
+   "f": [
+    "bed8cc_7871110458cd48bb95ba940ae6545bf4~mv2.jpg",
+    "bed8cc_55ff73392dc54a0c9dfdb74e84aa11a0~mv2.jpg",
+    "bed8cc_fe157d86f1e44f6fb0bd4f3490ca1094~mv2.jpg"
+   ]
+  }
+ ]
+}

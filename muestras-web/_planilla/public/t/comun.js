@@ -3,7 +3,7 @@
 
 export const MAX = {
   productos: 400, fotos: 8, nombre: 80, detalle: 140, descripcion: 1200, categoria: 40,
-  talles: 40, talle: 12, colores: 20, color: 30, precio: 99999999, stock: 99999, aviso: 160,
+  talles: 40, talle: 32, colores: 20, color: 30, precio: 99999999, stock: 99999, aviso: 160,
   bytesChica: 160000, bytesGrande: 700000,
 };
 
@@ -48,7 +48,17 @@ export function quedan(p) {
   return p.talles.reduce((total, t) => total + t.s, 0);
 }
 
-/* ---------- Talles ---------- */
+/* ---------- Talles ----------
+   En ropa y calzado se elige el talle; en muebles, sogas o mates, la medida (negocio.medida = 1). */
+export const palabras = medida => (medida
+  ? { uno: 'medida', Uno: 'Medida', varios: 'medidas', Varios: 'Medidas', el: 'la', todos: 'todas las medidas' }
+  : { uno: 'talle', Uno: 'Talle', varios: 'talles', Varios: 'Talles', el: 'el', todos: 'todos los talles' });
+/* "1,20 x 0,80; 1,40 x 0,80" → lista de medidas. La coma con decimales no separa. */
+export function leerMedidas(texto) {
+  const vistos = new Set();
+  return String(texto ?? '').split(/[;\n]|,\s+|\s\/\s/).map(t => t.trim().replace(/\s+/g, ' ').slice(0, MAX.talle).trim())
+    .filter(t => t && !vistos.has(normalizar(t)) && vistos.add(normalizar(t))).slice(0, MAX.talles);
+}
 const LETRAS = ['XXS', 'XS', 'S', 'M', 'L', 'XL', 'XXL', '3XL', '4XL', '5XL', '6XL', '7XL', '8XL'];
 const comoLetra = t => {
   const x = t.toUpperCase().replace(/^2XL$/, 'XXL').replace(/^XXXL$/, '3XL').replace(/^XXXXL$/, '4XL');
@@ -89,9 +99,10 @@ export function leerTalles(texto, dos = false) {
 }
 
 /* ["35","36","37"] → "35 al 37"; ["S","M","L"] → "S al L"; el resto, separado por comas. */
-export function textoTalles(talles) {
+export function textoTalles(talles, medida = false) {
   const l = talles.map(t => (typeof t === 'string' ? t : t.t));
   if (!l.length) return '';
+  if (medida) return l.length > 3 ? `${l.length} medidas` : l.join(' · ');
   if (l.length === 1) return l[0] === 'Único' ? 'Talle único' : `Talle ${l[0]}`;
   if (l.length > 2 && l.every(t => /^\d+$/.test(t))) {
     const n = l.map(Number); const paso = n[1] - n[0];
@@ -99,7 +110,7 @@ export function textoTalles(talles) {
     if ((paso === 1 || (paso === 2 && l.length > 4)) && n.every((x, i) => !i || x - n[i - 1] === paso)) return `Talles ${n[0]} al ${n[n.length - 1]}`;
   }
   if (l.length > 2) {
-    const i = l.map(t => LETRAS.indexOf(t));
+    const i = l.map(t => LETRAS.indexOf(comoLetra(t)));
     if (i[0] >= 0 && i.every((x, k) => !k || x === i[k - 1] + 1)) return `Talles ${l[0]} al ${l[l.length - 1]}`;
   }
   return `Talles ${l.join(', ')}`;

@@ -1,0 +1,338 @@
+[
+ {
+  "id": "cocina-con-isla",
+  "nombre": "Cocina con isla",
+  "detalle": "Blanca, con isla para banquetas",
+  "descripcion": "Cocina blanca con muebles bajos, alacenas y una isla con lugar para banquetas. La diseñamos con vos: boceto, render 2D y presupuesto.",
+  "categoria": "Cocinas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/99d5e84bf7.webp",
+    "w": 700,
+    "h": 608,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cocina-en-blanco-y-madera",
+  "nombre": "Cocina en blanco y madera",
+  "detalle": "En L, con cajones",
+  "descripcion": "Cocina en L con alacenas blancas y muebles bajos en tono madera, sin manijas a la vista. La diseñamos con vos: boceto, render 2D y presupuesto.",
+  "categoria": "Cocinas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/5415f5e2a6.webp",
+    "w": 700,
+    "h": 720,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cocina-con-mesada-oscura",
+  "nombre": "Cocina con mesada oscura",
+  "detalle": "Blanca, sin manijas",
+  "descripcion": "Muebles blancos arriba y abajo, con perfil para abrir sin manijas. La diseñamos con vos: boceto, render 2D y presupuesto.",
+  "categoria": "Cocinas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/1123e51ee9.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cocina-con-alacenas-vidriadas",
+  "nombre": "Cocina con alacenas vidriadas",
+  "detalle": "Con puertas de vidrio esmerilado",
+  "descripcion": "Alacenas blancas con un módulo de puertas vidriadas y muebles bajos con cajones. La diseñamos con vos: boceto, render 2D y presupuesto.",
+  "categoria": "Cocinas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2674465552.webp",
+    "w": 700,
+    "h": 457,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cocina-con-barra",
+  "nombre": "Cocina con barra",
+  "detalle": "Integrada al living",
+  "descripcion": "Muebles bajos en tono madera, estantes blancos a la vista y una barra que separa la cocina del living. La diseñamos con vos: boceto, render 2D y presupuesto.",
+  "categoria": "Cocinas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4e40cf92c9.webp",
+    "w": 700,
+    "h": 394,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cajones-para-la-cocina",
+  "nombre": "Cajones para la cocina",
+  "detalle": "Con divisiones adentro",
+  "descripcion": "Cajones de distintas alturas: cubiertos arriba, vajilla y platos abajo. Los diseñamos con vos: boceto, render 2D y presupuesto.",
+  "categoria": "Cocinas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/7b6f4a6b43.webp",
+    "w": 700,
+    "h": 609,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mueble-de-guardado",
+  "nombre": "Mueble de guardado",
+  "detalle": "Con lugar para la heladera",
+  "descripcion": "Mueble blanco de piso a techo, con el hueco justo para la heladera. Lo diseñamos con vos: boceto, render 2D y presupuesto.",
+  "categoria": "Cocinas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/1f198263a6.webp",
+    "w": 700,
+    "h": 649,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "lavadero",
+  "nombre": "Lavadero",
+  "detalle": "Con mesada de madera y barral",
+  "descripcion": "Muebles arriba y abajo, mesada de madera y barral para colgar. Lo diseñamos con vos: boceto, render 2D y presupuesto.",
+  "categoria": "Cocinas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ba6e71d8a9.webp",
+    "w": 551,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "placard-con-cajonera",
+  "nombre": "Placard con cajonera",
+  "detalle": "Con barrales y estantes",
+  "descripcion": "Interior de placard con cajones, estantes y barrales a distintas alturas. Lo diseñamos con vos: boceto, render 2D y presupuesto.",
+  "categoria": "Placares",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/46c99f6b7b.webp",
+    "w": 551,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "placard-con-bandejas-extraibles",
+  "nombre": "Placard con bandejas extraíbles",
+  "detalle": "Con pantaloneros que salen",
+  "descripcion": "Interior de placard con bandejas y pantaloneros que se deslizan hacia afuera. Lo diseñamos con vos: boceto, render 2D y presupuesto.",
+  "categoria": "Placares",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/5ac4e8f25f.webp",
+    "w": 668,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "comoda-enchapada",
+  "nombre": "Cómoda enchapada",
+  "detalle": "Seis cajones",
+  "descripcion": "Cómoda enchapada en madera, de seis cajones, con el tirador calado en el frente. La diseñamos con vos: boceto, render 2D y presupuesto.",
+  "categoria": "Dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/a6ba01df4c.webp",
+    "w": 700,
+    "h": 585,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-de-luz-enchapada",
+  "nombre": "Mesa de luz enchapada",
+  "detalle": "Dos cajones y estante",
+  "descripcion": "Mesa de luz enchapada en madera, con dos cajones y un estante a la vista. La diseñamos con vos: boceto, render 2D y presupuesto.",
+  "categoria": "Dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2b28f09161.webp",
+    "w": 700,
+    "h": 824,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "biblioteca-con-divisiones-en-angulo",
+  "nombre": "Biblioteca con divisiones en ángulo",
+  "detalle": "De madera, con cajones",
+  "descripcion": "Biblioteca con estantes en ángulo y un módulo de cajones. La diseñamos con vos: boceto, render 2D y presupuesto.",
+  "categoria": "Bibliotecas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ece40c0803.webp",
+    "w": 700,
+    "h": 695,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "biblioteca-con-escritorio",
+  "nombre": "Biblioteca con escritorio",
+  "detalle": "Blanca, con cajón para guardar",
+  "descripcion": "Biblioteca blanca de piso a techo con escritorio incorporado. La diseñamos con vos: boceto, render 2D y presupuesto.",
+  "categoria": "Bibliotecas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/909ce7d728.webp",
+    "w": 664,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "puerta-de-entrada",
+  "nombre": "Puerta de entrada",
+  "detalle": "De madera",
+  "descripcion": "Puerta de entrada de madera con marco. La diseñamos con vos: boceto, render 2D y presupuesto.",
+  "categoria": "Puertas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d5e31af10e.webp",
+    "w": 700,
+    "h": 956,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "puertas-y-panel-con-espejo",
+  "nombre": "Puertas y panel con espejo",
+  "detalle": "Con guardado arriba",
+  "descripcion": "Puertas de madera, panel con espejo iluminado y muebles para guardar arriba. Los diseñamos con vos: boceto, render 2D y presupuesto.",
+  "categoria": "Puertas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/26dbd2db64.webp",
+    "w": 700,
+    "h": 788,
+    "cubre": 1
+   }
+  ]
+ }
+]

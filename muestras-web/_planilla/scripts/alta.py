@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Da de alta (o actualiza) en la planilla los negocios de _generador/puestos.json y de paginas-a-mano.json.
+"""Da de alta (o actualiza) en la planilla los negocios de _generador/puestos.json, de paginas-a-mano.json y de _generador/negocios/.
 
 Uso:
   PLANILLA_MAESTRA=<archivo con la clave maestra> python3 alta.py [--base URL] [--reiniciar] [slug ...]
@@ -22,6 +22,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent.parent / '_generador'))
 import generar  # noqa: E402
+from negocios import para_alta  # noqa: E402
 
 A_MANO = AQUI.parent / 'paginas-a-mano.json'
 
@@ -50,6 +51,7 @@ def negocios():
                'rubro': p['rubro'], 'aviso': p.get('no_mandar', '')}
     if A_MANO.exists():
         yield from json.loads(A_MANO.read_text(encoding='utf-8'))
+    yield from para_alta()
 
 
 def main():
@@ -74,7 +76,7 @@ def main():
         estados = dict(ex.map(uno, lista))
     pedir(f'{base}/api/_/negocios', maestra, {'negocios': [{
         'slug': n['slug'], 'version': n.get('version', 1), 'nombre': n['negocio']['nombre'], 'wa': n['negocio']['wa'], 'url': n['negocio']['url'],
-        'lugar': n.get('lugar', ''), 'rubro': n.get('rubro', ''), 'aviso': n.get('aviso', ''), 'orden': orden[n['slug']]} for n in lista]})
+        'lugar': n.get('lugar', ''), 'rubro': n.get('rubro', ''), 'origen': n.get('origen', ''), 'aviso': n.get('aviso', ''), 'orden': orden[n['slug']]} for n in lista]})
     for e in sorted(set(estados.values())):
         print(f"{e}: {sum(v == e for v in estados.values())}")
 

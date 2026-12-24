@@ -1,0 +1,484 @@
+{
+ "slug": "sc-muebles",
+ "nombre": "SC Muebles",
+ "rubro": "Muebles de madera y hierro a medida",
+ "zona": "Ituzaingó",
+ "wa": "5491164880580",
+ "fuente": "https://scmueblesind.wixsite.com/scmuebles",
+ "leido": "2026-12-24",
+ "tema": "taller",
+ "titulo": "SC Muebles · Muebles industriales a medida en Ituzaingó",
+ "descripcion": "Mesas, escritorios, estantes, cercos y portones de madera y hierro, a medida y directo de fábrica. Entrega de 5 a 10 días. Ituzaingó.",
+ "heroe": "portada",
+ "hero": [
+  {
+   "f": "deaa65_a912ed80318746d681f749628e568f1c~mv2.jpg",
+   "pos": "30% center"
+  }
+ ],
+ "hero_alt": "Mesa grande de madera con patas de hierro hecha por SC Muebles",
+ "lugar": "Ituzaingó, a cuadra y media de colectora",
+ "titular": "Madera maciza y hierro, hechos a tu medida",
+ "bajada": "Mesas, escritorios, estantes, cercos y portones directo de fábrica. También restauramos muebles antiguos de roble.",
+ "boton": "Pedir presupuesto",
+ "boton2": "Ver trabajos",
+ "modo": "consulta",
+ "medida": 1,
+ "unidad": [
+  "trabajo",
+  "trabajos"
+ ],
+ "datos": [
+  [
+   "regla",
+   "Todo a medida",
+   "En madera maciza o melamina"
+  ],
+  [
+   "fabrica",
+   "Directo de fábrica",
+   "Sin showroom"
+  ],
+  [
+   "camion",
+   "Entrega de 5 a 10 días",
+   "Se confirma al cerrar la compra"
+  ],
+  [
+   "pin",
+   "Ituzaingó",
+   "Entre las bajadas Martín Fierro y Barcala"
+  ]
+ ],
+ "cats_titulo": "Qué hacemos",
+ "cats": [
+  [
+   "Mesas",
+   "deaa65_827b1f0013b54ebe91c6d81f92f47af8~mv2.jpg"
+  ],
+  [
+   "Escritorios",
+   "deaa65_c9617a06c6cd48558d6da7c800988749~mv2.jpg"
+  ],
+  [
+   "Portones y cercos",
+   "deaa65_301760dd247d4e3eb1ddf1b5f18f39b6~mv2.jpg"
+  ],
+  [
+   "Estantes",
+   "deaa65_4054540d06b74203a507173a547921d4~mv2.jpg"
+  ],
+  [
+   "Mesas de luz y arrime",
+   "deaa65_533fda1505084b42b6b3c1b347c8cec8~mv2.jpg"
+  ],
+  [
+   "Otros muebles",
+   "deaa65_e920d04913524c11ab340bcd1b6936f3~mv2.jpg"
+  ],
+  [
+   "Restauraciones",
+   "deaa65_4113d7dadc04415dbf1e4b429f5e060d~mv2.jpg"
+  ],
+  [
+   "Parrillas",
+   "deaa65_b8f8f2beb76d40118d0bce8c3ebd5f6a~mv2.jpg"
+  ]
+ ],
+ "productos_titulo": "Trabajos hechos",
+ "productos_texto": "Son un punto de partida: elegí los que te gustan, contanos la medida y te pasamos el presupuesto por WhatsApp.",
+ "cols": 3,
+ "ar": "4/3",
+ "bandas": [
+  {
+   "f": "deaa65_4113d7dadc04415dbf1e4b429f5e060d~mv2.jpg",
+   "alt": "Aparador antiguo de roble restaurado, con mármol y espejos",
+   "clara": 1,
+   "titulo": "Dale vida a tus muebles antiguos",
+   "texto": "Restauramos muebles de estilo, sobre todo de roble macizo. Si el tuyo está envejecido, puede tener un nuevo aspecto.",
+   "lista": [
+    "Pulido y lustrado artesanal",
+    "Herrajes pulidos",
+    "Presupuesto por WhatsApp"
+   ],
+   "boton": "Consultar por una restauración",
+   "wa_texto": "Hola! Vi la página de SC Muebles y quiero consultar por la restauración de un mueble."
+  },
+  {
+   "f": "deaa65_b8f8f2beb76d40118d0bce8c3ebd5f6a~mv2.jpg",
+   "alt": "Parrilla plegable de acero inoxidable sobre una mesa de madera",
+   "der": 1,
+   "titulo": "La parrilla que llevás adonde quieras",
+   "texto": "Acero inoxidable 304L y patas plegables. No se carboniza y se limpia muy fácil.",
+   "lista": [
+    "60 x 39 cm, 16 cm de alto",
+    "Varillas de 5 mm",
+    "Se pliega a la mitad",
+    "Sola o en kit con palita y pincho"
+   ],
+   "boton": "Pedir la parrilla",
+   "wa_texto": "Hola! Vi la página de SC Muebles y quiero consultar por la parrilla plegable."
+  }
+ ],
+ "nosotros": {
+  "f": "deaa65_0378953250a64d13a8822f74c9251b1e~mv2.jpg",
+  "alt": "Bancos de madera maciza con patas de hierro",
+  "titulo": "Muebles que juntan la madera con el hierro",
+  "texto": [
+   "Nos enfocamos en muebles que combinan madera maciza y hierro. Los dos se ven, y los dos son parte del diseño.",
+   "Cada trabajo se hace a medida y sale directo de fábrica. Si preferís melamina, también la trabajamos.",
+   "Sumamos la restauración de muebles antiguos, con lustrado en forma artesanal."
+  ],
+  "cifras": [
+   [
+    "24",
+    "trabajos para usar de punto de partida"
+   ],
+   [
+    "5 a 10",
+    "días de entrega"
+   ]
+  ]
+ },
+ "pasos_titulo": "Cómo pedir tu mueble",
+ "pasos": [
+  [
+   "Contanos qué necesitás",
+   "Elegí un trabajo parecido y mandanos la medida del lugar, una foto o un dibujo."
+  ],
+  [
+   "Definimos el material",
+   "Madera maciza o melamina, el color y la terminación del hierro. Con eso te pasamos el presupuesto."
+  ],
+  [
+   "Lo fabricamos",
+   "El plazo de entrega es de 5 a 10 días y se confirma cuando concretás la compra."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Tienen showroom?",
+   "No. Todo se hace por pedido y sale directo de fábrica."
+  ],
+  [
+   "¿En qué materiales trabajan?",
+   "En madera maciza o melamina, combinadas con hierro."
+  ],
+  [
+   "¿Cuánto tarda la entrega?",
+   "De 5 a 10 días. El plazo se confirma al concretar la compra."
+  ],
+  [
+   "¿Hacen portones y cercos?",
+   "Sí, en la medida, el color y el tipo de madera que prefieras. También colocamos pinches en muros y cercos."
+  ],
+  [
+   "¿Restauran muebles?",
+   "Sí, en especial de roble macizo: pulido, lustrado artesanal y pulido de los herrajes."
+  ]
+ ],
+ "donde": {
+  "titulo": "Estamos en Ituzaingó",
+  "dir": "A una cuadra y media de la colectora de la Autopista del Oeste, entre las bajadas Martín Fierro y Barcala.",
+  "info": [
+   [
+    "tel",
+    "4481-0510",
+    "Teléfono"
+   ],
+   [
+    "wa",
+    "11 6488-0580",
+    "WhatsApp"
+   ],
+   [
+    "tienda",
+    "Sin showroom",
+    "Coordinamos todo por WhatsApp"
+   ]
+  ],
+  "f": "deaa65_301760dd247d4e3eb1ddf1b5f18f39b6~mv2.jpg",
+  "alt": "Cerco de madera y hierro hecho por SC Muebles"
+ },
+ "redes": {
+  "ig": "scmuebles",
+  "fb": "SCmueblesEstiloIndustrial"
+ },
+ "cierre": {
+  "f": "deaa65_827b1f0013b54ebe91c6d81f92f47af8~mv2.jpg",
+  "titulo": "¿Qué mueble te falta?",
+  "texto": "Mandanos la medida o una foto del lugar y te pasamos el presupuesto.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Ituzaingó, a una cuadra y media de colectora · Muebles de madera y hierro a medida",
+ "orden": [
+  "datos",
+  "cats",
+  "productos",
+  "banda0",
+  "nosotros",
+  "banda1",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "nosotros",
+  "preguntas",
+  "donde"
+ ],
+ "pide": "¿Qué medida y material?",
+ "ejemplo": "Ej.: 1,80 x 0,90 m, madera maciza",
+ "productos": [
+  {
+   "n": "Mesa extensible",
+   "c": "Mesas",
+   "d": "Con dos tablas para agrandarla",
+   "x": "Mesa de madera con patas de hierro que se ajusta a la cantidad de comensales: sumás las tablas y entran todos. Se hace a medida, en madera maciza o melamina.",
+   "f": [
+    "deaa65_827b1f0013b54ebe91c6d81f92f47af8~mv2.jpg",
+    "deaa65_ed7fdcd518a145429a212c0ca0be7dcd~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Mesa con patas en T",
+   "c": "Mesas",
+   "d": "Tapa con puntas redondeadas",
+   "x": "Mesa grande de madera con patas de hierro en T. Se hace a medida, en madera maciza o melamina.",
+   "f": [
+    "deaa65_a912ed80318746d681f749628e568f1c~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Bancos de madera y hierro",
+   "c": "Mesas",
+   "d": "Para acompañar la mesa",
+   "x": "Bancos de madera maciza con patas de hierro. También hacemos sillas. El largo lo definís vos.",
+   "f": [
+    "deaa65_0378953250a64d13a8822f74c9251b1e~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Mesa con patas de varilla",
+   "c": "Mesas",
+   "d": "Tapa de madera, patas de hierro",
+   "x": "Mesa de madera con patas finas de varilla de hierro. Se hace a medida, en madera maciza o melamina.",
+   "f": [
+    "deaa65_f624fb64e9034a5ea5c7a690454b1bf6~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Escritorio esquinero",
+   "c": "Escritorios",
+   "d": "Para tu lugar de trabajo en casa",
+   "x": "Transformamos un rincón de la casa en tu lugar de trabajo o estudio, con un escritorio que sigue la pared. Se hace a medida, en madera maciza o melamina.",
+   "f": [
+    "deaa65_c9617a06c6cd48558d6da7c800988749~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Escritorio con estantes",
+   "c": "Escritorios",
+   "d": "Para la oficina",
+   "x": "Escritorio con módulo de estantes al costado, pensado según lo que necesita tu oficina. Se hace a medida, en madera maciza o melamina.",
+   "f": [
+    "deaa65_0ef39e93587c4489b3850c4b8c09695b~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Escritorio con frente",
+   "c": "Escritorios",
+   "d": "Con patas de hierro",
+   "x": "Escritorio con frente cerrado y patas de hierro, a la medida del ambiente y del uso que le vas a dar. Se hace a medida, en madera maciza o melamina.",
+   "f": [
+    "deaa65_4c3b8289e4214179b66c3852d9c88c20~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Cercos y portones",
+   "c": "Portones y cercos",
+   "d": "Hierro y madera de euca",
+   "x": "Cercos divisores y portones en hierro y madera, para tener privacidad con buen gusto. Elegís la medida, el color y el tipo de madera.",
+   "f": [
+    "deaa65_301760dd247d4e3eb1ddf1b5f18f39b6~mv2.jpg",
+    "deaa65_aeccff28538348d5a2a374300008c6de~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Pinches para muros y cercos",
+   "c": "Portones y cercos",
+   "d": "Se colocan arriba del muro o del cerco",
+   "x": "Si querés sumar seguridad, colocamos pinches en muros y cercos.",
+   "f": [
+    "deaa65_5e74e0afadf64f67918d27b7363e7ab0~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Estantería para oficina",
+   "c": "Estantes",
+   "d": "Biblioteca a medida",
+   "x": "Estantes para biblioteca hechos a medida, para aprovechar todo el espacio.",
+   "f": [
+    "deaa65_4054540d06b74203a507173a547921d4~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Estantes corredizos",
+   "c": "Estantes",
+   "d": "Ideales para los zapatos",
+   "x": "Mueble con estantes que se deslizan hacia afuera: los zapatos quedan ordenados y a mano.",
+   "f": [
+    "deaa65_2423ee0f80ea4fc2a2cfbccbf245167f~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Estantes para pared",
+   "c": "Estantes",
+   "d": "Con variedad de ménsulas y bordes",
+   "x": "Estantes para colgar. Elegís la ménsula, el borde y el largo.",
+   "f": [
+    "deaa65_3d9a5869e76e4acf80aad838036f2cdb~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Estantes con luz LED",
+   "c": "Estantes",
+   "d": "El mueble se ilumina por dentro",
+   "x": "Estantes a medida con luz LED incorporada, para que el mueble se ilumine por dentro.",
+   "f": [
+    "deaa65_2248cb62fc54499db622413adb12a2d3~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Mesa de arrime",
+   "c": "Mesas de luz y arrime",
+   "d": "Para el recibidor o como desayunador",
+   "x": "Mesa angosta de madera y hierro. Va bien en el recibidor, como dressoire o como desayunador. Se hace a medida, en madera maciza o melamina.",
+   "f": [
+    "deaa65_533fda1505084b42b6b3c1b347c8cec8~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Mesa ratona",
+   "c": "Mesas de luz y arrime",
+   "d": "Con revistero y rueditas a pedido",
+   "x": "Para el living o la sala de espera. Se le pueden sumar revistero y rueditas. Se hace a medida, en madera maciza o melamina.",
+   "f": [
+    "deaa65_8b95f8348998491da59f27e534e70065~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Mesa de luz",
+   "c": "Mesas de luz y arrime",
+   "d": "Hierro y melamina o madera",
+   "x": "Mesa de luz de hierro con tapa de melamina o de madera, con estantes y rueditas.",
+   "f": [
+    "deaa65_221908ab85c548d3ae213d5336fddf37~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Escritorio auxiliar para la cama",
+   "c": "Mesas de luz y arrime",
+   "d": "También a medida para el sillón",
+   "x": "Para trabajar o desayunar sin salir de la cama. También lo hacemos a la medida de tu sillón.",
+   "f": [
+    "deaa65_01e985c91b064f0b90bb88f8df8b2255~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Portacopas",
+   "c": "Otros muebles",
+   "d": "Solo o sumado a un estante",
+   "x": "Se puede pedir individual o agregarlo a un estante hecho a tu medida.",
+   "f": [
+    "deaa65_6700c35b01934d49a8529f53de5efd4d~mv2.jpg",
+    "deaa65_844e2eeaca9747fd82ceb213d7a648f6~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Portabotellas",
+   "c": "Otros muebles",
+   "d": "De madera, a medida",
+   "x": "Un estante especial de madera para armar tu barcito.",
+   "f": [
+    "deaa65_e920d04913524c11ab340bcd1b6936f3~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Muebles de bebé",
+   "c": "Otros muebles",
+   "d": "Estilo provenzal",
+   "x": "Estantes y muebles de estilo provenzal para que el cuarto del bebé sea delicado y funcional.",
+   "f": [
+    "deaa65_487f5be6188a4145951f8a21b4e192a7~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Restauración de aparadores",
+   "c": "Restauraciones",
+   "d": "Roble macizo, lustrado artesanal",
+   "x": "Si tenés un mueble de roble macizo envejecido, le damos un nuevo aspecto: lustrado artesanal y pulido de los herrajes.",
+   "f": [
+    "deaa65_4113d7dadc04415dbf1e4b429f5e060d~mv2.jpg",
+    {
+     "f": "deaa65_128dbe7744b5491683fe2eb8b76053d4~mv2.jpg",
+     "r": [
+      16,
+      0,
+      83,
+      84
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Restauración de mesas",
+   "c": "Restauraciones",
+   "d": "Pulido y lustrado artesanal",
+   "x": "Pulimos y lustramos en forma artesanal mesas y otros muebles de estilo.",
+   "f": [
+    "deaa65_519b982824414489846a899fd0021127~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Parrilla plegable",
+   "c": "Parrillas",
+   "d": "Acero inoxidable 304L, 60 x 39 cm",
+   "x": "De acero inoxidable 304L, 60 x 39 cm, 16 cm de alto y varillas de 5 mm. Se pliega a la mitad, no se carboniza y es muy fácil de limpiar.",
+   "f": [
+    "deaa65_b8f8f2beb76d40118d0bce8c3ebd5f6a~mv2.jpg",
+    "deaa65_d7d86c9b1bf84c09a4a02504302d503d~mv2.jpg",
+    "deaa65_2538eec500e443e89f3cd3d381b60c42~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Kit parrilla, palita y pincho",
+   "c": "Parrillas",
+   "d": "La parrilla plegable con sus utensilios",
+   "x": "La parrilla plegable de acero inoxidable con palita y pincho.",
+   "f": [
+    "deaa65_415d09280f3d47d58b125874048be9df~mv2.jpg",
+    {
+     "f": "deaa65_6934370b7ca2453daea8b46007826802~mv2.jpg",
+     "r": [
+      6.8,
+      6.8,
+      93.2,
+      93.2
+     ]
+    },
+    "deaa65_812347fffe4b46b3b7df8a3753bb2f7b~mv2.jpg",
+    {
+     "f": "deaa65_027a2f9ee9fe43b1addc12ec48601ace~mv2.jpg",
+     "r": [
+      6.8,
+      6.8,
+      93.2,
+      93.2
+     ]
+    }
+   ]
+  }
+ ]
+}

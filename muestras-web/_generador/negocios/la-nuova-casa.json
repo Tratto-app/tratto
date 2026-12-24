@@ -1,0 +1,986 @@
+{
+ "slug": "la-nuova-casa",
+ "nombre": "La Nuova Casa",
+ "rubro": "Fábrica de sillones y muebles a medida",
+ "zona": "Gavilán 1616, CABA",
+ "wa": "541144132258",
+ "fuente": "https://muebleslanuovacasa.wixsite.com/deco",
+ "leido": "2026-12-24",
+ "tema": "casa",
+ "titulo": "La Nuova Casa · Sillones y muebles a medida en CABA",
+ "descripcion": "Fábrica de sillones, mesas, sillas y muebles a medida desde 1989. Elegís la tela, la madera y la medida. Gavilán 1616, CABA.",
+ "logo": {
+  "f": "01a2ba_7873a3b2fa694b11a198755e1bf9178b~mv2.png",
+  "alto": 54,
+  "con_nombre": 1
+ },
+ "icono": "logo",
+ "heroe": "mosaico",
+ "hero": [
+  {
+   "f": "01a2ba_b8f3385641e74c1bb896e082dccfe7dc~mv2.jpg",
+   "pos": "center 60%"
+  },
+  {
+   "f": "01a2ba_af2fa585882c472099d53f56ae47b1ce~mv2.jpg",
+   "pos": "center 60%"
+  },
+  {
+   "f": "01a2ba_b5e39a7abef14a6ea4b0108ff554d2ac~mv2.jpg",
+   "pos": "center"
+  },
+  {
+   "f": "01a2ba_28c1314669224c169575627a2e2c127a~mv2.jpg",
+   "pos": "center 70%"
+  }
+ ],
+ "hero_alt": "Mesa ratona redonda de madera y sillón gris de La Nuova Casa",
+ "lugar": "Gavilán 1616, Ciudad de Buenos Aires",
+ "titular": "Sillones y muebles hechos a tu medida",
+ "bajada": "Fabricamos y vendemos desde 1989. Vos elegís el modelo, la tela, las patas y la medida justa para tu casa.",
+ "boton": "Pedir precio",
+ "boton2": "Ver modelos",
+ "modo": "consulta",
+ "medida": 1,
+ "opcion": "Terminación",
+ "unidad": [
+  "modelo",
+  "modelos"
+ ],
+ "datos": [
+  [
+   "fabrica",
+   "Fábrica desde 1989",
+   "Una empresa familiar"
+  ],
+  [
+   "regla",
+   "Todo a medida",
+   "Sillones, mesas y muebles"
+  ],
+  [
+   "escudo",
+   "4 años de garantía",
+   "En la estructura del sillón"
+  ],
+  [
+   "pin",
+   "Gavilán 1616",
+   "Ciudad de Buenos Aires"
+  ]
+ ],
+ "cats_titulo": "Por dónde empezamos",
+ "cats": [
+  [
+   "Sillones",
+   {
+    "f": "01a2ba_4f87b6b35c85449bb39e1d232e8c7e6a~mv2.jpg",
+    "pos": "center"
+   }
+  ],
+  [
+   "Mesas",
+   "01a2ba_df92d3c470db4e9ca05bfdd568d7eb09~mv2.jpg"
+  ],
+  [
+   "Sillas",
+   "01a2ba_af2fa585882c472099d53f56ae47b1ce~mv2.jpg"
+  ],
+  [
+   "Mesas ratonas",
+   "01a2ba_28c1314669224c169575627a2e2c127a~mv2.jpg"
+  ],
+  [
+   "Poltronas y puffs",
+   "01a2ba_a118d55de8e647e18291c19463f6b494~mv2.jpg"
+  ],
+  [
+   "Muebles",
+   {
+    "f": "01a2ba_f5d8bc5c9ab8461895a25c0dd1b1363d~mv2.jpg",
+    "pos": "center 70%"
+   }
+  ],
+  [
+   "Exterior",
+   "01a2ba_fc59fa52a9604103b1e8a8aa45fdb939~mv2.jpg"
+  ]
+ ],
+ "productos_titulo": "Todos los modelos",
+ "productos_texto": "Sumá a tu consulta los que te gustan, con la medida que buscás, y te pasamos el precio por WhatsApp.",
+ "cols": 3,
+ "ar": "6/5",
+ "bandas": [
+  {
+   "f": "01a2ba_b3a7ddf625af41e8908949297bf30877~mv2.jpg",
+   "alt": "Muestras de telas de distintos colores",
+   "clara": 1,
+   "titulo": "Armá el sillón a tu gusto",
+   "texto": "Los modelos son un punto de partida: podés combinar elementos de uno y de otro hasta llegar al que querés.",
+   "lista": [
+    "Tapizado a elección",
+    "Patas de madera altas o bajas",
+    "Respaldo liso, con costura o con botones",
+    "Apoyabrazos de 10, 15 o 20 cm"
+   ],
+   "boton": "Consultar por un sillón",
+   "wa_texto": "Hola! Vi la página de La Nuova Casa y quiero armar un sillón a mi gusto."
+  },
+  {
+   "f": {
+    "f": "01a2ba_6374807fe5bb481cacf5feeaddcb58eb~mv2.jpg",
+    "pos": "center 60%"
+   },
+   "alt": "Mesa de paraíso con sillas en el local",
+   "der": 1,
+   "titulo": "Mesas de paraíso, con el lustre que elijas",
+   "texto": "Madera de paraíso seleccionada y lustrada con poliuretano, para que dure y resista el uso de todos los días.",
+   "lista": [
+    "Toda en madera",
+    "Con la tapa laqueada en blanco",
+    "Con lustre negro"
+   ],
+   "boton": "Consultar por una mesa",
+   "wa_texto": "Hola! Vi la página de La Nuova Casa y quiero consultar por una mesa."
+  }
+ ],
+ "nosotros": {
+  "f": {
+   "f": "01a2ba_b5e39a7abef14a6ea4b0108ff554d2ac~mv2.jpg",
+   "pos": "center"
+  },
+  "alt": "Sillones de colores en el local de La Nuova Casa",
+  "titulo": "Una familia que hace muebles desde 1989",
+  "texto": [
+   "Fabricamos y vendemos muebles y sillones con materiales seleccionados y un cuidado especial en cada detalle.",
+   "Cada casa es distinta: por eso escuchamos qué necesitás y te ayudamos a encontrar el modelo que va con tu estilo y tu espacio."
+  ],
+  "cifras": [
+   [
+    "+36",
+    "años fabricando muebles y sillones"
+   ],
+   [
+    "50",
+    "modelos para elegir"
+   ],
+   [
+    "4",
+    "años de garantía en la estructura"
+   ]
+  ]
+ },
+ "pasos_titulo": "Del modelo a tu casa",
+ "pasos": [
+  [
+   "Elegí los modelos",
+   "Sumá a tu consulta los que te gustan y la medida que necesitás."
+  ],
+  [
+   "Definí la tela y la madera",
+   "Te mostramos las telas, los tonos de lustre y las opciones de patas y apoyabrazos."
+  ],
+  [
+   "Lo fabricamos para vos",
+   "Te pasamos el precio y la fecha de entrega, y ponemos tu mueble en marcha."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Puedo elegir la tela y el color?",
+   "Sí. Los sillones, las poltronas, los puffs y las sillas llevan tapizado a elección. En las mesas y las sillas también elegís el tono del lustre."
+  ],
+  [
+   "¿Hacen muebles con mi diseño?",
+   "Sí. Fabricamos cada pieza a partir del diseño y las medidas que necesites: muebles de TV, dressoires, mesas de luz, cómodas, camas, respaldos y bibliotecas."
+  ],
+  [
+   "¿Qué garantía tienen?",
+   "Cuatro años en la estructura de los sillones, las poltronas y los puffs."
+  ],
+  [
+   "¿Cómo son los asientos?",
+   "Los almohadones llevan placa Super Soft de 28 kg de densidad."
+  ],
+  [
+   "¿De qué madera son las mesas y las sillas?",
+   "De paraíso seleccionado, lustrado con poliuretano. Hay tres terminaciones: toda en madera, con la tapa laqueada en blanco o con lustre negro."
+  ]
+ ],
+ "opiniones_titulo": "Lo que cuentan los clientes",
+ "opiniones_texto": "Fragmentos de las reseñas de Google que La Nuova Casa muestra en su página.",
+ "opiniones": [
+  [
+   "«Compré mi primer sillón y la experiencia fue 10/10: cumplieron con todo, con el color que pedí, la tela, y me entregaron 10 días antes de lo acordado.»",
+   "Oriana"
+  ],
+  [
+   "«Estamos encantados con el sillón. La tela, el color, todo tal cual lo pedimos, y cumplieron perfecto con el tiempo de entrega que nos dijeron.»",
+   "Ariana"
+  ],
+  [
+   "«Nos mostró 400 tipos de muestras de tela, nos ayudó a decidir el mejor sillón y cuáles pro y contra tenían cada uno.»",
+   "Camila"
+  ]
+ ],
+ "donde": {
+  "titulo": "Vení a ver los modelos",
+  "dir": "Gavilán 1616, Ciudad Autónoma de Buenos Aires",
+  "info": [
+   [
+    "tel",
+    "11 4413-2258",
+    "Teléfono y WhatsApp"
+   ],
+   [
+    "mail",
+    "muebleslanuovacasa@gmail.com",
+    "Mandanos fotos o medidas por mail"
+   ]
+  ],
+  "mapa": "Gavilán 1616, C1416 Ciudad de Buenos Aires"
+ },
+ "redes": {
+  "ig": "muebleslanuovacasa",
+  "tiktok": "muebleslanuovacasa",
+  "fb": "lanuovacasa"
+ },
+ "cierre": {
+  "f": {
+   "f": "01a2ba_574f1078860041a69ef78bdefbe1b89f~mv2.jpg",
+   "pos": "center 60%"
+  },
+  "titulo": "¿Qué lugar querés armar?",
+  "texto": "Mandanos una foto o la medida del espacio y te ayudamos a elegir.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Gavilán 1616, Ciudad de Buenos Aires · Sillones y muebles a medida",
+ "orden": [
+  "datos",
+  "cats",
+  "banda0",
+  "productos",
+  "banda1",
+  "nosotros",
+  "opiniones",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "nosotros",
+  "preguntas",
+  "donde"
+ ],
+ "pide": "¿Qué tela, color o medida?",
+ "ejemplo": "Ej.: 2,20 m, gris claro",
+ "productos": [
+  {
+   "n": "Sillón Grecia",
+   "c": "Sillones",
+   "d": "Respaldo con botones, patas inclinadas",
+   "x": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+   "f": [
+    "01a2ba_d11114781ad94875ba60ec43bf651336~mv2.jpg",
+    "01a2ba_503d9ae80a9e4789ad15a822098342ee~mv2.jpg",
+    "01a2ba_b1dfdb10e25e452790d443a9c9e454b4~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Sillón Manhattan",
+   "c": "Sillones",
+   "d": "Apoyabrazos redondeados",
+   "x": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+   "f": [
+    "01a2ba_1d8bb4b1f20e43579979954006902716~mv2.jpg",
+    "01a2ba_e0a34f510438459491250e78d72e409a~mv2.jpg",
+    "01a2ba_a07ec9dbef0b4e98a6381500fd0082ea~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Rinconero Black",
+   "c": "Sillones",
+   "d": "Esquinero con respaldo de almohadones",
+   "x": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+   "f": [
+    "01a2ba_574f1078860041a69ef78bdefbe1b89f~mv2.jpg",
+    "01a2ba_12a96e4713354a9f943d46a817a0386c~mv2.jpg",
+    "01a2ba_4f87b6b35c85449bb39e1d232e8c7e6a~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Sillón Vintage",
+   "c": "Sillones",
+   "d": "Respaldo con botones, patas de madera",
+   "x": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+   "f": [
+    "01a2ba_6ea7031231b44b45a9bf32ce64b7e49d~mv2.jpg",
+    "01a2ba_07a65e641e2e4b13a00ec735614adea9~mv2.jpg",
+    "01a2ba_11700d6603b74e8bb2b4cd20b86eda7a~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Sillón Liberty",
+   "c": "Sillones",
+   "d": "Asiento con costuras y tapizado a elección",
+   "x": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+   "f": [
+    "01a2ba_f97c5717ee3141a9a80fce895d168e86~mv2.jpg",
+    "01a2ba_f54ad611478e4472a89d35c7ba388033~mv2.jpg",
+    "01a2ba_44c93d05518a489b857f1fea0f7e1eed~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Sillón Glam",
+   "c": "Sillones",
+   "d": "Respaldo y asiento con costuras",
+   "x": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+   "f": [
+    "01a2ba_458f91704d414b6798a6de81e2ec5d9a~mv2.jpg",
+    "01a2ba_672287aab7964bd99d25be4c76d57db4~mv2.jpg",
+    "01a2ba_17f1be4442c3441d9f040a29e63d87cb~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Sillón Cama Irlanda",
+   "c": "Sillones",
+   "d": "Con cama que sale de abajo",
+   "x": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+   "f": [
+    "01a2ba_4eea789001d34592b8cedc18122725da~mv2.jpg",
+    "01a2ba_98cc7ba4fb974a71a59f8c97fb13e9fa~mv2.jpg",
+    "01a2ba_2ddad6f1a836492cbf6e1305efa1ee5b~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Sillón Denver",
+   "c": "Sillones",
+   "d": "Apoyabrazos con almohadón",
+   "x": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+   "f": [
+    "01a2ba_7d8c91c6d180477c9855c7bab892bfc5~mv2.jpg",
+    "01a2ba_b929963877c8460690642242e4d67164~mv2.jpg",
+    "01a2ba_f13ab9877dc640d8a0be857b6e20df2e~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Sillón Amira y Amira Carro",
+   "c": "Sillones",
+   "d": "También con carro",
+   "x": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+   "f": [
+    "01a2ba_7f55ac3548664d59aa25e5f8e9cf8bf3~mv2.png",
+    "01a2ba_03a02e1cb70942a79e516d0299028cd6~mv2.jpg",
+    "01a2ba_0c4a3ac0e33e4bbabdd8b46d3debc572~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Sillón Cubo",
+   "c": "Sillones",
+   "d": "Líneas rectas, apoyabrazos anchos",
+   "x": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+   "f": [
+    "01a2ba_f151e9b5196e44ca8a67d55334718b4f~mv2.jpg",
+    "01a2ba_f8cdbbd7411c4697a9d766aca7b54741~mv2.jpg",
+    "01a2ba_b1de85cf101b42beb5e96b80d3b1ceae~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Sillón Livorno",
+   "c": "Sillones",
+   "d": "Respaldo con botones",
+   "x": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+   "f": [
+    "01a2ba_d6d1300472164747960d572c4b9cbfaa~mv2.jpg",
+    "01a2ba_73a960f6a1b843baa0e99a41c6f09d1c~mv2.jpg",
+    "01a2ba_dbbf877c88464c8fb014debcf5adfbac~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Sillón Retro",
+   "c": "Sillones",
+   "d": "Respaldo y asiento con botones",
+   "x": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+   "f": [
+    "01a2ba_4a908d83122043e3bd97614a36eb4d87~mv2.jpg",
+    "01a2ba_5dd131c78224416cbd3f9c20e0fc4a04~mv2.jpg",
+    "01a2ba_ad1949f42d7f45ee98b6053c51032771~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Sillón Lily",
+   "c": "Sillones",
+   "d": "Apoyabrazos finos, asiento amplio",
+   "x": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+   "f": [
+    "01a2ba_1aa118b6d9584e64ac9e9b9e8eecd5a0~mv2.jpg",
+    "01a2ba_f404fb8318da4cdbac3b2dba8f207e84~mv2.jpg",
+    "01a2ba_7aba7f03fd45410aacbf92dbf7a3cd08~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Rinconero Reversible",
+   "c": "Sillones",
+   "d": "El puff va del lado que quieras",
+   "x": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+   "f": [
+    {
+     "f": "01a2ba_863e9c1c429f486f848c791547976690~mv2.jpg",
+     "foco": 78
+    },
+    "01a2ba_e6c9702b3a454adcbe5eca646f5bf761~mv2.jpg",
+    "01a2ba_3e8ca2b34d094033853238639957c62e~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Mesa Vintage rectangular",
+   "c": "Mesas",
+   "d": "Paraíso, patas inclinadas",
+   "x": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos.",
+   "f": [
+    {
+     "f": "01a2ba_e69bff4d5c30462788750acfe06ec693~mv2.jpg",
+     "foco": 30
+    },
+    "01a2ba_7a0942cec7b14598b1b051c3441ec27a~mv2.jpg",
+    "01a2ba_6b8e4b800a9048a891b971cfe9e5b46c~mv2.jpg"
+   ],
+   "t": [
+    "1,20 x 0,80 m",
+    "1,40 x 0,80 m",
+    "1,60 x 0,90 m"
+   ],
+   "col": [
+    "Toda en madera",
+    "Tapa laqueada en blanco",
+    "Lustre negro"
+   ]
+  },
+  {
+   "n": "Mesa Vintage redonda",
+   "c": "Mesas",
+   "d": "Paraíso, patas inclinadas",
+   "x": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos.",
+   "f": [
+    "01a2ba_1d4f820baca848faa69df5cda8247ab0~mv2.jpg",
+    "01a2ba_4a74fa527f1047ee811bad3691526dff~mv2.jpg",
+    "01a2ba_3f8c06666a704acc80413e47fb31c2dc~mv2.jpg"
+   ],
+   "t": [
+    "1,10 m",
+    "1,20 m",
+    "1,30 m",
+    "1,40 m"
+   ],
+   "col": [
+    "Toda en madera",
+    "Tapa laqueada en blanco",
+    "Lustre negro"
+   ]
+  },
+  {
+   "n": "Mesa Vintage cuadrada",
+   "c": "Mesas",
+   "d": "Paraíso, patas inclinadas",
+   "x": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos.",
+   "f": [
+    {
+     "f": "01a2ba_df92d3c470db4e9ca05bfdd568d7eb09~mv2.jpg",
+     "foco": 60
+    },
+    "01a2ba_932088299780488ba2169ea99737c152~mv2.jpg",
+    "01a2ba_e17939ecff9f410595cecb35a50c1182~mv2.jpg"
+   ],
+   "t": [
+    "1,10 m",
+    "1,20 m",
+    "1,30 m",
+    "1,40 m"
+   ],
+   "col": [
+    "Toda en madera",
+    "Tapa laqueada en blanco",
+    "Lustre negro"
+   ]
+  },
+  {
+   "n": "Mesa patas planas",
+   "c": "Mesas",
+   "d": "Paraíso, patas rectas",
+   "x": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos.",
+   "f": [
+    "01a2ba_fa86eb1894ed4ad7adcdf2f72c2cf24d~mv2.jpg",
+    "01a2ba_6374807fe5bb481cacf5feeaddcb58eb~mv2.jpg",
+    "01a2ba_23f8303dbabd4523bcdde1c292c223ae~mv2.jpg"
+   ],
+   "t": [
+    "1,40 x 0,80 m",
+    "1,60 x 0,90 m"
+   ],
+   "col": [
+    "Toda en madera",
+    "Tapa laqueada en blanco",
+    "Lustre negro"
+   ]
+  },
+  {
+   "n": "Mesa fija, barra o escritorio",
+   "c": "Mesas",
+   "d": "Con la altura que necesites",
+   "x": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos. La altura se hace a pedido: sirve de mesa, de barra o de escritorio.",
+   "f": [
+    "01a2ba_597e24117653411fb38b999a9c91f8f8~mv2.jpg",
+    "01a2ba_efe0c62069e041acbfcd5a5189e5a1fd~mv2.jpg",
+    "01a2ba_6fbbb87d0d58444288b0431e12969fc3~mv2.jpg"
+   ],
+   "t": [
+    "1,10 x 0,65 m",
+    "1,20 x 0,80 m",
+    "1,40 x 0,80 m",
+    "1,60 x 0,90 m",
+    "1,40 x 1,40 m"
+   ],
+   "col": [
+    "Toda en madera",
+    "Tapa laqueada en blanco",
+    "Lustre negro"
+   ]
+  },
+  {
+   "n": "Mesa extensible rectangular",
+   "c": "Mesas",
+   "d": "Suma 40 cm cuando la abrís",
+   "x": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos.",
+   "f": [
+    {
+     "f": "01a2ba_c975c81e5f0d4c5cbee5928cd410ed23~mv2.jpg",
+     "foco": 60
+    },
+    "01a2ba_f0c46ad594844de988e0d33eb069ee53~mv2.jpg",
+    "01a2ba_c2b7c8029e3f4be7ba92d6681aa02e00~mv2.jpg"
+   ],
+   "t": [
+    "1,20 x 0,80 m (abre a 1,60)",
+    "1,40 x 0,80 m (abre a 1,80)",
+    "1,60 x 0,90 m (abre a 2,00)"
+   ],
+   "col": [
+    "Toda en madera",
+    "Tapa laqueada en blanco",
+    "Lustre negro"
+   ]
+  },
+  {
+   "n": "Mesa extensible cuadrada",
+   "c": "Mesas",
+   "d": "De 0,80 x 0,85 m a 1,60 m",
+   "x": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos. Cerrada mide 0,80 x 0,85 m y abierta llega a 1,60 m.",
+   "f": [
+    {
+     "f": "01a2ba_f7ce725c42ec44ffaf299507f80a2f27~mv2.jpg",
+     "foco": 45
+    },
+    "01a2ba_1a01f4a7d619489ca2cc898fe7660016~mv2.jpg",
+    "01a2ba_6d5b04c73a89409b90ef9cb024998c61~mv2.jpg"
+   ],
+   "col": [
+    "Toda en madera",
+    "Tapa laqueada en blanco",
+    "Lustre negro"
+   ]
+  },
+  {
+   "n": "Silla Julieta",
+   "c": "Sillas",
+   "d": "Respaldo de listones",
+   "x": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+   "f": [
+    {
+     "f": "01a2ba_f78db79cc1174a1d99ad0863b7bcd0e3~mv2.jpg",
+     "foco": 22
+    },
+    "01a2ba_c23f57281ecc484ba346c79404d5500b~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Silla Julieta tapizada",
+   "c": "Sillas",
+   "d": "Asiento y respaldo tapizados",
+   "x": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+   "f": [
+    {
+     "f": "01a2ba_e8106d31f5eb418fbeb339a1a1addbbc~mv2.jpg",
+     "foco": 22
+    },
+    "01a2ba_a6c150782dfb4b6fb324cb1b4f1afe53~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Silla Delfina",
+   "c": "Sillas",
+   "d": "Respaldo calado",
+   "x": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+   "f": [
+    {
+     "f": "01a2ba_531b4c0bdffd4a30b2e0b7a4492df752~mv2.jpg",
+     "foco": 22
+    },
+    "01a2ba_f0e607059fc34600b96608c5898f441e~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Silla Martina",
+   "c": "Sillas",
+   "d": "Respaldo de travesaños",
+   "x": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+   "f": [
+    {
+     "f": "01a2ba_73feec13514141cc8a5c7ecd17c88dda~mv2.jpg",
+     "foco": 22
+    },
+    "01a2ba_5075d6f1411b487d856500ecc00e0631~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Silla Martina tapizada",
+   "c": "Sillas",
+   "d": "Asiento y respaldo tapizados",
+   "x": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+   "f": [
+    {
+     "f": "01a2ba_cc4f869942e443b5b793524900b7b85a~mv2.jpg",
+     "foco": 22
+    },
+    "01a2ba_0c5ee27a43e74f9daae332ee76ee2235~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Silla Sevilla",
+   "c": "Sillas",
+   "d": "Respaldo curvo de listones",
+   "x": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+   "f": [
+    {
+     "f": "01a2ba_a0b66d74dec740de9e15c2ef5f63a71d~mv2.jpg",
+     "foco": 22
+    },
+    "01a2ba_62ba67e7ebcb4bcf9c14b492e009e7e8~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Silla Roma",
+   "c": "Sillas",
+   "d": "Respaldo bajo de travesaños",
+   "x": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+   "f": [
+    {
+     "f": "01a2ba_cc13b9c6e2c34939ad0c60a3e5c6b9e6~mv2.jpg",
+     "foco": 22
+    },
+    "01a2ba_fdf328e0f15643e39f8f67a77b972b6c~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Silla Travesaño",
+   "c": "Sillas",
+   "d": "Tres travesaños en el respaldo",
+   "x": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+   "f": [
+    {
+     "f": "01a2ba_c882489dddc74440b787b3738356b61c~mv2.jpg",
+     "foco": 22
+    },
+    "01a2ba_5d5dbc23eac74385964d643483930280~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Silla Adriana",
+   "c": "Sillas",
+   "d": "Asiento y respaldo tapizados",
+   "x": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+   "f": [
+    {
+     "f": "01a2ba_b3d35e69417c4ef79d8f10edc4c2c969~mv2.jpg",
+     "foco": 22
+    },
+    "01a2ba_15f8503c47384586b5d365717b4b10f7~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Mueble de TV",
+   "c": "Muebles",
+   "d": "A medida, con cajones y estantes",
+   "x": "Lo fabricamos con el diseño y las medidas que necesites. Combinamos madera y laqueado, con cajones, puertas o estantes.",
+   "f": [
+    {
+     "f": "01a2ba_f5d8bc5c9ab8461895a25c0dd1b1363d~mv2.jpg",
+     "foco": 62
+    },
+    "01a2ba_5510ec60f10b4691a8dce1e6a1e7698d~mv2.jpg",
+    "01a2ba_f965a5c253ba418aaab4b6ce98a20ce4~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Dressoire",
+   "c": "Muebles",
+   "d": "A medida, en madera",
+   "x": "Lo fabricamos con el diseño y las medidas que necesites. Para el recibidor, el living o detrás del sillón.",
+   "f": [
+    "01a2ba_7446e2f4254c4bca9590eabb3a9253b2~mv2.jpg",
+    "01a2ba_4844a4ce8a7944499798ebd9415f331c~mv2.jpg",
+    "01a2ba_4fbd5e79091d4cb78731ac8031ba66e8~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Mesas de luz y cómodas",
+   "c": "Muebles",
+   "d": "Con cajones, a medida",
+   "x": "Lo fabricamos con el diseño y las medidas que necesites. Con uno, dos o tres cajones, y estante a la vista si querés.",
+   "f": [
+    "01a2ba_f0142ccfc4b04e1bb88b073bc7477263~mv2.jpg",
+    "01a2ba_e0aa2c797ea842d3919fe9cac746c1db~mv2.jpg",
+    "01a2ba_9e21784ea6ce4ecbbdc735b8d0608e2b~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Cama con cajones",
+   "c": "Muebles",
+   "d": "Madera, con cajones abajo",
+   "x": "Lo fabricamos con el diseño y las medidas que necesites. Con cajones para guardar debajo del colchón.",
+   "f": [
+    "01a2ba_b1ddf1e5273c465faa79e70efbafc796~mv2.jpg",
+    "01a2ba_c8a8fed98c24446c8c58716f2a839ee9~mv2.jpg",
+    "01a2ba_e73ef69fc14a4d238f0413717bad9ffb~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Respaldo de cama",
+   "c": "Muebles",
+   "d": "Tapizado, con botones",
+   "x": "Lo fabricamos con el diseño y las medidas que necesites. Tapizado en la tela que elijas.",
+   "f": [
+    "01a2ba_b02fcb0de8e34e1b8eae5fd5065282c0~mv2.jpg",
+    "01a2ba_47d1dfb1e6c346f38e2659b7de86fc25~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Muebles a medida",
+   "c": "Muebles",
+   "d": "Bibliotecas, respaldos y mesas grandes",
+   "x": "Lo fabricamos con el diseño y las medidas que necesites. Bibliotecas, muebles para el dormitorio, mesas para muchos: contanos qué lugar querés aprovechar.",
+   "f": [
+    "01a2ba_2d336ad428384f568830e316437d7b0d~mv2.jpg",
+    "01a2ba_bb78bcc19fd740e7bcf5b8fa5a29c008~mv2.jpg",
+    "01a2ba_37d8d0aea93146cb82d4cf3ff9c88c77~mv2.jpg",
+    "01a2ba_2da9d319376d45b08caab2a9268bfccf~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Poltrona Cuadrada",
+   "c": "Poltronas y puffs",
+   "d": "Tapizado a elección",
+   "x": "Tapizado a elección y 4 años de garantía en la estructura.",
+   "f": [
+    {
+     "f": "01a2ba_55b6428a19374dea89beb150bc4f4b75~mv2.jpg",
+     "foco": 60
+    },
+    "01a2ba_a118d55de8e647e18291c19463f6b494~mv2.jpg",
+    "01a2ba_a2c823385d6544b2820f6b67020f80cd~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Poltrona Uma",
+   "c": "Poltronas y puffs",
+   "d": "Patas altas de madera",
+   "x": "Tapizado a elección y 4 años de garantía en la estructura.",
+   "f": [
+    {
+     "f": "01a2ba_4b9f070d67a44466a46a8ed9e580beb4~mv2.jpg",
+     "foco": 45
+    },
+    "01a2ba_150bb2640a0f4ed58b44b9a8bcb68e20~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Puff con carga",
+   "c": "Poltronas y puffs",
+   "d": "Con patas de madera",
+   "x": "Tapizado a elección y 4 años de garantía en la estructura.",
+   "f": [
+    {
+     "f": "01a2ba_8e9efba2e37847359cc81268559cc535~mv2.png",
+     "foco": 45
+    },
+    "01a2ba_658d1aede28d44f29a081a5556e07d76~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Puff cubo",
+   "c": "Poltronas y puffs",
+   "d": "Para completar el sillón",
+   "x": "Tapizado a elección y 4 años de garantía en la estructura.",
+   "f": [
+    {
+     "f": "01a2ba_8e8eee84531d4c739d4e44859a90da1e~mv2.jpg",
+     "foco": 70
+    },
+    "01a2ba_4b77beed5d134a6cb28836e0fa5566be~mv2.jpg"
+   ],
+   "t": [
+    "0,60 x 0,60 m",
+    "0,70 x 0,70 m",
+    "0,80 x 0,70 m",
+    "0,90 x 0,70 m"
+   ]
+  },
+  {
+   "n": "Mesa ratona Vintage",
+   "c": "Mesas ratonas",
+   "d": "Paraíso, patas inclinadas",
+   "x": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos.",
+   "f": [
+    "01a2ba_3ef2fb0a2bab4718862e28b2d4730130~mv2.jpg",
+    "01a2ba_370fbd421aed46c4a499fb9ae8a3c0d2~mv2.jpg",
+    "01a2ba_e42f8f5059854a4bbd5209c1b0d3f4e4~mv2.jpg"
+   ],
+   "t": [
+    "0,55 x 0,55 m",
+    "0,85 x 0,55 m",
+    "1,20 x 0,60 m"
+   ],
+   "col": [
+    "Toda en madera",
+    "Tapa laqueada en blanco",
+    "Lustre negro"
+   ]
+  },
+  {
+   "n": "Mesa ratona Vintage redonda",
+   "c": "Mesas ratonas",
+   "d": "Paraíso, 60 cm de diámetro",
+   "x": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos.",
+   "f": [
+    {
+     "f": "01a2ba_6b2b2b96e8f84833bfe1e1e938c48238~mv2.jpg",
+     "foco": 95
+    },
+    "01a2ba_c9f5a29d5c174710bb5f585cc35fd523~mv2.jpg"
+   ],
+   "col": [
+    "Toda en madera",
+    "Tapa laqueada en blanco",
+    "Lustre negro"
+   ]
+  },
+  {
+   "n": "Mesa ratona fija",
+   "c": "Mesas ratonas",
+   "d": "Paraíso, patas rectas",
+   "x": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos.",
+   "f": [
+    {
+     "f": "01a2ba_8e36ec84732749af84c56420d390b9e5~mv2.jpg",
+     "foco": 55
+    },
+    "01a2ba_c2c956a088504967889c9e34d3f450a3~mv2.jpg"
+   ],
+   "t": [
+    "0,50 x 0,50 m",
+    "0,80 x 0,50 m",
+    "1,10 x 0,65 m"
+   ],
+   "col": [
+    "Toda en madera",
+    "Tapa laqueada en blanco",
+    "Lustre negro"
+   ]
+  },
+  {
+   "n": "Conjunto Rebecca",
+   "c": "Exterior",
+   "d": "Mesa redonda y sillas",
+   "x": "Para el patio, el balcón o la terraza.",
+   "f": [
+    "01a2ba_fc59fa52a9604103b1e8a8aa45fdb939~mv2.jpg",
+    "01a2ba_c52318e585b24a07b9582c7e44c96a11~mv2.jpg",
+    "01a2ba_93c8b0b6beab4562b8e2dc1fab09f116~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Conjunto Valentina",
+   "c": "Exterior",
+   "d": "Dos sillones y mesa ratona",
+   "x": "Para el patio, el balcón o la terraza.",
+   "f": [
+    "01a2ba_34b90c07e8cf4be4a344fca5c9b05877~mv2.jpg",
+    "01a2ba_012303cf422e427ea4c8623c229e0314~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Sillón Valentina",
+   "c": "Exterior",
+   "d": "Símil ratán, en negro o blanco",
+   "x": "Para el patio, el balcón o la terraza.",
+   "f": [
+    {
+     "f": "01a2ba_73b238c2ddb0464091df8ec2b8e9d3d6~mv2.jpg",
+     "foco": 45
+    },
+    "01a2ba_d5d5d86a26e84dd693a7aacba266568a~mv2.jpg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Sillón Mercedes",
+   "c": "Exterior",
+   "d": "Con apoyabrazos",
+   "x": "Para el patio, el balcón o la terraza.",
+   "f": [
+    "01a2ba_9e5496978796457c9882e7c84d7bf247~mv2.jpg",
+    "01a2ba_dd10f601fb1447ef99d6a1ac7f3a3a2d~mv2.jpg",
+    "01a2ba_9df95a503d9b4243ab25ec75e04d7aca~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Silla Rebecca",
+   "c": "Exterior",
+   "d": "Respaldo calado",
+   "x": "Para el patio, el balcón o la terraza.",
+   "f": [
+    "01a2ba_22f5381315a440b28b51d98e2a3c8564~mv2.jpg",
+    "01a2ba_be977728eafc4536b859ad40aa23a923~mv2.jpg",
+    "01a2ba_b05079ecb1b34af8b543bf80aa23bce3~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Silla Agustina",
+   "c": "Exterior",
+   "d": "Con apoyabrazos",
+   "x": "Para el patio, el balcón o la terraza.",
+   "f": [
+    "01a2ba_f405daf495f44fbfb5e5a278d7c61221~mv2.jpg",
+    "01a2ba_807675a21e88466984f50d02e34c2f5c~mv2.jpg",
+    "01a2ba_dd4aa95e6552487c83e90d39ecf7d812~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Mesa Valentina",
+   "c": "Exterior",
+   "d": "Ratona o alta",
+   "x": "Para el patio, el balcón o la terraza.",
+   "f": [
+    "01a2ba_062c7d1a88af48a786fb7383d1574f83~mv2.jpeg",
+    "01a2ba_26eebe8b862c4b18af733e76d0f21783~mv2.jpg"
+   ],
+   "t": [
+    "Ratona",
+    "Alta"
+   ]
+  }
+ ]
+}

@@ -10,7 +10,9 @@ const [carpeta, ...elegidos] = process.argv.slice(2);
 const leer = f => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : []);
 const puestos = leer(path.join(__dirname, '../../_generador/puestos.json')).map(p => ({ slug: p.slug, wa: p.wa }));
 const aMano = leer(path.join(__dirname, '../paginas-a-mano.json')).map(p => ({ slug: p.slug, wa: p.negocio.wa, productos: p.productos.length, propia: true }));
-const lista = [...puestos, ...aMano].filter(p => !elegidos.length || elegidos.includes(p.slug));
+const DATOS = path.join(__dirname, '../../_generador/negocios');
+const conDireccion = fs.readdirSync(DATOS).filter(f => f.endsWith('.json')).map(f => leer(path.join(DATOS, f))).filter(n => fs.existsSync(path.join(__dirname, '../..', n.slug, 'index.html'))).map(n => ({ slug: n.slug, wa: n.wa }));
+const lista = [...puestos, ...aMano, ...conDireccion].filter(p => !elegidos.length || elegidos.includes(p.slug));
 const mal = [];
 
 /* Las perfumerías tienen su propia tienda: se revisa que muestre todo y que el pedido salga al número del negocio. */
@@ -38,14 +40,18 @@ async function tanda(cola) {
         const antes = g.innerHTML; const { productos } = await (await fetch('/api/catalogo')).json();
         await new Promise(r => setTimeout(r, 350));
         const repinta = g.innerHTML !== antes;
+        while (document.querySelector('#t-mas')) document.querySelector('#t-mas').click(); // las que muestran de a 24
+        const cuadros = [...document.querySelectorAll('[data-ir-cat]')].every(a => a.hidden || productos.some(p => p.categoria === a.dataset.irCat));
         const fotos = await Promise.all([...g.querySelectorAll('img')].map(async i => { i.loading = 'eager'; await i.decode().catch(() => {}); return i.naturalWidth > 0; }));
-        return { igual: JSON.stringify(cat.productos) === JSON.stringify(productos), repinta, tarjetas: g.querySelectorAll('.prod').length, productos: productos.length, fotos: fotos.every(Boolean), ancho: document.documentElement.scrollWidth - innerWidth };
+        return { cuadros, igual: JSON.stringify(cat.productos) === JSON.stringify(productos), repinta, tarjetas: g.querySelectorAll('.prod').length, productos: productos.length, fotos: fotos.every(Boolean), ancho: document.documentElement.scrollWidth - innerWidth };
       });
       assert.ok(d.igual, 'la página trae otra lista que la planilla'); assert.ok(!d.repinta, 'se vuelve a dibujar sin motivo');
-      assert.equal(d.tarjetas, d.productos, 'faltan tarjetas'); assert.ok(d.fotos, 'hay una foto que no carga'); assert.ok(d.ancho <= 0, `se corre de costado ${d.ancho} px`);
+      assert.equal(d.tarjetas, d.productos, 'faltan tarjetas'); assert.ok(d.cuadros, 'hay un cuadro de categoría sin productos'); assert.ok(d.fotos, 'hay una foto que no carga'); assert.ok(d.ancho <= 0, `se corre de costado ${d.ancho} px`);
       if (carpeta) await p.screenshot({ path: `${carpeta}/pag-${n.slug}.jpg`, type: 'jpeg', quality: 70 });
-      const ultimo = p.locator('.prod-abrir').last(); await ultimo.click(); await p.waitForSelector('.t-ficha'); await p.waitForTimeout(260);
+      const ultimo = p.locator('.prod:not(.agotado) .prod-abrir').last(); await ultimo.click(); await p.waitForSelector('.t-ficha'); await p.waitForTimeout(260);
       if (carpeta) await p.screenshot({ path: `${carpeta}/ficha-${n.slug}.jpg`, type: 'jpeg', quality: 70 });
+      if (await p.locator('.t-talles').count()) await p.locator('.t-talles [data-suma="1"]:not([disabled])').first().click();
+      if (await p.locator('.t-colores').count()) await p.locator('.t-colores label').first().click();
       await p.click('#t-sumar'); await p.click('#t-barra'); await p.waitForSelector('.t-linea');
       assert.ok((await p.getAttribute('#t-enviar', 'href')).startsWith(`https://wa.me/${n.wa}?text=`), 'el pedido va a otro número');
       assert.deepEqual(errores, []);

@@ -1,7 +1,9 @@
 // Arma la tarjeta para WhatsApp (img/og.jpg, 1200 x 630) y el ícono (img/icono-192.png)
-// de cada muestra generada. Con --capturas <carpeta> también saca capturas de celular
-// y de compu para revisar. Las fuentes de Google se bajan con curl y quedan en caché.
-// Uso: node og.cjs [--capturas carpeta] [slug ...]
+// de cada muestra generada: los puestos de puestos.json y los negocios de negocios/*.json.
+// Con --capturas <carpeta> también saca capturas de celular y de compu para revisar.
+// Con --salida <carpeta> trabaja sobre los borradores de negocios.py en vez del repo.
+// Las fuentes de Google se bajan con curl y quedan en caché.
+// Uso: node og.cjs [--capturas carpeta] [--salida carpeta] [slug ...]
 const { chromium } = require('playwright');
 const fs = require('fs');
 const os = require('os');
@@ -10,9 +12,11 @@ const crypto = require('crypto');
 const { execFileSync } = require('child_process');
 
 const AQUI = __dirname;
-const RAIZ = path.dirname(AQUI);
+let RAIZ = path.dirname(AQUI);
 const TEMAS = JSON.parse(fs.readFileSync(path.join(AQUI, 'temas.json'), 'utf8'));
 const PUESTOS = JSON.parse(fs.readFileSync(path.join(AQUI, 'puestos.json'), 'utf8'));
+const DATOS = path.join(AQUI, 'negocios');
+const NEGOCIOS = fs.readdirSync(DATOS).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(path.join(DATOS, f), 'utf8')));
 const CACHE = process.env.CACHE_FUENTES || path.join(os.tmpdir(), 'fuentes-muestras');
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
 fs.mkdirSync(CACHE, { recursive: true });
@@ -70,13 +74,52 @@ ${p.marca[1] ? `<div class="chica">${esc(p.marca[1])}</div>` : ''}<div class="gr
 </div></div></body></html>`;
 }
 
+// La tarjeta de un negocio con dirección propia: su foto de portada, su logo o su nombre, y tres productos.
+function htmlOGNegocio(n, t) {
+  const base = path.join(RAIZ, n.slug);
+  const html = fs.readFileSync(path.join(base, 'index.html'), 'utf8');
+  const hero = [...html.match(/<section class="hero [\s\S]*?<\/section>/)[0].matchAll(/ src="(img\/[^"]+)"/g)].map((m) => m[1]);
+  const cual = n.heroe === 'trio' ? 1 : 0;
+  const archivo = (f) => (typeof f === 'string' ? f : f.f);
+  const prods = JSON.parse(fs.readFileSync(path.join(base, 'productos.json'), 'utf8'));
+  const chicas = prods.filter((p, i) => p.fotos.length && archivo(n.productos[i].f[0]) !== archivo(n.hero[cual])).slice(0, 4).map((p) => p.fotos[0].src);
+  const logo = (html.match(/<img class="logo" src="([^"]+)"/) || [])[1];
+  const conNombre = !logo || n.logo.con_nombre;
+  const conPrecio = prods.some((p) => p.precio);
+  const letra = `font-family:${t.fd};font-weight:${t.fdw};font-style:${t.fds};font-stretch:${t.fde || 'normal'};font-variation-settings:${t.fvs || 'normal'};letter-spacing:${t.fdt}`;
+  return `<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?${t.fuentes}&display=block"><style>
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:630px;overflow:hidden;background:${t.bg};font-family:${t.ft};color:${t.ink}}
+.og{display:grid;grid-template-columns:500px 1fr;height:630px}
+.foto{background:url('file://${base}/${hero[cual]}') ${(typeof n.hero[cual] === 'object' && n.hero[cual].pos) || 'center'}/cover}
+.tx{padding:54px 56px 52px;display:flex;flex-direction:column;min-width:0}
+.ojal{font-weight:700;font-size:23px;color:${t.acc_text}}
+.marca{display:flex;align-items:center;gap:22px;margin-top:22px;min-width:0}
+.marca img{height:${conNombre ? 96 : 104}px;width:auto;max-width:560px;object-fit:contain}
+.grande{${letra};text-transform:${n.marca_igual ? 'none' : t.fdc};font-size:112px;line-height:1.08;white-space:nowrap}
+.tit{font-size:31px;font-weight:500;color:${t.muted};margin-top:20px;line-height:1.28;text-wrap:balance}
+.prods{display:flex;gap:14px;margin-top:auto}
+.prods div{width:136px;height:136px;background:center/cover;border-radius:12px;border:1px solid ${t.line}}
+.pill{margin-top:26px;align-self:flex-start;background:${t.acc};color:${t.acc_ink};font-weight:700;font-size:24px;padding:16px 28px;border-radius:${t.rbtn}}
+</style></head><body><div class="og"><div class="foto"></div><div class="tx">
+<div class="ojal">${esc(n.rubro)}</div>
+<div class="marca">${logo ? `<img src="file://${base}/${logo}">` : ''}${conNombre ? `<div class="grande">${esc(n.marca || n.nombre)}</div>` : ''}</div>
+<div class="tit">${esc(n.titular)}</div>
+<div class="prods">${chicas.map((f) => `<div style="background-image:url('file://${base}/${f}')"></div>`).join('')}</div>
+<div class="pill">${conPrecio ? 'Pedidos' : 'Consultas'} por WhatsApp</div>
+</div></div></body></html>`;
+}
+
 function htmlIcono(p, t) {
+  if (p.icono === 'logo') return `<!doctype html><style>*{margin:0}img{display:block}</style><img src="file://${path.join(RAIZ, p.slug)}/img/icono.svg" width="192" height="192">`;
+  const inicial = (Array.isArray(p.marca) ? p.marca[0] : p.marca || p.nombre)[0].toUpperCase();
   return `<!doctype html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?${t.fuentes}&display=block"><style>
 *{margin:0}body{width:192px;height:192px;background:transparent}
 div{width:192px;height:192px;border-radius:44px;background:${t.acc};color:${t.acc_ink};display:grid;place-items:center;
 font-family:${t.fd};font-weight:${t.fdw};font-style:${t.fds};font-size:118px;line-height:1}
-</style></head><body><div>${esc(p.marca[0][0].toUpperCase())}</div></body></html>`;
+</style></head><body><div>${esc(inicial)}</div></body></html>`;
 }
 
 (async () => {
@@ -84,7 +127,9 @@ font-family:${t.fd};font-weight:${t.fdw};font-style:${t.fds};font-size:118px;lin
   let capturas = null;
   const i = args.indexOf('--capturas');
   if (i >= 0) { capturas = args[i + 1]; args.splice(i, 2); fs.mkdirSync(capturas, { recursive: true }); }
-  const elegidos = PUESTOS.filter((p) => !args.length || args.includes(p.slug));
+  const j = args.indexOf('--salida');
+  if (j >= 0) { RAIZ = path.resolve(args[j + 1]); args.splice(j, 2); }
+  const elegidos = [...PUESTOS, ...NEGOCIOS].filter((p) => (args.length ? args.includes(p.slug) : fs.existsSync(path.join(RAIZ, p.slug, 'index.html'))));
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
   const page = await ctx.newPage();
@@ -92,14 +137,16 @@ font-family:${t.fd};font-weight:${t.fdw};font-style:${t.fds};font-size:118px;lin
   for (const p of elegidos) {
     const t = tema(p);
     const tmp = path.join(os.tmpdir(), `og-${p.slug}.html`);
-    fs.writeFileSync(tmp, htmlOG(p, t));
+    fs.writeFileSync(tmp, NEGOCIOS.includes(p) ? htmlOGNegocio(p, t) : htmlOG(p, t));
     await page.setViewportSize({ width: 1200, height: 630 });
     await page.goto('file://' + tmp);
     await page.evaluate(() => document.fonts.ready);
     await page.evaluate(() => {
       const el = document.querySelector('.grande');
+      if (!el) return;
+      const caja = document.querySelector('.tx');
       let s = 112;
-      while (el.scrollWidth > el.parentElement.clientWidth - 112 && s > 40) { s -= 2; el.style.fontSize = s + 'px'; }
+      while (el.getBoundingClientRect().left + el.scrollWidth > caja.getBoundingClientRect().right - 56 && s > 40) { s -= 2; el.style.fontSize = s + 'px'; }
     });
     await page.screenshot({ path: path.join(RAIZ, p.slug, 'img', 'og.jpg'), type: 'jpeg', quality: 86 });
     fs.writeFileSync(tmp, htmlIcono(p, t));

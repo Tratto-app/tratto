@@ -1,0 +1,149 @@
+[
+ {
+  "id": "mate-negro-con-virola-labrada",
+  "nombre": "Mate negro con virola labrada",
+  "detalle": "Con costura a la vista y base",
+  "descripcion": "Mate negro con costura a la vista, base para apoyarlo y virola metálica labrada. Hay stock inmediato y también se hace personalizado.",
+  "categoria": "Mates",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/dad7b386a2.webp",
+    "w": 660,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mate-bordo-con-virola-labrada",
+  "nombre": "Mate bordó con virola labrada",
+  "detalle": "Con textura y costura a la vista",
+  "descripcion": "Mate bordó con textura, costura a la vista y virola metálica labrada. Hay stock inmediato y también se hace personalizado.",
+  "categoria": "Mates",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/61cd3460c7.webp",
+    "w": 600,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mate-negro-liso",
+  "nombre": "Mate negro liso",
+  "detalle": "Con interior de metal",
+  "descripcion": "Mate negro de líneas simples, con interior de metal. Hay stock inmediato y también se hace personalizado.",
+  "categoria": "Mates",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/cc538ede84.webp",
+    "w": 700,
+    "h": 876,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bombilla-dorada",
+  "nombre": "Bombilla dorada",
+  "detalle": "Pico curvo y detalle trenzado",
+  "descripcion": "Bombilla dorada de pico curvo, con detalle trenzado en el caño. Hay stock inmediato y también se hace personalizado.",
+  "categoria": "Bombillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2df8d2bc03.webp",
+    "w": 700,
+    "h": 948,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bombilla-con-filtro-de-resorte",
+  "nombre": "Bombilla con filtro de resorte",
+  "detalle": "Con adorno labrado",
+  "descripcion": "Bombilla metálica con adorno labrado y filtro de resorte. Hay stock inmediato y también se hace personalizado.",
+  "categoria": "Bombillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/fd4579a39a.webp",
+    "w": 700,
+    "h": 909,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bombilla-con-filtro-plano",
+  "nombre": "Bombilla con filtro plano",
+  "detalle": "Pico ancho",
+  "descripcion": "Bombilla metálica de pico ancho con filtro plano perforado. Hay stock inmediato y también se hace personalizado.",
+  "categoria": "Bombillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/5a200d6c70.webp",
+    "w": 700,
+    "h": 884,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bombilla-de-cano-fino",
+  "nombre": "Bombilla de caño fino",
+  "detalle": "Pico curvo, detalle en dorado",
+  "descripcion": "Bombilla de caño fino y pico curvo, con un detalle en dorado sobre el filtro. Hay stock inmediato y también se hace personalizado.",
+  "categoria": "Bombillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/8ef79d1cec.webp",
+    "w": 700,
+    "h": 917,
+    "cubre": 1
+   }
+  ]
+ }
+]

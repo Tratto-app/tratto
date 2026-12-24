@@ -1,0 +1,560 @@
+[
+ {
+  "id": "mesa-extensible",
+  "nombre": "Mesa extensible",
+  "detalle": "Con dos tablas para agrandarla",
+  "descripcion": "Mesa de madera con patas de hierro que se ajusta a la cantidad de comensales: sumás las tablas y entran todos. Se hace a medida, en madera maciza o melamina.",
+  "categoria": "Mesas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/9a50fcb3e9.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/94178d8d8d.webp",
+    "w": 700,
+    "h": 468,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-con-patas-en-t",
+  "nombre": "Mesa con patas en T",
+  "detalle": "Tapa con puntas redondeadas",
+  "descripcion": "Mesa grande de madera con patas de hierro en T. Se hace a medida, en madera maciza o melamina.",
+  "categoria": "Mesas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4c5e00f55f.webp",
+    "w": 700,
+    "h": 458,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bancos-de-madera-y-hierro",
+  "nombre": "Bancos de madera y hierro",
+  "detalle": "Para acompañar la mesa",
+  "descripcion": "Bancos de madera maciza con patas de hierro. También hacemos sillas. El largo lo definís vos.",
+  "categoria": "Mesas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/99666909ec.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-con-patas-de-varilla",
+  "nombre": "Mesa con patas de varilla",
+  "detalle": "Tapa de madera, patas de hierro",
+  "descripcion": "Mesa de madera con patas finas de varilla de hierro. Se hace a medida, en madera maciza o melamina.",
+  "categoria": "Mesas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/a42bb95d91.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "escritorio-esquinero",
+  "nombre": "Escritorio esquinero",
+  "detalle": "Para tu lugar de trabajo en casa",
+  "descripcion": "Transformamos un rincón de la casa en tu lugar de trabajo o estudio, con un escritorio que sigue la pared. Se hace a medida, en madera maciza o melamina.",
+  "categoria": "Escritorios",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ceb99f4af0.webp",
+    "w": 700,
+    "h": 463,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "escritorio-con-estantes",
+  "nombre": "Escritorio con estantes",
+  "detalle": "Para la oficina",
+  "descripcion": "Escritorio con módulo de estantes al costado, pensado según lo que necesita tu oficina. Se hace a medida, en madera maciza o melamina.",
+  "categoria": "Escritorios",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4d41ac07da.webp",
+    "w": 700,
+    "h": 469,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "escritorio-con-frente",
+  "nombre": "Escritorio con frente",
+  "detalle": "Con patas de hierro",
+  "descripcion": "Escritorio con frente cerrado y patas de hierro, a la medida del ambiente y del uso que le vas a dar. Se hace a medida, en madera maciza o melamina.",
+  "categoria": "Escritorios",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/1f45bd85fb.webp",
+    "w": 700,
+    "h": 467,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cercos-y-portones",
+  "nombre": "Cercos y portones",
+  "detalle": "Hierro y madera de euca",
+  "descripcion": "Cercos divisores y portones en hierro y madera, para tener privacidad con buen gusto. Elegís la medida, el color y el tipo de madera.",
+  "categoria": "Portones y cercos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/0fef092a6f.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/5d4e213a4b.webp",
+    "w": 700,
+    "h": 500,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "pinches-para-muros-y-cercos",
+  "nombre": "Pinches para muros y cercos",
+  "detalle": "Se colocan arriba del muro o del cerco",
+  "descripcion": "Si querés sumar seguridad, colocamos pinches en muros y cercos.",
+  "categoria": "Portones y cercos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/bc90c05fdf.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "estanteria-para-oficina",
+  "nombre": "Estantería para oficina",
+  "detalle": "Biblioteca a medida",
+  "descripcion": "Estantes para biblioteca hechos a medida, para aprovechar todo el espacio.",
+  "categoria": "Estantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/267af71628.webp",
+    "w": 640,
+    "h": 427,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "estantes-corredizos",
+  "nombre": "Estantes corredizos",
+  "detalle": "Ideales para los zapatos",
+  "descripcion": "Mueble con estantes que se deslizan hacia afuera: los zapatos quedan ordenados y a mano.",
+  "categoria": "Estantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/3426323114.webp",
+    "w": 700,
+    "h": 513,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "estantes-para-pared",
+  "nombre": "Estantes para pared",
+  "detalle": "Con variedad de ménsulas y bordes",
+  "descripcion": "Estantes para colgar. Elegís la ménsula, el borde y el largo.",
+  "categoria": "Estantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2fd6475362.webp",
+    "w": 700,
+    "h": 467,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "estantes-con-luz-led",
+  "nombre": "Estantes con luz LED",
+  "detalle": "El mueble se ilumina por dentro",
+  "descripcion": "Estantes a medida con luz LED incorporada, para que el mueble se ilumine por dentro.",
+  "categoria": "Estantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/edbd2f5ee2.webp",
+    "w": 700,
+    "h": 467,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-de-arrime",
+  "nombre": "Mesa de arrime",
+  "detalle": "Para el recibidor o como desayunador",
+  "descripcion": "Mesa angosta de madera y hierro. Va bien en el recibidor, como dressoire o como desayunador. Se hace a medida, en madera maciza o melamina.",
+  "categoria": "Mesas de luz y arrime",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/77048dff7c.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-ratona",
+  "nombre": "Mesa ratona",
+  "detalle": "Con revistero y rueditas a pedido",
+  "descripcion": "Para el living o la sala de espera. Se le pueden sumar revistero y rueditas. Se hace a medida, en madera maciza o melamina.",
+  "categoria": "Mesas de luz y arrime",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/b587e54bb4.webp",
+    "w": 700,
+    "h": 467,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-de-luz",
+  "nombre": "Mesa de luz",
+  "detalle": "Hierro y melamina o madera",
+  "descripcion": "Mesa de luz de hierro con tapa de melamina o de madera, con estantes y rueditas.",
+  "categoria": "Mesas de luz y arrime",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/e8bc108dd7.webp",
+    "w": 700,
+    "h": 467,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "escritorio-auxiliar-para-la-cama",
+  "nombre": "Escritorio auxiliar para la cama",
+  "detalle": "También a medida para el sillón",
+  "descripcion": "Para trabajar o desayunar sin salir de la cama. También lo hacemos a la medida de tu sillón.",
+  "categoria": "Mesas de luz y arrime",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/21717f3f68.webp",
+    "w": 700,
+    "h": 467,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "portacopas",
+  "nombre": "Portacopas",
+  "detalle": "Solo o sumado a un estante",
+  "descripcion": "Se puede pedir individual o agregarlo a un estante hecho a tu medida.",
+  "categoria": "Otros muebles",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2f498084ed.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/670af0529c.webp",
+    "w": 700,
+    "h": 541,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "portabotellas",
+  "nombre": "Portabotellas",
+  "detalle": "De madera, a medida",
+  "descripcion": "Un estante especial de madera para armar tu barcito.",
+  "categoria": "Otros muebles",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/bc9e805046.webp",
+    "w": 700,
+    "h": 474,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "muebles-de-bebe",
+  "nombre": "Muebles de bebé",
+  "detalle": "Estilo provenzal",
+  "descripcion": "Estantes y muebles de estilo provenzal para que el cuarto del bebé sea delicado y funcional.",
+  "categoria": "Otros muebles",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/39b6bfbe5d.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "restauracion-de-aparadores",
+  "nombre": "Restauración de aparadores",
+  "detalle": "Roble macizo, lustrado artesanal",
+  "descripcion": "Si tenés un mueble de roble macizo envejecido, le damos un nuevo aspecto: lustrado artesanal y pulido de los herrajes.",
+  "categoria": "Restauraciones",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/bd2b2516e9.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/497898f53b.webp",
+    "w": 700,
+    "h": 586,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "restauracion-de-mesas",
+  "nombre": "Restauración de mesas",
+  "detalle": "Pulido y lustrado artesanal",
+  "descripcion": "Pulimos y lustramos en forma artesanal mesas y otros muebles de estilo.",
+  "categoria": "Restauraciones",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ec4e4f546c.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "parrilla-plegable",
+  "nombre": "Parrilla plegable",
+  "detalle": "Acero inoxidable 304L, 60 x 39 cm",
+  "descripcion": "De acero inoxidable 304L, 60 x 39 cm, 16 cm de alto y varillas de 5 mm. Se pliega a la mitad, no se carboniza y es muy fácil de limpiar.",
+  "categoria": "Parrillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/e2442f1600.webp",
+    "w": 700,
+    "h": 500,
+    "cubre": 1
+   },
+   {
+    "src": "img/2df5912ed5.webp",
+    "w": 700,
+    "h": 494,
+    "cubre": 1
+   },
+   {
+    "src": "img/3256e893df.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "kit-parrilla-palita-y-pincho",
+  "nombre": "Kit parrilla, palita y pincho",
+  "detalle": "La parrilla plegable con sus utensilios",
+  "descripcion": "La parrilla plegable de acero inoxidable con palita y pincho.",
+  "categoria": "Parrillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/b4a8339bfd.webp",
+    "w": 700,
+    "h": 467,
+    "cubre": 1
+   },
+   {
+    "src": "img/0c4a19d6dd.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/ae97a86ff0.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/47d9dbd0fd.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ }
+]

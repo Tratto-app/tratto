@@ -145,6 +145,13 @@ await prueba('ajustes de precio por mayor y aviso', async () => {
   assert.equal((await api(`${slug}/catalogo`)).d.ajustes.mayorDesde, 6);
   assert.equal((await gestion({ accion: 'ajustes', ajustes: { mayorDesde: 1 } })).s, 400);
 });
+await prueba('compra mínima: se guarda, se ve en la tienda y se saca', async () => {
+  const a = { mayorDesde: 6, mayorComo: 'modelo', aviso: 'Envíos a todo el país' };
+  assert.deepEqual((await gestion({ accion: 'ajustes', ajustes: { ...a, minimo: 60000 } })).d.ajustes, { ...a, minimo: 60000 });
+  assert.equal((await api(`${slug}/catalogo`)).d.ajustes.minimo, 60000);
+  for (const minimo of [-1, 0, 1.5, 'mucho']) assert.equal((await gestion({ accion: 'ajustes', ajustes: { ...a, minimo } })).s, 400, String(minimo));
+  assert.deepEqual((await gestion({ accion: 'ajustes', ajustes: { ...a, minimo: null } })).d.ajustes, a);
+});
 await prueba('volver a dar de alta no borra lo que cargó el negocio; reiniciar, sí', async () => {
   assert.equal((await alta()).d.estado, 'conservado');
   assert.equal((await api(`${slug}/catalogo`)).d.productos.length, 3);

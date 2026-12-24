@@ -1,0 +1,524 @@
+{
+ "slug": "lerual-muebles",
+ "nombre": "Lerual",
+ "marca": "lerual",
+ "rubro": "Fábrica de muebles a medida",
+ "zona": "La Rioja 1887, Quilmes",
+ "wa": "5491164677678",
+ "fuente": "https://lerualmuebles.wixsite.com/website",
+ "leido": "2026-12-24",
+ "tema": "nitido",
+ "titulo": "Lerual · Muebles a medida en Quilmes",
+ "descripcion": "Cocinas, placares, bibliotecas y puertas a medida en Quilmes. Te pasamos boceto, render 2D y presupuesto por WhatsApp.",
+ "heroe": "partido",
+ "hero": [
+  {
+   "f": "b6d3b4_cfb23dcd82424ff7b84bab31cc98309d~mv2.jpeg",
+   "r": [
+    0,
+    0,
+    100,
+    87
+   ],
+   "pos": "center"
+  }
+ ],
+ "hero_alt": "Cocina blanca con isla y banquetas hecha por Lerual",
+ "lugar": "La Rioja 1887, Quilmes",
+ "titular": "Contanos tu idea y la hacemos mueble",
+ "bajada": "Diseñamos y fabricamos cocinas, placares, bibliotecas y puertas a medida. Te pasamos el boceto, el render 2D y el presupuesto.",
+ "boton": "Pedir presupuesto",
+ "boton2": "Ver trabajos",
+ "modo": "consulta",
+ "medida": 1,
+ "unidad": [
+  "trabajo",
+  "trabajos"
+ ],
+ "datos": [
+  [
+   "regla",
+   "Boceto y render 2D",
+   "Con el presupuesto"
+  ],
+  [
+   "fabrica",
+   "Fabricación artesanal",
+   "Todo hecho a medida"
+  ],
+  [
+   "reloj",
+   "Lunes a viernes de 8 a 17:30",
+   "Sábados de 8:30 a 13"
+  ],
+  [
+   "pin",
+   "La Rioja 1887",
+   "Quilmes"
+  ]
+ ],
+ "cats_titulo": "Qué querés hacer",
+ "cats": [
+  [
+   "Cocinas",
+   {
+    "f": "b6d3b4_6e54d1280494490b92a8dcbd2ab56ec5~mv2.webp",
+    "pos": "center 70%"
+   }
+  ],
+  [
+   "Placares",
+   {
+    "f": "b6d3b4_fa39c8d5720749f8a8ed31e938db816c~mv2_d_1920_2403_s_2.jpg",
+    "r": [
+     15,
+     0,
+     85,
+     82
+    ],
+    "pos": "center 30%"
+   }
+  ],
+  [
+   "Dormitorio",
+   {
+    "f": "b6d3b4_ebf3c22acf3d407083e996d9d324da5a~mv2.jpg",
+    "r": [
+     0,
+     0,
+     100,
+     83.5
+    ]
+   }
+  ],
+  [
+   "Bibliotecas",
+   {
+    "f": "b6d3b4_34fa193a0d054a1db6c5095a7208e5d4~mv2.jpg",
+    "r": [
+     4,
+     2,
+     64,
+     88
+    ]
+   }
+  ],
+  [
+   "Puertas",
+   {
+    "f": "b6d3b4_4256620da092467e8c957ed21e467c8e~mv2.jpg",
+    "r": [
+     3.6,
+     0,
+     95.2,
+     100
+    ],
+    "pos": "center 34%"
+   }
+  ]
+ ],
+ "productos_titulo": "Trabajos hechos",
+ "productos_texto": "Elegí los que se parecen a lo que buscás, contanos la medida de tu espacio y te respondemos por WhatsApp.",
+ "cols": 4,
+ "ar": "1/1",
+ "bandas": [
+  {
+   "f": {
+    "f": "b6d3b4_721be3dacf3e4da29a19d0c9aff94f93~mv2.jpg",
+    "r": [
+     0,
+     0,
+     100,
+     87
+    ]
+   },
+   "alt": "Cajones de cocina abiertos con cubiertos, vajilla y platos ordenados",
+   "clara": 1,
+   "titulo": "Lo ves antes de que lo fabriquemos",
+   "texto": "Un equipo de diseñadores trabaja con vos, con atención personalizada, hasta que el mueble es el que querés.",
+   "lista": [
+    "Boceto de tu idea",
+    "Render 2D del mueble",
+    "Presupuesto"
+   ],
+   "boton": "Mandar mi idea",
+   "wa_texto": "Hola! Vi la página de Lerual y quiero contarles una idea para un mueble a medida."
+  },
+  {
+   "f": {
+    "f": "b6d3b4_a14bda552c724fb2b2cbfba3f9b2a506~mv2.jpg",
+    "r": [
+     15,
+     0,
+     100,
+     100
+    ]
+   },
+   "alt": "Mesa de luz enchapada en madera al lado de una cama",
+   "der": 1,
+   "titulo": "Cuatro terminaciones para elegir",
+   "texto": "El mismo mueble cambia mucho según el material. Te ayudamos a decidir cuál va con tu casa y con el uso que le vas a dar.",
+   "lista": [
+    "Melamina MDF de 18 mm",
+    "Enchapados",
+    "Rauvisio",
+    "Laqueado"
+   ],
+   "boton": "Consultar por materiales",
+   "wa_texto": "Hola! Vi la página de Lerual y quiero consultar por los materiales."
+  }
+ ],
+ "nosotros": {
+  "f": {
+   "f": "b6d3b4_3a67656bb2b14cf58534ec4d033b61b1~mv2.jpg",
+   "r": [
+    0,
+    0,
+    97,
+    90
+   ]
+  },
+  "alt": "Mueble blanco de piso a techo con lugar para la heladera",
+  "titulo": "Distinción en muebles",
+  "texto": [
+   "En Lerual nos especializamos en el diseño y la fabricación de muebles a medida.",
+   "Convertimos tus ideas en realidad con un equipo de diseñadores que trabaja con atención personalizada para cada cliente, y con fabricación artesanal."
+  ]
+ },
+ "pasos_titulo": "De la idea al mueble",
+ "pasos": [
+  [
+   "Escribinos por WhatsApp",
+   "Contanos qué mueble buscás. Si tenés fotos y medidas del lugar, mejor."
+  ],
+  [
+   "Te lo mostramos dibujado",
+   "Recibís el boceto, el render 2D y el presupuesto."
+  ],
+  [
+   "Lo fabricamos",
+   "De forma artesanal, con el material y la terminación que elegiste."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Qué muebles hacen?",
+   "Cocinas, lavaderos, placares, cómodas, mesas de luz, bibliotecas, escritorios y puertas. Todo a medida."
+  ],
+  [
+   "¿Con qué materiales trabajan?",
+   "Con melamina MDF de 18 mm, enchapados, Rauvisio y laqueado."
+  ],
+  [
+   "¿Qué recibo con el presupuesto?",
+   "El boceto y el render 2D, para que veas cómo queda el mueble antes de fabricarlo."
+  ],
+  [
+   "¿Cuándo puedo ir?",
+   "De lunes a viernes de 8 a 17:30 y los sábados de 8:30 a 13, en La Rioja 1887, Quilmes."
+  ]
+ ],
+ "donde": {
+  "titulo": "Vení a contarnos tu idea",
+  "dir": "La Rioja 1887, Quilmes, Buenos Aires",
+  "info": [
+   [
+    "reloj",
+    "Lunes a viernes de 8 a 17:30",
+    "Sábados de 8:30 a 13"
+   ],
+   [
+    "wa",
+    "11 6467-7678",
+    "WhatsApp"
+   ],
+   [
+    "mail",
+    "lerual.muebles@gmail.com",
+    "Mandanos fotos o medidas por mail"
+   ]
+  ],
+  "mapa": "La Rioja 1887, Quilmes, Provincia de Buenos Aires"
+ },
+ "redes": {
+  "ig": "lerual.distincionenmuebles",
+  "fb": "lerual.distincionenmuebles"
+ },
+ "cierre": {
+  "f": "b6d3b4_2bfbe88b50734ea6846dafd76b360d84~mv2_d_3264_1840_s_2.jpg",
+  "titulo": "¿Qué mueble tenés en la cabeza?",
+  "texto": "Mandanos tu idea y te respondemos con el presupuesto.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "La Rioja 1887, Quilmes · Muebles a medida",
+ "orden": [
+  "datos",
+  "cats",
+  "productos",
+  "banda0",
+  "nosotros",
+  "banda1",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "nosotros",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "pide": "¿Qué medida y material?",
+ "ejemplo": "Ej.: 2,40 m de ancho, melamina blanca",
+ "productos": [
+  {
+   "n": "Cocina con isla",
+   "c": "Cocinas",
+   "d": "Blanca, con isla para banquetas",
+   "x": "Cocina blanca con muebles bajos, alacenas y una isla con lugar para banquetas. La diseñamos con vos: boceto, render 2D y presupuesto.",
+   "f": [
+    {
+     "f": "b6d3b4_cfb23dcd82424ff7b84bab31cc98309d~mv2.jpeg",
+     "r": [
+      0,
+      0,
+      100,
+      87
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Cocina en blanco y madera",
+   "c": "Cocinas",
+   "d": "En L, con cajones",
+   "x": "Cocina en L con alacenas blancas y muebles bajos en tono madera, sin manijas a la vista. La diseñamos con vos: boceto, render 2D y presupuesto.",
+   "f": [
+    {
+     "f": "b6d3b4_44aaef80ebbf43ddb02814d0b4f0cd33~mv2.jpg",
+     "r": [
+      12.6,
+      0,
+      87.4,
+      77
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Cocina con mesada oscura",
+   "c": "Cocinas",
+   "d": "Blanca, sin manijas",
+   "x": "Muebles blancos arriba y abajo, con perfil para abrir sin manijas. La diseñamos con vos: boceto, render 2D y presupuesto.",
+   "f": [
+    {
+     "f": "b6d3b4_6e54d1280494490b92a8dcbd2ab56ec5~mv2.webp"
+    }
+   ]
+  },
+  {
+   "n": "Cocina con alacenas vidriadas",
+   "c": "Cocinas",
+   "d": "Con puertas de vidrio esmerilado",
+   "x": "Alacenas blancas con un módulo de puertas vidriadas y muebles bajos con cajones. La diseñamos con vos: boceto, render 2D y presupuesto.",
+   "f": [
+    {
+     "f": "b6d3b4_91bcc80bd7084ae6b69bffdd4c50d99e~mv2_d_3264_1840_s_2.jpg",
+     "r": [
+      9,
+      0,
+      91,
+      95
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Cocina con barra",
+   "c": "Cocinas",
+   "d": "Integrada al living",
+   "x": "Muebles bajos en tono madera, estantes blancos a la vista y una barra que separa la cocina del living. La diseñamos con vos: boceto, render 2D y presupuesto.",
+   "f": [
+    {
+     "f": "b6d3b4_2bfbe88b50734ea6846dafd76b360d84~mv2_d_3264_1840_s_2.jpg"
+    }
+   ]
+  },
+  {
+   "n": "Cajones para la cocina",
+   "c": "Cocinas",
+   "d": "Con divisiones adentro",
+   "x": "Cajones de distintas alturas: cubiertos arriba, vajilla y platos abajo. Los diseñamos con vos: boceto, render 2D y presupuesto.",
+   "f": [
+    {
+     "f": "b6d3b4_721be3dacf3e4da29a19d0c9aff94f93~mv2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      87
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Mueble de guardado",
+   "c": "Cocinas",
+   "d": "Con lugar para la heladera",
+   "x": "Mueble blanco de piso a techo, con el hueco justo para la heladera. Lo diseñamos con vos: boceto, render 2D y presupuesto.",
+   "f": [
+    {
+     "f": "b6d3b4_3a67656bb2b14cf58534ec4d033b61b1~mv2.jpg",
+     "r": [
+      0,
+      0,
+      97,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Lavadero",
+   "c": "Cocinas",
+   "d": "Con mesada de madera y barral",
+   "x": "Muebles arriba y abajo, mesada de madera y barral para colgar. Lo diseñamos con vos: boceto, render 2D y presupuesto.",
+   "f": [
+    {
+     "f": "b6d3b4_fa7a38e79ad44972953f36d861a37d5a~mv2.jpeg"
+    }
+   ]
+  },
+  {
+   "n": "Placard con cajonera",
+   "c": "Placares",
+   "d": "Con barrales y estantes",
+   "x": "Interior de placard con cajones, estantes y barrales a distintas alturas. Lo diseñamos con vos: boceto, render 2D y presupuesto.",
+   "f": [
+    {
+     "f": "b6d3b4_6d2c8746baf943ce8591d3cc1ec706d4~mv2.jpg"
+    }
+   ]
+  },
+  {
+   "n": "Placard con bandejas extraíbles",
+   "c": "Placares",
+   "d": "Con pantaloneros que salen",
+   "x": "Interior de placard con bandejas y pantaloneros que se deslizan hacia afuera. Lo diseñamos con vos: boceto, render 2D y presupuesto.",
+   "f": [
+    {
+     "f": "b6d3b4_fa39c8d5720749f8a8ed31e938db816c~mv2_d_1920_2403_s_2.jpg",
+     "r": [
+      15,
+      0,
+      85,
+      82
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Cómoda enchapada",
+   "c": "Dormitorio",
+   "d": "Seis cajones",
+   "x": "Cómoda enchapada en madera, de seis cajones, con el tirador calado en el frente. La diseñamos con vos: boceto, render 2D y presupuesto.",
+   "f": [
+    {
+     "f": "b6d3b4_ebf3c22acf3d407083e996d9d324da5a~mv2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      83.5
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Mesa de luz enchapada",
+   "c": "Dormitorio",
+   "d": "Dos cajones y estante",
+   "x": "Mesa de luz enchapada en madera, con dos cajones y un estante a la vista. La diseñamos con vos: boceto, render 2D y presupuesto.",
+   "f": [
+    {
+     "f": "b6d3b4_a14bda552c724fb2b2cbfba3f9b2a506~mv2.jpg",
+     "r": [
+      15,
+      0,
+      100,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Biblioteca con divisiones en ángulo",
+   "c": "Bibliotecas",
+   "d": "De madera, con cajones",
+   "x": "Biblioteca con estantes en ángulo y un módulo de cajones. La diseñamos con vos: boceto, render 2D y presupuesto.",
+   "f": [
+    {
+     "f": "b6d3b4_34fa193a0d054a1db6c5095a7208e5d4~mv2.jpg",
+     "r": [
+      4,
+      2,
+      64,
+      88
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Biblioteca con escritorio",
+   "c": "Bibliotecas",
+   "d": "Blanca, con cajón para guardar",
+   "x": "Biblioteca blanca de piso a techo con escritorio incorporado. La diseñamos con vos: boceto, render 2D y presupuesto.",
+   "f": [
+    {
+     "f": "b6d3b4_4f737241979844878a7f913f0d5ba14e~mv2.jpg",
+     "r": [
+      0,
+      0,
+      94,
+      83
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Puerta de entrada",
+   "c": "Puertas",
+   "d": "De madera",
+   "x": "Puerta de entrada de madera con marco. La diseñamos con vos: boceto, render 2D y presupuesto.",
+   "f": [
+    {
+     "f": "b6d3b4_4256620da092467e8c957ed21e467c8e~mv2.jpg",
+     "r": [
+      3.6,
+      0,
+      95.2,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Puertas y panel con espejo",
+   "c": "Puertas",
+   "d": "Con guardado arriba",
+   "x": "Puertas de madera, panel con espejo iluminado y muebles para guardar arriba. Los diseñamos con vos: boceto, render 2D y presupuesto.",
+   "f": [
+    {
+     "f": "b6d3b4_1817659692fe42c282f5b0f81cc8d6e7~mv2.webp",
+     "r": [
+      0,
+      0,
+      100,
+      90
+     ]
+    }
+   ]
+  }
+ ]
+}

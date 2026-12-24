@@ -1,0 +1,1126 @@
+[
+ {
+  "id": "blusa-cuadrille-manga-globo",
+  "nombre": "Blusa cuadrillé manga globo",
+  "detalle": "Talle único elastizado",
+  "descripcion": "Blusa elastizada de manga princesa en tela cuadrillé. Ancho de 27 a 52 cm (estira), largo 52 cm, manga 35 cm.",
+  "categoria": "Blusas",
+  "precio": 19500,
+  "precioMayor": null,
+  "oferta": 12000,
+  "talles": [],
+  "stock": 11,
+  "colores": [
+   "Beige",
+   "Amarillo",
+   "Celeste",
+   "Rojo",
+   "Negro",
+   "Azul",
+   "Pistacho"
+  ],
+  "fotos": [
+   {
+    "src": "img/d18e5bf508.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   },
+   {
+    "src": "img/8726cdd0d4.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/4ac0ec59be.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/683a432c87.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "musculosa-de-gasa-con-bordados",
+  "nombre": "Musculosa de gasa con bordados",
+  "detalle": "Talle único · se transparenta",
+  "descripcion": "Musculosa de gasa con flores bordadas. La tela se transparenta. Ancho 45 cm, largo 55 cm.",
+  "categoria": "Musculosas y tops",
+  "precio": 14000,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 8,
+  "colores": [
+   "Blanco",
+   "Visón",
+   "Chocolate",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/51665c33ed.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/a6508dba18.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/d10f5a8cb3.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/eaa976b302.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "remera-escote-u-prima",
+  "nombre": "Remera escote U Prima",
+  "detalle": "Morley prima",
+  "descripcion": "Remera escote U en morley prima, de alta elasticidad. Contorno de busto: M de 86 a 89 cm, L de 90 a 93 cm.",
+  "categoria": "Remeras",
+  "precio": 7500,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "M",
+    "s": 24
+   },
+   {
+    "t": "L",
+    "s": 26
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Beige",
+   "Rosa",
+   "Celeste",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/c35e59e6c4.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/bd1062f902.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   },
+   {
+    "src": "img/3bd91fb021.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/1cc2e9a5d3.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "musculosa-bambula-cuadros",
+  "nombre": "Musculosa bambula cuadros",
+  "detalle": "Talle único · mucha elasticidad",
+  "descripcion": "Musculosa de bambula con textura de cuadros, de alta elasticidad. Ancho 45 cm, largo 55 cm.",
+  "categoria": "Musculosas y tops",
+  "precio": 9900,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 11,
+  "colores": [
+   "Blanco",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/2add8af1bd.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/4d3ac42695.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/b723008390.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mini-short-de-lino-con-volados",
+  "nombre": "Mini short de lino con volados",
+  "detalle": "Lino elastizado",
+  "descripcion": "Mini short de lino elastizado con doble volado. Cintura: M de 72 a 76 cm, L de 77 a 81 cm. Cadera: M de 97 a 101 cm, L de 102 a 106 cm.",
+  "categoria": "Shorts",
+  "precio": 15900,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "M",
+    "s": 4
+   },
+   {
+    "t": "L",
+    "s": 3
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/bb62211d31.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/39c9fd45a2.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/a06f51c577.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "blusa-elastizada-con-lentejuelas",
+  "nombre": "Blusa elastizada con lentejuelas",
+  "detalle": "Talle único · símil lino",
+  "descripcion": "Blusa sin mangas con hilo elástico, en tela símil lino con bordados y lentejuelas. Ancho de 30 a 50 cm (estira), largo 45 cm.",
+  "categoria": "Blusas",
+  "precio": 21000,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 5,
+  "colores": [
+   "Blanco",
+   "Beige",
+   "Chocolate",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/457c972a17.webp",
+    "w": 700,
+    "h": 960,
+    "cubre": 1
+   },
+   {
+    "src": "img/f941a92bea.webp",
+    "w": 700,
+    "h": 938,
+    "cubre": 1
+   },
+   {
+    "src": "img/3a5883647a.webp",
+    "w": 700,
+    "h": 946,
+    "cubre": 1
+   },
+   {
+    "src": "img/e38d493303.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "musculosa-con-encaje-y-bretel-fino",
+  "nombre": "Musculosa con encaje y bretel fino",
+  "detalle": "Talle único · bretel regulable",
+  "descripcion": "Musculosa de seda importada con encaje en el escote y bretel regulable. Ancho 50 cm, largo 60 cm.",
+  "categoria": "Musculosas y tops",
+  "precio": 21000,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 4,
+  "colores": [
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/a03f26919d.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/a1f32bc753.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/55f428e54b.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "remera-sin-manga-prima",
+  "nombre": "Remera sin manga Prima",
+  "detalle": "Morley prima, frunce al costado",
+  "descripcion": "Remera sin manga con elástico en los costados, en morley prima de alta elasticidad. Contorno de busto: M de 86 a 89 cm, L de 90 a 93 cm.",
+  "categoria": "Remeras",
+  "precio": 7900,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "M",
+    "s": 14
+   },
+   {
+    "t": "L",
+    "s": 20
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Beige",
+   "Rosa",
+   "Celeste",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/6b0d05ef98.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/2de0651214.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/d551817e76.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "blusa-corset-con-botones-y-lazo",
+  "nombre": "Blusa corset con botones y lazo",
+  "detalle": "Talle único · punto suizo",
+  "descripcion": "Blusa con cintura elastizada estilo corset, botones y lazo, en punto suizo. Ancho 42 cm, largo 45 cm, manga 15 cm.",
+  "categoria": "Blusas",
+  "precio": 25000,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 8,
+  "colores": [
+   "Blanco",
+   "Chocolate",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/7ca1d6389c.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/167fce9ab4.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/7bf8e64b5d.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "musculosa-escote-v-con-puntillas",
+  "nombre": "Musculosa escote V con puntillas",
+  "detalle": "Tejido calado",
+  "descripcion": "Musculosa caladita con escote en V y puntillas. Contorno de busto: M de 86 a 89 cm, L de 90 a 93 cm.",
+  "categoria": "Musculosas y tops",
+  "precio": 10500,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "M",
+    "s": 6
+   },
+   {
+    "t": "L",
+    "s": 6
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Negro",
+   "Chocolate"
+  ],
+  "fotos": [
+   {
+    "src": "img/e6fd5f73e6.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/ccdd4a8c53.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/3273e0a4fa.webp",
+    "w": 700,
+    "h": 925,
+    "cubre": 1
+   },
+   {
+    "src": "img/8c14be03ad.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "remera-escote-v-hombros-broderie",
+  "nombre": "Remera escote V hombros broderie",
+  "detalle": "Talle único · algodón y lycra",
+  "descripcion": "Remera de algodón y lycra con escote en V y hombros de broderie. Ancho 45 cm, largo 55 cm.",
+  "categoria": "Remeras",
+  "precio": 14000,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 5,
+  "colores": [
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/bc7f0521ab.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/14063a9449.webp",
+    "w": 700,
+    "h": 927,
+    "cubre": 1
+   },
+   {
+    "src": "img/01bc88ee30.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "blusa-lunares-de-seda",
+  "nombre": "Blusa lunares de seda",
+  "detalle": "Talle único elastizado",
+  "descripcion": "Blusa elastizada de manga princesa con doble volado, en seda estampada. Ancho de 27 a 52 cm (estira), largo 52 cm, manga 35 cm.",
+  "categoria": "Blusas",
+  "precio": 20500,
+  "precioMayor": null,
+  "oferta": 15000,
+  "talles": [],
+  "stock": 7,
+  "colores": [
+   "Blanco con chocolate",
+   "Celeste",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/eba0947694.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/f5df855847.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/dd1cf4c0c2.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "top-bambula-ondas",
+  "nombre": "Top bambula ondas",
+  "detalle": "Talle único · bretel fino",
+  "descripcion": "Top de bambula con textura de ondas y bretel fino. Ancho 35 cm, largo 50 cm.",
+  "categoria": "Musculosas y tops",
+  "precio": 8500,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 4,
+  "colores": [
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/0f273fe29d.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/3238a7b0dc.webp",
+    "w": 699,
+    "h": 980,
+    "cubre": 1
+   },
+   {
+    "src": "img/918a26a6e9.webp",
+    "w": 700,
+    "h": 938,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "top-morley-rib-gold",
+  "nombre": "Top morley rib Gold",
+  "detalle": "Talle único · aplique dorado",
+  "descripcion": "Top de morley rib con aplique dorado en un hombro. Ancho 35 cm, largo 50 cm.",
+  "categoria": "Musculosas y tops",
+  "precio": 11000,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 6,
+  "colores": [
+   "Visón",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/d7f51f543f.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/8f2bf164db.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/18e3280fea.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "blusa-manga-princesa-cey",
+  "nombre": "Blusa manga princesa cey",
+  "detalle": "Talle único elastizado",
+  "descripcion": "Blusa elastizada de manga princesa en tela cey. Ancho de 27 a 52 cm (estira), largo 52 cm, manga 35 cm.",
+  "categoria": "Blusas",
+  "precio": 12000,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 11,
+  "colores": [
+   "Blanco",
+   "Beige",
+   "Amarillo",
+   "Celeste",
+   "Rosa"
+  ],
+  "fotos": [
+   {
+    "src": "img/132ebc694f.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/06f2c4a9a1.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/d4e86e2926.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "top-morley-con-manga-broderie",
+  "nombre": "Top morley con manga broderie",
+  "detalle": "Talle único · morley soft",
+  "descripcion": "Top de morley soft con manga de broderie con volados. Ancho 35 cm, largo 50 cm.",
+  "categoria": "Musculosas y tops",
+  "precio": 12500,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 7,
+  "colores": [
+   "Blanco",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/d2e5a594c8.webp",
+    "w": 580,
+    "h": 980,
+    "cubre": 1
+   },
+   {
+    "src": "img/fbbee753f6.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/2f3f1ddc3a.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "musculosa-cuello-u-con-puntillas",
+  "nombre": "Musculosa cuello U con puntillas",
+  "detalle": "Tejido calado",
+  "descripcion": "Musculosa caladita con escote en U y puntillas. Contorno de busto: M de 86 a 89 cm, L de 90 a 93 cm.",
+  "categoria": "Musculosas y tops",
+  "precio": 12000,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "M",
+    "s": 4
+   },
+   {
+    "t": "L",
+    "s": 5
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/d3110770a5.webp",
+    "w": 700,
+    "h": 938,
+    "cubre": 1
+   },
+   {
+    "src": "img/f824fb3cd4.webp",
+    "w": 700,
+    "h": 938,
+    "cubre": 1
+   },
+   {
+    "src": "img/1f034c81f5.webp",
+    "w": 700,
+    "h": 938,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "remera-rib-con-puntillas",
+  "nombre": "Remera rib con puntillas",
+  "detalle": "Talle único · morley prima",
+  "descripcion": "Remera de morley prima rib con puntillas en el escote. Ancho 40 cm, largo 50 cm, manga 15 cm.",
+  "categoria": "Remeras",
+  "precio": 6900,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 8,
+  "colores": [
+   "Blanco",
+   "Negro",
+   "Chocolate",
+   "Beige"
+  ],
+  "fotos": [
+   {
+    "src": "img/9c72e99396.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/210511761c.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/ba24e0e5d2.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "musculosa-bretel-ancho-con-strass",
+  "nombre": "Musculosa bretel ancho con strass",
+  "detalle": "Talle único · baby rib",
+  "descripcion": "Musculosa de baby rib con strass y bretel ancho, de alta elasticidad. Ancho 35 cm, largo 50 cm.",
+  "categoria": "Musculosas y tops",
+  "precio": 12500,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 9,
+  "colores": [
+   "Blanco",
+   "Chocolate",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/7ecf307cc0.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/55bd22c2b9.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/80a4d2975b.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "musculosa-florcitas-elastizada",
+  "nombre": "Musculosa florcitas elastizada",
+  "detalle": "Talle único elastizado",
+  "descripcion": "Top con elástico largo que se adapta al cuerpo. Ancho de 26 a 58 cm (estira), largo de 50 a 60 cm.",
+  "categoria": "Musculosas y tops",
+  "precio": 13500,
+  "precioMayor": null,
+  "oferta": 10000,
+  "talles": [],
+  "stock": 7,
+  "colores": [
+   "Blanco",
+   "Crema",
+   "Gris",
+   "Azul",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/42961ab4d3.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/f9b0b0a0a5.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/2c34ea4ac1.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "blusa-florcitas-con-lazo",
+  "nombre": "Blusa florcitas con lazo",
+  "detalle": "Bambula arrugada",
+  "descripcion": "Blusa con volados y lazo en la espalda, en bambula arrugada con trama de florcitas.",
+  "categoria": "Blusas",
+  "precio": 13500,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 7,
+  "colores": [
+   "Blanco",
+   "Beige",
+   "Rosa"
+  ],
+  "fotos": [
+   {
+    "src": "img/0debaf0067.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/c826b7bddf.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   },
+   {
+    "src": "img/fee99265d8.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "musculosa-halter-bordada",
+  "nombre": "Musculosa halter bordada",
+  "detalle": "Talle único · algodón",
+  "descripcion": "Musculosa halter con el delantero de algodón bordado y la espalda de algodón y lycra. Ancho 45 cm, largo 55 cm.",
+  "categoria": "Musculosas y tops",
+  "precio": 14000,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 7,
+  "colores": [
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/b2af8c5d85.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/a7524b2125.webp",
+    "w": 700,
+    "h": 875,
+    "cubre": 1
+   },
+   {
+    "src": "img/09372bed5f.webp",
+    "w": 654,
+    "h": 872,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "musculosa-morley-con-puntillas",
+  "nombre": "Musculosa morley con puntillas",
+  "detalle": "Morley rib, corte U",
+  "descripcion": "Musculosa de morley rib con corte en U en el escote y la espalda. Contorno de busto: M de 86 a 89 cm, L de 90 a 93 cm.",
+  "categoria": "Musculosas y tops",
+  "precio": 12500,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "M",
+    "s": 5
+   },
+   {
+    "t": "L",
+    "s": 3
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/3e9aa4b80f.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/89e14121f4.webp",
+    "w": 700,
+    "h": 944,
+    "cubre": 1
+   },
+   {
+    "src": "img/1a09153dac.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "musculosa-bretel-fino-con-encaje",
+  "nombre": "Musculosa bretel fino con encaje",
+  "detalle": "Rib de alta elasticidad",
+  "descripcion": "Musculosa de bretel fino en rib de alta elasticidad, combinada con encaje. Contorno de busto: M de 86 a 89 cm, L de 90 a 93 cm.",
+  "categoria": "Musculosas y tops",
+  "precio": 12000,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "M",
+    "s": 1
+   },
+   {
+    "t": "L",
+    "s": 2
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/7cf83a2e65.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/e162d87115.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/3e62da9669.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "remera-hombros-broderie",
+  "nombre": "Remera hombros broderie",
+  "detalle": "Talle único · morley soft",
+  "descripcion": "Remera sin manga de morley soft con volados de broderie. Ancho 39 cm, largo 51 cm.",
+  "categoria": "Remeras",
+  "precio": 15000,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 5,
+  "colores": [
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/bd816dac4b.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   },
+   {
+    "src": "img/91da5cec5d.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/ebab937f62.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "musculosa-con-broderie-en-el-escote",
+  "nombre": "Musculosa con broderie en el escote",
+  "detalle": "Talle único · crepe arrugado",
+  "descripcion": "Musculosa de bretel fino con broderie en el escote, en crepe arrugado. Ancho 50 cm, largo 60 cm.",
+  "categoria": "Musculosas y tops",
+  "precio": 12500,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 1,
+  "colores": [
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/c8ead568a0.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/911d6acce2.webp",
+    "w": 700,
+    "h": 913,
+    "cubre": 1
+   },
+   {
+    "src": "img/940a7ff3b5.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "musculosa-bambula-lola",
+  "nombre": "Musculosa bambula Lola",
+  "detalle": "Talle único · bretel fino",
+  "descripcion": "Musculosa de bretel fino con aplique de gasa, en crepe arrugado. Ancho 50 cm, largo 60 cm.",
+  "categoria": "Musculosas y tops",
+  "precio": 12500,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 5,
+  "colores": [
+   "Blanco",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/db8799f93b.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/276e832920.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/ea6856ecfc.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "top-tiritas-textura-ondas",
+  "nombre": "Top tiritas textura ondas",
+  "detalle": "Talle único · bambula y morley",
+  "descripcion": "Top de tiritas con el delantero de bambula y la espalda de morley y lycra. Ancho 33 cm, largo 45 cm.",
+  "categoria": "Musculosas y tops",
+  "precio": 6900,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": 0,
+  "colores": [
+   "Chocolate",
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/befdb1849b.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   },
+   {
+    "src": "img/d40f4f8086.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   },
+   {
+    "src": "img/75e07e5049.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ }
+]

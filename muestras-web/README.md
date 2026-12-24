@@ -93,6 +93,11 @@ un proyecto de Vercel con raíz `muestras-web/<proyecto>` y se publica en
 | luz-denim | Luz Jeans (Punta Mogote) | https://luz-denim.vercel.app |
 | pantera-jean | Pantera Jean (Punta Mogote) | https://pantera-jean.vercel.app |
 | ac-kids | AC Kids (Punta Mogote) | https://ac-kids.vercel.app |
+| gogobe | Gogobe (Flores, ropa de mujer por mayor) | https://gogobe.vercel.app |
+| la-nuova-casa | La Nuova Casa (CABA, fábrica de sillones y muebles) | https://la-nuova-casa.vercel.app |
+| sc-muebles | SC Muebles (Ituzaingó, madera y hierro a medida) | https://sc-muebles.vercel.app |
+| lerual-muebles | Lerual (Quilmes, fábrica de muebles) | https://lerual-muebles.vercel.app |
+| burton-mates | Burton (Ciudadela, fábrica de mates y bombillas) | https://burton-mates.vercel.app |
 
 Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cinta
 "Página de muestra" con vencimiento el 16/12/2026 y `noindex` para que Google no
@@ -106,9 +111,13 @@ precios viejos con "Consultá" y arma la página con uno de nueve estilos según
 Vencen el 15/01/2027. Nacen sin precios y el negocio los carga en su planilla. Cómo sumar
 puestos: `prospeccion/METODO.md`.
 
+Las fábricas y los mayoristas que ya tenían una página gratis (Wix) se arman con
+`_generador/negocios.py`: un archivo por negocio en `_generador/negocios/`, con sus textos, sus
+fotos, sus precios y sus condiciones de venta, tal como los publica. Vencen el 15/01/2027.
+
 ## La planilla de cada negocio (24/12/2026)
 
-Las 78 de Punta Mogote y las seis perfumerías tienen su planilla en `/gestion`: el negocio
+Las 78 de Punta Mogote, las seis perfumerías y las de `_generador/negocios/` tienen su planilla en `/gestion`: el negocio
 cambia precios, stock, fotos y productos desde el celular y se ve al instante en su página.
 Los clientes eligen talle y cantidad y mandan el pedido por WhatsApp. Cómo está hecha y cómo
 se da de alta una página nueva: `_planilla/README.md`. Laurita, Kamilyes, Jazmín, L'U y Artu se

@@ -1,7 +1,7 @@
 // Planilla de productos: lista, cambio rápido de precio y de stock, ficha con fotos, y ajustes.
 import {
   MAX, agotado, claveFoto, conCartel, escapar, fechaCorta, hoy, leerColores, leerNumero, leerTalles, miles, normalizar,
-  ofertaVigente, paraTienda, pesos, quedan, redondear, seCuenta, srcFoto, textoTalles,
+  leerMedidas, ofertaVigente, palabras, paraTienda, pesos, quedan, redondear, seCuenta, srcFoto, textoTalles,
 } from './comun.js';
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -18,6 +18,7 @@ const memoria = {
   sacar(k) { try { localStorage.removeItem(k); } catch { /* sin memoria */ } },
 };
 const e = { clave: '', negocio: {}, productos: [], ajustes: {}, revision: 0, deshacer: null, filtro: '', busca: '', categoria: '', ver: DE_A, vencida: false };
+const pal = () => palabras(e.negocio.medida);
 
 /* ---------- Pedidos al servidor ---------- */
 class ErrorApi extends Error {
@@ -171,7 +172,7 @@ function estadoStock(p) {
   const n = quedan(p);
   const faltan = p.talles.filter(t => t.s === 0);
   if (n != null) return [n <= 3 ? 'poco' : 'hay', n === 1 ? 'Queda 1' : `Quedan ${miles(n)}`];
-  if (faltan.length) return ['poco', faltan.length === 1 ? `Falta el ${faltan[0].t}` : `Faltan ${faltan.length} talles`];
+  if (faltan.length) return ['poco', faltan.length === 1 ? `Falta ${pal().el} ${faltan[0].t}` : `Faltan ${faltan.length} ${pal().varios}`];
   return ['hay', 'Hay stock'];
 }
 
@@ -183,7 +184,7 @@ function visibles() {
 
 function fila(p) {
   const foto = p.fotos[0]; const oferta = ofertaVigente(p); const [clase, stock] = estadoStock(p); const nombre = escapar(p.nombre);
-  const datos = [p.detalle, textoTalles(p.talles)].filter(Boolean).join(' · ');
+  const datos = [p.detalle, textoTalles(p.talles, e.negocio.medida)].filter(Boolean).join(' · ');
   const precio = p.precio == null ? 'Poner precio' : oferta ? `${pesos(p.oferta)}<s>${pesos(p.precio)}</s>` : pesos(p.precio);
   const imagen = foto ? conCartel(foto, paraTienda(p), `<img src="${escapar(srcFoto(foto))}" alt="" width="${foto.w || 420}" height="${foto.h || 360}" loading="lazy" decoding="async">`) : 'Sin foto';
   return `<li class="fila${p.activo ? '' : ' oculta'}" data-id="${escapar(p.id)}">
@@ -279,15 +280,15 @@ function editorStock(caja, datos, alCambiar = () => {}) {
     let cuerpo;
     if (modo === 'hay' && talles.length) {
       const nada = talles.every(t => t.s === 0);
-      cuerpo = `<p class="ayuda">Tocá el talle que se terminó. Tocalo de nuevo cuando entre.</p>
-        <div class="talles">${talles.map((t, i) => `<button type="button" class="talle" data-talle="${i}" aria-pressed="${t.s !== 0}" aria-label="Talle ${escapar(t.t)}: ${t.s === 0 ? 'no hay' : 'hay'}">${escapar(t.t)}</button>`).join('')}</div>
-        <button type="button" class="enlace" data-todos="${nada ? 'hay' : 'no'}">${nada ? 'Hay de todos los talles' : 'Se terminaron todos'}</button>`;
+      cuerpo = `<p class="ayuda">${e.negocio.medida ? 'Tocá la medida que se terminó. Tocala de nuevo cuando entre.' : 'Tocá el talle que se terminó. Tocalo de nuevo cuando entre.'}</p>
+        <div class="talles">${talles.map((t, i) => `<button type="button" class="talle" data-talle="${i}" aria-pressed="${t.s !== 0}" aria-label="${pal().Uno} ${escapar(t.t)}: ${t.s === 0 ? 'no hay' : 'hay'}">${escapar(t.t)}</button>`).join('')}</div>
+        <button type="button" class="enlace" data-todos="${nada ? 'hay' : 'no'}">${nada ? `Hay de ${pal().todos}` : e.negocio.medida ? 'Se terminaron todas' : 'Se terminaron todos'}</button>`;
     } else if (modo === 'hay') {
       cuerpo = `<div class="dos-toques"><button type="button" class="si" data-hay="1" aria-pressed="${datos.stock !== 0}">Hay</button><button type="button" class="no" data-hay="0" aria-pressed="${datos.stock === 0}">Se terminó</button></div>`;
     } else {
-      cuerpo = `<ul class="contar">${talles.length ? talles.map((t, i) => `<li><label for="stock-${i}">${t.t === 'Único' ? 'Talle único' : `Talle ${escapar(t.t)}`}</label>${paso('talle ' + t.t, t.s, i)}</li>`).join('')
+      cuerpo = `<ul class="contar">${talles.length ? talles.map((t, i) => `<li><label for="stock-${i}">${t.t === 'Único' ? 'Talle único' : `${pal().Uno} ${escapar(t.t)}`}</label>${paso(`${pal().uno} ${t.t}`, t.s, i)}</li>`).join('')
         : `<li><label for="stock-0">Quedan</label>${paso('este producto', datos.stock, 0)}</li>`}</ul>
-        <p class="ayuda">Con 0 figura agotado. ${talles.length ? 'Los que dejes vacíos figuran' : 'Si lo dejás vacío, figura'} como que hay.</p>`;
+        <p class="ayuda">Con 0 figura agotado. ${talles.length ? (e.negocio.medida ? 'Las que dejes vacías figuran' : 'Los que dejes vacíos figuran') : 'Si lo dejás vacío, figura'} como que hay.</p>`;
     }
     caja.innerHTML = partes + cuerpo;
   };
@@ -328,7 +329,7 @@ function hojaStock(p) {
   const datos = copiaStock(p);
   const d = abrirHoja({
     titulo: p.nombre,
-    cuerpo: `<div class="bloque" id="editor"></div>${p.talles.length ? '' : '<button type="button" class="enlace" data-talles>Cargar los talles de este producto</button>'}<p class="error" data-error role="alert"></p>`,
+    cuerpo: `<div class="bloque" id="editor"></div>${p.talles.length ? '' : `<button type="button" class="enlace" data-talles>Cargar ${e.negocio.medida ? 'las medidas' : 'los talles'} de este producto</button>`}<p class="error" data-error role="alert"></p>`,
     pie: '<button type="submit" class="btn btn-prim">Guardar stock</button>',
   });
   editorStock($('#editor', d), datos);
@@ -387,7 +388,7 @@ function hojaFicha(producto, borrador) {
   let v = borrador ? borrador.v : producto ? producto.v : null;
   let tocado = !!borrador; let guardado = false; let subiendo = 0;
   const esCalzado = /número/.test(e.negocio.consulta || '');
-  const atajos = ATAJOS[esCalzado ? 'numeros' : 'talles'];
+  const { medida } = e.negocio; const atajos = medida ? [] : ATAJOS[esCalzado ? 'numeros' : 'talles'];
   const categorias = [...new Set(e.productos.map(p => p.categoria).filter(Boolean))];
   const ofertaP = { oferta: f.oferta, ofertaDesde: f.ofertaDesde, ofertaHasta: f.ofertaHasta };
 
@@ -396,14 +397,14 @@ function hojaFicha(producto, borrador) {
     clase: 'ficha',
     cuerpo: `<div class="bloque"><h3 class="titulo-campo">Fotos <small>(hasta ${MAX.fotos})</small></h3><div class="fotos" id="fotos"></div><p class="error" id="error-foto" role="alert"></p></div>
       <label class="campo">Nombre<input name="nombre" maxlength="${MAX.nombre}" value="${escapar(f.nombre)}" placeholder="${esCalzado ? 'Ej.: Zapatillas urbanas' : 'Ej.: Jean mom'}" autocapitalize="sentences"></label>
-      <label class="campo"><span>Detalle <small>(una línea)</small></span><input name="detalle" maxlength="${MAX.detalle}" value="${escapar(f.detalle)}" placeholder="${esCalzado ? 'Ej.: Negras, con cordones' : 'Ej.: Tiro alto, azul clásico'}" autocapitalize="sentences"></label>
+      <label class="campo"><span>Detalle <small>(una línea)</small></span><input name="detalle" maxlength="${MAX.detalle}" value="${escapar(f.detalle)}" placeholder="${medida ? 'Ej.: Madera de paraíso, lustre natural' : esCalzado ? 'Ej.: Negras, con cordones' : 'Ej.: Tiro alto, azul clásico'}" autocapitalize="sentences"></label>
       <div class="dos"><label class="campo">Precio ${plata('precio', f.precio)}</label><label class="campo">Por mayor ${plata('precioMayor', f.precioMayor, 'placeholder="Opcional"')}</label></div>
       ${camposOferta(ofertaP)}
-      <div class="bloque"><h3 class="titulo-campo">Talles</h3><div class="fichas" id="talles"></div>
-        <div class="sumar"><input id="talle-nuevo" maxlength="80" placeholder="Ej.: ${esCalzado ? '35 al 40' : 'S al XL, o 38, 40, 42'}" aria-label="Agregar talles" autocapitalize="characters" enterkeyhint="done"><button type="button" class="btn btn-linea" id="sumar-talle">Agregar</button></div>
+      <div class="bloque"><h3 class="titulo-campo">${pal().Varios}</h3><div class="fichas" id="talles"></div>
+        <div class="sumar"><input id="talle-nuevo" maxlength="80" placeholder="Ej.: ${medida ? '1,20 x 0,80; 1,40 x 0,80' : esCalzado ? '35 al 40' : 'S al XL, o 38, 40, 42'}" aria-label="Agregar ${pal().varios}" autocapitalize="${medida ? 'none' : 'characters'}" enterkeyhint="done"><button type="button" class="btn btn-linea" id="sumar-talle">Agregar</button></div>
         <div class="fichas" id="atajos">${atajos.map(a => `<button type="button" class="atajo" data-atajo="${a}">${a}${a === '36 al 46' ? ' (pares)' : ''}</button>`).join('')}</div></div>
       <div class="bloque"><h3 class="titulo-campo">Stock</h3><div class="bloque" id="editor"></div></div>
-      <label class="campo"><span>Colores <small>(separados con comas)</small></span><input name="colores" maxlength="500" value="${escapar(f.colores.join(', '))}" placeholder="Ej.: negro, blanco, beige"></label>
+      <label class="campo"><span>${medida ? 'Colores o terminaciones' : 'Colores'} <small>(separados con comas)</small></span><input name="colores" maxlength="500" value="${escapar(f.colores.join(', '))}" placeholder="${medida ? 'Ej.: natural, nogal, blanco' : 'Ej.: negro, blanco, beige'}"></label>
       <label class="campo"><span>Categoría <small>(opcional)</small></span><input name="categoria" maxlength="${MAX.categoria}" list="categorias" value="${escapar(f.categoria)}" placeholder="${esCalzado ? 'Ej.: Botas' : 'Ej.: Pantalones'}"></label>
       <datalist id="categorias">${categorias.map(c => `<option value="${escapar(c)}">`).join('')}</datalist>
       <label class="campo"><span>Descripción <small>(opcional)</small></span><textarea name="descripcion" maxlength="${MAX.descripcion}" rows="4" placeholder="Tela, medidas, cómo calza…">${escapar(f.descripcion)}</textarea></label>
@@ -433,12 +434,12 @@ function hojaFicha(producto, borrador) {
 
   const stock = editorStock($('#editor', d), f, anotar);
   const pintarTalles = () => {
-    $('#talles', d).innerHTML = f.talles.map((t, i) => `<span class="quitable">${escapar(t.t)}<button type="button" data-sacar="${i}" aria-label="Quitar el talle ${escapar(t.t)}">${EQUIS}</button></span>`).join('');
+    $('#talles', d).innerHTML = f.talles.map((t, i) => `<span class="quitable">${escapar(t.t)}<button type="button" data-sacar="${i}" aria-label="Quitar ${pal().el} ${pal().uno} ${escapar(t.t)}">${EQUIS}</button></span>`).join('');
     $('#talles', d).hidden = !f.talles.length; $('#atajos', d).hidden = f.talles.length > 0;
     stock.pintar();
   };
   const sumarTalles = (texto, dos) => {
-    const nuevos = leerTalles(texto, dos).filter(t => !f.talles.some(x => normalizar(x.t) === normalizar(t)));
+    const nuevos = (medida ? leerMedidas(texto) : leerTalles(texto, dos)).filter(t => !f.talles.some(x => normalizar(x.t) === normalizar(t)));
     if (!nuevos.length) return;
     if (!f.talles.length) f.stock = null;
     f.talles.push(...nuevos.map(t => ({ t, s: null })));
@@ -535,7 +536,7 @@ function hojaMas() {
     cuerpo: `<ul class="opciones">
       ${e.deshacer ? op('deshacer', 'Deshacer lo último', e.deshacer) : ''}
       ${conPrecio ? op('precios', 'Cambiar todos los precios', 'Subí o bajá por porcentaje, de una sola vez') : ''}
-      ${op('ajustes', e.negocio.promos ? 'Promos, venta por mayor y aviso' : 'Venta por mayor y aviso', e.negocio.promos ? 'Cuánto sale llevando 2 o 3, y un cartel para tu página' : 'Desde cuántas unidades, y un cartel para tu página')}
+      ${op('ajustes', e.negocio.promos ? 'Promos, venta por mayor y aviso' : e.negocio.surtido ? 'Venta por mayor y aviso' : 'Venta por mayor, mínimo y aviso', e.negocio.promos ? 'Cuánto sale llevando 2 o 3, y un cartel para tu página' : `Desde cuántas unidades${e.negocio.surtido ? '' : ', compra mínima'} y un cartel para tu página`)}
       ${op('compartir', 'Compartir mi página', 'Para mandársela a tus clientes')}
       ${op('inicio', 'Poner la planilla en el inicio', 'Para abrirla como una aplicación')}
       ${op('privado', 'Copiar mi link privado', 'Para entrar desde otro celular o la computadora')}
@@ -583,9 +584,9 @@ function hojaPrecios() {
 }
 
 function hojaAjustes() {
-  const a = e.ajustes; const conPromos = !!e.negocio.promos;
+  const a = e.ajustes; const conPromos = !!e.negocio.promos; const conMinimo = !conPromos && !e.negocio.surtido;
   const d = abrirHoja({
-    titulo: conPromos ? 'Promos, venta por mayor y aviso' : 'Venta por mayor y aviso',
+    titulo: conPromos ? 'Promos, venta por mayor y aviso' : conMinimo ? 'Venta por mayor, mínimo y aviso' : 'Venta por mayor y aviso',
     cuerpo: `${conPromos ? `<fieldset class="bloque"><legend class="titulo-campo">Promos por cantidad</legend>
       ${[0, 1, 2].map(i => `<div class="promo"><label>Llevando<input name="cant${i}" inputmode="numeric" maxlength="2" value="${a.promos?.[i]?.[0] ?? ''}"></label><label>pagás${plata('pago' + i, a.promos?.[i]?.[1])}</label></div>`).join('')}
       <p class="ayuda">Se pueden combinar productos distintos. Dejá en blanco la que no uses.</p></fieldset>` : ''}
@@ -593,6 +594,8 @@ function hojaAjustes() {
       <div class="bloque"${e.negocio.surtido ? ' hidden' : ''}><label class="radio"><input type="radio" name="mayorComo" value="surtido"${a.mayorComo !== 'modelo' ? ' checked' : ''}>Surtido: suma modelos distintos</label>
       <label class="radio"><input type="radio" name="mayorComo" value="modelo"${a.mayorComo === 'modelo' ? ' checked' : ''}>Todas del mismo modelo</label></div>
       <p class="ayuda">Cuando el pedido llega a esa cantidad${e.negocio.surtido ? ', aunque sean productos distintos' : ''}, la página cobra el precio por mayor de los productos que lo tengan cargado.</p>
+      ${conMinimo ? `<label class="campo"><span>Compra mínima <small>(opcional)</small></span>${plata('minimo', a.minimo)}</label>
+      <p class="ayuda">Si la cargás, tu página le avisa al cliente cuánto le falta para llegar.</p>` : ''}
       <label class="campo"><span>Aviso para tu página <small>(opcional)</small></span><input name="aviso" maxlength="${MAX.aviso}" value="${escapar(a.aviso || '')}" placeholder="Ej.: El lunes entra mercadería nueva" autocapitalize="sentences"></label>
       <p class="error" data-error role="alert"></p>`,
     pie: '<button type="submit" class="btn btn-prim">Guardar</button>',
@@ -600,7 +603,9 @@ function hojaAjustes() {
   d.addEventListener('submit', async () => {
     const texto = $('[name=mayorDesde]', d).value.trim(); const n = leerNumero(texto);
     if (texto && (!n || n < 2 || n > 999)) return marcarError(d, 'Poné un número desde 2, o dejalo vacío.', 'mayorDesde');
-    const ajustes = { mayorDesde: n, mayorComo: $('[name=mayorComo]:checked', d).value, aviso: $('[name=aviso]', d).value };
+    const minimo = conMinimo ? leerNumero($('[name=minimo]', d).value) : null;
+    if (minimo === undefined || minimo === 0) return marcarError(d, 'Escribí la compra mínima en pesos, o dejala vacía.', 'minimo');
+    const ajustes = { mayorDesde: n, mayorComo: $('[name=mayorComo]:checked', d).value, aviso: $('[name=aviso]', d).value, minimo };
     if (conPromos) {
       ajustes.promos = [];
       for (const i of [0, 1, 2]) {
@@ -651,7 +656,7 @@ function hojaInicio() {
 
 function descargar() {
   const celda = v => { let t = String(v ?? '').replace(/\r?\n/g, ' '); if (/^[=+\-@\t]/.test(t)) t = "'" + t; return /[;"]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t; };
-  const filas = [['Nombre', 'Detalle', 'Categoría', 'Precio', 'Precio por mayor', 'Precio de oferta', 'Talles', 'Stock', 'Colores', 'Se muestra', 'Descripción'],
+  const filas = [['Nombre', 'Detalle', 'Categoría', 'Precio', 'Precio por mayor', 'Precio de oferta', pal().Varios, 'Stock', 'Colores', 'Se muestra', 'Descripción'],
     ...e.productos.map(p => [p.nombre, p.detalle, p.categoria, p.precio, p.precioMayor, p.oferta == null ? '' : `${p.oferta}${p.ofertaHasta ? ` (hasta el ${fechaCorta(p.ofertaHasta)})` : ''}`,
       p.talles.map(t => t.t + (t.s === 0 ? ' (no hay)' : t.s ? ` (${t.s})` : '')).join(', '), estadoStock(p)[1], p.colores.join(', '), p.activo ? 'Sí' : 'No', p.descripcion])];
   const a = document.createElement('a');

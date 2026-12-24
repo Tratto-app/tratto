@@ -25,11 +25,16 @@ está en `/mis-paginas` del servicio y se abre solo con la clave maestra.
 | `src/index.js`, `src/catalogo.js` | El servicio: guardar, validar, deshacer, fotos |
 | `conexion-perfumerias.js`, `paginas-a-mano.json` | Las seis perfumerías con tienda propia, conectadas a la planilla |
 
+Las páginas de `_generador/negocios/` pueden pedir tres cosas más: `medida` (la planilla y la tienda hablan de medidas
+en vez de talles), `modo: "consulta"` (el cliente arma una consulta de precio en vez de un pedido) y `opcion` (cómo se
+llama lo que se elige además de la medida, por ejemplo «Terminación»). La compra mínima la carga el negocio en su
+planilla, junto con la venta por mayor y el aviso.
+
 ## Claves
 
 La clave maestra **no está en este proyecto** (es público) ni se escribe en ningún lado que se suba. `wrangler.toml` tiene
 solo su huella. La clave de cada negocio sale de la maestra y de su nombre corto. Para anular un link privado, subile
-`"clave_version": 2` al negocio en `_generador/puestos.json` y volvé a darlo de alta.
+`"clave_version": 2` al negocio en `_generador/puestos.json` (o en su archivo de `_generador/negocios/`) y volvé a darlo de alta.
 
 ## Cómo se usa
 

@@ -23,7 +23,8 @@ async function claveDe(n, llave) {
   return btoa(String.fromCharCode(...new Uint8Array(firma))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 }
 const wa = (n, texto) => `https://wa.me/${n.wa}?text=${encodeURIComponent(texto)}`;
-const saludo = n => `Hola! ¿Cómo va? ${n.lugar && /Punta Mogote/.test(n.lugar) ? 'Vi su página en el catálogo de Punta Mogote y les' : 'Les'} armé una página web de muestra, gratis: ${n.url} Tiene sus fotos y sus clientes pueden armar el pedido y mandárselo por WhatsApp. También viene con una planilla para que ustedes cambien precios y stock desde el celular. Si les gusta, la dejo lista con lo que quieran cambiar.`;
+// Los de origen «web» ya tienen una página gratis (Wix y parecidas): se les ofrece una mejor con lo que publican ahí.
+const saludo = n => (n.origen === 'web' ? `Hola! ¿Cómo va? Vi la página de ${n.nombre} y les armé una nueva de muestra, gratis: ${n.url} Tiene sus fotos y sus productos, y sus clientes les mandan el pedido o la consulta por WhatsApp. También viene con una planilla para que ustedes cambien precios, stock y fotos desde el celular. Si les gusta, la dejo lista con lo que quieran cambiar.` : `Hola! ¿Cómo va? ${n.lugar && /Punta Mogote/.test(n.lugar) ? 'Vi su página en el catálogo de Punta Mogote y les' : 'Les'} armé una página web de muestra, gratis: ${n.url} Tiene sus fotos y sus clientes pueden armar el pedido y mandárselo por WhatsApp. También viene con una planilla para que ustedes cambien precios y stock desde el celular. Si les gusta, la dejo lista con lo que quieran cambiar.`);
 const mensajePlanilla = n => `Este es el link para manejar sus productos desde el celular: ${n.planilla} Ahí cambian precios, stock, talles y fotos, y suben productos nuevos. Se ve al instante en la página. Guárdenlo, que es solo de ustedes.`;
 const hace = f => { const d = Math.floor((Date.now() - new Date(f)) / 86400000); return d < 1 ? 'hoy' : d === 1 ? 'ayer' : `hace ${d} días`; };
 

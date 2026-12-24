@@ -563,3 +563,9 @@ pm: Merce Importados (camperas, buzos y cargos de hombre, talles del S al 3XL, P
 pm: Luz Jeans (jeans, Punta Mogote, pasillo 9, puesto 80, planta baja; @luzdenim en TikTok (en el catálogo de mayo, luz.jeans); catálogos de mayo, octubre y noviembre; muestra https://luz-denim.vercel.app) · 5491130997740
 pm: Pantera Jean (jeans, Punta Mogote, pasillo 10, puesto 92, planta baja; catálogos de mayo, octubre y noviembre; muestra https://pantera-jean.vercel.app) · 5491162560337
 pm: AC Kids (ropa infantil, Punta Mogote, pasillo 8, puesto 133, planta baja; a_c_kids en TikTok según el catálogo de mayo; muestra https://ac-kids.vercel.app) · 5491131226176
+# 24/12/2026, octava tanda (fábricas y mayoristas que tenían una página gratis de Wix; se entregan con su página de muestra)
+web: Gogobe (ropa de mujer por mayor, Av. Avellaneda 3671, Flores; muestra https://gogobe.vercel.app) · 5491170631016
+web: La Nuova Casa (fábrica de sillones y muebles, Gavilán 1616, CABA; @muebleslanuovacasa en IG y TikTok; es el teléfono del local con WhatsApp; muestra https://la-nuova-casa.vercel.app) · 541144132258
+web: SC Muebles (muebles de madera y hierro, Ituzaingó; @scmuebles en IG; tenía una Tiendanube, está suspendida; muestra https://sc-muebles.vercel.app) · 5491164880580
+web: Lerual (fábrica de muebles, La Rioja 1887, Quilmes; @lerual.distincionenmuebles en IG; compró lerual.com.ar y solo tiene un cartel de "Estamos preparando algo"; muestra https://lerual-muebles.vercel.app) · 5491164677678
+web: Burton (fábrica de mates y bombillas, Ciudadela; @burtonfabricadematesybombillas en IG; muestra https://burton-mates.vercel.app) · 5491137787085

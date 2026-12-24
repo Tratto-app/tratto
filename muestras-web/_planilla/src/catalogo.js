@@ -111,6 +111,8 @@ export function limpiarAjustes(e) {
     mayorComo: e && e.mayorComo === 'modelo' ? 'modelo' : 'surtido',
     aviso: linea(e && e.aviso, MAX.aviso),
   };
+  const minimo = entero(e && e.minimo, MAX.precio, 'minimo', 'la compra mínima', 1);
+  if (minimo != null) r.minimo = minimo;
   // Promos «2 por $35.000»: solo las tienen los negocios que ya venden así.
   if (e && Array.isArray(e.promos)) {
     const promos = new Map();

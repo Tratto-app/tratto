@@ -169,6 +169,31 @@ la misma lista) y quedate con los puestos que no figuran en el del mes.
   agosto: si la web sigue con la página de espera, la persona los baja desde el celular y los sube
   al chat o a Drive, y se arman igual (`catalogo-pm.py` y `generar.py`).
 
+## Fábricas y mayoristas con una página gratis (24/12/2026)
+
+Negocios que ya se hicieron una página gratis en Wix (`<usuario>.wixsite.com`) o Google Sites. Ya
+saben que la necesitan, la que tienen suele ser floja y trae sus fotos, sus productos y su WhatsApp,
+así que la muestra sale completa.
+
+1. **Buscar** en `wixsite.com` y `sites.google.com` por rubro y zona ("fábrica de muebles a medida
+   Quilmes WhatsApp", "ropa de mujer por mayor Flores"). `python3 -I paginas-gratis.py <carpeta> <url…>`
+   las lee y resume: última vez que la tocaron, WhatsApp, zona, fotos y productos. En Wix la fecha que
+   vale es la de las páginas; la de los productos cambia sola.
+2. **Antes de armar nada, ver si ya tiene otra página.** `revisar-web.sh` con todas las formas de su
+   nombre (gogobe, gogobeindumentaria, gogobemayorista) y mirar si `<nombre>.vercel.app` ya está
+   ocupada. El 24/12 se armaron dos muestras de más por mirarlo al final: Distribuidora EyC ya tenía
+   página nueva y Borgia vende por Tiendanube.
+   Suma puntos un dominio comprado con un cartel de "Estamos preparando algo" (Lerual) o una tienda
+   suspendida con su nombre (SC Muebles).
+3. **Cruzar** el número con las listas, como siempre.
+4. **Armar la muestra:** un archivo en `_generador/negocios/<nombre>.json` y después `negocios.py`,
+   `og.cjs` y `_planilla/scripts/alta.py`. Solo va lo que el negocio dice en su página: nada de
+   reseñas, plazos ni precios inventados. Afuera las fotos con marcas o personajes ajenos, los nombres
+   de vendedores y los mails con el nombre de una persona. Si una foto no baja (error 403), se saltea.
+5. Descartado como fuente: Pedix. Sus condiciones prohíben usar lo que publican sus tiendas sin permiso.
+
+Primera tanda (24/12/2026): Gogobe, La Nuova Casa, SC Muebles, Lerual y Burton. Anotar acá cuántos sirvieron.
+
 ## Mayoristas de Flores en Google Maps (21/12/2026)
 
 De 98 fichas de mayoristas de ropa, jeans y calzado de Flores, casi todos tienen web

@@ -1,0 +1,1867 @@
+[
+ {
+  "id": "sillon-grecia",
+  "nombre": "Sillón Grecia",
+  "detalle": "Respaldo con botones, patas inclinadas",
+  "descripcion": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+  "categoria": "Sillones",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/a77ad86476.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/2defa2d12b.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/a969c6e763.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sillon-manhattan",
+  "nombre": "Sillón Manhattan",
+  "detalle": "Apoyabrazos redondeados",
+  "descripcion": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+  "categoria": "Sillones",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/662bc110c4.webp",
+    "w": 700,
+    "h": 470,
+    "cubre": 1
+   },
+   {
+    "src": "img/140c9a04e8.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/2117521c47.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "rinconero-black",
+  "nombre": "Rinconero Black",
+  "detalle": "Esquinero con respaldo de almohadones",
+  "descripcion": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+  "categoria": "Sillones",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/5536616f61.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/8e85fefdda.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/86a5703f73.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sillon-vintage",
+  "nombre": "Sillón Vintage",
+  "detalle": "Respaldo con botones, patas de madera",
+  "descripcion": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+  "categoria": "Sillones",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/224022ec8a.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/f19de4ecf7.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/7e5c678890.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sillon-liberty",
+  "nombre": "Sillón Liberty",
+  "detalle": "Asiento con costuras y tapizado a elección",
+  "descripcion": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+  "categoria": "Sillones",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ad69478e32.webp",
+    "w": 700,
+    "h": 483,
+    "cubre": 1
+   },
+   {
+    "src": "img/fbca4378e0.webp",
+    "w": 552,
+    "h": 980,
+    "cubre": 1
+   },
+   {
+    "src": "img/ac5b85bd40.webp",
+    "w": 552,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sillon-glam",
+  "nombre": "Sillón Glam",
+  "detalle": "Respaldo y asiento con costuras",
+  "descripcion": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+  "categoria": "Sillones",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/acd53b345d.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/14b842f233.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/93d32d9e9a.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sillon-cama-irlanda",
+  "nombre": "Sillón Cama Irlanda",
+  "detalle": "Con cama que sale de abajo",
+  "descripcion": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+  "categoria": "Sillones",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/1974f3f071.webp",
+    "w": 700,
+    "h": 530,
+    "cubre": 1
+   },
+   {
+    "src": "img/41e76d9af0.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/05a2c44001.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sillon-denver",
+  "nombre": "Sillón Denver",
+  "detalle": "Apoyabrazos con almohadón",
+  "descripcion": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+  "categoria": "Sillones",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d3a3b1eff5.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/da5685741f.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/abc52e74f6.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sillon-amira-y-amira-carro",
+  "nombre": "Sillón Amira y Amira Carro",
+  "detalle": "También con carro",
+  "descripcion": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+  "categoria": "Sillones",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/3be628c851.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/ddd9ba4d72.webp",
+    "w": 700,
+    "h": 875,
+    "cubre": 1
+   },
+   {
+    "src": "img/997896b012.webp",
+    "w": 700,
+    "h": 875,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sillon-cubo",
+  "nombre": "Sillón Cubo",
+  "detalle": "Líneas rectas, apoyabrazos anchos",
+  "descripcion": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+  "categoria": "Sillones",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ae967dff38.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/952ded1ed1.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/68e6e330ef.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sillon-livorno",
+  "nombre": "Sillón Livorno",
+  "detalle": "Respaldo con botones",
+  "descripcion": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+  "categoria": "Sillones",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/95dc16c2cb.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/1162802de2.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/b5655b6245.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sillon-retro",
+  "nombre": "Sillón Retro",
+  "detalle": "Respaldo y asiento con botones",
+  "descripcion": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+  "categoria": "Sillones",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/58e23ed330.webp",
+    "w": 700,
+    "h": 519,
+    "cubre": 1
+   },
+   {
+    "src": "img/c5bf0df0af.webp",
+    "w": 700,
+    "h": 841,
+    "cubre": 1
+   },
+   {
+    "src": "img/1de78e469b.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sillon-lily",
+  "nombre": "Sillón Lily",
+  "detalle": "Apoyabrazos finos, asiento amplio",
+  "descripcion": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+  "categoria": "Sillones",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2c009d456a.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/7ac38a76de.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/1d790b9a2e.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "rinconero-reversible",
+  "nombre": "Rinconero Reversible",
+  "detalle": "El puff va del lado que quieras",
+  "descripcion": "Se hace en la medida, la tela y el color que elijas. Asiento con placa Super Soft de 28 kg de densidad y 4 años de garantía en la estructura.",
+  "categoria": "Sillones",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/9a957d7586.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/f1123f6e5d.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/eeb97d1801.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/8e20cf463c.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-vintage-rectangular",
+  "nombre": "Mesa Vintage rectangular",
+  "detalle": "Paraíso, patas inclinadas",
+  "descripcion": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos.",
+  "categoria": "Mesas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "1,20 x 0,80 m",
+    "s": null
+   },
+   {
+    "t": "1,40 x 0,80 m",
+    "s": null
+   },
+   {
+    "t": "1,60 x 0,90 m",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Toda en madera",
+   "Tapa laqueada en blanco",
+   "Lustre negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/394cff0a6c.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/8cf6185df6.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/a95bd75c1e.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/927164c772.webp",
+    "w": 700,
+    "h": 936,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-vintage-redonda",
+  "nombre": "Mesa Vintage redonda",
+  "detalle": "Paraíso, patas inclinadas",
+  "descripcion": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos.",
+  "categoria": "Mesas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "1,10 m",
+    "s": null
+   },
+   {
+    "t": "1,20 m",
+    "s": null
+   },
+   {
+    "t": "1,30 m",
+    "s": null
+   },
+   {
+    "t": "1,40 m",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Toda en madera",
+   "Tapa laqueada en blanco",
+   "Lustre negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/870b8f70f9.webp",
+    "w": 700,
+    "h": 575,
+    "cubre": 1
+   },
+   {
+    "src": "img/e3355ef8b8.webp",
+    "w": 700,
+    "h": 876,
+    "cubre": 1
+   },
+   {
+    "src": "img/07dbf53f33.webp",
+    "w": 700,
+    "h": 667,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-vintage-cuadrada",
+  "nombre": "Mesa Vintage cuadrada",
+  "detalle": "Paraíso, patas inclinadas",
+  "descripcion": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos.",
+  "categoria": "Mesas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "1,10 m",
+    "s": null
+   },
+   {
+    "t": "1,20 m",
+    "s": null
+   },
+   {
+    "t": "1,30 m",
+    "s": null
+   },
+   {
+    "t": "1,40 m",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Toda en madera",
+   "Tapa laqueada en blanco",
+   "Lustre negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/fcdff8dd32.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/729279db43.webp",
+    "w": 700,
+    "h": 738,
+    "cubre": 1
+   },
+   {
+    "src": "img/608f49698b.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/80256338cb.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-patas-planas",
+  "nombre": "Mesa patas planas",
+  "detalle": "Paraíso, patas rectas",
+  "descripcion": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos.",
+  "categoria": "Mesas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "1,40 x 0,80 m",
+    "s": null
+   },
+   {
+    "t": "1,60 x 0,90 m",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Toda en madera",
+   "Tapa laqueada en blanco",
+   "Lustre negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/e0b8e4375f.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/97b74de8d8.webp",
+    "w": 700,
+    "h": 853,
+    "cubre": 1
+   },
+   {
+    "src": "img/b8c075d32f.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-fija-barra-o-escritorio",
+  "nombre": "Mesa fija, barra o escritorio",
+  "detalle": "Con la altura que necesites",
+  "descripcion": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos. La altura se hace a pedido: sirve de mesa, de barra o de escritorio.",
+  "categoria": "Mesas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "1,10 x 0,65 m",
+    "s": null
+   },
+   {
+    "t": "1,20 x 0,80 m",
+    "s": null
+   },
+   {
+    "t": "1,40 x 0,80 m",
+    "s": null
+   },
+   {
+    "t": "1,60 x 0,90 m",
+    "s": null
+   },
+   {
+    "t": "1,40 x 1,40 m",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Toda en madera",
+   "Tapa laqueada en blanco",
+   "Lustre negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/5396a11f54.webp",
+    "w": 700,
+    "h": 586,
+    "cubre": 1
+   },
+   {
+    "src": "img/aedb1532d0.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/90d5f097df.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-extensible-rectangular",
+  "nombre": "Mesa extensible rectangular",
+  "detalle": "Suma 40 cm cuando la abrís",
+  "descripcion": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos.",
+  "categoria": "Mesas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "1,20 x 0,80 m (abre a 1,60)",
+    "s": null
+   },
+   {
+    "t": "1,40 x 0,80 m (abre a 1,80)",
+    "s": null
+   },
+   {
+    "t": "1,60 x 0,90 m (abre a 2,00)",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Toda en madera",
+   "Tapa laqueada en blanco",
+   "Lustre negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/79dd53f545.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/29c8d2f22e.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   },
+   {
+    "src": "img/f4545ad12c.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   },
+   {
+    "src": "img/6bfeafc8d9.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-extensible-cuadrada",
+  "nombre": "Mesa extensible cuadrada",
+  "detalle": "De 0,80 x 0,85 m a 1,60 m",
+  "descripcion": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos. Cerrada mide 0,80 x 0,85 m y abierta llega a 1,60 m.",
+  "categoria": "Mesas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Toda en madera",
+   "Tapa laqueada en blanco",
+   "Lustre negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/83bac0ad6e.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/327655ba97.webp",
+    "w": 700,
+    "h": 781,
+    "cubre": 1
+   },
+   {
+    "src": "img/3ffdc57171.webp",
+    "w": 700,
+    "h": 789,
+    "cubre": 1
+   },
+   {
+    "src": "img/5fe359a9b0.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "silla-julieta",
+  "nombre": "Silla Julieta",
+  "detalle": "Respaldo de listones",
+  "descripcion": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+  "categoria": "Sillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/283eda2342.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/0283ccccf2.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/562fc23525.webp",
+    "w": 700,
+    "h": 609,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "silla-julieta-tapizada",
+  "nombre": "Silla Julieta tapizada",
+  "detalle": "Asiento y respaldo tapizados",
+  "descripcion": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+  "categoria": "Sillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/752bc04c50.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/29218a43e7.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/d78218fb82.webp",
+    "w": 700,
+    "h": 563,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "silla-delfina",
+  "nombre": "Silla Delfina",
+  "detalle": "Respaldo calado",
+  "descripcion": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+  "categoria": "Sillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/a27444149f.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/868a312e36.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/6d1080f6ee.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "silla-martina",
+  "nombre": "Silla Martina",
+  "detalle": "Respaldo de travesaños",
+  "descripcion": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+  "categoria": "Sillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/9f5421a594.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/c4a76b1862.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/761f9ae5ef.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "silla-martina-tapizada",
+  "nombre": "Silla Martina tapizada",
+  "detalle": "Asiento y respaldo tapizados",
+  "descripcion": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+  "categoria": "Sillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/896767610b.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/534527c2fc.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/60bff92d67.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "silla-sevilla",
+  "nombre": "Silla Sevilla",
+  "detalle": "Respaldo curvo de listones",
+  "descripcion": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+  "categoria": "Sillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f7e99bd2f1.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/a2cfe5fd12.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/24f63df57f.webp",
+    "w": 700,
+    "h": 551,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "silla-roma",
+  "nombre": "Silla Roma",
+  "detalle": "Respaldo bajo de travesaños",
+  "descripcion": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+  "categoria": "Sillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2402feb0f3.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/990823c337.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/b9c8d5e7be.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "silla-travesano",
+  "nombre": "Silla Travesaño",
+  "detalle": "Tres travesaños en el respaldo",
+  "descripcion": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+  "categoria": "Sillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/5ffbc68c36.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/1f364af147.webp",
+    "w": 700,
+    "h": 876,
+    "cubre": 1
+   },
+   {
+    "src": "img/adb93e6d97.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "silla-adriana",
+  "nombre": "Silla Adriana",
+  "detalle": "Asiento y respaldo tapizados",
+  "descripcion": "De madera de paraíso. Elegís la tela del tapizado y el tono del lustre.",
+  "categoria": "Sillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/6b6ebdd7a8.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/538dce9280.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/cb47a57533.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mueble-de-tv",
+  "nombre": "Mueble de TV",
+  "detalle": "A medida, con cajones y estantes",
+  "descripcion": "Lo fabricamos con el diseño y las medidas que necesites. Combinamos madera y laqueado, con cajones, puertas o estantes.",
+  "categoria": "Muebles",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/6eece7d616.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/4bc585f29c.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   },
+   {
+    "src": "img/6ca4b383ff.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   },
+   {
+    "src": "img/e9f19d52e3.webp",
+    "w": 345,
+    "h": 613,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "dressoire",
+  "nombre": "Dressoire",
+  "detalle": "A medida, en madera",
+  "descripcion": "Lo fabricamos con el diseño y las medidas que necesites. Para el recibidor, el living o detrás del sillón.",
+  "categoria": "Muebles",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/096632ad93.webp",
+    "w": 700,
+    "h": 469,
+    "cubre": 1
+   },
+   {
+    "src": "img/c6c908171d.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/21cf10765f.webp",
+    "w": 552,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesas-de-luz-y-comodas",
+  "nombre": "Mesas de luz y cómodas",
+  "detalle": "Con cajones, a medida",
+  "descripcion": "Lo fabricamos con el diseño y las medidas que necesites. Con uno, dos o tres cajones, y estante a la vista si querés.",
+  "categoria": "Muebles",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4e3151dd37.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/cfca338be2.webp",
+    "w": 700,
+    "h": 870,
+    "cubre": 1
+   },
+   {
+    "src": "img/37e3f97add.webp",
+    "w": 700,
+    "h": 911,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-con-cajones",
+  "nombre": "Cama con cajones",
+  "detalle": "Madera, con cajones abajo",
+  "descripcion": "Lo fabricamos con el diseño y las medidas que necesites. Con cajones para guardar debajo del colchón.",
+  "categoria": "Muebles",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/0f6ddcb68b.webp",
+    "w": 700,
+    "h": 434,
+    "cubre": 1
+   },
+   {
+    "src": "img/ef5a3c11e0.webp",
+    "w": 700,
+    "h": 949,
+    "cubre": 1
+   },
+   {
+    "src": "img/c720a56bef.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "respaldo-de-cama",
+  "nombre": "Respaldo de cama",
+  "detalle": "Tapizado, con botones",
+  "descripcion": "Lo fabricamos con el diseño y las medidas que necesites. Tapizado en la tela que elijas.",
+  "categoria": "Muebles",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/39938b4a08.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/6664b88a41.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "muebles-a-medida",
+  "nombre": "Muebles a medida",
+  "detalle": "Bibliotecas, respaldos y mesas grandes",
+  "descripcion": "Lo fabricamos con el diseño y las medidas que necesites. Bibliotecas, muebles para el dormitorio, mesas para muchos: contanos qué lugar querés aprovechar.",
+  "categoria": "Muebles",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/5a279ac807.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/036d7f17f7.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/69f442f687.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/bebe2f4858.webp",
+    "w": 551,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "poltrona-cuadrada",
+  "nombre": "Poltrona Cuadrada",
+  "detalle": "Tapizado a elección",
+  "descripcion": "Tapizado a elección y 4 años de garantía en la estructura.",
+  "categoria": "Poltronas y puffs",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d49d76a349.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/a2535de453.webp",
+    "w": 700,
+    "h": 892,
+    "cubre": 1
+   },
+   {
+    "src": "img/e678d98bb3.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/53f29dfcaf.webp",
+    "w": 700,
+    "h": 623,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "poltrona-uma",
+  "nombre": "Poltrona Uma",
+  "detalle": "Patas altas de madera",
+  "descripcion": "Tapizado a elección y 4 años de garantía en la estructura.",
+  "categoria": "Poltronas y puffs",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/6dab454808.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/f16cae59c9.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/913e4118e8.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "puff-con-carga",
+  "nombre": "Puff con carga",
+  "detalle": "Con patas de madera",
+  "descripcion": "Tapizado a elección y 4 años de garantía en la estructura.",
+  "categoria": "Poltronas y puffs",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f993c4f66a.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/c7eabaab57.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/153dc9915e.webp",
+    "w": 700,
+    "h": 912,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "puff-cubo",
+  "nombre": "Puff cubo",
+  "detalle": "Para completar el sillón",
+  "descripcion": "Tapizado a elección y 4 años de garantía en la estructura.",
+  "categoria": "Poltronas y puffs",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "0,60 x 0,60 m",
+    "s": null
+   },
+   {
+    "t": "0,70 x 0,70 m",
+    "s": null
+   },
+   {
+    "t": "0,80 x 0,70 m",
+    "s": null
+   },
+   {
+    "t": "0,90 x 0,70 m",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2b547dc9be.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/cc795d571b.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/e325339d40.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-ratona-vintage",
+  "nombre": "Mesa ratona Vintage",
+  "detalle": "Paraíso, patas inclinadas",
+  "descripcion": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos.",
+  "categoria": "Mesas ratonas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "0,55 x 0,55 m",
+    "s": null
+   },
+   {
+    "t": "0,85 x 0,55 m",
+    "s": null
+   },
+   {
+    "t": "1,20 x 0,60 m",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Toda en madera",
+   "Tapa laqueada en blanco",
+   "Lustre negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/209aedbe37.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/38d7558ccf.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/5423603470.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-ratona-vintage-redonda",
+  "nombre": "Mesa ratona Vintage redonda",
+  "detalle": "Paraíso, 60 cm de diámetro",
+  "descripcion": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos.",
+  "categoria": "Mesas ratonas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Toda en madera",
+   "Tapa laqueada en blanco",
+   "Lustre negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/7b0ec1c079.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/397ecdaf41.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/2cf00cf247.webp",
+    "w": 552,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-ratona-fija",
+  "nombre": "Mesa ratona fija",
+  "detalle": "Paraíso, patas rectas",
+  "descripcion": "En madera de paraíso seleccionada, lustrada con poliuretano. El tono del lustre lo elegís vos.",
+  "categoria": "Mesas ratonas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "0,50 x 0,50 m",
+    "s": null
+   },
+   {
+    "t": "0,80 x 0,50 m",
+    "s": null
+   },
+   {
+    "t": "1,10 x 0,65 m",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Toda en madera",
+   "Tapa laqueada en blanco",
+   "Lustre negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/fde06ede75.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/5fcabea848.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/dbb75db070.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "conjunto-rebecca",
+  "nombre": "Conjunto Rebecca",
+  "detalle": "Mesa redonda y sillas",
+  "descripcion": "Para el patio, el balcón o la terraza.",
+  "categoria": "Exterior",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/8e753c82af.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/4756a7e5f7.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/53e7e714b0.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "conjunto-valentina",
+  "nombre": "Conjunto Valentina",
+  "detalle": "Dos sillones y mesa ratona",
+  "descripcion": "Para el patio, el balcón o la terraza.",
+  "categoria": "Exterior",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/30a846d2fd.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/aea8d30e98.webp",
+    "w": 700,
+    "h": 387,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sillon-valentina",
+  "nombre": "Sillón Valentina",
+  "detalle": "Símil ratán, en negro o blanco",
+  "descripcion": "Para el patio, el balcón o la terraza.",
+  "categoria": "Exterior",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/6d856e98cc.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/2684cde5f3.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/108b9dec99.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sillon-mercedes",
+  "nombre": "Sillón Mercedes",
+  "detalle": "Con apoyabrazos",
+  "descripcion": "Para el patio, el balcón o la terraza.",
+  "categoria": "Exterior",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d4c784f901.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/ae4c6e6090.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/7ddbb48d6e.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "silla-rebecca",
+  "nombre": "Silla Rebecca",
+  "detalle": "Respaldo calado",
+  "descripcion": "Para el patio, el balcón o la terraza.",
+  "categoria": "Exterior",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2c2575314f.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/ab8052c37f.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/e24832d800.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "silla-agustina",
+  "nombre": "Silla Agustina",
+  "detalle": "Con apoyabrazos",
+  "descripcion": "Para el patio, el balcón o la terraza.",
+  "categoria": "Exterior",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/183069b7c1.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/f3ba8d305d.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/1a45275354.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-valentina",
+  "nombre": "Mesa Valentina",
+  "detalle": "Ratona o alta",
+  "descripcion": "Para el patio, el balcón o la terraza.",
+  "categoria": "Exterior",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "Ratona",
+    "s": null
+   },
+   {
+    "t": "Alta",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/579b3b5765.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/1e79104dcd.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ }
+]

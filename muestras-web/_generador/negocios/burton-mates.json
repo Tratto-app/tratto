@@ -1,0 +1,322 @@
+{
+ "slug": "burton-mates",
+ "nombre": "Burton",
+ "rubro": "Fábrica de mates y bombillas",
+ "zona": "Ciudadela, Tres de Febrero",
+ "wa": "5491137787085",
+ "fuente": "https://burtontienda.wixsite.com/burtontiendademates",
+ "leido": "2026-12-24",
+ "tema": "campo",
+ "titulo": "Burton · Fábrica de mates y bombillas en Ciudadela",
+ "descripcion": "Más de 26 años fabricando mates y bombillas para comercios. Sin venta mínima, stock inmediato y envíos a todo destino.",
+ "logo": {
+  "f": "dabfbc_c2f8db284055478b9d3e6259003e0187~mv2.jpeg",
+  "r": [
+   30,
+   24,
+   70,
+   78
+  ],
+  "alfa": "#FFFFFF",
+  "fondo": "#000000",
+  "tinte": "#1E2A16",
+  "alto": 36,
+  "con_nombre": 1
+ },
+ "heroe": "mosaico",
+ "hero": [
+  {
+   "f": "dabfbc_85f69fbaae0b4f37901da25c1421229a~mv2.jpeg",
+   "pos": "center 55%"
+  },
+  {
+   "f": "dabfbc_e786dce2930b432f8a184ba8897fb546~mv2.jpg",
+   "pos": "center 40%"
+  },
+  {
+   "f": "dabfbc_b13173eec258416cbf5c3f1958c56816~mv2.jpg",
+   "pos": "center"
+  },
+  {
+   "f": "dabfbc_d3af4f228eb841e59bf0ecc6a9f00b01~mv2.jpeg",
+   "pos": "center 45%"
+  }
+ ],
+ "hero_alt": "Mate negro con virola labrada de Burton",
+ "lugar": "Ciudadela, Tres de Febrero",
+ "titular": "Mates y bombillas, directo de fábrica",
+ "bajada": "Más de 26 años fabricando para el comercio minorista y mayorista. Sin venta mínima y con stock inmediato.",
+ "boton": "Pedir el catálogo",
+ "boton2": "Ver modelos",
+ "modo": "consulta",
+ "unidad": [
+  "modelo",
+  "modelos"
+ ],
+ "cinta": [
+  "34 modelos de mates",
+  "Más de 75 modelos de bombillas",
+  "Sin venta mínima",
+  "Stock inmediato",
+  "Exportación directa"
+ ],
+ "datos": [
+  [
+   "check",
+   "Sin venta mínima",
+   "Comprás lo que tu negocio necesita"
+  ],
+  [
+   "caja",
+   "Stock inmediato",
+   "En todos los productos"
+  ],
+  [
+   "camion",
+   "Envíos a todo destino",
+   "O retirás en el depósito"
+  ],
+  [
+   "reloj",
+   "Lunes a viernes",
+   "De 8 a 16"
+  ]
+ ],
+ "productos_titulo": "Algunos modelos",
+ "productos_texto": "Son una parte de lo que fabricamos. Sumá a tu consulta los que te gustan y te mandamos la lista de precios y el catálogo completo.",
+ "cols": 4,
+ "ar": "4/5",
+ "bandas": [
+  {
+   "f": {
+    "f": "dabfbc_325bc37e8a37439aa50933ada37e8ed4~mv2.jpg",
+    "pos": "center 45%"
+   },
+   "alt": "Bombilla con filtro plano sobre un plato metálico, junto a un mate negro",
+   "clara": 1,
+   "titulo": "De stock o personalizado",
+   "texto": "Tenemos disponibilidad inmediata en todos los productos. Si buscás algo personalizado, contanos la idea y la cantidad.",
+   "lista": [
+    "34 modelos de mates",
+    "Más de 75 modelos de bombillas",
+    "Lista de precios por WhatsApp"
+   ],
+   "boton": "Pedir algo personalizado",
+   "wa_texto": "Hola! Vi la página de Burton y quiero consultar por mates o bombillas personalizados."
+  }
+ ],
+ "nosotros": {
+  "f": {
+   "f": "dabfbc_d3af4f228eb841e59bf0ecc6a9f00b01~mv2.jpeg",
+   "pos": "center 50%"
+  },
+  "alt": "Mate bordó con virola labrada en una mano",
+  "titulo": "Fabricamos para tu negocio",
+  "texto": [
+   "Nos dedicamos a la fabricación, la venta y la distribución de mates y bombillas para el comercio minorista y mayorista.",
+   "Llevamos más de 26 años haciendo buenos productos con la misma cuenta: calidad, precio y stock."
+  ],
+  "cifras": [
+   [
+    "+26",
+    "años fabricando"
+   ],
+   [
+    "34",
+    "modelos de mates"
+   ],
+   [
+    "+75",
+    "modelos de bombillas"
+   ]
+  ]
+ },
+ "pasos_titulo": "Cómo comprar",
+ "pasos": [
+  [
+   "Pedí el catálogo",
+   "Te mandamos por WhatsApp la lista de precios y todos los modelos."
+  ],
+  [
+   "Armá tu pedido",
+   "Elegí modelos y cantidades. No hay venta mínima."
+  ],
+  [
+   "Recibilo o retiralo",
+   "Enviamos a todo destino, o lo retirás en el depósito."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Hay compra mínima?",
+   "No. Vendemos sin mínimo a comercios minoristas y mayoristas."
+  ],
+  [
+   "¿Tienen stock?",
+   "Sí, hay disponibilidad inmediata en todos los productos."
+  ],
+  [
+   "¿Hacen envíos?",
+   "Sí, a todo destino. También podés retirar en el depósito."
+  ],
+  [
+   "¿Hacen mates y bombillas personalizados?",
+   "Sí. Escribinos con la idea y la cantidad."
+  ],
+  [
+   "¿Exportan?",
+   "Sí, hacemos exportación directa."
+  ]
+ ],
+ "donde": {
+  "titulo": "Estamos en Ciudadela",
+  "dir": "Ciudadela, partido de Tres de Febrero, Buenos Aires",
+  "info": [
+   [
+    "reloj",
+    "Lunes a viernes de 8 a 16",
+    "Retiro de productos en el depósito"
+   ],
+   [
+    "wa",
+    "11 3778-7085",
+    "WhatsApp"
+   ],
+   [
+    "mail",
+    "burtontienda@gmail.com",
+    "Para pedidos y consultas"
+   ]
+  ],
+  "f": {
+   "f": "dabfbc_e786dce2930b432f8a184ba8897fb546~mv2.jpg",
+   "pos": "center 35%"
+  },
+  "alt": "Tres bombillas metálicas con adorno labrado"
+ },
+ "redes": {
+  "ig": "burtonfabricadematesybombillas"
+ },
+ "cierre": {
+  "titulo": "¿Te mandamos el catálogo?",
+  "texto": "Contanos qué vendés en tu negocio y te pasamos la lista de precios con todos los modelos.",
+  "boton": "Pedir el catálogo"
+ },
+ "pie": "Ciudadela, Tres de Febrero · Fábrica de mates y bombillas",
+ "orden": [
+  "datos",
+  "productos",
+  "banda0",
+  "nosotros",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "nosotros",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "wa_texto": "Hola! Vi la página de Burton. ¿Me pasan la lista de precios y el catálogo?",
+ "pide": "¿Qué color y cuántas unidades?",
+ "ejemplo": "Ej.: 20 unidades, negro",
+ "productos": [
+  {
+   "n": "Mate negro con virola labrada",
+   "c": "Mates",
+   "d": "Con costura a la vista y base",
+   "x": "Mate negro con costura a la vista, base para apoyarlo y virola metálica labrada. Hay stock inmediato y también se hace personalizado.",
+   "f": [
+    "dabfbc_85f69fbaae0b4f37901da25c1421229a~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Mate bordó con virola labrada",
+   "c": "Mates",
+   "d": "Con textura y costura a la vista",
+   "x": "Mate bordó con textura, costura a la vista y virola metálica labrada. Hay stock inmediato y también se hace personalizado.",
+   "f": [
+    "dabfbc_d3af4f228eb841e59bf0ecc6a9f00b01~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Mate negro liso",
+   "c": "Mates",
+   "d": "Con interior de metal",
+   "x": "Mate negro de líneas simples, con interior de metal. Hay stock inmediato y también se hace personalizado.",
+   "f": [
+    {
+     "f": "dabfbc_9e15a683fe9341adb8d264100ca4a3dc~mv2.jpg",
+     "r": [
+      0,
+      29,
+      100,
+      97
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Bombilla dorada",
+   "c": "Bombillas",
+   "d": "Pico curvo y detalle trenzado",
+   "x": "Bombilla dorada de pico curvo, con detalle trenzado en el caño. Hay stock inmediato y también se hace personalizado.",
+   "f": [
+    "dabfbc_b13173eec258416cbf5c3f1958c56816~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Bombilla con filtro de resorte",
+   "c": "Bombillas",
+   "d": "Con adorno labrado",
+   "x": "Bombilla metálica con adorno labrado y filtro de resorte. Hay stock inmediato y también se hace personalizado.",
+   "f": [
+    {
+     "f": "dabfbc_e786dce2930b432f8a184ba8897fb546~mv2.jpg",
+     "r": [
+      0,
+      3,
+      100,
+      76
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Bombilla con filtro plano",
+   "c": "Bombillas",
+   "d": "Pico ancho",
+   "x": "Bombilla metálica de pico ancho con filtro plano perforado. Hay stock inmediato y también se hace personalizado.",
+   "f": [
+    {
+     "f": "dabfbc_325bc37e8a37439aa50933ada37e8ed4~mv2.jpg",
+     "r": [
+      0,
+      21,
+      100,
+      92
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Bombilla de caño fino",
+   "c": "Bombillas",
+   "d": "Pico curvo, detalle en dorado",
+   "x": "Bombilla de caño fino y pico curvo, con un detalle en dorado sobre el filtro. Hay stock inmediato y también se hace personalizado.",
+   "f": [
+    {
+     "f": "dabfbc_4b1d08d0450949578418f908638ae755~mv2.jpg",
+     "r": [
+      0,
+      9,
+      100,
+      71
+     ]
+    }
+   ]
+  }
+ ]
+}

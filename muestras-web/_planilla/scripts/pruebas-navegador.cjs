@@ -149,6 +149,7 @@ const partes = {
       await p.fill('#buscar', 'the prins'); assert.equal(await p.locator('.negocio').count(), 1);
       assert.equal(await p.locator('.negocio a', { hasText: 'Abrir su planilla' }).getAttribute('href'), `https://the-prins-calzados.vercel.app/gestion#editar=${clave(maestra, 'the-prins-calzados')}`);
       const m = decodeURIComponent(await p.locator('.negocio [data-manda]').getAttribute('href')); assert.match(m, /^https:\/\/wa\.me\/549\d+\?text=Hola![\s\S]*https:\/\/the-prins-calzados\.vercel\.app\//); assert.doesNotMatch(m, /editar=/, 'la muestra no lleva la clave');
+      await p.fill('#buscar', 'la nuova casa'); assert.match(decodeURIComponent(await p.locator('.negocio [data-manda]').getAttribute('href')), /Vi la página de La Nuova Casa y les armé una nueva de muestra, gratis: https:\/\/la-nuova-casa\.vercel\.app\//); await p.fill('#buscar', 'the prins');
       await p.selectOption('.negocio select', 'respondio'); await p.waitForSelector('.aviso.ver'); await p.reload(); await p.waitForSelector('.negocio');
       await p.click('[data-filtro=respondio]'); assert.equal(await p.locator('.negocio').count(), 1); await p.selectOption('.negocio select', ''); await p.waitForSelector('.aviso.ver');
       await p.evaluate(() => localStorage.clear()); await p.goto('about:blank'); await p.goto(`${casa}/mis-paginas`); await p.waitForTimeout(200); assert.match(await texto(p, '#arranque'), /link privado/);
@@ -193,6 +194,49 @@ const partes = {
       assert.match(await texto(p, '.portada .bajada, .bajada >> nth=0'), /\$24\.000 cada uno, 2 por \$42\.000 o 3 por \$60\.000/); assert.doesNotMatch(await p.locator('body').innerText(), /\$(20|35|50)\.000/, 'no queda ningún precio viejo a la vista');
       for (const i of [0, 1]) { await p.locator('[data-agregar-rapido]').nth(i).click(); await p.waitForTimeout(800); }
       assert.match(await texto(p, '[data-barra]'), /\$42\.000/); await foto(p, 'perfumeria-promo');
+    });
+  },
+
+  async 'mayorista: compra mínima, cuadros de categoría y más de 24 productos'() {
+    const s = 'gogobe'; const cuadro = n => p1.locator('.cat', { hasText: n }); let p1;
+    await conPagina({}, async p => {
+      p1 = p; await tienda(p, s); assert.match(await texto(p, '#t-avisos'), /Compra mínima: \$60\.000/);
+      assert.equal(await p.locator('.prod').count(), 24); await p.click('#t-mas'); assert.equal(await p.locator('.prod').count(), 28); assert.equal(await p.locator('#t-mas').count(), 0);
+      assert.match(await cuadro('Remeras').innerText(), /5 modelos/); await cuadro('Remeras').click(); assert.equal(await p.locator('.prod').count(), 5);
+      assert.equal(await p.locator('.t-cats [aria-pressed=true]').innerText(), 'Remeras'); await p.waitForFunction(() => Math.abs(document.querySelector('#productos').getBoundingClientRect().top) < 160);
+      await p.locator('.prod-abrir').first().click(); await p.waitForSelector('.t-ficha');
+      if (await p.locator('.t-talles').count()) await p.locator('.t-talles [data-suma="1"]:not([disabled])').first().click();
+      if (await p.locator('.t-colores').count()) await p.locator('.t-colores label').first().click();
+      await p.click('#t-sumar'); await p.click('#t-barra'); await p.waitForSelector('.t-linea'); await foto(p, 'mayorista-minimo');
+      assert.match(await texto(p, '.t-total'), /La compra mínima es de \$60\.000\. Te faltan \$\d/);
+      await planilla(p, s); await p.click('#mas'); await p.click('[data-op=ajustes]'); assert.equal(await p.inputValue('[name=minimo]'), '60.000');
+      await p.fill('[name=minimo]', '0'); await p.click('dialog [type=submit]'); assert.match(await texto(p, 'dialog [data-error]'), /compra mínima/); await foto(p, 'mayorista-ajustes');
+      await p.fill('[name=minimo]', '5000'); await guardar(p);
+      await p.fill('#buscar', 'short'); assert.equal(await p.locator('.fila').count(), 1); await boton(p, 0, 'editar').click(); await p.click('.llave'); await guardar(p);
+      await tienda(p, s); assert.match(await texto(p, '#t-avisos'), /Compra mínima: \$5\.000/); assert.equal(await cuadro('Shorts').isVisible(), false, 'una categoría sin productos no se muestra');
+      await p.click('#t-barra'); await p.waitForSelector('.t-linea'); assert.doesNotMatch(await texto(p, '.t-total'), /compra mínima/);
+      await planilla(p, s); await p.click('#mas'); await p.click('[data-op=ajustes]'); await p.fill('[name=minimo]', ''); await guardar(p); await tienda(p, s); assert.equal(await p.locator('.t-aviso-minimo').count(), 0);
+    });
+  },
+
+  async 'muebles: medidas, consulta sin precio y precio nuevo'() {
+    const s = 'la-nuova-casa'; const mesa = 'Mesa Vintage rectangular';
+    await conPagina({}, async p => {
+      await tienda(p, s); await p.fill('#t-filtros input', mesa); const t = p.locator('.prod', { hasText: mesa });
+      assert.match(await t.innerText(), /1,20 x 0,80 m · 1,40 x 0,80 m · 1,60 x 0,90 m[\s\S]*Pedir precio/);
+      await t.locator('.prod-abrir').click(); await p.waitForSelector('.t-ficha'); assert.match(await texto(p, '.t-ficha .t-titulo'), /Elegí medida y cantidad/);
+      await p.click('#t-sumar'); assert.match(await texto(p, '.t-error'), /al menos una medida/);
+      await p.locator('.t-talles [data-suma="1"]').nth(1).click(); await p.click('#t-sumar'); assert.match(await texto(p, '.t-error'), /Elegí la terminación/);
+      await p.click('.t-colores label >> nth=2'); await foto(p, 'muebles-medidas'); await p.click('#t-sumar'); await p.waitForSelector('#t-barra');
+      assert.match(await texto(p, '#t-barra'), /Ver mi consulta[\s\S]*1 unidad[\s\S]*A consultar/); await p.click('#t-barra'); await p.waitForSelector('.t-linea'); assert.equal(await texto(p, '#t-titulo-pedido'), 'Mi consulta');
+      const m = decodeURIComponent(await p.getAttribute('#t-enviar', 'href')); await foto(p, 'muebles-consulta');
+      assert.match(m, /Quiero pedir precio de esto en La Nuova Casa:\n\n• 1 x Mesa Vintage rectangular \(1,40 x 0,80 m, Lustre negro\): consultar precio\n\n¿Me pasan precio y tiempo de entrega\?$/);
+      await planilla(p, s); await p.fill('#buscar', mesa); assert.equal(await p.locator('.fila').count(), 1);
+      await boton(p, 0, 'stock').click(); await p.click('[data-talle="0"]'); await foto(p, 'muebles-stock'); await guardar(p); assert.equal(await boton(p, 0, 'stock').innerText(), 'Falta la 1,20 x 0,80 m');
+      await boton(p, 0, 'precio').click(); await p.fill('[name=precio]', '350000'); await guardar(p);
+      await boton(p, 0, 'editar').click(); assert.match(await texto(p, '.ficha'), /Medidas/); await p.fill('#talle-nuevo', '1,80 x 0,90 m; 2,00 x 1,00 m'); await p.click('#sumar-talle'); assert.equal(await p.locator('#talles .quitable').count(), 5); await foto(p, 'muebles-ficha'); await guardar(p);
+      await tienda(p, s); await p.fill('#t-filtros input', mesa); assert.match(await t.innerText(), /4 medidas[\s\S]*\$350\.000[\s\S]*Elegir y pedir/); await p.click('#t-barra'); await p.waitForSelector('.t-linea');
+      assert.match(decodeURIComponent(await p.getAttribute('#t-enviar', 'href')), /\(1,40 x 0,80 m, Lustre negro\): \$350\.000\n\nTotal: \$350\.000/);
     });
   },
 
