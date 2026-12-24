@@ -606,13 +606,21 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
 @media (max-width: 519px) { .cat__nombre { font-size: calc(min(1.2rem, 4.6vw) * var(--titulo-escala)); } }
 .galeria__pista { width: 100%; }
 .vista__caja:focus-visible, .menu__caja:focus-visible { outline: none; }
+/* planilla del negocio */
+.precios__antes { font-size: .82em; font-weight: 400; color: var(--tinta-2); text-decoration: line-through; }
+.tarjeta.agotada .tarjeta__media img { opacity: .45; }
+.sin-foto { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--letra-titulo); font-size: 4rem; color: var(--marca-texto); background: var(--marca-suave); }
+.galeria__pista .sin-foto { position: static; flex: 0 0 100%; }
+.sin-stock { padding: 9px 12px; font-size: .86rem; color: var(--tinta-2); }
+.aviso-negocio { margin: 0 0 20px; padding: 13px 18px; border-radius: var(--radio-chico); background: var(--marca-suave); color: var(--marca-texto); font-weight: 600; }
+.aviso-negocio[hidden] { display: none; }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Adonai Parfum","description":"Catálogo online de Adonai Parfum: extractos de perfume de 50 ml a $20.000, 2 por $35.000 o 3 por $50.000. Armá tu pedido y mandalo por WhatsApp. Envíos a todo el país.","url":"https://adonai-parfum.vercel.app/","image":"https://adonai-parfum.vercel.app/img/og.jpg?v=4","logo":"https://adonai-parfum.vercel.app/img/icono-192.png","telephone":"+5491166407971","address":{"@type":"PostalAddress","streetAddress":"General O'Higgins 2074, Lanús Este","addressCountry":"AR"},"sameAs":["https://instagram.com/adonai.parfumm"],"areaServed":"AR","paymentAccepted":"Efectivo, Transferencia, Mercado Pago"}</script>
 </head>
 <body class="plantilla-perfumes diseno-arcos">
 <a class="oculto" href="#catalogo">Ir al catálogo</a>
-<div class="cinta-muestra" role="note"><div class="contenedor">Página de muestra para Adonai Parfum · Disponible hasta el 16 de diciembre</div></div>
-<div class="anuncios" data-anuncios><div class="contenedor anuncios__in"><p class="anuncios__item activo">Extractos de perfume de <em>50 ml</em></p><p class="anuncios__item" aria-hidden="true"><em>2 por $35.000</em> · 3 por $50.000</p><p class="anuncios__item" aria-hidden="true">Retiro en <em>Lanús Este</em> · Envíos a todo el país</p></div></div>
+<div class="cinta-muestra" role="note"><div class="contenedor">Página de muestra para Adonai Parfum · Disponible hasta el 15 de enero</div></div>
+<div class="anuncios" data-anuncios><div class="contenedor anuncios__in"><p class="anuncios__item activo">Extractos de perfume de <em>50 ml</em></p><p class="anuncios__item" aria-hidden="true"><em data-promos="corta">2 por $35.000 · 3 por $50.000</em></p><p class="anuncios__item" aria-hidden="true">Retiro en <em>Lanús Este</em> · Envíos a todo el país</p></div></div>
 <header class="cabecera" data-cabecera>
   <div class="contenedor cabecera__in">
     <button class="boton-icono cabecera__menu" type="button" data-abrir="menu" aria-label="Abrir el menú"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
@@ -637,7 +645,7 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
       <div class="portada__texto">
     <p class="sobretitulo">Extractos de perfume · Lanús Este</p>
     <h1 class="titulo-1">Tu perfume favorito, <em>en extracto de 50 ml</em></h1>
-    <p class="bajada">$20.000 cada uno, 2 por $35.000 o 3 por $50.000. Elegí del catálogo, armá el pedido y mandalo por WhatsApp.</p><div class="portada__botones">
+    <p class="bajada"><span data-promos="frase">$20.000 cada uno, 2 por $35.000 o 3 por $50.000</span>. Elegí del catálogo, armá el pedido y mandalo por WhatsApp.</p><div class="portada__botones">
     <a class="btn btn--primario btn--grande" href="#catalogo">Ver los perfumes <svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></a>
     <a class="btn btn--borde btn--grande" href="https://wa.me/5491166407971?text=%C2%A1Hola%20Adonai%20Parfum!%20Vi%20su%20p%C3%A1gina%20y%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3.3a8.7 8.7 0 0 0-7.5 13.1L3.3 20.7l4.4-1.2A8.7 8.7 0 1 0 12 3.3Z"/><path fill="currentColor" stroke="none" d="M9.2 7.7c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.4.8 1 1.5 1.7 2 .6.5 1.2.8 1.6 1 .2.1.4 0 .5-.1l.6-.8c.2-.2.4-.2.6-.1l1.7.8c.2.1.4.2.4.4 0 .5-.1 1.2-.6 1.6-.5.4-1.2.7-1.9.6-1-.1-2.4-.6-3.8-1.8-1.6-1.4-2.5-3-2.7-4-.2-.9.1-1.6.6-2.1.3-.3.6-.4.9-.4Z"/></svg> Consultanos</a>
   </div></div>
@@ -726,7 +734,7 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
     <div class="titulo-seccion__texto">
       <p class="sobretitulo">Catálogo</p>
       <h2 class="titulo-2" id="t-catalogo">Todos los <em>perfumes</em></h2>
-      <p class="bajada">Todos son de 50 ml: $20.000 cada uno, 2 por $35.000 o 3 por $50.000. Combiná los aromas como quieras.</p>
+      <p class="bajada">Todos son de 50 ml: <span data-promos="sigue">$20.000 cada uno, 2 por $35.000 o 3 por $50.000</span>. Combiná los aromas como quieras.</p>
     </div>
     
   </header>
@@ -1044,7 +1052,7 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
   </section>
 <section class="beneficios" aria-label="Por qué comprarnos">
   <div class="contenedor beneficios__in">
-    <div class="beneficio" data-aparecer style="--i:0"><svg class="ico beneficio__ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 7.5 12 3.2l8.5 4.3v9L12 20.8l-8.5-4.3v-9Z"/><path d="M3.5 7.5 12 11.8l8.5-4.3M12 11.8v9"/></svg><div><h3 class="beneficio__titulo">2 por $35.000 · 3 por $50.000</h3><p>Combinás los aromas como quieras.</p></div></div><div class="beneficio" data-aparecer style="--i:1"><svg class="ico beneficio__ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.8 6.5h11v9.8h-11z"/><path d="M13.8 9.5h4l3.4 3.6v3.2h-7.4"/><circle cx="7" cy="17.6" r="1.8"/><circle cx="17.3" cy="17.6" r="1.8"/></svg><div><h3 class="beneficio__titulo">Envíos</h3><p>Envíos a todo el país. Si sos de zona sur, lo retirás en el local de Lanús Este.</p></div></div><div class="beneficio" data-aparecer style="--i:2"><svg class="ico beneficio__ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="M3 10h18M7 14.5h3"/></svg><div><h3 class="beneficio__titulo">Formas de pago</h3><p>Efectivo, transferencia y Mercado Pago.</p></div></div><div class="beneficio" data-aparecer style="--i:3"><svg class="ico beneficio__ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9.6 5.6 4.2h12.8L20 9.6"/><path d="M4 9.6h16v10.2H4z"/><path d="M9.6 19.8v-5.2h4.8v5.2"/></svg><div><h3 class="beneficio__titulo">Local</h3><p>General O'Higgins 2074, Lanús Este</p></div></div>
+    <div class="beneficio" data-aparecer style="--i:0"><svg class="ico beneficio__ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 7.5 12 3.2l8.5 4.3v9L12 20.8l-8.5-4.3v-9Z"/><path d="M3.5 7.5 12 11.8l8.5-4.3M12 11.8v9"/></svg><div><h3 class="beneficio__titulo" data-promos="corta">2 por $35.000 · 3 por $50.000</h3><p>Combinás los aromas como quieras.</p></div></div><div class="beneficio" data-aparecer style="--i:1"><svg class="ico beneficio__ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.8 6.5h11v9.8h-11z"/><path d="M13.8 9.5h4l3.4 3.6v3.2h-7.4"/><circle cx="7" cy="17.6" r="1.8"/><circle cx="17.3" cy="17.6" r="1.8"/></svg><div><h3 class="beneficio__titulo">Envíos</h3><p>Envíos a todo el país. Si sos de zona sur, lo retirás en el local de Lanús Este.</p></div></div><div class="beneficio" data-aparecer style="--i:2"><svg class="ico beneficio__ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="M3 10h18M7 14.5h3"/></svg><div><h3 class="beneficio__titulo">Formas de pago</h3><p>Efectivo, transferencia y Mercado Pago.</p></div></div><div class="beneficio" data-aparecer style="--i:3"><svg class="ico beneficio__ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9.6 5.6 4.2h12.8L20 9.6"/><path d="M4 9.6h16v10.2H4z"/><path d="M9.6 19.8v-5.2h4.8v5.2"/></svg><div><h3 class="beneficio__titulo">Local</h3><p>General O'Higgins 2074, Lanús Este</p></div></div>
   </div>
 </section>
 <section class="seccion calcu" id="calculadora" aria-labelledby="t-calcu">
@@ -1100,7 +1108,7 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
     
   </header>
     <div class="faq__lista">
-      <details class="faq__item"><summary>¿Cómo son las promos?<span class="faq__signo" aria-hidden="true"></span></summary><div class="faq__resp"><p>Cada extracto sale $20.000. Llevando 2 pagás $35.000 y llevando 3, $50.000. Podés combinar los aromas que quieras.</p></div></details><details class="faq__item"><summary>¿Hacen envíos?<span class="faq__signo" aria-hidden="true"></span></summary><div class="faq__resp"><p>Envíos a todo el país. Si sos de zona sur, lo retirás en el local de Lanús Este.</p></div></details><details class="faq__item"><summary>¿Cómo pago?<span class="faq__signo" aria-hidden="true"></span></summary><div class="faq__resp"><p>Aceptamos efectivo, transferencia y Mercado Pago. Te pasamos los datos cuando confirmamos el pedido.</p></div></details><details class="faq__item"><summary>¿Tienen local?<span class="faq__signo" aria-hidden="true"></span></summary><div class="faq__resp"><p>Sí, estamos en General O'Higgins 2074, Lanús Este. Horario: De 10 a 19 h.</p></div></details><details class="faq__item"><summary>¿Cómo sé si hay stock?<span class="faq__signo" aria-hidden="true"></span></summary><div class="faq__resp"><p>Cuando nos llega tu pedido por WhatsApp te confirmamos el stock de cada producto antes de que pagues.</p></div></details><details class="faq__item"><summary>¿Dónde retiro el pedido?<span class="faq__signo" aria-hidden="true"></span></summary><div class="faq__resp"><p>En General O'Higgins 2074, Lanús Este, de 10 a 19 h. Mandanos el pedido por WhatsApp y te avisamos cuando está listo.</p></div></details>
+      <details class="faq__item"><summary>¿Cómo son las promos?<span class="faq__signo" aria-hidden="true"></span></summary><div class="faq__resp"><p><span data-promos="faq">Cada extracto sale $20.000. Llevando 2 pagás $35.000 y llevando 3, $50.000.</span> Podés combinar los aromas que quieras.</p></div></details><details class="faq__item"><summary>¿Hacen envíos?<span class="faq__signo" aria-hidden="true"></span></summary><div class="faq__resp"><p>Envíos a todo el país. Si sos de zona sur, lo retirás en el local de Lanús Este.</p></div></details><details class="faq__item"><summary>¿Cómo pago?<span class="faq__signo" aria-hidden="true"></span></summary><div class="faq__resp"><p>Aceptamos efectivo, transferencia y Mercado Pago. Te pasamos los datos cuando confirmamos el pedido.</p></div></details><details class="faq__item"><summary>¿Tienen local?<span class="faq__signo" aria-hidden="true"></span></summary><div class="faq__resp"><p>Sí, estamos en General O'Higgins 2074, Lanús Este. Horario: De 10 a 19 h.</p></div></details><details class="faq__item"><summary>¿Cómo sé si hay stock?<span class="faq__signo" aria-hidden="true"></span></summary><div class="faq__resp"><p>Cuando nos llega tu pedido por WhatsApp te confirmamos el stock de cada producto antes de que pagues.</p></div></details><details class="faq__item"><summary>¿Dónde retiro el pedido?<span class="faq__signo" aria-hidden="true"></span></summary><div class="faq__resp"><p>En General O'Higgins 2074, Lanús Este, de 10 a 19 h. Mandanos el pedido por WhatsApp y te avisamos cuando está listo.</p></div></details>
     </div>
   </div>
 </section>
@@ -1123,7 +1131,7 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
     <span class="marca__nombre">Adonai Parfum</span>
   </a>
       <p>Extractos de perfume · 50 ml</p>
-      <p class="pie__min">2 por $35.000 · 3 por $50.000</p>
+      <p class="pie__min" data-promos="corta">2 por $35.000 · 3 por $50.000</p>
     </div>
     <div class="pie__col">
       <h2 class="pie__titulo">Catálogo</h2>
@@ -1142,6 +1150,7 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
   </div>
   <div class="contenedor pie__legal">
     <p>© 2026 Adonai Parfum. Los precios pueden cambiar sin aviso; te confirmamos el valor final al tomar el pedido.</p>
+    <p><a href="/gestion" rel="nofollow">Acceso del local</a></p>
   </div>
 </footer>
 <dialog class="modal vista" data-modal="vista" aria-labelledby="vista-titulo">
@@ -1348,7 +1357,7 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
 
   // ---------------- catálogo ----------------
   const grilla = $('[data-grilla]');
-  const tarjetas = grilla ? $$('[data-producto]', grilla) : [];
+  let tarjetas = grilla ? $$('[data-producto]', grilla) : [];
   const filtro = { categoria: '', extra: {}, busqueda: '', orden: '' };
   const busq = $('[data-busqueda]');
   const ordenSel = $('[data-orden]');
@@ -1470,16 +1479,22 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
   const precioUnit = (p, usaMayor) => (usaMayor ? p.mayor || p.precio : p.precio || p.mayor) || 0;
 
   // ---------------- pedido ----------------
-  let lineas = leer(CLAVE, []).filter((l) => PROD.has(l.id));
+  const guardadas = leer(CLAVE, []);
+  let lineas = guardadas.filter((l) => PROD.has(l.id));
+  let enEspera = guardadas.filter((l) => !PROD.has(l.id)); // productos que agregó el negocio: aparecen cuando llega la planilla
   const contador = $('[data-contador]');
   function guardarPedido() { guardar(CLAVE, lineas); pintarTodo(); }
   function claveDe(id, color) { return id + '|' + (color || ''); }
+  const alActualizar = []; // lo que hay que rehacer cuando cambia la planilla
+  const tope = (p, k) => p?.topes?.[k] ?? 9999; // cuántas quedan de cada opción
+  const antesDe = (p) => (p.antes ? `<s class="precios__antes">${plata(p.antes)}</s>` : '');
+  const sinFoto = (p) => `<span class="sin-foto" aria-hidden="true">${esc(p.nombre.charAt(0))}</span>`;
   function agregar(id, color, cant, { reemplazar = false } = {}) {
     const clave = claveDe(id, color);
     let l = lineas.find((x) => x.clave === clave);
     if (!l) { l = { clave, id, color: color || '', cant: {} }; lineas.push(l); }
     if (reemplazar) l.cant = {};
-    for (const [k, v] of Object.entries(cant)) if (v > 0) l.cant[k] = (l.cant[k] || 0) + v;
+    for (const [k, v] of Object.entries(cant)) if (v > 0) l.cant[k] = Math.min(tope(PROD.get(id), k), (l.cant[k] || 0) + v);
     lineas = lineas.filter((x) => unidadesDe(x) > 0);
     guardarPedido();
   }
@@ -1605,7 +1620,7 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
       const l = lineas.find((x) => x.clave === (mas || menos).dataset[mas ? 'lineaMas' : 'lineaMenos']);
       if (!l) return;
       const k = Object.keys(l.cant)[0] || '_';
-      l.cant[k] = (l.cant[k] || 0) + (mas ? 1 : -1);
+      l.cant[k] = Math.min(tope(PROD.get(l.id), k), (l.cant[k] || 0) + (mas ? 1 : -1));
       if (l.cant[k] <= 0) delete l.cant[k];
       lineas = lineas.filter((x) => unidadesDe(x) > 0);
       guardarPedido();
@@ -1688,12 +1703,12 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
     lineas.filter((l) => l.id === p.id).forEach((l) => { porColor[l.color || ''] = { ...l.cant }; });
     const enPedido = Object.keys(porColor).length > 0;
     const color = linea ? linea.color : (p.colores?.[0]?.nombre || '');
-    if (!enPedido && !p.opciones) porColor[color] = { _: Math.max(1, unidades) };
+    if (!enPedido && !p.opciones) porColor[color] = p.agotado ? {} : { _: Math.min(tope(p, '_'), Math.max(1, unidades)) };
     if (!porColor[color]) porColor[color] = {};
     vActual = { p, color, porColor, cant: porColor[color], editando: enPedido, desdeCarrito: !!linea, meta: p.opciones && unidades ? unidades + Object.values(porColor).reduce((a, c) => a + Object.values(c).reduce((x, y) => x + y, 0), 0) : 0 };
     // galería
     const gal = $('[data-v-galeria]', vista);
-    gal.innerHTML = `<div class="galeria__pista" data-pista tabindex="0" aria-label="Fotos de ${esc(p.nombre)}">${p.img.map((im, i) => `<img src="${im.m}" srcset="${im.s} ${im.sw}w, ${im.m} ${im.mw}w" sizes="(min-width: 900px) 480px, 100vw" width="${im.w}" height="${im.h}" alt="${esc(p.nombre)}${p.img.length > 1 ? ', foto ' + (i + 1) : ''}" ${i ? 'loading="lazy"' : ''}>`).join('')}</div>
+    gal.innerHTML = `<div class="galeria__pista" data-pista tabindex="0" aria-label="Fotos de ${esc(p.nombre)}">${p.img.map((im, i) => `<img src="${im.m}" srcset="${im.s} ${im.sw}w, ${im.m} ${im.mw}w" sizes="(min-width: 900px) 480px, 100vw" width="${im.w}" height="${im.h}" alt="${esc(p.nombre)}${p.img.length > 1 ? ', foto ' + (i + 1) : ''}" ${i ? 'loading="lazy"' : ''}>`).join('') || sinFoto(p)}</div>
       ${p.img.length > 1 ? `<div class="galeria__puntos">${p.img.map((_, i) => `<button type="button" class="${i ? '' : 'activo'}" data-ir-foto="${i}" aria-label="Foto ${i + 1}"></button>`).join('')}</div>
       <button type="button" class="galeria__flecha galeria__flecha--izq" data-foto="-1" aria-label="Foto anterior">${ico('flechaIzq')}</button>
       <button type="button" class="galeria__flecha galeria__flecha--der" data-foto="1" aria-label="Foto siguiente">${ico('flecha')}</button>` : ''}`;
@@ -1715,7 +1730,7 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
     const fEl = $('[data-v-ficha]', vista);
     fEl.innerHTML = (p.chips?.length ? `<ul class="vista__chips">${p.chips.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>` : '') +
       (p.ficha?.length ? `<dl class="ficha">${p.ficha.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : '');
-    $('[data-v-agregar-texto]', vista).textContent = vActual.editando ? 'Actualizar el pedido' : 'Agregar al pedido';
+    $('[data-v-agregar-texto]', vista).textContent = p.agotado ? 'Agotado por ahora' : vActual.editando ? 'Actualizar el pedido' : 'Agregar al pedido';
     actualizarVista();
     abrir('vista');
     gal.scrollTop = 0;
@@ -1725,18 +1740,19 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
     if (!p.precio && !p.mayor) return '<p class="precios"><span class="precios__consultar">Consultar precio</span></p>';
     const min = V.minimo?.valor ? (V.minimo.tipo === 'unidades' ? `${V.minimo.valor} unidades` : plata(V.minimo.valor)) : '';
     if (V.modo === 'mayor') return `<p class="precios"><span class="precios__principal">${plata(p.mayor || p.precio)}</span><span class="precios__nota">c/u por mayor${min ? ' · mínimo ' + min : ''}</span></p>`;
-    if (V.modo === 'ambos' && p.mayor) return `<p class="precios"><span class="precios__principal">${plata(p.precio)}</span><span class="precios__mayor"><span class="precios__mayor-et">Por mayor</span> ${plata(p.mayor)}</span></p>${min ? `<p class="precios__nota">El precio mayorista se aplica solo cuando tu pedido llega a ${min}.</p>` : ''}`;
-    if (V.promos) return `<p class="precios"><span class="precios__principal">${plata(p.precio)}</span></p><p class="precios__nota">Promo: ${promosTexto()}. Podés combinar aromas.</p>`;
-    return `<p class="precios"><span class="precios__principal">${plata(p.precio || p.mayor)}</span></p>`;
+    if (V.modo === 'ambos' && p.mayor && p.precio) return `<p class="precios"><span class="precios__principal">${plata(p.precio)}</span>${antesDe(p)}<span class="precios__mayor"><span class="precios__mayor-et">Por mayor</span> ${plata(p.mayor)}</span></p>${min ? `<p class="precios__nota">El precio mayorista se aplica solo cuando tu pedido llega a ${min}.</p>` : ''}`;
+    if (V.promos) return `<p class="precios"><span class="precios__principal">${plata(p.precio)}</span>${antesDe(p)}</p><p class="precios__nota">Promo: ${promosTexto()}. Podés combinar aromas.</p>`;
+    return `<p class="precios"><span class="precios__principal">${plata(p.precio || p.mayor)}</span>${antesDe(p)}</p>`;
   }
   function pintarOpciones() {
     const { p, cant } = vActual;
     const oEl = $('[data-v-opciones]', vista);
+    if (p.agotado) { oEl.innerHTML = `<p class="selector__ayuda">Se terminó. <a class="enlace" href="https://wa.me/${T.whatsapp}?text=${encodeURIComponent(`Hola! ¿Cuándo vuelve a entrar ${p.nombre}?`)}" target="_blank" rel="noopener">Preguntar cuándo entra</a></p>`; return; }
     if (p.opciones) {
       const o = p.opciones;
       oEl.innerHTML = `<fieldset class="selector"><legend>${esc(o.titulo || 'Opción')}: <span class="selector__ayuda">cuántas unidades de cada ${esc((o.titulo || 'opción').toLowerCase())}</span></legend>
         ${T.talles && /talle/i.test(o.titulo || '') ? '<button type="button" class="enlace" data-abrir="talles">Ver tabla de talles</button>' : ''}
-        <div class="opciones">${o.valores.map((v) => `<div class="opcion-cant${cant[v] ? ' con-valor' : ''}"><span class="opcion-cant__nombre">${esc(v)}</span>${stepper(v, cant[v] || 0)}</div>`).join('')}</div></fieldset>`;
+        <div class="opciones">${o.valores.map((v) => `<div class="opcion-cant${cant[v] ? ' con-valor' : ''}"><span class="opcion-cant__nombre">${esc(v)}</span>${tope(p, v) ? stepper(v, cant[v] || 0) : '<span class="sin-stock">No hay</span>'}</div>`).join('')}</div></fieldset>`;
     } else {
       oEl.innerHTML = `<div class="selector selector--simple"><span class="selector__titulo">Cantidad</span>${stepper('_', cant._ || 0)}</div>`;
     }
@@ -1756,11 +1772,12 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
     const faltan = vActual.meta > u ? ` · repartí ${vActual.meta - u} más` : '';
     $('[data-v-unidades]', vista).textContent = `${u} ${u === 1 ? 'unidad' : 'unidades'}${coloresConCant > 1 ? ` en ${coloresConCant} ${PAL[1]}` : ''}${t.usaMayor && V.modo === 'ambos' ? ' · precio mayorista' : ''}${faltan}`;
     $('[data-v-subtotal]', vista).textContent = pu ? plata(V.promos ? totales([{ id: p.id, cant: { _: u } }]).total : pu * u) : 'A confirmar';
-    $('[data-v-agregar]', vista).disabled = u === 0 && !vActual.editando;
+    $('[data-v-agregar]', vista).disabled = p.agotado || (u === 0 && !vActual.editando);
     $$('[data-v-cant]', vista).forEach((inp) => {
       const k = inp.dataset.vCant; const n = cant[k] || 0;
       if (document.activeElement !== inp) inp.value = n;
       const menos = inp.previousElementSibling; if (menos) menos.disabled = n === 0;
+      const mas = inp.nextElementSibling; if (mas) mas.disabled = n >= tope(p, k);
       inp.closest('.opcion-cant')?.classList.toggle('con-valor', n > 0);
     });
   }
@@ -1769,7 +1786,7 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
     const menos = e.target.closest('[data-v-menos]');
     if (mas || menos) {
       const k = (mas || menos).dataset[mas ? 'vMas' : 'vMenos'];
-      vActual.cant[k] = Math.max(0, (vActual.cant[k] || 0) + (mas ? 1 : -1));
+      vActual.cant[k] = Math.min(tope(vActual.p, k), Math.max(0, (vActual.cant[k] || 0) + (mas ? 1 : -1)));
       if (!vActual.cant[k]) delete vActual.cant[k];
       actualizarVista();
       return;
@@ -1815,7 +1832,7 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
   vista && vista.addEventListener('input', (e) => {
     const inp = e.target.closest('[data-v-cant]');
     if (!inp) return;
-    const n = Math.max(0, Math.floor(+inp.value || 0));
+    const n = Math.min(tope(vActual.p, inp.dataset.vCant), Math.max(0, Math.floor(+inp.value || 0)));
     if (n) vActual.cant[inp.dataset.vCant] = n; else delete vActual.cant[inp.dataset.vCant];
     actualizarVista();
   });
@@ -1908,11 +1925,157 @@ clip-path: polygon(calc(50% - var(--a) * 50%) 0, calc(50% + var(--a) * 50%) 0, c
       aviso('Agregamos esas unidades a tu pedido');
     });
     arrancar();
+    alActualizar.push(() => {
+      const antes = selP.value, sirven = [...PROD.values()].filter((p) => costoDe(p) && !p.agotado);
+      calcu.closest('section').style.display = sirven.length ? '' : 'none';
+      if (!sirven.length) return;
+      selP.innerHTML = sirven.map((p) => `<option value="${esc(p.id)}">${esc(p.nombre)}</option>`).join('');
+      if (sirven.some((p) => p.id === antes)) selP.value = antes;
+      arrancar();
+    });
   }
 
   // ---------------- arranque ----------------
   pintarTodo();
   aplicarFiltros();
+
+  // >>> planilla
+  // Precios, stock, fotos y productos salen de la planilla del negocio (/gestion).
+  // Si la planilla no responde o todavía no la usaron, queda lo que ya trae la página.
+  const BASE = new Map(T.productos.map((p) => [p.id, p]));
+  const MOLDES = new Map(tarjetas.map((t) => [t.dataset.producto, t.cloneNode(true)]));
+  const MINIMO = V.minimo?.tipo === 'unidades' ? V.minimo.valor : 0;
+  const PROMOS = V.promos;
+  const textosMinimo = [];
+  if (MINIMO) {
+    const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, (n) => (n.data.includes(`${MINIMO} unidades`) && !n.parentElement.closest('script,style,dialog,[data-barra]') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP));
+    while (w.nextNode()) textosMinimo.push([w.currentNode, w.currentNode.data]);
+  }
+
+  const fotoDe = (f, b) => (b?.img || []).find((x) => x.m === f.src) || (f.id
+    ? { s: `/api/foto/${f.id}-c`, sw: Math.round(f.w * Math.min(1, 560 / Math.max(f.w, f.h))), m: `/api/foto/${f.id}-g`, mw: f.w, w: f.w, h: f.h }
+    : { s: `/${f.src}`, sw: f.w, m: `/${f.src}`, mw: f.w, w: f.w, h: f.h });
+  function desdePlanilla(q) {
+    const b = BASE.get(q.id);
+    const talles = q.talles || [], colores = q.colores || [];
+    const pares = talles.length || colores.length
+      ? (talles.length ? talles : [{ t: '' }]).flatMap((t) => (colores.length ? colores : ['']).map((c) => [[t.t, c].filter(Boolean).join(' · '), t])) : [];
+    const topes = Object.fromEntries(pares.filter(([, t]) => t.no || t.q).map(([v, t]) => [v, t.no ? 0 : t.q]));
+    if (!pares.length && q.quedan) topes._ = q.quedan;
+    return {
+      ...(b || { ficha: [], chips: [], sugerido: 0 }),
+      id: q.id, nombre: q.nombre, categoria: q.categoria || '', subtitulo: q.detalle || '', descripcion: q.descripcion || '',
+      precio: q.precio || 0, mayor: q.mayor || 0, antes: q.antes || 0, agotado: !!q.agotado, quedan: q.quedan || 0, topes,
+      opciones: pares.length ? { titulo: !talles.length ? 'Color' : talles.every((t) => /\d\s*(ml|cc|g|gr)\b/i.test(t.t)) ? 'Tamaño' : 'Opción', valores: pares.map(([v]) => v) } : null,
+      colores: null, img: q.fotos.map((f) => fotoDe(f, b)),
+    };
+  }
+  const promosDe = () => [...(V.promos || [])].sort((x, y) => x[0] - y[0]);
+  function preciosTarjeta(p) {
+    if (!p.precio && !p.mayor) return '<span class="precios__consultar">Consultar precio</span>';
+    const lado = V.promos ? promosDe().map(([c, x]) => `${c} por ${plata(x)}`).join('<br>')
+      : V.modo === 'ambos' && p.mayor && p.precio ? `<span class="precios__mayor-et">Por mayor</span> ${plata(p.mayor)}` : '';
+    return `<span class="precios__principal">${plata(p.precio || p.mayor)}</span>${antesDe(p)}${lado ? `<span class="precios__mayor">${lado}</span>` : ''}`;
+  }
+  const imgDe = (p, f, sizes) => `<img src="${f.s}" srcset="${f.s} ${f.sw}w, ${f.m} ${f.mw}w" sizes="${sizes}" width="${f.w}" height="${f.h}" alt="${esc(p.nombre)}" loading="lazy" decoding="async">`;
+  function tarjetaDe(p, pos) {
+    const propia = MOLDES.get(p.id);
+    const t = (propia || MOLDES.values().next().value).cloneNode(true);
+    if (!propia) [...t.attributes].forEach((a) => { if (a.name.startsWith('data-f-')) t.removeAttribute(a.name); });
+    Object.assign(t.dataset, { producto: p.id, categoria: p.categoria, precio: p.precio || p.mayor || 0, pos, buscarEn: normalizar([p.nombre, p.categoria, p.subtitulo, p.descripcion, ...(p.chips || [])].join(' ')) });
+    t.classList.toggle('agotada', p.agotado);
+    $$('[data-ver]', t).forEach((x) => { x.dataset.ver = p.id; });
+    const cartel = p.agotado ? 'Agotado' : p.antes ? 'Oferta' : p.quedan ? (p.quedan === 1 ? 'Queda 1' : `Quedan ${p.quedan}`) : (propia && $('.etiqueta', t)?.textContent) || '';
+    $('.tarjeta__media', t).innerHTML = (p.img[0] ? imgDe(p, p.img[0], '(min-width: 1100px) 290px, (min-width: 720px) 31vw, 46vw') : sinFoto(p)) + (cartel ? `<span class="etiqueta">${esc(cartel)}</span>` : '');
+    const linea = $('.tarjeta__linea', t), sub = $('.tarjeta__sub', t), rapido = $('[data-agregar-rapido]', t);
+    if (linea && !propia) linea.textContent = p.categoria;
+    if (sub) sub.textContent = p.subtitulo;
+    $('[data-nombre]', t).textContent = p.nombre;
+    $('.precios', t).innerHTML = preciosTarjeta(p);
+    if (p.agotado) rapido.remove();
+    else { rapido.dataset.agregarRapido = p.id; rapido.setAttribute('aria-label', `Agregar ${p.nombre}`); }
+    return t;
+  }
+  function textosPromo(lista) {
+    const precios = lista.map((p) => p.precio).filter(Boolean), promos = promosDe();
+    if (!precios.length) return;
+    const desde = Math.min(...precios), unico = precios.every((x) => x === desde);
+    const frase = unico ? `${plata(desde)} cada uno` : `Desde ${plata(desde)}`;
+    const textos = {
+      corta: promos.map(([c, x]) => `${c} por ${plata(x)}`).join(' · ') || frase,
+      frase: [frase, promos.map(([c, x]) => `${c} por ${plata(x)}`).join(' o ')].filter(Boolean).join(', '),
+      faq: `${unico ? `Cada extracto sale ${plata(desde)}` : `Los extractos salen desde ${plata(desde)}`}.${promos.length ? ` Llevando ${promos.map(([c, x], i) => (i ? `${c}, ${plata(x)}` : `${c} pagás ${plata(x)}`)).join(' y llevando ')}.` : ''}`,
+    };
+    textos.sigue = textos.frase.charAt(0).toLowerCase() + textos.frase.slice(1);
+    $$('[data-promos]').forEach((el) => { el.textContent = textos[el.dataset.promos]; });
+  }
+  let vista0 = '', consulta = 0;
+  function ponerAlDia(c) {
+    const abierto = $('dialog[open]');
+    if (abierto) { abierto.addEventListener('close', () => setTimeout(() => ponerAlDia(c)), { once: true }); return; }
+    const huella = JSON.stringify([c.productos, c.ajustes]);
+    if (huella === vista0) return;
+    vista0 = huella;
+    const a = c.ajustes || {}, min = a.mayorDesde || MINIMO;
+    if (min) {
+      V.modo = 'ambos'; V.minimo = { tipo: 'unidades', valor: min };
+      textosMinimo.forEach(([n, t]) => { n.data = t.replaceAll(`${MINIMO} unidades`, `${min} unidades`); });
+    }
+    if (PROMOS) { const l = a.promos || PROMOS; V.promos = l.length ? l : null; }
+    const lista = c.productos.map(desdePlanilla);
+    if (PROMOS) textosPromo(lista);
+    PROD.clear(); lista.forEach((p) => PROD.set(p.id, p));
+    tarjetas.forEach((t) => t.remove());
+    tarjetas = lista.map(tarjetaDe); tarjetas.forEach((t) => grilla.appendChild(t));
+    // categorías: las que quedan, en su orden, y las nuevas al final
+    const cuantos = new Map(); lista.forEach((p) => p.categoria && cuantos.set(p.categoria, (cuantos.get(p.categoria) || 0) + 1));
+    const grupo = $('[data-chips="categoria"]');
+    if (filtro.categoria && !cuantos.has(filtro.categoria)) filtro.categoria = '';
+    if (grupo) {
+      const orden = new Set([...$$('.chip', grupo).map((x) => x.dataset.valor).filter((v) => cuantos.has(v)), ...cuantos.keys()]);
+      grupo.innerHTML = [['', 'Todo', lista.length], ...[...orden].map((v) => [v, v, cuantos.get(v)])].map(([v, n, k]) => `<button type="button" class="chip" data-valor="${esc(v)}">${esc(n)} <span class="chip__n">${k}</span></button>`).join('');
+      marcarChips('categoria', filtro.categoria);
+    }
+    $$('[data-ir-categoria]').forEach((x) => { const v = x.dataset.irCategoria; (x.closest('li') || x).style.display = v && !cuantos.has(v) ? 'none' : ''; });
+    const dest = $('.destacado');
+    if (dest) {
+      const id = $('[data-ver]', dest)?.dataset.ver, p = PROD.get(id), b = BASE.get(id);
+      dest.style.display = p && !p.agotado ? '' : 'none';
+      if (p) {
+        $('.precios', dest).innerHTML = preciosTarjeta(p);
+        if (p.nombre !== b?.nombre) $('#t-destacado', dest).textContent = p.nombre;
+        const im = $('.destacado__foto img', dest);
+        if (im && p.img[0] && p.img[0] !== b?.img[0]) { im.srcset = `${p.img[0].s} ${p.img[0].sw}w, ${p.img[0].m} ${p.img[0].mw}w`; im.src = p.img[0].m; im.alt = p.nombre; }
+      }
+    }
+    let nota = $('[data-aviso-negocio]');
+    if (a.aviso && !nota) { nota = document.createElement('p'); nota.className = 'aviso-negocio'; nota.dataset.avisoNegocio = ''; grilla.before(nota); }
+    if (nota) { nota.textContent = a.aviso || ''; nota.hidden = !a.aviso; }
+    // el pedido que ya estaba armado: sale lo que se terminó y lo que no existe más
+    lineas = lineas.concat(enEspera.filter((l) => !lineas.some((x) => x.clave === l.clave))); enEspera = [];
+    const habia = lineas.reduce((s, l) => s + unidadesDe(l), 0);
+    lineas.forEach((l) => {
+      const p = PROD.get(l.id);
+      for (const k of Object.keys(l.cant)) {
+        const n = !p || p.agotado || (p.opciones ? !p.opciones.valores.includes(k) : k !== '_') ? 0 : Math.min(l.cant[k], tope(p, k));
+        if (n) l.cant[k] = n; else delete l.cant[k];
+      }
+    });
+    lineas = lineas.filter((l) => unidadesDe(l) > 0);
+    if (lineas.reduce((s, l) => s + unidadesDe(l), 0) < habia) aviso('Actualizamos tu pedido: algo se terminó');
+    alActualizar.forEach((f) => f());
+    guardarPedido(); aplicarFiltros();
+  }
+  function consultarPlanilla() {
+    consulta = Date.now();
+    fetch('/api/catalogo', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((c) => { if (c && (c.editado || vista0)) ponerAlDia(c); }).catch(() => { /* queda lo que trae la página */ });
+  }
+  if (grilla) {
+    consultarPlanilla();
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - consulta > 60000) consultarPlanilla(); });
+  }
+  // <<< planilla
+
 })();
 </script>
 </body>

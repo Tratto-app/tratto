@@ -96,14 +96,24 @@ un proyecto de Vercel con raíz `muestras-web/<proyecto>` y se publica en
 
 Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cinta
 "Página de muestra" con vencimiento el 16/12/2026 y `noindex` para que Google no
-las muestre (la de Laurita vence el 30/12/2026). Precios de ejemplo; logos provisorios. Adonai Parfum va con su
+las muestre (la de Laurita vence el 30/12/2026; las seis perfumerías se extendieron al 15/01/2027). Precios de ejemplo; logos provisorios. Adonai Parfum va con su
 logo, sus fotos y sus precios por menor reales (sacados de su catálogo de
 WhatsApp); solo el precio por mayor es de ejemplo.
 
 Las de Punta Mogote (La Salada) se arman con `_generador/`: toma la página de cada
 puesto en el catálogo de la feria, recorta la foto principal y los productos, tapa los
 precios viejos con "Consultá" y arma la página con uno de nueve estilos según el rubro.
-No muestran precios y vencen el 15/01/2027. Cómo sumar puestos: `prospeccion/METODO.md`.
+Vencen el 15/01/2027. Nacen sin precios y el negocio los carga en su planilla. Cómo sumar
+puestos: `prospeccion/METODO.md`.
+
+## La planilla de cada negocio (24/12/2026)
+
+Las 78 de Punta Mogote y las seis perfumerías tienen su planilla en `/gestion`: el negocio
+cambia precios, stock, fotos y productos desde el celular y se ve al instante en su página.
+Los clientes eligen talle y cantidad y mandan el pedido por WhatsApp. Cómo está hecha y cómo
+se da de alta una página nueva: `_planilla/README.md`. Laurita, Kamilyes, Jazmín, L'U y Artu se
+hicieron en otros chats: esas páginas no se tocan desde acá (Jazmín, Artu y Adictiva ya tienen
+su propio panel).
 
 ## Números de posibles clientes
 

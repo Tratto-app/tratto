@@ -1,0 +1,27 @@
+# Planilla de productos de las páginas de muestra (Cloudflare Workers, plan gratis).
+# Un solo servicio: guarda los datos de cada negocio y sirve la planilla y los archivos de las tiendas.
+name = "planilla-tiendas"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+
+# Junta los archivos de public/ en src/estaticos.js (no se sube al repo).
+[build]
+command = "node armar.mjs"
+watch_dir = "public"
+
+[[durable_objects.bindings]]
+name = "NEGOCIO"
+class_name = "Negocio"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Negocio"]
+
+[vars]
+# Huella (SHA-256) de la clave maestra: 32 bytes al azar que no están en el repo.
+MAESTRA_HASH = "a043f14e9b2f0c6d56a88741346ba22166f109574853bf016fe1d2125165a6bc"
+
+[observability]
+enabled = true

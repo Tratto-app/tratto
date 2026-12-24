@@ -1,0 +1,1887 @@
+[
+ {
+  "slug": "arabia-perfum",
+  "negocio": {
+   "nombre": "Arabia Perfum",
+   "wa": "5491133623185",
+   "consulta": "precio y stock",
+   "url": "https://arabia-perfum.vercel.app/",
+   "acc": "#0f4a3a",
+   "surtido": 1
+  },
+  "lugar": "Lanús, zona sur",
+  "rubro": "Perfumería",
+  "aviso": "",
+  "ajustes": {
+   "mayorDesde": 6,
+   "mayorComo": "surtido",
+   "aviso": ""
+  },
+  "productos": [
+   {
+    "id": "khamrah-waha",
+    "nombre": "Khamrah Waha",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "El Khamrah fresco y salado, pensado para el verano.",
+    "categoria": "Compartidos",
+    "precio": 63000,
+    "precioMayor": 49000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/khamrah-waha-c606b3-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "khamrah",
+    "nombre": "Khamrah",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "El árabe más pedido: dulce y especiado, con dátiles y vainilla. Ideal para la noche y el invierno.",
+    "categoria": "Compartidos",
+    "precio": 56500,
+    "precioMayor": 44000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/khamrah-adb4f6-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "khamrah-qahwa",
+    "nombre": "Khamrah Qahwa",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "La versión con café del Khamrah: más cálida y más especiada.",
+    "categoria": "Compartidos",
+    "precio": 60000,
+    "precioMayor": 47000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/khamrah-qahwa-8990e9-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "vulcan-feu",
+    "nombre": "Vulcan Feu",
+    "detalle": "French Avenue · Extrait de parfum · 100 ml",
+    "descripcion": "Mango y jengibre: frutal, picante y con mucha estela.",
+    "categoria": "Compartidos",
+    "precio": 50500,
+    "precioMayor": 39500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/vulcan-feu-1a8c47-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "vulcan-baie",
+    "nombre": "Vulcan Baie",
+    "detalle": "French Avenue · Extrait de parfum · 100 ml",
+    "descripcion": "El rosado de la viborita: frutal y floral.",
+    "categoria": "Para ella",
+    "precio": 50500,
+    "precioMayor": 39500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/vulcan-baie-019793-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "liquid-brun",
+    "nombre": "Liquid Brun",
+    "detalle": "French Avenue · Eau de parfum · 100 ml",
+    "descripcion": "Vainilla amaderada con canela: dulce y especiado.",
+    "categoria": "Compartidos",
+    "precio": 48500,
+    "precioMayor": 38000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/liquid-brun-fbd758-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "yara",
+    "nombre": "Yara",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Rosa por fuera y cremoso por dentro. El femenino árabe más vendido.",
+    "categoria": "Para ella",
+    "precio": 53500,
+    "precioMayor": 41500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/yara-f442a4-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "asad",
+    "nombre": "Asad",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Especiado y potente, con tabaco y vainilla. De los que más duran en la piel.",
+    "categoria": "Para él",
+    "precio": 50500,
+    "precioMayor": 39500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/asad-431267-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "noble-blush",
+    "nombre": "Bade'e Al Oud Noble Blush",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Cremoso y suave, con almendra y merengue.",
+    "categoria": "Para ella",
+    "precio": 54500,
+    "precioMayor": 42500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/noble-blush-814be9-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "eclaire",
+    "nombre": "Éclaire",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Huele a postre: caramelo, leche y vainilla.",
+    "categoria": "Para ella",
+    "precio": 56500,
+    "precioMayor": 44000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/eclaire-1a7c59-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "mayar-cherry",
+    "nombre": "Mayar Cherry Intense",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Cereza y cacao: frutal, dulce y con mucha estela.",
+    "categoria": "Para ella",
+    "precio": 54500,
+    "precioMayor": 42500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/mayar-cherry-ec3355-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "cdn-intense",
+    "nombre": "Club de Nuit Intense Man",
+    "detalle": "Armaf · Eau de toilette · 105 ml",
+    "descripcion": "El clásico de Armaf: ananá y abedul ahumado.",
+    "categoria": "Para él",
+    "precio": 66000,
+    "precioMayor": 51500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/cdn-intense-746dfe-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "9pm",
+    "nombre": "9 PM",
+    "detalle": "Afnan · Eau de parfum · 100 ml",
+    "descripcion": "Dulce y especiado, el clásico para salir de noche.",
+    "categoria": "Para él",
+    "precio": 60000,
+    "precioMayor": 47000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/9pm-9c6e66-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "kit-yara",
+    "nombre": "Yara Mini Collection",
+    "detalle": "Lattafa · 4 miniaturas de 5 ml",
+    "descripcion": "Las Yara en miniaturas de 5 ml. Ideal para regalar o para la cartera.",
+    "categoria": "Para regalar",
+    "precio": 37000,
+    "precioMayor": 29000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/kit-yara-4960c8-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "jye-internacional",
+  "negocio": {
+   "nombre": "JYE Internacional",
+   "wa": "5491132413384",
+   "consulta": "precio y stock",
+   "url": "https://jye-internacional.vercel.app/",
+   "acc": "#1f47b8",
+   "surtido": 1
+  },
+  "lugar": "Once, CABA",
+  "rubro": "Perfumería",
+  "aviso": "",
+  "ajustes": {
+   "mayorDesde": 6,
+   "mayorComo": "surtido",
+   "aviso": ""
+  },
+  "productos": [
+   {
+    "id": "mandarin-sky",
+    "nombre": "Odyssey Mandarin Sky",
+    "detalle": "Armaf · Eau de parfum · 100 ml",
+    "descripcion": "Mandarina y caramelo: dulce, fresco y con mucha estela.",
+    "categoria": "Para él",
+    "precio": 59000,
+    "precioMayor": 46000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/mandarin-sky-b39d5c-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "9pm-night-out",
+    "nombre": "9 PM Night Out",
+    "detalle": "Afnan · Eau de parfum · 100 ml",
+    "descripcion": "Coñac y toffee: intenso y seductor, para la noche.",
+    "categoria": "Para él",
+    "precio": 64500,
+    "precioMayor": 50500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/9pm-night-out-7a719a-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "art-universe",
+    "nombre": "Art of Universe",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Fresco y luminoso, con pera y azahar.",
+    "categoria": "Compartidos",
+    "precio": 57000,
+    "precioMayor": 44500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/art-universe-c16f58-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "cdn-bling",
+    "nombre": "Club de Nuit Bling",
+    "detalle": "Armaf · Eau de parfum · 105 ml",
+    "descripcion": "Floral y luminoso, con fondo de vainilla.",
+    "categoria": "Para ella",
+    "precio": 66500,
+    "precioMayor": 52000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/cdn-bling-c2ba8e-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "asad",
+    "nombre": "Asad",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Especiado y potente, con tabaco y vainilla. De los que más duran en la piel.",
+    "categoria": "Para él",
+    "precio": 49500,
+    "precioMayor": 38500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/asad-2353ef-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "khamrah",
+    "nombre": "Khamrah",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "El árabe más pedido: dulce y especiado, con dátiles y vainilla. Ideal para la noche y el invierno.",
+    "categoria": "Compartidos",
+    "precio": 55000,
+    "precioMayor": 43000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/khamrah-6df59c-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "yara",
+    "nombre": "Yara",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Rosa por fuera y cremoso por dentro. El femenino árabe más vendido.",
+    "categoria": "Para ella",
+    "precio": 52500,
+    "precioMayor": 41000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/yara-69fb0a-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "fakhar-black",
+    "nombre": "Fakhar Black",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Fresco y elegante, para usar todos los días.",
+    "categoria": "Para él",
+    "precio": 47500,
+    "precioMayor": 37000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/fakhar-black-bfde6e-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "odyssey-homme",
+    "nombre": "Odyssey Homme",
+    "detalle": "Armaf · Eau de parfum · 100 ml",
+    "descripcion": "Cálido y suave, con cardamomo y vainilla.",
+    "categoria": "Para él",
+    "precio": 49500,
+    "precioMayor": 38500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/odyssey-homme-dfc2a4-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "his-confession",
+    "nombre": "His Confession",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Especiado y elegante, con canela, iris y vainilla.",
+    "categoria": "Para él",
+    "precio": 59000,
+    "precioMayor": 46000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/his-confession-3357a7-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "her-confession",
+    "nombre": "Her Confession",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Floral y envolvente, con tuberosa e incienso.",
+    "categoria": "Para ella",
+    "precio": 59000,
+    "precioMayor": 46000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/her-confession-78186e-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "honor-glory",
+    "nombre": "Bade'e Al Oud Honor & Glory",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Dulce y especiado, con ananá y crème brûlée.",
+    "categoria": "Compartidos",
+    "precio": 57000,
+    "precioMayor": 44500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/honor-glory-82139e-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "kit-khamrah",
+    "nombre": "Khamrah Collection",
+    "detalle": "Lattafa · 4 perfumes de 25 ml",
+    "descripcion": "Cuatro versiones del Khamrah en frascos de 25 ml. Para regalar o para probarlos todos.",
+    "categoria": "Para regalar",
+    "precio": 81000,
+    "precioMayor": 63000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/kit-khamrah-b85a9f-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "kit-cdn",
+    "nombre": "Club de Nuit Collector's Pride",
+    "detalle": "Armaf · 10 miniaturas de 5 ml",
+    "descripcion": "La colección Club de Nuit en miniaturas: Intense, Iconic, Untold, Milestone, Imperiale, Sillage y más.",
+    "categoria": "Para regalar",
+    "precio": 90500,
+    "precioMayor": 70500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/kit-cdn-763506-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "bendito-perfume",
+  "negocio": {
+   "nombre": "Bendito Perfume",
+   "wa": "5493586010916",
+   "consulta": "precio y stock",
+   "url": "https://bendito-perfume.vercel.app/",
+   "acc": "#8a2846",
+   "surtido": 1
+  },
+  "lugar": "",
+  "rubro": "Perfumería",
+  "aviso": "",
+  "ajustes": {
+   "mayorDesde": 6,
+   "mayorComo": "surtido",
+   "aviso": ""
+  },
+  "productos": [
+   {
+    "id": "cdn-intense",
+    "nombre": "Club de Nuit Intense Man",
+    "detalle": "Armaf · Eau de toilette · 105 ml",
+    "descripcion": "El clásico de Armaf: ananá y abedul ahumado.",
+    "categoria": "Para él",
+    "precio": 68000,
+    "precioMayor": 53000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/cdn-intense-55820b-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "cdn-iconic",
+    "nombre": "Club de Nuit Iconic",
+    "detalle": "Armaf · Eau de parfum · 105 ml",
+    "descripcion": "Fresco y elegante, con pomelo y menta.",
+    "categoria": "Para él",
+    "precio": 78000,
+    "precioMayor": 61000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/cdn-iconic-23a607-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "cdn-milestone",
+    "nombre": "Club de Nuit Milestone",
+    "detalle": "Armaf · Eau de parfum · 105 ml",
+    "descripcion": "Marino y frutal, limpio y fácil de usar.",
+    "categoria": "Compartidos",
+    "precio": 72000,
+    "precioMayor": 56000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/cdn-milestone-b0a189-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "cdn-sillage",
+    "nombre": "Club de Nuit Sillage",
+    "detalle": "Armaf · Eau de parfum · 105 ml",
+    "descripcion": "Cítrico y limpio, con una estela que se nota.",
+    "categoria": "Compartidos",
+    "precio": 72000,
+    "precioMayor": 56000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/cdn-sillage-783e80-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "cdn-untold",
+    "nombre": "Club de Nuit Untold",
+    "detalle": "Armaf · Eau de parfum · 105 ml",
+    "descripcion": "Ambarado y luminoso, con azafrán.",
+    "categoria": "Compartidos",
+    "precio": 76000,
+    "precioMayor": 59500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/cdn-untold-67c3c8-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "cdn-urban-elixir",
+    "nombre": "Club de Nuit Urban Man Elixir",
+    "detalle": "Armaf · Eau de parfum · 105 ml",
+    "descripcion": "Fresco y especiado, para todos los días.",
+    "categoria": "Para él",
+    "precio": 70000,
+    "precioMayor": 54500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/cdn-urban-elixir-829f6a-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "cdn-imperiale",
+    "nombre": "Club de Nuit Imperiale",
+    "detalle": "Armaf · Eau de parfum · 105 ml",
+    "descripcion": "Rosa y lichi sobre un fondo de incienso.",
+    "categoria": "Para ella",
+    "precio": 74000,
+    "precioMayor": 57500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/cdn-imperiale-e0b28e-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "cdn-maleka",
+    "nombre": "Club de Nuit Maleka",
+    "detalle": "Armaf · Eau de parfum · 105 ml",
+    "descripcion": "Lichi e iris con un fondo dulce de praliné.",
+    "categoria": "Para ella",
+    "precio": 72000,
+    "precioMayor": 56000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/cdn-maleka-ec1d0b-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "cdn-bling",
+    "nombre": "Club de Nuit Bling",
+    "detalle": "Armaf · Eau de parfum · 105 ml",
+    "descripcion": "Floral y luminoso, con fondo de vainilla.",
+    "categoria": "Para ella",
+    "precio": 70000,
+    "precioMayor": 54500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/cdn-bling-724684-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "kit-cdn",
+    "nombre": "Club de Nuit Collector's Pride",
+    "detalle": "Armaf · 10 miniaturas de 5 ml",
+    "descripcion": "La colección Club de Nuit en miniaturas: Intense, Iconic, Untold, Milestone, Imperiale, Sillage y más.",
+    "categoria": "Para regalar",
+    "precio": 95000,
+    "precioMayor": 74000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/kit-cdn-12f17d-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "khamrah",
+    "nombre": "Khamrah",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "El árabe más pedido: dulce y especiado, con dátiles y vainilla. Ideal para la noche y el invierno.",
+    "categoria": "Compartidos",
+    "precio": 58000,
+    "precioMayor": 45000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/khamrah-da0ce1-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "asad",
+    "nombre": "Asad",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Especiado y potente, con tabaco y vainilla. De los que más duran en la piel.",
+    "categoria": "Para él",
+    "precio": 52000,
+    "precioMayor": 40500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/asad-2aba9b-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "yara",
+    "nombre": "Yara",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Rosa por fuera y cremoso por dentro. El femenino árabe más vendido.",
+    "categoria": "Para ella",
+    "precio": 55000,
+    "precioMayor": 43000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/yara-1be0b7-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "mayar-cherry",
+    "nombre": "Mayar Cherry Intense",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Cereza y cacao: frutal, dulce y con mucha estela.",
+    "categoria": "Para ella",
+    "precio": 56000,
+    "precioMayor": 43500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/mayar-cherry-b64329-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "elzar-perfumeria",
+  "negocio": {
+   "nombre": "El Zar Perfumería",
+   "wa": "5493816778749",
+   "consulta": "precio y stock",
+   "url": "https://elzar-perfumeria.vercel.app/",
+   "acc": "#13305f",
+   "surtido": 1
+  },
+  "lugar": "",
+  "rubro": "Perfumería",
+  "aviso": "",
+  "ajustes": {
+   "mayorDesde": 6,
+   "mayorComo": "surtido",
+   "aviso": ""
+  },
+  "productos": [
+   {
+    "id": "cdn-intense",
+    "nombre": "Club de Nuit Intense Man",
+    "detalle": "Armaf · Eau de toilette · 105 ml",
+    "descripcion": "El clásico de Armaf: ananá y abedul ahumado.",
+    "categoria": "Para él",
+    "precio": 69500,
+    "precioMayor": 54000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/cdn-intense-9d6b68-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "supremacy-noi",
+    "nombre": "Supremacy Not Only Intense",
+    "detalle": "Afnan · Extrait de parfum · 100 ml",
+    "descripcion": "Frutal y ahumado, con mucha presencia.",
+    "categoria": "Para él",
+    "precio": 79500,
+    "precioMayor": 62000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/supremacy-noi-8baaa2-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "supremacy-silver",
+    "nombre": "Supremacy Silver",
+    "detalle": "Afnan · Eau de parfum · 100 ml",
+    "descripcion": "Fresco y frutal, con ananá y abedul.",
+    "categoria": "Para él",
+    "precio": 73500,
+    "precioMayor": 57500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/supremacy-silver-b625af-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "supremacy-collector",
+    "nombre": "Supremacy Collector's Edition",
+    "detalle": "Afnan · Eau de parfum · 100 ml",
+    "descripcion": "Ananá y abedul en su versión más elegante.",
+    "categoria": "Para él",
+    "precio": 81500,
+    "precioMayor": 63500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/supremacy-collector-3f378d-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "turathi-blue",
+    "nombre": "Turathi Blue",
+    "detalle": "Afnan · Eau de parfum · 90 ml",
+    "descripcion": "Cítrico y ambarado, fresco pero con cuerpo.",
+    "categoria": "Para él",
+    "precio": 71500,
+    "precioMayor": 56000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/turathi-blue-7226d0-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "9am-dive",
+    "nombre": "9 AM Dive",
+    "detalle": "Afnan · Eau de parfum · 100 ml",
+    "descripcion": "Fresco y acuático, para el día y el calor.",
+    "categoria": "Para él",
+    "precio": 61000,
+    "precioMayor": 47500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/9am-dive-4489d4-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "9pm-rebel",
+    "nombre": "9 PM Rebel",
+    "detalle": "Afnan · Eau de parfum · 100 ml",
+    "descripcion": "Frutal y dulce, con ananá y caramelo.",
+    "categoria": "Para él",
+    "precio": 67500,
+    "precioMayor": 52500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/9pm-rebel-d08115-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "rare-carbon",
+    "nombre": "Rare Carbon",
+    "detalle": "Afnan · Eau de parfum · 100 ml",
+    "descripcion": "Cuero y oud con un toque floral.",
+    "categoria": "Compartidos",
+    "precio": 73500,
+    "precioMayor": 57500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/rare-carbon-eca021-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "fakhar-black",
+    "nombre": "Fakhar Black",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Fresco y elegante, para usar todos los días.",
+    "categoria": "Para él",
+    "precio": 51000,
+    "precioMayor": 40000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/fakhar-black-1d900f-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "qimmah",
+    "nombre": "Qimmah",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Amaderado y aromático, con oud y lavanda.",
+    "categoria": "Para él",
+    "precio": 51000,
+    "precioMayor": 40000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/qimmah-644780-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "ana-rouge",
+    "nombre": "Ana Abiyedh Rouge",
+    "detalle": "Lattafa · Eau de parfum · 60 ml",
+    "descripcion": "Azafrán y almendra amarga: cálido, con un toque salado.",
+    "categoria": "Compartidos",
+    "precio": 43000,
+    "precioMayor": 33500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/ana-rouge-787bea-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "teriaq",
+    "nombre": "Teriaq",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "Caramelo y miel sobre un fondo de cuero.",
+    "categoria": "Compartidos",
+    "precio": 61000,
+    "precioMayor": 47500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/teriaq-0b3fad-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "nexus",
+    "nombre": "Odyssey Nexus",
+    "detalle": "Armaf · Eau de parfum · 100 ml",
+    "descripcion": "Aromático y marino, con un fondo de incienso.",
+    "categoria": "Para él",
+    "precio": 63000,
+    "precioMayor": 49000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/nexus-c85b3e-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "yara-candy",
+    "nombre": "Yara Candy",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "La Yara más dulce y frutal, con caramelo de frutilla.",
+    "categoria": "Para ella",
+    "precio": 59000,
+    "precioMayor": 46000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/yara-candy-f5a1df-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "santos-perfumes",
+  "negocio": {
+   "nombre": "Santos Perfumes",
+   "wa": "5491100000000",
+   "consulta": "precio y stock",
+   "url": "https://santos-perfumes.vercel.app/",
+   "acc": "#1b1b1b",
+   "surtido": 1
+  },
+  "lugar": "Rosario",
+  "rubro": "Perfumería",
+  "aviso": "No mandar todavía: falta su WhatsApp. La página tiene un número de relleno.",
+  "ajustes": {
+   "mayorDesde": 6,
+   "mayorComo": "surtido",
+   "aviso": ""
+  },
+  "productos": [
+   {
+    "id": "rayhaan-italia",
+    "nombre": "Rayhaan Italia",
+    "detalle": "Rayhaan · Eau de parfum · 100 ml",
+    "descripcion": "Dulce, cálido y con mucha presencia.",
+    "categoria": "Para él",
+    "precio": 57500,
+    "precioMayor": 45000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/rayhaan-italia-ab6dfe-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "rayhaan-elixir",
+    "nombre": "Rayhaan Elixir",
+    "detalle": "Rayhaan · Eau de parfum · 100 ml",
+    "descripcion": "Aromático y ambarado, fresco al principio y cálido al final.",
+    "categoria": "Para él",
+    "precio": 59500,
+    "precioMayor": 46500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/rayhaan-elixir-41210c-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "rayhaan-obsidian",
+    "nombre": "Rayhaan Obsidian",
+    "detalle": "Rayhaan · Eau de parfum · 100 ml",
+    "descripcion": "Iris, oud y cuero: elegante y misterioso.",
+    "categoria": "Para él",
+    "precio": 62000,
+    "precioMayor": 48500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/rayhaan-obsidian-481a12-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "wolf",
+    "nombre": "Wolf",
+    "detalle": "Rayhaan · Eau de parfum · 100 ml",
+    "descripcion": "Cardamomo y toffee: especiado y adictivo.",
+    "categoria": "Para él",
+    "precio": 59500,
+    "precioMayor": 46500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/wolf-0c9f90-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "imperia",
+    "nombre": "Imperia",
+    "detalle": "Rayhaan · Eau de parfum · 100 ml",
+    "descripcion": "Fresco y elegante, con manzana y menta.",
+    "categoria": "Para él",
+    "precio": 57500,
+    "precioMayor": 45000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/imperia-ba477b-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "pacific-aura",
+    "nombre": "Pacific Aura",
+    "detalle": "Rayhaan · Eau de parfum · 100 ml",
+    "descripcion": "Como una brisa de mar: fresco y luminoso, para el verano.",
+    "categoria": "Compartidos",
+    "precio": 56500,
+    "precioMayor": 44000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/pacific-aura-c86c7d-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "vanilla-vibe",
+    "nombre": "Vanilla Vibe",
+    "detalle": "Rayhaan · Eau de parfum · 100 ml",
+    "descripcion": "Vainilla oscura y amaderada, de las que quedan en la ropa.",
+    "categoria": "Compartidos",
+    "precio": 59500,
+    "precioMayor": 46500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/vanilla-vibe-bc12e0-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "khamrah",
+    "nombre": "Khamrah",
+    "detalle": "Lattafa · Eau de parfum · 100 ml",
+    "descripcion": "El árabe más pedido: dulce y especiado, con dátiles y vainilla. Ideal para la noche y el invierno.",
+    "categoria": "Compartidos",
+    "precio": 59500,
+    "precioMayor": 46500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/khamrah-cda5c8-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "liquid-brun",
+    "nombre": "Liquid Brun",
+    "detalle": "French Avenue · Eau de parfum · 100 ml",
+    "descripcion": "Vainilla amaderada con canela: dulce y especiado.",
+    "categoria": "Compartidos",
+    "precio": 51500,
+    "precioMayor": 40000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/liquid-brun-c7f2da-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "9pm-elixir",
+    "nombre": "9 PM Elixir",
+    "detalle": "Afnan · Eau de parfum · 100 ml",
+    "descripcion": "Especiado y con cuero: la versión más intensa del 9 PM.",
+    "categoria": "Para él",
+    "precio": 72000,
+    "precioMayor": 56000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/9pm-elixir-a62209-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "dubai-chocolate",
+    "nombre": "Odyssey Dubai Chocolate",
+    "detalle": "Armaf · Eau de parfum · 100 ml",
+    "descripcion": "Pistacho y chocolate, como el famoso de Dubái.",
+    "categoria": "Compartidos",
+    "precio": 66000,
+    "precioMayor": 51500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/dubai-chocolate-3c6f7d-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "cdn-untold",
+    "nombre": "Club de Nuit Untold",
+    "detalle": "Armaf · Eau de parfum · 105 ml",
+    "descripcion": "Ambarado y luminoso, con azafrán.",
+    "categoria": "Compartidos",
+    "precio": 78500,
+    "precioMayor": 61000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/cdn-untold-4dc64b-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "candee",
+    "nombre": "Odyssey Candee",
+    "detalle": "Armaf · Eau de parfum · 100 ml",
+    "descripcion": "Floral blanco y dulce, alegre y juvenil.",
+    "categoria": "Para ella",
+    "precio": 56500,
+    "precioMayor": 44000,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/candee-a3ac38-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   },
+   {
+    "id": "9pm-femme",
+    "nombre": "9 PM Pour Femme",
+    "detalle": "Afnan · Eau de parfum · 100 ml",
+    "descripcion": "Frutal y floral, con frambuesa y rosa.",
+    "categoria": "Para ella",
+    "precio": 62000,
+    "precioMayor": 48500,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/9pm-femme-0eb288-1000.webp",
+      "w": 1000,
+      "h": 1000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "adonai-parfum",
+  "negocio": {
+   "nombre": "Adonai Parfum",
+   "wa": "5491166407971",
+   "consulta": "precio y stock",
+   "url": "https://adonai-parfum.vercel.app/",
+   "acc": "#0a0021",
+   "surtido": 1,
+   "promos": 1
+  },
+  "lugar": "Lanús Este",
+  "rubro": "Perfumería",
+  "aviso": "",
+  "ajustes": {
+   "mayorDesde": null,
+   "mayorComo": "surtido",
+   "aviso": "",
+   "promos": [
+    [
+     2,
+     35000
+    ],
+    [
+     3,
+     50000
+    ]
+   ]
+  },
+  "productos": [
+   {
+    "id": "mandarin-sky",
+    "nombre": "Mandarin Sky",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Mandarina y caramelo sobre un fondo amaderado. Fresco de entrada y dulce al final.",
+    "categoria": "Para él",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/mandarin-sky-73dbcc-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "khamrah",
+    "nombre": "Khamrah",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Dulce y especiado, con dátiles, canela y vainilla. Ideal para la noche.",
+    "categoria": "Compartidos",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/khamrah-e66442-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "arabia-tonka",
+    "nombre": "Arabia Tonka",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Haba tonka, vainilla y cuero. Cálido e intenso.",
+    "categoria": "Compartidos",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/arabia-tonka-70a0ab-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "club-de-nuit",
+    "nombre": "Club de Nuit",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Cítricos y ananá sobre un fondo ahumado y amaderado. Elegante y duradero.",
+    "categoria": "Para él",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/club-de-nuit-d5696b-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "amber-gold",
+    "nombre": "Amber Gold",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Dulce y frutal, con ámbar y vainilla. Deja estela.",
+    "categoria": "Compartidos",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/amber-gold-584cfb-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "erba-pura",
+    "nombre": "Erba Pura",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Cítricos y frutas maduras sobre almizcle blanco. Alegre y con estela.",
+    "categoria": "Compartidos",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/erba-pura-1e79ec-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "invictus",
+    "nombre": "Invictus",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Fresco y marino, con pomelo y laurel. Para el día y el calor.",
+    "categoria": "Para él",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/invictus-73dbcc-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "polo-red",
+    "nombre": "Polo Red",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Pomelo, arándano y café. Fresco, con un toque cálido.",
+    "categoria": "Para él",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/polo-red-4bea2e-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "bad-boy",
+    "nombre": "Bad Boy",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Pimienta, cacao y haba tonka. Intenso, para la noche.",
+    "categoria": "Para él",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/bad-boy-793f13-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "phantom",
+    "nombre": "Phantom",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Lavanda y limón con un fondo de vainilla. Fresco y moderno.",
+    "categoria": "Para él",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/phantom-e3e397-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "one-million",
+    "nombre": "One Million",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Especiado y dulce, con canela, cuero y ámbar. Un clásico de noche.",
+    "categoria": "Para él",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/one-million-185785-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "yara",
+    "nombre": "Yara",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Dulce y cremoso, con frutas tropicales y vainilla.",
+    "categoria": "Para ella",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/yara-5aad6b-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "eden",
+    "nombre": "Eden",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Floral y frutal, con un fondo cálido. Suave y femenino.",
+    "categoria": "Para ella",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/eden-ae7ed8-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "marshmallow",
+    "nombre": "Marshmallow",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Dulce y cremoso, con notas de golosina y vainilla.",
+    "categoria": "Para ella",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/marshmallow-682b8a-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "la-vida-es-bella",
+    "nombre": "La Vida es Bella",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Dulce y floral, con pera, praliné y vainilla.",
+    "categoria": "Para ella",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/la-vida-es-bella-c93f48-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "olympea",
+    "nombre": "Olympéa",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Vainilla salada y flores blancas. Sensual e intenso.",
+    "categoria": "Para ella",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/olympea-964a32-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "ralph",
+    "nombre": "Ralph",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Fresco y frutal, con manzana y flores. Para el día.",
+    "categoria": "Para ella",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/ralph-4441b4-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "flower",
+    "nombre": "Flower",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Floral y suave, con amapola, vainilla y almizcle.",
+    "categoria": "Para ella",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/flower-fcfefc-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "club-de-nuit-mujer",
+    "nombre": "Club de Nuit Mujer",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Floral y frutal, con rosa y durazno. Elegante.",
+    "categoria": "Para ella",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/club-de-nuit-mujer-584cfb-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "my-way",
+    "nombre": "My Way",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Floral blanco, con azahar, jazmín y vainilla.",
+    "categoria": "Para ella",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/my-way-5d30fc-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "miss-dior",
+    "nombre": "Miss Dior",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Floral fresco, con rosa y peonía. Delicado.",
+    "categoria": "Para ella",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/miss-dior-584cfb-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   },
+   {
+    "id": "teriaq",
+    "nombre": "Teriaq",
+    "detalle": "Extracto · 50 ml",
+    "descripcion": "Caramelo, miel y cuero. Dulce, cálido y diferente.",
+    "categoria": "Compartidos",
+    "precio": 20000,
+    "precioMayor": null,
+    "talles": [],
+    "stock": null,
+    "colores": [],
+    "fotos": [
+     {
+      "src": "img/teriaq-34c80b-988.webp",
+      "w": 988,
+      "h": 1235
+     }
+    ]
+   }
+  ]
+ }
+]

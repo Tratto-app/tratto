@@ -125,8 +125,12 @@ la misma lista) y quedate con los puestos que no figuran en el del mes.
 - Muestras armadas para los 15 del 23/12 (`muestras-web/_generador/`): una página por
   puesto con las fotos de su página del catálogo, recortadas y con los precios viejos
   tapados por "Consultá". Para sumar puestos: agregarlos en `puestos.json`, correr
-  `python3 generar.py <carpeta de páginas>` y `node og.cjs`, y publicar cada carpeta en
-  Vercel como las otras muestras.
+  `python3 generar.py <carpeta de páginas> <slug ...>`, `node og.cjs <slug ...>`,
+  `python3 etiquetas.py <slug ...>`, `python3 generar.py --solo-html <slug ...>` y
+  `_planilla/scripts/alta.py <slug ...>` (con la clave maestra), y publicar cada carpeta en
+  Vercel como las otras muestras. Siempre con los nombres: sin ellos, y con una carpeta de
+  páginas incompleta, `generar.py` vuelve a recortar fotos que ya están bien. Vercel gratis
+  deja publicar 100 veces por día, y cada subida al proyecto gasta 5.
 - Cuarta tanda (24/12/2026): 16 puestos más de las reservas, con su muestra ya publicada.
   Ese día bajaron los catálogos de abril (calzado), mayo (indumentaria) y junio (abrigos);
   los de agosto, octubre y diciembre mostraban la página de espera, así que no se tocaron.

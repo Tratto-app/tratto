@@ -248,7 +248,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3
         <h2>{{ n.titulo_productos }}</h2>
         <p>{{ n.texto_productos }}</p>
       </div>
-      <div class="grilla{% if productos|length < 3 %} pocos{% endif %}" style="--cols:{{ cols }};--ar:{{ ar }}">
+      <div class="grilla{% if productos|length < 3 %} pocos{% endif %}" id="grilla" style="--cols:{{ cols }};--ar:{{ ar }}">
         {% for p in productos %}
         <article class="prod">
           <div class="prod-foto{% if p.cubre %} cubre{% endif %}"><img src="img/{{ p.img }}" width="{{ p.w }}" height="{{ p.h }}" alt="{{ p.nombre }}" loading="lazy" decoding="async"></div>
@@ -337,10 +337,12 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3
       <span class="marca-grande">{{ n.marca[0] }}</span>
     </div>
     <p>Punta Mogote · Pasillo {{ n.pasillo }} · {{ n.Lugar }} {{ n.local }} · Planta {{ n.planta }}<br>WhatsApp {{ wa_fmt }}</p>
-    <p class="pie-chico">Página de muestra hecha para {{ n.nombre }}.<br>Los textos, las fotos y los colores se pueden cambiar.</p>
+    <p class="pie-chico">Página de muestra hecha para {{ n.nombre }}.<br>Los textos, las fotos y los colores se pueden cambiar.<br><a href="/gestion" rel="nofollow">Acceso del local</a></p>
   </div>
 </footer>
 
 <a class="wa-flotante" href="{{ wa_general }}" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a {{ n.nombre }}"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></a>
+<script type="application/json" id="catalogo">{{ catalogo | safe }}</script>
+<script type="module" src="/t/tienda.js"></script>
 </body>
 </html>

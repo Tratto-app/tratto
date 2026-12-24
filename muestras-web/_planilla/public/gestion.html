@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="apple-mobile-web-app-title" content="Planilla">
+<title>Planilla de productos</title>
+<link rel="icon" href="/img/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/icono-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&amp;display=swap">
+<link rel="stylesheet" href="/t/planilla.css">
+<script type="module" src="/t/planilla.js"></script>
+</head>
+<body>
+<header class="cab">
+  <div class="marco">
+    <div class="cab-txt"><strong id="nombre">Planilla</strong><span>Planilla de productos</span></div>
+    <a class="btn btn-linea btn-chico" href="/" target="_blank" rel="noopener">Ver mi página<span class="sr"> (se abre en otra pestaña)</span></a>
+  </div>
+</header>
+
+<main class="marco">
+  <p class="arranque" id="arranque" role="status">Abriendo tu planilla…</p>
+  <section id="tablero" hidden aria-label="Productos">
+    <div class="nota" id="nota" hidden></div>
+    <div class="resumen" id="resumen" role="group" aria-label="Filtrar productos"></div>
+    <div class="herramientas" id="herramientas" hidden>
+      <label class="buscar"><span class="sr">Buscar producto</span><input type="search" id="buscar" placeholder="Buscar producto" autocomplete="off" enterkeyhint="search"></label>
+      <label class="sr" for="categoria">Categoría</label>
+      <select id="categoria" hidden></select>
+    </div>
+    <ul class="lista" id="lista"></ul>
+    <p class="vacio" id="vacio" hidden></p>
+    <button class="btn btn-linea ver-mas" id="ver-mas" type="button" hidden>Ver más productos</button>
+  </section>
+</main>
+
+<div class="fija" id="fija" hidden>
+  <div class="marco">
+    <button class="btn btn-prim" id="nuevo" type="button">Agregar producto</button>
+    <button class="btn btn-linea" id="mas" type="button" aria-haspopup="dialog">Más opciones</button>
+  </div>
+</div>
+
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+<noscript><p class="arranque">Para usar la planilla, activá JavaScript en el navegador.</p></noscript>
+</body>
+</html>

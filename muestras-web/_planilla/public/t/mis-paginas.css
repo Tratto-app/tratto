@@ -1,0 +1,19 @@
+:root{--acc:#1B7341;--acc-ink:#fff}
+body{padding-bottom:40px}
+.filtros{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:16px -16px 0;padding-inline:16px}
+.filtros::-webkit-scrollbar{display:none}
+.filtros button{flex:none;min-height:44px;padding:0 15px;border-radius:999px;border:1.5px solid #C3C9C4;background:var(--hoja);font-weight:700;font-size:15px}
+.filtros button[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.negocio{background:var(--hoja);border:1px solid var(--linea);border-radius:18px;padding:16px;display:grid;gap:13px;align-content:start}
+.negocio header{display:flex;gap:12px;align-items:center}
+.negocio header img{width:44px;height:44px;border-radius:11px;flex:none;background:var(--suave)}
+.negocio h2{font-size:18px;font-weight:800;line-height:1.2;overflow-wrap:anywhere}
+.negocio p{font-size:14.5px;line-height:1.35;color:var(--gris);margin-top:2px}
+.negocio .no-mandar{background:var(--rojo-s);color:var(--rojo);border-radius:12px;padding:11px 14px;font-weight:700;margin:0}
+.negocio .editado{color:var(--verde);font-weight:700}
+.botones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.botones .btn{min-height:46px;padding:0 10px;font-size:15px}
+.botones .ancho{grid-column:1/-1}
+.negocio label{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600;font-size:15px}
+.negocio select{min-height:44px;border:1.5px solid #C3C9C4;border-radius:11px;background:var(--hoja);padding:0 10px;font-weight:700}
+@media (min-width:700px){.lista{grid-template-columns:repeat(2,minmax(0,1fr))}.filtros{flex-wrap:wrap;margin-inline:0;padding:0}}

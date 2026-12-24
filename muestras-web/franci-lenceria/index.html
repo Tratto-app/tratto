@@ -240,9 +240,9 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3
       <div class="titulo">
         <p class="ojal">Productos</p>
         <h2>Algunos de nuestros productos</h2>
-        <p>Tocá el que te guste y consultanos por WhatsApp. Te respondemos con el precio y los talles disponibles.</p>
+        <p>Tocá los que te gusten, armá tu pedido y mandalo por WhatsApp. Te confirmamos el precio y los talles disponibles.</p>
       </div>
-      <div class="grilla" style="--cols:4;--ar:7/6">
+      <div class="grilla" id="grilla" style="--cols:4;--ar:7/6">
         <article class="prod">
           <div class="prod-foto"><img src="img/p1.webp" width="420" height="360" alt="Short deportivo" loading="lazy" decoding="async"></div>
           <div class="prod-info">
@@ -328,9 +328,9 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3
         <h2>Cómo comprar</h2>
       </div>
       <ol class="lista-pasos">
-        <li><span class="num">1</span><h3>Elegí lo que te gusta</h3><p>Mirá los productos de esta página o pasá por el puesto los días de feria.</p></li>
-        <li><span class="num">2</span><h3>Escribinos por WhatsApp</h3><p>Mandanos el nombre del producto o una captura y te pasamos el precio y los talles disponibles.</p></li>
-        <li><span class="num">3</span><h3>Coordinamos la compra</h3><p>Te confirmamos lo que hay y arreglamos todo por WhatsApp.</p></li>
+        <li><span class="num">1</span><h3>Elegí lo que te gusta</h3><p>Tocá cada producto, elegí la cantidad y sumalo a tu pedido.</p></li>
+        <li><span class="num">2</span><h3>Mandalo por WhatsApp</h3><p>El mensaje se arma solo. Te confirmamos el precio y los talles disponibles.</p></li>
+        <li><span class="num">3</span><h3>Coordinamos la compra</h3><p>Vemos lo que hay y arreglamos todo por WhatsApp.</p></li>
       </ol>
     </div>
   </section>
@@ -372,9 +372,11 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3
 <span class="marca-chica">Lencería y Sport</span>      <span class="marca-grande">Franci</span>
     </div>
     <p>Punta Mogote · Pasillo 8 · Local 7 · Planta baja<br>WhatsApp 11-5965-7866</p>
-    <p class="pie-chico">Página de muestra hecha para Franci.<br>Los textos, las fotos y los colores se pueden cambiar.</p>
+    <p class="pie-chico">Página de muestra hecha para Franci.<br>Los textos, las fotos y los colores se pueden cambiar.<br><a href="/gestion" rel="nofollow">Acceso del local</a></p>
   </div>
 </footer>
 <a class="wa-flotante" href="https://wa.me/5491159657866?text=Hola%21%20Vi%20la%20p%C3%A1gina%20de%20Franci%20y%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a Franci"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></a>
+<script type="application/json" id="catalogo">{"tienda":{"nombre":"Franci","wa":"5491159657866","pide":"¿Qué talle y color?","ejemplo":"Ej.: M, negro"},"ajustes":{"mayorDesde":null,"mayorComo":"surtido","aviso":""},"productos":[{"id":"p1","nombre":"Short deportivo","detalle":"Negro, con vivos blancos","precio":null,"fotos":[{"src":"img/p1.webp","w":420,"h":360,"etq":[51.9,29.44,40.24,24.17]}],"talles":[]},{"id":"p2","nombre":"Top de manga corta","detalle":"Lila","precio":null,"fotos":[{"src":"img/p2.webp","w":420,"h":360,"etq":[51.43,56.94,35.71,21.11]}],"talles":[]},{"id":"p3","nombre":"Top deportivo","detalle":"Azul petróleo con vivo blanco","precio":null,"fotos":[{"src":"img/p3.webp","w":420,"h":360,"etq":[44.29,36.39,50.95,30.0]}],"talles":[]},{"id":"p4","nombre":"Polleras tableadas","detalle":"Rosa y beige","precio":null,"fotos":[{"src":"img/p4.webp","w":420,"h":360,"etq":[52.86,23.33,36.19,21.11]}],"talles":[]},{"id":"p5","nombre":"Top deportivo azul","detalle":"Azul marino","precio":null,"fotos":[{"src":"img/p5.webp","w":420,"h":360,"etq":[50.24,17.78,45.95,27.22]}],"talles":[]},{"id":"p6","nombre":"Short deportivo azul","detalle":"Azul marino","precio":null,"fotos":[{"src":"img/p6.webp","w":420,"h":360,"etq":[51.19,28.06,41.67,24.72]}],"talles":[]},{"id":"p7","nombre":"Bikini y malla enteriza","detalle":"Negras","precio":null,"fotos":[{"src":"img/p7.webp","w":420,"h":360}],"talles":[]},{"id":"p8","nombre":"Bikinis","detalle":"Lila estampada y nude","precio":null,"fotos":[{"src":"img/p8.webp","w":420,"h":360,"etq":[16.43,7.5,29.76,17.5]}],"talles":[]}]}</script>
+<script type="module" src="/t/tienda.js"></script>
 </body>
 </html>

@@ -239,9 +239,9 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3
       <div class="titulo">
         <p class="ojal">Productos</p>
         <h2>Algunos de nuestros productos</h2>
-        <p>Tocá el que te guste y consultanos por WhatsApp. Te respondemos con el precio y los talles disponibles.</p>
+        <p>Tocá los que te gusten, armá tu pedido y mandalo por WhatsApp. Te confirmamos el precio y los talles disponibles.</p>
       </div>
-      <div class="grilla" style="--cols:3;--ar:7/6">
+      <div class="grilla" id="grilla" style="--cols:3;--ar:7/6">
         <article class="prod">
           <div class="prod-foto"><img src="img/p1.webp" width="420" height="360" alt="Remera verde" loading="lazy" decoding="async"></div>
           <div class="prod-info">
@@ -276,9 +276,9 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3
         <h2>Cómo comprar</h2>
       </div>
       <ol class="lista-pasos">
-        <li><span class="num">1</span><h3>Elegí lo que te gusta</h3><p>Mirá los productos de esta página o pasá por el puesto los días de feria.</p></li>
-        <li><span class="num">2</span><h3>Escribinos por WhatsApp</h3><p>Mandanos el nombre del producto o una captura y te pasamos el precio y los talles disponibles.</p></li>
-        <li><span class="num">3</span><h3>Coordinamos la compra</h3><p>Te confirmamos lo que hay y arreglamos todo por WhatsApp.</p></li>
+        <li><span class="num">1</span><h3>Elegí lo que te gusta</h3><p>Tocá cada producto, elegí la cantidad y sumalo a tu pedido.</p></li>
+        <li><span class="num">2</span><h3>Mandalo por WhatsApp</h3><p>El mensaje se arma solo. Te confirmamos el precio y los talles disponibles.</p></li>
+        <li><span class="num">3</span><h3>Coordinamos la compra</h3><p>Vemos lo que hay y arreglamos todo por WhatsApp.</p></li>
       </ol>
     </div>
   </section>
@@ -320,9 +320,11 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3
       <span class="marca-grande">Black</span>
     </div>
     <p>Punta Mogote · Pasillo 8 · Local 40 · Planta baja<br>WhatsApp 11-2319-8331</p>
-    <p class="pie-chico">Página de muestra hecha para Black.<br>Los textos, las fotos y los colores se pueden cambiar.</p>
+    <p class="pie-chico">Página de muestra hecha para Black.<br>Los textos, las fotos y los colores se pueden cambiar.<br><a href="/gestion" rel="nofollow">Acceso del local</a></p>
   </div>
 </footer>
 <a class="wa-flotante" href="https://wa.me/5491123198331?text=Hola%21%20Vi%20la%20p%C3%A1gina%20de%20Black%20y%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a Black"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></a>
+<script type="application/json" id="catalogo">{"tienda":{"nombre":"Black","wa":"5491123198331","pide":"¿Qué talle y color?","ejemplo":"Ej.: M, negro"},"ajustes":{"mayorDesde":null,"mayorComo":"surtido","aviso":""},"productos":[{"id":"p1","nombre":"Remera verde","detalle":"Con logo chico","precio":null,"fotos":[{"src":"img/p1.webp","w":420,"h":360,"etq":[50.95,6.39,37.38,22.78]}],"talles":[]},{"id":"p2","nombre":"Buzo con capucha","detalle":"Gris claro, con logo","precio":null,"fotos":[{"src":"img/p2.webp","w":420,"h":360,"etq":[52.38,10.56,28.81,17.5]}],"talles":[]},{"id":"p3","nombre":"Remera negra","detalle":"Con logo chico","precio":null,"fotos":[{"src":"img/p3.webp","w":420,"h":360,"etq":[49.29,6.11,38.1,23.06]}],"talles":[]}]}</script>
+<script type="module" src="/t/tienda.js"></script>
 </body>
 </html>

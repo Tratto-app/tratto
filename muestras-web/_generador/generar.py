@@ -3,13 +3,16 @@
 
 Uso:
   python3 generar.py <carpeta de páginas> [slug ...]
+  python3 generar.py --solo-html [slug ...]     (deja las fotos como están: no hace falta el catálogo)
 
 La carpeta tiene las páginas de los catálogos como <catálogo>/p-NN.jpg
 (por ejemplo 2026-08-indumentaria/p-27.jpg), sacadas con
 `pdftoppm -r 72 -jpeg -jpegopt quality=92` (cada página queda de 1024 x 1460).
 Los datos de cada puesto están en puestos.json y los estilos en temas.json.
 Después de generar, `node og.cjs <slug ...>` arma la tarjeta para WhatsApp
-y el ícono de cada muestra.
+y el ícono de cada muestra, y `python3 etiquetas.py <slug ...>` busca dónde quedó la
+etiqueta «Consultá» de cada foto (después hay que volver a correr con --solo-html).
+Los productos se cambian desde la planilla de cada página: ver ../_planilla/README.md.
 
 Campos opcionales de cada puesto: "tipo": "puesto" (si en el catálogo dice puesto y no local);
 en cada fuente, "cajas" (los productos marcados a mano, cuando la detección parte uno alto en dos)
@@ -37,6 +40,8 @@ TEMAS = json.loads((AQUI / 'temas.json').read_text(encoding='utf-8'))
 PUESTOS = json.loads((AQUI / 'puestos.json').read_text(encoding='utf-8'))
 MARCA_GENERADA = 'content="muestras-pm"'
 
+PLANILLA = 'https://planilla-tiendas.muestras-web-ar.workers.dev'
+ETIQUETAS = json.loads((AQUI / 'etiquetas.json').read_text(encoding='utf-8')) if (AQUI / 'etiquetas.json').exists() else {}
 VERCEL = {
     "cleanUrls": True,
     "headers": [
@@ -76,6 +81,37 @@ def tema_de(p):
     return t
 
 
+def vercel_json(slug):
+    # La planilla y los pedidos pasan por la misma dirección de la página (ver ../_planilla).
+    return json.dumps({**VERCEL, "rewrites": [
+        {"source": "/gestion", "destination": f"{PLANILLA}/gestion"},
+        {"source": "/t/:archivo*", "destination": f"{PLANILLA}/t/:archivo*"},
+        {"source": "/api/:ruta*", "destination": f"{PLANILLA}/api/{slug}/:ruta*"},
+    ]}, indent=2) + '\n'
+
+
+def productos_iniciales(p):
+    """Los productos con los que nace la página, en la forma que los da la planilla (src/catalogo.js)."""
+    salida = []
+    for k, pr in enumerate(p['productos'], 1):
+        w, h = Image.open(RAIZ / p['slug'] / 'img' / f'p{k}.webp').size
+        foto = {'src': f'img/p{k}.webp', 'w': w, 'h': h}
+        if f"{p['slug']}/p{k}" in ETIQUETAS:
+            foto['etq'] = ETIQUETAS[f"{p['slug']}/p{k}"]
+        if 'caja' in pr:
+            foto['cubre'] = 1
+        salida.append({'id': f'p{k}', 'nombre': pr['nombre'], 'detalle': pr['detalle'], 'precio': None, 'fotos': [foto], 'talles': []})
+    return salida
+
+
+def catalogo_inicial(p):
+    pide, ejemplo = {'precio y números': ('¿Qué número?', 'Ej.: 38'), 'precio y talles': ('¿Qué talle y color?', 'Ej.: M, negro'),
+                     'precio y colores': ('¿Qué color?', 'Ej.: negro')}[p['consulta']]
+    datos = {'tienda': {'nombre': p['nombre'], 'wa': p['wa'], 'pide': pide, 'ejemplo': ejemplo},
+             'ajustes': {'mayorDesde': None, 'mayorComo': 'surtido', 'aviso': ''}, 'productos': productos_iniciales(p)}
+    return json.dumps(datos, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
+
+
 def css_vars(t):
     claves = ['bg', 'bg2', 'ink', 'muted', 'line', 'card', 'acc', 'acc_ink', 'acc_text', 'acc_soft', 'dark', 'dark_ink',
               'fd', 'ft', 'fdw', 'fds', 'fdc', 'fdt', 'rfoto', 'rbtn']
@@ -91,19 +127,12 @@ def icono_svg(p, t):
             f'fill="{t["acc_ink"]}">{letra}</text></svg>\n')
 
 
-def generar(p, paginas, env):
-    t = tema_de(p)
-    dest = RAIZ / p['slug']
-    indice = dest / 'index.html'
-    if indice.exists() and MARCA_GENERADA not in indice.read_text(encoding='utf-8'):
-        raise SystemExit(f'{dest} ya existe y no la armó este generador: no la piso.')
-    img = dest / 'img'
+def recortar_fotos(p, paginas, t, img):
     if img.exists():
         shutil.rmtree(img)
     img.mkdir(parents=True)
     tmp = Path(tempfile.mkdtemp(prefix='muestra-'))
     acc, acc_ink = hex_rgb(t['acc']), hex_rgb(t['acc_ink'])
-
     heroes = []
     for i, f in enumerate(p['fuentes']):
         ruta = paginas / f"{f['pagina']}.jpg"
@@ -112,28 +141,38 @@ def generar(p, paginas, env):
                           etiqueta=f.get('etiqueta'))
         heroes.append(tmp / f'h{i}.webp')
     shutil.copy(heroes[p.get('hero', 0)], img / 'hero.webp')
+    for k, pr in enumerate(p['productos'], 1):
+        if 'caja' in pr:
+            ruta = paginas / f"{p['fuentes'][pr['f']]['pagina']}.jpg"
+            Image.open(ruta).convert('RGB').crop(tuple(pr['caja'])).save(img / f'p{k}.webp', 'WEBP', quality=84, method=6)
+        else:
+            shutil.copy(tmp / f"f{pr['f']}-p{pr['n']}.webp", img / f'p{k}.webp')
+    if p.get('destacado'):
+        shutil.copy(heroes[p['destacado']['f']], img / 'destacado.webp')
+    shutil.rmtree(tmp, ignore_errors=True)
+
+
+def generar(p, paginas, env):
+    t = tema_de(p)
+    dest = RAIZ / p['slug']
+    indice = dest / 'index.html'
+    if indice.exists() and MARCA_GENERADA not in indice.read_text(encoding='utf-8'):
+        raise SystemExit(f'{dest} ya existe y no la armó este generador: no la piso.')
+    img = dest / 'img'
+    if paginas:
+        recortar_fotos(p, paginas, t, img)
     hero_w, hero_h = Image.open(img / 'hero.webp').size
 
     nombre, consulta = p['nombre'], p['consulta']
     productos = []
     for k, pr in enumerate(p['productos'], 1):
-        archivo = f'p{k}.webp'
-        if 'caja' in pr:
-            ruta = paginas / f"{p['fuentes'][pr['f']]['pagina']}.jpg"
-            Image.open(ruta).convert('RGB').crop(tuple(pr['caja'])).save(img / archivo, 'WEBP', quality=84, method=6)
-        else:
-            shutil.copy(tmp / f"f{pr['f']}-p{pr['n']}.webp", img / archivo)
-        w, h = Image.open(img / archivo).size
+        w, h = Image.open(img / f'p{k}.webp').size
         texto = f"Hola! Vi en la página de {nombre} el producto «{pr['nombre']}» y quiero consultar {consulta}."
-        productos.append({**pr, 'img': archivo, 'w': w, 'h': h, 'cubre': 'caja' in pr, 'wa': wa(p['wa'], texto)})
-
+        productos.append({**pr, 'img': f'p{k}.webp', 'w': w, 'h': h, 'cubre': 'caja' in pr, 'wa': wa(p['wa'], texto)})
     destacado = None
     if p.get('destacado'):
-        destacado = dict(p['destacado'])
-        shutil.copy(heroes[destacado['f']], img / 'destacado.webp')
+        destacado = {**p['destacado'], 'img': 'destacado.webp'}
         destacado['w'], destacado['h'] = Image.open(img / 'destacado.webp').size
-        destacado['img'] = 'destacado.webp'
-    shutil.rmtree(tmp, ignore_errors=True)
 
     mayor = p.get('mayor', False)
     if p.get('wa_texto'):
@@ -153,7 +192,7 @@ def generar(p, paginas, env):
                                 f"planta {p['planta']}. {p['bajada']}")
     n.setdefault('og_desc', f"{p['bajada']} Pasillo {p['pasillo']}, {lug} {p['local']}, planta {p['planta']} de Punta Mogote.")
     n.setdefault('titulo_productos', 'Algunos de nuestros productos')
-    n.setdefault('texto_productos', f'Tocá el que te guste y consultanos por WhatsApp. Te respondemos con {larga(consulta)}.')
+    n.setdefault('texto_productos', f'Tocá los que te gusten, armá tu pedido y mandalo por WhatsApp. Te confirmamos {larga(consulta)}.')
     n.setdefault('cierre_titulo', '¿Viste algo que te guste?')
     n.setdefault('cierre_texto', 'Pedí la lista de precios por mayor y armá tu pedido por WhatsApp.' if mayor else
                  f'Escribinos por WhatsApp y te pasamos {larga(consulta)}.')
@@ -169,24 +208,24 @@ def generar(p, paginas, env):
 
     if mayor:
         pasos = [('Mirá los modelos', 'Fijate los productos de esta página o pasá por el puesto los días de feria.'),
-                 ('Pedí la lista de precios', 'Escribinos por WhatsApp y te mandamos los precios por mayor.'),
-                 ('Armá tu pedido', 'Te confirmamos lo que hay y coordinamos la compra.')]
+                 ('Armá tu pedido', 'Tocá cada producto, elegí la cantidad y mandanos todo junto por WhatsApp.'),
+                 ('Te pasamos los precios por mayor', 'Te confirmamos lo que hay y coordinamos la compra.')]
     else:
-        pasos = [('Elegí lo que te gusta', 'Mirá los productos de esta página o pasá por el puesto los días de feria.'),
-                 ('Escribinos por WhatsApp', f'Mandanos el nombre del producto o una captura y te pasamos {larga(consulta)}.'),
-                 ('Coordinamos la compra', 'Te confirmamos lo que hay y arreglamos todo por WhatsApp.')]
+        pasos = [('Elegí lo que te gusta', 'Tocá cada producto, elegí la cantidad y sumalo a tu pedido.'),
+                 ('Mandalo por WhatsApp', f'El mensaje se arma solo. Te confirmamos {larga(consulta)}.'),
+                 ('Coordinamos la compra', 'Vemos lo que hay y arreglamos todo por WhatsApp.')]
 
     cols = min(4, len(productos)) if len(productos) != 3 else 3
     html = env.get_template('plantilla.html').render(
         n=n, t=t, url=f"https://{p['slug']}.vercel.app/", css_vars=css_vars(t),
         fuentes_url=f"https://fonts.googleapis.com/css2?{t['fuentes']}&display=swap",
         iconos_marcas=ICONO_WA + '\n' + ICONO_IG, hero_w=hero_w, hero_h=hero_h, productos=productos,
-        destacado=destacado, datos=datos, pasos=pasos, cols=cols, ar=p.get('ar', '7/6'),
+        destacado=destacado, datos=datos, pasos=pasos, cols=cols, ar=p.get('ar', '7/6'), catalogo=catalogo_inicial(p),
         wa_general=wa(p['wa'], texto_general), wa_fmt=wa_fmt)
     html = re.sub(r'\n\s*\n+', '\n', html)
     indice.write_text(html, encoding='utf-8')
     (img / 'icono.svg').write_text(icono_svg(p, t), encoding='utf-8')
-    (dest / 'vercel.json').write_text(json.dumps(VERCEL, indent=2) + '\n', encoding='utf-8')
+    (dest / 'vercel.json').write_text(vercel_json(p['slug']), encoding='utf-8')
     (dest / '_headers').write_text('/img/*\n  Cache-Control: public, max-age=31536000, immutable\n', encoding='utf-8')
     (dest / '.vercelignore').write_text(IGNORAR, encoding='utf-8')
     peso = sum(f.stat().st_size for f in dest.rglob('*') if f.is_file())
@@ -196,7 +235,7 @@ def generar(p, paginas, env):
 def main():
     if len(sys.argv) < 2:
         raise SystemExit(__doc__)
-    paginas = Path(sys.argv[1])
+    paginas = None if sys.argv[1] == '--solo-html' else Path(sys.argv[1])
     elegidos = set(sys.argv[2:])
     env = Environment(loader=FileSystemLoader(str(AQUI)), autoescape=True, trim_blocks=True, lstrip_blocks=True)
     for p in PUESTOS:

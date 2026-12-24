@@ -19,5 +19,19 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/gestion",
+      "destination": "https://planilla-tiendas.muestras-web-ar.workers.dev/gestion"
+    },
+    {
+      "source": "/t/:archivo*",
+      "destination": "https://planilla-tiendas.muestras-web-ar.workers.dev/t/:archivo*"
+    },
+    {
+      "source": "/api/:ruta*",
+      "destination": "https://planilla-tiendas.muestras-web-ar.workers.dev/api/calzados-pys/:ruta*"
+    }
   ]
 }

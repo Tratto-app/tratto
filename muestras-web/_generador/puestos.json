@@ -4382,6 +4382,7 @@
  },
  {
   "slug": "mathea-calzados",
+  "no_mandar": "No mandar: comparte el puesto con Universo Calzados, que ya contactaste.",
   "nombre": "Mathea",
   "marca": [
    "Mathea",
@@ -4509,6 +4510,7 @@
  },
  {
   "slug": "calzados-morena",
+  "no_mandar": "No mandar: comparte el puesto con Universo Calzados, que ya contactaste.",
   "nombre": "Calzados Morena",
   "marca": [
    "Morena",
@@ -4632,6 +4634,7 @@
  },
  {
   "slug": "calzados-pys",
+  "no_mandar": "No mandar: compartía el local con Creaciones Sayly. Escribile solo a Sayly.",
   "nombre": "Calzados PYS",
   "marca": [
    "PYS",
