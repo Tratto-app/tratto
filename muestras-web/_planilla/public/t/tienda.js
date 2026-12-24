@@ -180,6 +180,14 @@ function abrirFicha(id, desdeLink = false) {
       <a class="btn btn-linea${p.agotado ? ' sola' : ''}" target="_blank" rel="noopener" href="${escapar(wa(p.agotado ? `Hola! Vi en la página de ${tienda.nombre} «${p.nombre}», que figura agotado. ¿Cuándo vuelve a entrar?` : `Hola! Vi en la página de ${tienda.nombre} el producto «${p.nombre}» y quiero hacer una consulta.`))}">${WA}${p.agotado ? 'Preguntar cuándo entra' : 'Consultar'}</a>
     </div>`;
   d.scrollTop = 0;
+  d.addEventListener('click', ev => {
+    const punto = ev.target.closest('[data-foto]'); if (!punto) return;
+    const f = $('.t-fotos', d); f.scrollTo({ left: f.clientWidth * Number(punto.dataset.foto), behavior: 'smooth' });
+  });
+  $('.t-fotos', d).addEventListener('scroll', ev => {
+    const i = Math.round(ev.target.scrollLeft / Math.max(1, ev.target.clientWidth));
+    $$('.t-puntos button', d).forEach((x, k) => (k === i ? x.setAttribute('aria-current', 'true') : x.removeAttribute('aria-current')));
+  }, { passive: true });
   if (p.agotado) return;
 
   const cuerpo = $('#t-cantidades', d); const sumar = $('#t-sumar', d);
@@ -197,19 +205,13 @@ function abrirFicha(id, desdeLink = false) {
   pintarCantidades();
   d.addEventListener('change', ev => { if (ev.target.name === 't-color') { color = p.colores[Number(ev.target.value)]; $('.t-error', d).textContent = ''; } });
   d.addEventListener('click', ev => {
-    const b = ev.target.closest('[data-suma]'); const punto = ev.target.closest('[data-foto]');
-    if (punto) { const f = $('.t-fotos', d); f.scrollTo({ left: f.clientWidth * Number(punto.dataset.foto), behavior: 'smooth' }); }
-    if (!b) return;
+    const b = ev.target.closest('[data-suma]'); if (!b) return;
     const t = sinTalles ? '' : p.talles[Number(b.dataset.de)].t;
     cant.set(t, Math.min(tope(p, t), Math.max(sinTalles ? 1 : 0, (cant.get(t) || 0) + Number(b.dataset.suma))));
     $('.t-error', d).textContent = '';
     const { suma, de } = b.dataset; pintarCantidades();
     const otra = $(`[data-suma="${suma}"][data-de="${de}"]`, d); (otra && !otra.disabled ? otra : $(`[data-suma="${-suma}"][data-de="${de}"]`, d))?.focus();
   });
-  $('.t-fotos', d).addEventListener('scroll', ev => {
-    const i = Math.round(ev.target.scrollLeft / Math.max(1, ev.target.clientWidth));
-    $$('.t-puntos button', d).forEach((x, k) => (k === i ? x.setAttribute('aria-current', 'true') : x.removeAttribute('aria-current')));
-  }, { passive: true });
   sumar.addEventListener('click', () => {
     const elegidas = [...cant].filter(([, n]) => n > 0); const caja = $('.t-error', d);
     if (!elegidas.length) { caja.textContent = 'Elegí al menos un talle con el botón +.'; return; }

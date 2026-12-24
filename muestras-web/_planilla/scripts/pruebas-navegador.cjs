@@ -80,6 +80,9 @@ const partes = {
       assert.deepEqual(fotos, [[900, 1200], [960, 1280]]); await foto(p, 'ficha-tienda');
       const url = p.url(); await tienda(p, s, new URL(url).hash); assert.equal(await p.locator('.t-ficha h2').textContent(), nombre, 'el link de un producto lo abre');
       await p.click('.t-cerrar'); await p.waitForTimeout(150); assert.equal(await p.locator('dialog').count(), 0);
+      await planilla(p, s); await boton(p, 0, 'stock').click(); await p.click('[data-hay="0"]'); await guardar(p);
+      await tienda(p, s); await p.locator('.prod-abrir').first().click(); await p.waitForTimeout(300); assert.match(await texto(p, '.t-ficha'), /Por ahora no queda/);
+      await p.click('.t-puntos [data-foto="1"]'); await p.waitForFunction(() => document.querySelector('.t-puntos [data-foto="1"]').getAttribute('aria-current') === 'true');
       await planilla(p, s); await boton(p, 0, 'editar').click(); await p.click('.llave'); await guardar(p);
       assert.match(await p.locator('.fila').first().innerText(), /No se muestra/);
       await boton(p, 0, 'editar').click(); await p.click('#eliminar'); await p.locator('dialog').last().locator('[type=submit]').click(); await p.waitForSelector('dialog', { state: 'detached' });
@@ -100,9 +103,12 @@ const partes = {
       await p.click('.aviso button'); await p.waitForFunction(() => document.querySelector('.fila [data-que=precio]').textContent === '$10.000');
       const [baja] = await Promise.all([p.waitForEvent('download'), (async () => { await p.click('#mas'); await p.click('[data-op=excel]'); })()]);
       const csv = fs.readFileSync(await baja.path(), 'utf8'); assert.match(csv, /^\ufeffNombre;Detalle;Categoría;Precio;/); assert.match(csv, /;10000;/);
-      await p.click('#nuevo'); await p.fill('[name=nombre]', 'Short a medio cargar'); await p.fill('[name=precio]', '7000');
+      await p.click('#nuevo'); await p.setInputFiles('#archivo', [{ name: 'a.png', mimeType: 'image/png', buffer: png(600, 800, [90, 140, 90]) }]);
+      await p.waitForFunction(() => document.querySelectorAll('.foto').length === 1 && !document.querySelector('.foto.subiendo'));
+      await p.fill('[name=nombre]', 'Short a medio cargar'); await p.fill('[name=precio]', '7000');
       await p.reload(); await p.waitForSelector('.fila'); assert.match(await texto(p, '#nota'), /Short a medio cargar/);
-      await p.click('[data-borrador=seguir]'); assert.equal(await p.inputValue('[name=precio]'), '7.000'); await guardar(p);
+      await p.click('[data-borrador=seguir]'); assert.equal(await p.inputValue('[name=precio]'), '7.000');
+      assert.ok(await p.$eval('.foto img', i => i.decode().then(() => i.naturalWidth > 0, () => false)), 'la foto del borrador se sigue viendo'); await guardar(p);
       assert.equal(await p.locator('.fila h3').first().innerText(), 'Short a medio cargar'); assert.equal(await p.locator('#nota').isVisible(), false);
       await boton(p, 0, 'editar').click(); await p.fill('[name=detalle]', 'Cambio que no va'); await p.click('dialog .cerrar'); await p.locator('dialog').last().locator('[type=submit]').click();
       await p.waitForSelector('dialog', { state: 'detached' }); assert.doesNotMatch(await p.locator('.fila').first().innerText(), /no va/);

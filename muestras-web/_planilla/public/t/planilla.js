@@ -424,7 +424,7 @@ function hojaFicha(producto, borrador) {
     return f;
   };
   // El borrador queda en el celular: si el navegador se cierra al sacar una foto, no se pierde nada.
-  const anotar = () => { tocado = true; memoria.poner(BORRADOR, JSON.stringify({ id, v, f: { ...leer(), fotos: f.fotos.filter(x => !x.estado) }, cuando: Date.now() })); };
+  const anotar = () => { tocado = true; memoria.poner(BORRADOR, JSON.stringify({ id, v, f: { ...leer(), fotos: f.fotos.filter(x => !x.estado).map(({ vista, ...x }) => x) }, cuando: Date.now() })); };
   const salir = async () => {
     if (await preguntar({ titulo: '¿Salir sin guardar?', texto: 'Se pierden los cambios de este producto.', si: 'Salir sin guardar', no: 'Seguir editando', peligro: true })) {
       memoria.sacar(BORRADOR); guardado = true; d.close();
