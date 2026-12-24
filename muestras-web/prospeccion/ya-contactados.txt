@@ -543,3 +543,8 @@ pm: EAP Importados (camperas importadas, Punta Mogote, pasillo 8, local 174, pla
 pm: Creaciones Yesy (camperas, Punta Mogote, pasillo 3, local 79; también en pasillo 7, local 70, planta baja; catálogo de junio; muestra https://creaciones-yesy.vercel.app) · 5491134303218
 pm: Alicia Mayorista (pantuflas y botas, Punta Mogote, pasillo 3, local 18, planta alta; catálogo de junio; muestra https://alicia-mayorista.vercel.app) · 5491156468792
 pm: Luqui Importados (camperas para chicos, Punta Mogote, pasillo 5, local 108, planta baja; @luquiimportados en IG; catálogo de mayo; muestra https://luqui-importados.vercel.app) · 5491122691762
+# 24/12/2026, quinta tanda (mismos catálogos de abril a junio de Punta Mogote; se entregan con su página de muestra ya publicada)
+pm: Sister Style (camperas y sweaters para chicos, Punta Mogote, pasillo 3, local 82, planta baja; catálogo de junio; muestra https://sister-style-kids.vercel.app) · 5491124078810
+pm: Yuma (camperas de hombre y de dama, Punta Mogote, pasillo 6, local 48, planta baja; @yuma_ind en IG; catálogo de junio; muestra https://yuma-camperas.vercel.app) · 5491155801270
+pm: Roan (zapatillas del 35 al 43, Punta Mogote, pasillo 8, local 27, planta alta; el número empieza con 4, puede ser fijo; catálogo de abril; muestra https://roan-calzado.vercel.app) · 5491141456761
+pm: Celzur (sweaters de mujer, Punta Mogote, pasillo 3, local 109, planta baja; @celzurindumentaria en IG; catálogo de mayo; muestra https://celzur-indumentaria.vercel.app) · 5491150643300

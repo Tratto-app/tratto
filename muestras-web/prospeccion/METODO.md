@@ -135,6 +135,11 @@ la misma lista) y quedate con los puestos que no figuran en el del mes.
   productos de marcas o personajes con licencia: Biankyteens quedó sin muestra porque el
   pantalón de la foto principal tiene las tres tiras de una marca, y a Elisa Calzados se le
   sacaron las pantuflas de un personaje.
+- Quinta tanda (24/12/2026): Sister Style, Yuma, Roan y Celzur, de los mismos catálogos.
+  GC Importados quedó afuera porque la campera de la foto principal tiene el logo de una
+  marca deportiva; Wene, porque sus productos chicos se pisan con los precios y no se
+  pueden recortar bien. A Celzur se le sacó el sweater a rayas celestes y blancas con
+  "Argentina" bordado. El número de Roan empieza con 4: si WhatsApp no lo encuentra, es un fijo.
 
 ## Mayoristas de Flores en Google Maps (21/12/2026)
 

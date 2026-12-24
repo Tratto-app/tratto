@@ -4061,5 +4061,250 @@
     "detalle": "Beige y negra"
    }
   ]
+ },
+ {
+  "slug": "sister-style-kids",
+  "nombre": "Sister Style",
+  "marca": [
+   "Sister Style",
+   ""
+  ],
+  "tema": "invierno",
+  "colores": {
+   "acc": "#3A5A8C",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#3A5A8C",
+   "acc_soft": "#DEE5F1"
+  },
+  "wa": "5491124078810",
+  "pasillo": "3",
+  "local": "82",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Ropa para chicos",
+  "titular": "Camperas y sweaters para chicos",
+  "bajada": "Camperas inflables, chalecos con capucha y sweaters tejidos para chicos. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Camperas",
+   "Chalecos",
+   "Sweaters"
+  ],
+  "cinta": [
+   "Camperas inflables",
+   "Chalecos",
+   "Sweaters tejidos",
+   "Pasillo 3 · Local 82"
+  ],
+  "hero_alt": "Nene con campera inflable azul",
+  "fuentes": [
+   {
+    "pagina": "2026-06-abrigos/p-02"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Chaleco inflable con capucha",
+    "detalle": "Verde, con orejitas"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Sweater tejido",
+    "detalle": "Rosa"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Campera inflable con capucha",
+    "detalle": "Rosa, con bolsito"
+   }
+  ]
+ },
+ {
+  "slug": "yuma-camperas",
+  "nombre": "Yuma",
+  "marca": [
+   "Yuma",
+   "Camperas"
+  ],
+  "tema": "invierno",
+  "colores": {
+   "acc": "#5B6770",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#5B6770",
+   "acc_soft": "#E2E6E9"
+  },
+  "wa": "5491155801270",
+  "pasillo": "6",
+  "local": "48",
+  "planta": "baja",
+  "ig": "yuma_ind",
+  "tiktok": "",
+  "rubro": "Camperas",
+  "titular": "Camperas de hombre y de dama",
+  "bajada": "Camperas inflables con capucha, de hombre y de dama. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Camperas",
+   "Inflables",
+   "Hombre y dama"
+  ],
+  "cinta": [
+   "Camperas inflables",
+   "Con capucha",
+   "Hombre y dama",
+   "Pasillo 6 · Local 48"
+  ],
+  "hero_alt": "Hombre con campera inflable gris con capucha",
+  "fuentes": [
+   {
+    "pagina": "2026-06-abrigos/p-13"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Campera inflable con capucha",
+    "detalle": "Gris oscuro"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Campera inflable con capucha",
+    "detalle": "Gris topo"
+   }
+  ],
+  "extra": [
+   "Camperas de hombre y de dama",
+   "Preguntá por tu talle"
+  ]
+ },
+ {
+  "slug": "roan-calzado",
+  "nombre": "Roan",
+  "marca": [
+   "Roan",
+   "Calzado"
+  ],
+  "tema": "urbano",
+  "colores": {
+   "acc": "#4B2E83",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#4B2E83",
+   "acc_soft": "#E7E0F3"
+  },
+  "wa": "5491141456761",
+  "pasillo": "8",
+  "local": "27",
+  "planta": "alta",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Zapatillas",
+  "titular": "Zapatillas del 35 al 43",
+  "bajada": "Zapatillas urbanas con cordones anchos, en negro, blanco y beige, en talles del 35 al 43. Escribinos y te pasamos precio y números.",
+  "consulta": "precio y números",
+  "chips": [
+   "Zapatillas",
+   "Cordones anchos",
+   "Del 35 al 43"
+  ],
+  "cinta": [
+   "Zapatillas urbanas",
+   "Cordones anchos",
+   "Talles del 35 al 43",
+   "Planta alta · Local 27"
+  ],
+  "hero_alt": "Zapatillas negras y blancas con cordones anchos",
+  "fuentes": [
+   {
+    "pagina": "2026-04-calzado/p-17"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Zapatillas urbanas",
+    "detalle": "Beige y gris, detalles verdes"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Zapatillas urbanas",
+    "detalle": "Negras"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Zapatillas urbanas",
+    "detalle": "Blancas y grises"
+   }
+  ],
+  "extra": [
+   "Talles del 35 al 43",
+   "Preguntá por tu número"
+  ]
+ },
+ {
+  "slug": "celzur-indumentaria",
+  "nombre": "Celzur",
+  "marca": [
+   "Celzur",
+   "Indumentaria"
+  ],
+  "tema": "femenino",
+  "colores": {
+   "acc": "#A14C29",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#A14C29",
+   "acc_soft": "#F6E0D5"
+  },
+  "wa": "5491150643300",
+  "pasillo": "3",
+  "local": "109",
+  "planta": "baja",
+  "ig": "celzurindumentaria",
+  "tiktok": "",
+  "rubro": "Sweaters de mujer",
+  "titular": "Sweaters tejidos",
+  "bajada": "Sweaters tejidos con trenzas, con ondas y lisos, en colores de temporada. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Sweaters",
+   "Tejidos",
+   "Trenzados"
+  ],
+  "cinta": [
+   "Sweaters tejidos",
+   "Trenzados",
+   "Con ondas",
+   "Pasillo 3 · Local 109"
+  ],
+  "hero_alt": "Sweater tejido trenzado color ladrillo",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-05",
+    "etiqueta": "naranja"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Sweater con ondas",
+    "detalle": "Camel y blanco"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Sweater liso",
+    "detalle": "Lila"
+   }
+  ]
  }
 ]

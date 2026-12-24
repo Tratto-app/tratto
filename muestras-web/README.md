@@ -76,6 +76,10 @@ un proyecto de Vercel con raíz `muestras-web/<proyecto>` y se publica en
 | creaciones-yesy | Creaciones Yesy (Punta Mogote) | https://creaciones-yesy.vercel.app |
 | alicia-mayorista | Alicia Mayorista (Punta Mogote) | https://alicia-mayorista.vercel.app |
 | luqui-importados | Luqui Importados (Punta Mogote) | https://luqui-importados.vercel.app |
+| sister-style-kids | Sister Style (Punta Mogote) | https://sister-style-kids.vercel.app |
+| yuma-camperas | Yuma (Punta Mogote) | https://yuma-camperas.vercel.app |
+| roan-calzado | Roan (Punta Mogote) | https://roan-calzado.vercel.app |
+| celzur-indumentaria | Celzur (Punta Mogote) | https://celzur-indumentaria.vercel.app |
 
 Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cinta
 "Página de muestra" con vencimiento el 16/12/2026 y `noindex` para que Google no
