@@ -1,0 +1,441 @@
+[
+ {
+  "id": "placard-de-1-50-m",
+  "nombre": "Placard de 1,50 m",
+  "detalle": "1,50 x 1,82 x 0,60 m, dos puertas",
+  "descripcion": "Mide 1,50 m de ancho, 1,82 de alto y 0,60 de profundidad, en melamina de 18 mm. Dos puertas que corren sobre rieles de aluminio, cubos y estante. Todo atornillado, con cajones revestidos, correderas metálicas y barrales ovales de aluminio.",
+  "categoria": "Placares completos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Madera clásica",
+   "Línea Nature",
+   "Línea Hilados",
+   "Línea Nórdica"
+  ],
+  "fotos": [
+   {
+    "src": "img/2a03300aaf.webp",
+    "w": 700,
+    "h": 790,
+    "cubre": 1
+   },
+   {
+    "src": "img/c7d6dc1da3.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "placard-de-1-20-m",
+  "nombre": "Placard de 1,20 m",
+  "detalle": "1,20 x 1,82 x 0,60 m, dos puertas",
+  "descripcion": "Mide 1,20 m de ancho, 1,82 de alto y 0,60 de profundidad. Dos puertas que corren sobre rieles de aluminio, cubos, estante y un estante que se desliza para los zapatos. Todo atornillado, con cajones revestidos, correderas metálicas y barrales ovales de aluminio.",
+  "categoria": "Placares completos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Madera clásica",
+   "Línea Nature",
+   "Línea Hilados",
+   "Línea Nórdica"
+  ],
+  "fotos": [
+   {
+    "src": "img/eb712b1515.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/4bb7b09265.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "placard-de-1-m",
+  "nombre": "Placard de 1 m",
+  "detalle": "1,00 x 1,82 x 0,55 m, dos puertas",
+  "descripcion": "Mide 1 m de ancho, 1,82 de alto y 0,55 de profundidad. Dos puertas que corren sobre rieles de aluminio, estantes, cajones revestidos con correderas metálicas y barral oval de aluminio.",
+  "categoria": "Placares completos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Madera clásica",
+   "Línea Nature",
+   "Línea Hilados",
+   "Línea Nórdica"
+  ],
+  "fotos": [
+   {
+    "src": "img/b7e6a6bdc3.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/b2de3ba749.webp",
+    "w": 528,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "placard-de-1-20-m-con-baulera",
+  "nombre": "Placard de 1,20 m con baulera",
+  "detalle": "Llega a 2,40 m de alto, cuatro puertas",
+  "descripcion": "El placard mide 1,20 m de ancho, 1,82 de alto y 0,60 de profundidad. Con la baulera individual arriba llega a los 2,40 m. Cuatro puertas que corren sobre rieles de aluminio, seis cubos, un estante, dos cajones revestidos y un estante que se desliza para los zapatos.",
+  "categoria": "Placares completos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/a744e20498.webp",
+    "w": 633,
+    "h": 980,
+    "cubre": 1
+   },
+   {
+    "src": "img/15b0a1e35a.webp",
+    "w": 700,
+    "h": 966,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesita-de-luz-de-40-cm",
+  "nombre": "Mesita de luz de 40 cm",
+  "detalle": "40 x 60 x 36 cm",
+  "descripcion": "Mide 40 cm de ancho, 60 de alto y 36 de profundidad. Totalmente atornillada, con cajones revestidos y correderas metálicas. Hay diferentes diseños.",
+  "categoria": "Mesitas de luz",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Madera clásica",
+   "Línea Nature",
+   "Línea Hilados",
+   "Línea Nórdica"
+  ],
+  "fotos": [
+   {
+    "src": "img/e8ed8ac213.webp",
+    "w": 700,
+    "h": 899,
+    "cubre": 1
+   },
+   {
+    "src": "img/4b433b0975.webp",
+    "w": 700,
+    "h": 761,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesita-de-luz-de-25-cm",
+  "nombre": "Mesita de luz de 25 cm",
+  "detalle": "25 x 60 x 30 cm",
+  "descripcion": "Para lugares angostos: mide 25 cm de ancho, 60 de alto y 30 de profundidad. Cajón revestido con correderas metálicas.",
+  "categoria": "Mesitas de luz",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Madera clásica",
+   "Línea Nature",
+   "Línea Hilados",
+   "Línea Nórdica"
+  ],
+  "fotos": [
+   {
+    "src": "img/08e83ba23e.webp",
+    "w": 700,
+    "h": 964,
+    "cubre": 1
+   },
+   {
+    "src": "img/953e214c56.webp",
+    "w": 501,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "torre-para-interior-de-placard",
+  "nombre": "Torre para interior de placard",
+  "detalle": "0,62 x 1,80 x 0,45 m",
+  "descripcion": "Un módulo para armar el interior del placard que ya tenés. Mide 0,62 m de ancho, 1,80 de alto y 0,45 de profundidad, en melamina de 18 mm color blanco. También se hace a medida.",
+  "categoria": "Torres para interior",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/49c80f11cf.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/ee7d63f77d.webp",
+    "w": 424,
+    "h": 938,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "placard-esquinero",
+  "nombre": "Placard esquinero",
+  "detalle": "Dos cuerpos en L",
+  "descripcion": "Dos cuerpos que se encuentran en el rincón, con cubos, barrales y cajones. Lo hicimos a medida: contanos cuánto mide tu lugar y te pasamos el presupuesto.",
+  "categoria": "Trabajos a medida",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Madera clásica",
+   "Línea Nature",
+   "Línea Hilados",
+   "Línea Nórdica"
+  ],
+  "fotos": [
+   {
+    "src": "img/c65bcfc611.webp",
+    "w": 700,
+    "h": 805,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "placard-con-puertas-simil-madera",
+  "nombre": "Placard con puertas símil madera",
+  "detalle": "Puertas corredizas y torre con cajones",
+  "descripcion": "Puertas corredizas símil madera, con cubos, barrales y cajones adentro. Lo hicimos a medida: contanos cuánto mide tu lugar y te pasamos el presupuesto.",
+  "categoria": "Trabajos a medida",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Madera clásica",
+   "Línea Nature",
+   "Línea Hilados",
+   "Línea Nórdica"
+  ],
+  "fotos": [
+   {
+    "src": "img/7dd93cfc3d.webp",
+    "w": 700,
+    "h": 901,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "interior-de-cuatro-cuerpos",
+  "nombre": "Interior de cuatro cuerpos",
+  "detalle": "Cubos, barrales y cajoneras",
+  "descripcion": "Un frente completo para guardar la ropa de toda la familia. Lo hicimos a medida: contanos cuánto mide tu lugar y te pasamos el presupuesto.",
+  "categoria": "Trabajos a medida",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Madera clásica",
+   "Línea Nature",
+   "Línea Hilados",
+   "Línea Nórdica"
+  ],
+  "fotos": [
+   {
+    "src": "img/c0d966e644.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "placard-abierto",
+  "nombre": "Placard abierto",
+  "detalle": "Sin puertas, con todo a mano",
+  "descripcion": "Estantes, barral en el centro y lugar para el calzado abajo. Lo hicimos a medida: contanos cuánto mide tu lugar y te pasamos el presupuesto.",
+  "categoria": "Trabajos a medida",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Madera clásica",
+   "Línea Nature",
+   "Línea Hilados",
+   "Línea Nórdica"
+  ],
+  "fotos": [
+   {
+    "src": "img/531445ef99.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "placard-con-cajonera",
+  "nombre": "Placard con cajonera",
+  "detalle": "Tres cuerpos en tono claro",
+  "descripcion": "Un cuerpo para colgar largo, otro con doble barral y cajones a la altura de la mano. Lo hicimos a medida: contanos cuánto mide tu lugar y te pasamos el presupuesto.",
+  "categoria": "Trabajos a medida",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Madera clásica",
+   "Línea Nature",
+   "Línea Hilados",
+   "Línea Nórdica"
+  ],
+  "fotos": [
+   {
+    "src": "img/5a7eafeb3d.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "placard-cajonera-y-cubos",
+  "nombre": "Placard, cajonera y cubos",
+  "detalle": "Divide y guarda",
+  "descripcion": "Un placard, una cajonera y cubos a la vista, en un solo mueble. Lo hicimos a medida: contanos cuánto mide tu lugar y te pasamos el presupuesto.",
+  "categoria": "Trabajos a medida",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Madera clásica",
+   "Línea Nature",
+   "Línea Hilados",
+   "Línea Nórdica"
+  ],
+  "fotos": [
+   {
+    "src": "img/f4906c25e0.webp",
+    "w": 678,
+    "h": 834,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "placard-ancho-con-cajoneras",
+  "nombre": "Placard ancho con cajoneras",
+  "detalle": "Dos cuerpos con cajones abajo",
+  "descripcion": "Lugar para colgar, estantes y varios cajones. Lo hicimos a medida: contanos cuánto mide tu lugar y te pasamos el presupuesto.",
+  "categoria": "Trabajos a medida",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Madera clásica",
+   "Línea Nature",
+   "Línea Hilados",
+   "Línea Nórdica"
+  ],
+  "fotos": [
+   {
+    "src": "img/f281399d97.webp",
+    "w": 700,
+    "h": 890,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "interior-con-puerta-corrediza",
+  "nombre": "Interior con puerta corrediza",
+  "detalle": "Torre con estantes y cajones",
+  "descripcion": "Torre de estantes y cajones detrás de una puerta corrediza. Lo hicimos a medida: contanos cuánto mide tu lugar y te pasamos el presupuesto.",
+  "categoria": "Trabajos a medida",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Madera clásica",
+   "Línea Nature",
+   "Línea Hilados",
+   "Línea Nórdica"
+  ],
+  "fotos": [
+   {
+    "src": "img/0a0797c2f9.webp",
+    "w": 533,
+    "h": 960,
+    "cubre": 1
+   }
+  ]
+ }
+]

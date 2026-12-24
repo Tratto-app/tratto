@@ -135,7 +135,8 @@ html:has(dialog[open]){overflow:hidden}
   .t-pedido{width:min(560px,calc(100% - 48px))}
   .t-pedido .t-cuerpo{padding:32px 32px 24px}
   .t-pedido .t-pie{padding-inline:32px}
-  #t-filtros{grid-template-columns:minmax(240px,340px) minmax(0,1fr);align-items:center}
-  .t-cats{flex-wrap:wrap;margin:0;padding:0}
+  #t-filtros{grid-template-columns:minmax(240px,340px) minmax(0,1fr);align-items:start}
+  .t-cats{flex-wrap:wrap;margin:0;padding:3px 0 0}
+  .t-cats:first-child{grid-column:1/-1}
 }
 @media (prefers-reduced-motion:reduce){.t-hoja[open],.t-barra{animation:none}#t-decir{transition:none}}

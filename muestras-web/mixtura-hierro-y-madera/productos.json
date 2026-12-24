@@ -1,0 +1,254 @@
+[
+ {
+  "id": "silla-tucuman",
+  "nombre": "Silla Tucumán",
+  "detalle": "Hierro y tapizado en pana o lino",
+  "descripcion": "Estructura de hierro de 3/4 y 1,2 mm de espesor. Tapizada en pana o lino antidesgarro, en el color que elijas de la carta.",
+  "categoria": "Sillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Rojo",
+   "Bordó",
+   "Naranja",
+   "Rosa viejo",
+   "Natural",
+   "Beige",
+   "Cacao",
+   "Brown",
+   "Francia",
+   "Zafiro",
+   "Verde agua",
+   "Gris claro",
+   "Grafito",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/f680fbfd04.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/077e6d6a9d.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/30ee5c9ee8.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/298e611f41.webp",
+    "w": 700,
+    "h": 802,
+    "cubre": 1
+   },
+   {
+    "src": "img/ed845320d6.webp",
+    "w": 622,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-cordoba",
+  "nombre": "Mesa Córdoba",
+  "detalle": "Comedor, patas en cruz",
+  "descripcion": "Mesa de comedor con patas en cruz. Estructura de hierro de 70 x 70 o 100 x 100 mm, con pintura al horno. La tapa puede ser de eucalipto natural o color roble, con laca, o de madera enchapada.",
+  "categoria": "Mesas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "140 x 90 cm",
+    "s": null
+   },
+   {
+    "t": "160 x 90 cm",
+    "s": null
+   },
+   {
+    "t": "180 x 90 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Eucalipto natural",
+   "Roble",
+   "Nogal",
+   "Negro",
+   "Paraíso",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/cdcd557fda.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-bar-de-eucalipto",
+  "nombre": "Mesa bar de eucalipto",
+  "detalle": "Pata central y tapa con laca",
+  "descripcion": "Caño central de 3 pulgadas y disco de 40 cm de diámetro y 10 mm de espesor, con pintura al horno. Tapa de eucalipto con laca.",
+  "categoria": "Mesas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "60 x 60 cm",
+    "s": null
+   },
+   {
+    "t": "70 x 70 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2113edca6c.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/3595ea1d55.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/c9be0984a7.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-bar-enchapada",
+  "nombre": "Mesa bar enchapada",
+  "detalle": "Pata central, 75 cm de alto",
+  "descripcion": "Caño central de 3 pulgadas y base de 40 cm de diámetro y 10 mm de espesor, con pintura al horno. Tapa de madera enchapada.",
+  "categoria": "Mesas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "60 x 60 cm",
+    "s": null
+   },
+   {
+    "t": "70 x 70 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Negro",
+   "Cedro"
+  ],
+  "fotos": [
+   {
+    "src": "img/60ccc19544.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "barra-mostrador",
+  "nombre": "Barra mostrador",
+  "detalle": "A medida, con tapa de madera",
+  "descripcion": "Estructura de madera con estante, revestida en chapa negra o gris. Tapa de eucalipto con laca, color roble o natural. Va con 40 cm de ancho y 1,05 m de alto, y se cotiza por metro lineal.",
+  "categoria": "Barras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "Recta",
+    "s": null
+   },
+   {
+    "t": "En L",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Chapa negra",
+   "Chapa gris"
+  ],
+  "fotos": [
+   {
+    "src": "img/21b6f78b84.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "pergola-desmontable",
+  "nombre": "Pérgola desmontable",
+  "detalle": "3 x 3 m y 2,50 de alto",
+  "descripcion": "Mide 3 x 3 m y 2,50 m de alto. Bases de hierro con pintura al horno y tirantes de pino tratado de 3 x 3. Se entrega lista para colocar y es fácil de armar. La podés pedir con media sombra.",
+  "categoria": "Pérgolas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "Sin media sombra",
+    "s": null
+   },
+   {
+    "t": "Con media sombra",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2a22292ec7.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/408d41e89d.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/0320f69b8a.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ }
+]

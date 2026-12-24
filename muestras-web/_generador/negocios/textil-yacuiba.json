@@ -1,0 +1,637 @@
+{
+ "slug": "textil-yacuiba",
+ "nombre": "Textil Yacuiba",
+ "marca": "Textil Yacuiba",
+ "marca_igual": 1,
+ "sello": "TY",
+ "rubro": "Telas por rollo cerrado",
+ "zona": "Bacacay 3350, Flores",
+ "wa": "5491122814428",
+ "fuente": "https://textilyacuiba5.wixsite.com/inicio",
+ "leido": "2026-12-24",
+ "tema": "muestrario",
+ "titulo": "Textil Yacuiba · Telas por rollo cerrado en Flores",
+ "descripcion": "Importamos y fabricamos tejidos de punto y plano. Jersey, morley, rústicos, frizas, bengalina y fibranas por rollo cerrado. Bacacay 3350, Flores.",
+ "heroe": "pliegues",
+ "hero": [
+  "recursos/yacuiba-morley-1.webp",
+  "recursos/yacuiba-morley-2.webp",
+  "recursos/yacuiba-morley-3.webp",
+  "recursos/yacuiba-morley-4.webp",
+  "recursos/yacuiba-morley-5.webp",
+  "recursos/yacuiba-morley-6.webp",
+  "recursos/yacuiba-morley-7.webp",
+  "recursos/yacuiba-morley-8.webp",
+  "recursos/yacuiba-morley-9.webp",
+  "recursos/yacuiba-morley-10.webp",
+  "recursos/yacuiba-morley-11.webp",
+  "recursos/yacuiba-morley-12.webp",
+  "recursos/yacuiba-morley-13.webp"
+ ],
+ "hero_alt": "Morley viscosa en trece colores",
+ "articulo": "Morley viscosa",
+ "variantes": [
+  {
+   "n": "Gris oscuro"
+  },
+  {
+   "n": "Gris claro"
+  },
+  {
+   "n": "Negro"
+  },
+  {
+   "n": "Lila"
+  },
+  {
+   "n": "Rosa viejo"
+  },
+  {
+   "n": "Verde militar"
+  },
+  {
+   "n": "Arena"
+  },
+  {
+   "n": "Mostaza"
+  },
+  {
+   "n": "Marrón"
+  },
+  {
+   "n": "Amarillo"
+  },
+  {
+   "n": "Rosa"
+  },
+  {
+   "n": "Blanco"
+  },
+  {
+   "n": "Rojo"
+  }
+ ],
+ "abre": 3,
+ "pase": [
+  7,
+  10,
+  5,
+  3
+ ],
+ "variante_wa": "Hola! Vi la página de Textil Yacuiba y quiero consultar por el morley viscosa en {}, por rollo cerrado.",
+ "lugar": "Bacacay 3350, Flores",
+ "titular": "Telas por rollo cerrado",
+ "bajada": "Importamos y fabricamos tejidos de punto y plano. Somos una empresa familiar y te atendemos nosotros. Tocá una tela para ver el color.",
+ "boton": "Pedir precio",
+ "boton2": "Ver las telas",
+ "modo": "consulta",
+ "opcion": "Color",
+ "unidad": [
+  "tela",
+  "telas"
+ ],
+ "datos": [
+  [
+   "caja",
+   "Venta por rollo cerrado",
+   "Vendemos el rollo completo"
+  ],
+  [
+   "fabrica",
+   "Importamos y fabricamos",
+   "Tejidos de punto y plano"
+  ],
+  [
+   "tienda",
+   "Atendida por sus dueños",
+   "Más de cinco años en el rubro"
+  ],
+  [
+   "pin",
+   "Bacacay 3350",
+   "Flores, Ciudad de Buenos Aires"
+  ]
+ ],
+ "cats_titulo": "Telas por tipo",
+ "cats": [
+  [
+   "Jersey, morley y vaplex",
+   {
+    "f": "370bd0_59e4c40d9a584cfe934917e780f17ef9~mv2.jpg",
+    "pos": "20% center"
+   }
+  ],
+  [
+   "Rústicos y frizas",
+   {
+    "f": "370bd0_ec49b9e947fe469bb1695cb9a40b3256~mv2.jpg",
+    "pos": "center 60%"
+   }
+  ],
+  [
+   "Telas de abrigo",
+   {
+    "f": "370bd0_a76f53f6bd5a4645be90b27456d96479~mv2.jpeg",
+    "pos": "25% center"
+   }
+  ],
+  [
+   "Bengalina y fibranas",
+   {
+    "f": "370bd0_1f88eaa9b81342b98df6dcfad4fa9a94~mv2.jpg",
+    "pos": "center"
+   }
+  ]
+ ],
+ "productos_titulo": "Las telas",
+ "productos_texto": "Armá tu lista con las telas y los colores que necesitás. Te contestamos con el precio por rollo.",
+ "cols": 4,
+ "ar": "4/5",
+ "bandas": [
+  {
+   "f": {
+    "f": "370bd0_d1f1469e9a4b491ea3bb5c7fdb38b370~mv2.jpg",
+    "pos": "40% 70%"
+   },
+   "alt": "Depósito de Textil Yacuiba con rollos de tela de todos los colores",
+   "titulo": "Del depósito a tu taller",
+   "texto": "Tenemos los rollos acá, en Flores. Pasá a ver y tocar las telas, o decinos qué prenda vas a hacer y te orientamos.",
+   "lista": [
+    "Rollos cerrados",
+    "Muestras de cada artículo para tocar",
+    "Trato directo con los dueños"
+   ],
+   "boton": "Consultar por rollos",
+   "wa_texto": "Hola! Vi la página de Textil Yacuiba y quiero consultar por telas por rollo cerrado."
+  }
+ ],
+ "nosotros": {
+  "f": {
+   "f": "370bd0_59e4c40d9a584cfe934917e780f17ef9~mv2.jpg",
+   "pos": "10% center"
+  },
+  "alt": "Muestras colgadas con el rótulo de Textil Yacuiba",
+  "titulo": "Cada tela, con su muestra",
+  "texto": [
+   "Textil Yacuiba es una empresa familiar con más de cinco años en el rubro, atendida por sus dueños.",
+   "Cada artículo tiene su muestra colgada, con el rinde y el ancho anotados. Nos gusta dar una atención personalizada, de acuerdo a lo que tu proyecto necesita."
+  ],
+  "cifras": [
+   [
+    "+5",
+    "años en el rubro"
+   ],
+   [
+    "18",
+    "telas en esta página"
+   ]
+  ]
+ },
+ "pasos_titulo": "Cómo comprar",
+ "pasos": [
+  [
+   "Elegí las telas",
+   "Sumá a tu lista los artículos y los colores que te interesan."
+  ],
+  [
+   "Mandala por WhatsApp",
+   "Contanos cuántos rollos necesitás y qué prenda vas a hacer."
+  ],
+  [
+   "Te pasamos el precio",
+   "Te confirmamos los colores que hay y cómo retirar en Flores."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Venden por metro?",
+   "No. Trabajamos por rollo cerrado."
+  ],
+  [
+   "¿Qué telas tienen?",
+   "Tejidos de punto y plano: jersey, morley, rústicos, frizas, microfibra térmica, corderito, bengalina y fibranas estampadas."
+  ],
+  [
+   "¿Tienen telas para sublimar?",
+   "Sí: rústico premium sublimable, rústico sublimable importado y friza premium sublimable."
+  ],
+  [
+   "¿Cómo sé qué colores hay?",
+   "Los de las fotos son una guía. Escribinos y te decimos cuáles hay ese día."
+  ],
+  [
+   "¿Dónde están?",
+   "En Bacacay 3350, en Flores."
+  ]
+ ],
+ "donde": {
+  "titulo": "Vení a tocar las telas",
+  "dir": "Bacacay 3350, Flores, Ciudad de Buenos Aires",
+  "info": [
+   [
+    "wa",
+    "11 2281-4428",
+    "WhatsApp. Consultanos el horario antes de venir"
+   ],
+   [
+    "tel",
+    "011 2080-2322",
+    "Teléfono"
+   ],
+   [
+    "mail",
+    "textilyacuiba@gmail.com",
+    "Correo"
+   ]
+  ],
+  "mapa": "Bacacay 3350, Ciudad de Buenos Aires"
+ },
+ "cierre": {
+  "f": {
+   "f": "370bd0_390f1051c6ba45d5ad035b14eb3f0a37~mv2.jpg",
+   "r": [
+    0,
+    5,
+    80,
+    58
+   ],
+   "pos": "center"
+  },
+  "titulo": "¿Qué tela estás buscando?",
+  "texto": "Decinos la tela, el color y cuántos rollos, y te contestamos con el precio.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Bacacay 3350, Flores · Telas por rollo cerrado",
+ "orden": [
+  "datos",
+  "productos",
+  "banda0",
+  "cats",
+  "nosotros",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "nosotros",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "pide": "¿Cuántos rollos y de qué color?",
+ "ejemplo": "Ej.: 2 rollos en negro y 1 en rosa",
+ "productos": [
+  {
+   "n": "Morley viscosa bastón ancho",
+   "c": "Jersey, morley y vaplex",
+   "d": "14 colores en la foto",
+   "x": "Tejido de punto acanalado, de bastón ancho. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    {
+     "f": "370bd0_4c08bdbf4fae496a885cc39203286c43~mv2.jpg",
+     "r": [
+      0,
+      0,
+      98,
+      100
+     ]
+    }
+   ],
+   "col": [
+    "Gris oscuro",
+    "Gris claro",
+    "Negro",
+    "Lila",
+    "Rosa viejo",
+    "Verde militar",
+    "Arena",
+    "Mostaza",
+    "Marrón",
+    "Amarillo",
+    "Rosa",
+    "Blanco",
+    "Rojo",
+    "Tostado"
+   ]
+  },
+  {
+   "n": "Jersey 24/1 peinado",
+   "c": "Jersey, morley y vaplex",
+   "d": "Rinde 3,30",
+   "x": "Jersey de algodón peinado, título 24/1. Rinde 3,30. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    {
+     "f": "370bd0_eb256f2d71574b0aae1cf338f5a0dd72~mv2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      84
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Jersey 30/1 peinado",
+   "c": "Jersey, morley y vaplex",
+   "d": "Rinde 3,90",
+   "x": "Jersey de algodón peinado, título 30/1. Rinde 3,90. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    {
+     "f": "370bd0_75622d92f94049e29e9d0e86056dbd78~mv2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      85
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Vaplex con lycra",
+   "c": "Jersey, morley y vaplex",
+   "d": "Jaspeado, 6 colores en la foto",
+   "x": "Tejido jaspeado con lycra. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    "370bd0_bcd0df0d29ce4e33a80591e034b6bebb~mv2.jpg",
+    "370bd0_6a1d0b37f30e4b6ca7a54b25d9e46505~mv2.jpg"
+   ],
+   "col": [
+    "Negro y blanco",
+    "Gris",
+    "Blanco y negro",
+    "Turquesa",
+    "Violeta"
+   ]
+  },
+  {
+   "n": "Spun",
+   "c": "Jersey, morley y vaplex",
+   "d": "6 colores en la foto",
+   "x": "Tejido de punto liviano. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    {
+     "f": "370bd0_b89282c3416144abb5c56e17e0fb21fe~mv2.jpg",
+     "r": [
+      18,
+      0,
+      82,
+      100
+     ]
+    },
+    "370bd0_b89282c3416144abb5c56e17e0fb21fe~mv2.jpg"
+   ],
+   "col": [
+    "Celeste",
+    "Salmón",
+    "Blanco",
+    "Negro",
+    "Crudo",
+    "Rosa"
+   ]
+  },
+  {
+   "n": "Rústico premium sublimable",
+   "c": "Rústicos y frizas",
+   "d": "10 colores en la foto",
+   "x": "Rústico apto para sublimar. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    {
+     "f": "370bd0_ec49b9e947fe469bb1695cb9a40b3256~mv2.jpg",
+     "r": [
+      2,
+      1,
+      97,
+      59
+     ]
+    },
+    "370bd0_ec49b9e947fe469bb1695cb9a40b3256~mv2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Amarillo",
+    "Rosa",
+    "Camel",
+    "Gris",
+    "Naranja",
+    "Verde agua",
+    "Rojo",
+    "Verde militar",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Rústico sublimable importado",
+   "c": "Rústicos y frizas",
+   "d": "10 colores en la foto",
+   "x": "Rústico importado, apto para sublimar. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    {
+     "f": "370bd0_cba410565724431d843b557386f97efd~mv2.jpg",
+     "r": [
+      2,
+      39,
+      97,
+      98
+     ]
+    },
+    "370bd0_cba410565724431d843b557386f97efd~mv2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Amarillo",
+    "Rosa",
+    "Camel",
+    "Gris",
+    "Naranja",
+    "Verde agua",
+    "Rojo",
+    "Verde militar",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Rústico peinado liviano",
+   "c": "Rústicos y frizas",
+   "d": "9 colores en la foto",
+   "x": "Rústico peinado de poco peso. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    "370bd0_e6324e1a1fd74fdda32245d5cfc72f84~mv2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Crudo",
+    "Amarillo",
+    "Rosa",
+    "Verde agua",
+    "Lila",
+    "Rojo",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Friza premium sublimable",
+   "c": "Rústicos y frizas",
+   "d": "Rinde 1,85 · Ancho 0,90 m",
+   "x": "Friza apta para sublimar. Rinde 1,85 y tiene 0,90 m de ancho. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    {
+     "f": "370bd0_f7fce3e295674b099bdbbccda42399da~mv2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      72
+     ]
+    },
+    "370bd0_4279b035e05e4c9988d49e058e9125b7~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Friza invisible peinada",
+   "c": "Rústicos y frizas",
+   "d": "Rinde 1,75",
+   "x": "Friza invisible peinada. Rinde 1,75. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    {
+     "f": "370bd0_43bdbdf9eea44115aadb6d8b2a762238~mv2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      92
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Microfibra térmica con lycra",
+   "c": "Telas de abrigo",
+   "d": "Rinde 2,50 · Ancho 1,50 m",
+   "x": "Microfibra térmica con lycra. Rinde 2,50 y tiene 1,50 m de ancho. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    {
+     "f": "370bd0_a6a27e29a96b46dba1cd9e31da82a76f~mv2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      84
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Corderito bifaz",
+   "c": "Telas de abrigo",
+   "d": "14 colores en la foto",
+   "x": "Corderito de los dos lados, suave y de mucho abrigo. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    {
+     "f": "370bd0_a76f53f6bd5a4645be90b27456d96479~mv2.jpeg",
+     "r": [
+      2,
+      2,
+      98,
+      92
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Jersey con piel al tono",
+   "c": "Telas de abrigo",
+   "d": "10 colores en la foto",
+   "x": "Jersey por fuera y piel del mismo tono por dentro. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    "370bd0_2a4514848dbb4693bc91577291ac051e~mv2.jpg",
+    "370bd0_1fe98391166f4ef58010a96617d871ed~mv2.jpeg"
+   ],
+   "col": [
+    "Negro",
+    "Gris melange",
+    "Marino",
+    "Militar",
+    "Bordó",
+    "Camel",
+    "Coral",
+    "Rojo"
+   ]
+  },
+  {
+   "n": "Morley lanilla",
+   "c": "Telas de abrigo",
+   "d": "Muchos colores en la foto",
+   "x": "Morley de lanilla, para prendas de media estación e invierno. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    {
+     "f": "370bd0_3113c59cd5554c42a2968451bd5f16d2~mv2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Lanilla jaspeada",
+   "c": "Telas de abrigo",
+   "d": "Muchos colores en la foto",
+   "x": "Lanilla con jaspeado fino. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    "370bd0_d97c2641fb9742e5a3e2cc7d653b1aa7~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Bengalina lisa",
+   "c": "Bengalina y fibranas",
+   "d": "10 colores en la foto",
+   "x": "Bengalina lisa. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    {
+     "f": "370bd0_390f1051c6ba45d5ad035b14eb3f0a37~mv2.jpg",
+     "r": [
+      0,
+      2,
+      100,
+      98
+     ]
+    }
+   ],
+   "col": [
+    "Negro",
+    "Blanco",
+    "Beige",
+    "Rosa",
+    "Azul marino",
+    "Rojo",
+    "Rojo oscuro",
+    "Verde militar",
+    "Gris",
+    "Camel"
+   ]
+  },
+  {
+   "n": "Fibrana poplin estampada",
+   "c": "Bengalina y fibranas",
+   "d": "Hojas y flores",
+   "x": "Tela plana, liviana y con caída. En la foto, estampado de hojas y flores. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    "370bd0_0d44b3572a2747b89280373dcff0ffc1~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Fibrana rayón estampada",
+   "c": "Bengalina y fibranas",
+   "d": "Hojas grandes",
+   "x": "Tela plana, liviana y con caída. En la foto, estampado de hojas grandes. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+   "f": [
+    "370bd0_1f88eaa9b81342b98df6dcfad4fa9a94~mv2.jpg"
+   ]
+  }
+ ]
+}

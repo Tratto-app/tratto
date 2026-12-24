@@ -1,0 +1,880 @@
+{
+ "slug": "creaciones-bay",
+ "nombre": "Creaciones Bay",
+ "marca": "Creaciones Bay",
+ "marca_igual": 1,
+ "rubro": "Camas de hierro y herrería artesanal",
+ "zona": "Buenos Aires 1395, local 17, Tigre",
+ "wa": "5491134462181",
+ "fuente": "https://creacionesbay.wixsite.com/website",
+ "leido": "2026-12-24",
+ "tema": "editorial",
+ "colores": {
+  "bg": "#FFFFFF",
+  "bg2": "#EFF4F2",
+  "ink": "#141A19",
+  "muted": "#55615E",
+  "line": "#D8E1DE",
+  "acc": "#1C6C67",
+  "acc_ink": "#FFFFFF",
+  "acc_text": "#1A645F",
+  "acc_soft": "#D9E9E6",
+  "dark": "#12302D",
+  "dark_ink": "#F1F7F5",
+  "acc_osc": "#FFFFFF",
+  "acc_osc_ink": "#12302D"
+ },
+ "titulo": "Creaciones Bay · Camas de hierro artesanales en Tigre",
+ "descripcion": "Herrería artesanal: camas de hierro, cunas, cuchetas, mesas y recibidores. Pintura epoxi al horno en el color que elijas y garantía de 5 años. Tigre.",
+ "logo": {
+  "f": "89073d_3e8c13872ea94ceea65c6dbbe0f42a60~mv2.jpg",
+  "r": [
+   7,
+   2,
+   93,
+   74
+  ],
+  "alfa": "#000000",
+  "fondo": "#FFFFFF",
+  "tinte": "#141A19",
+  "alto": 44,
+  "con_nombre": 1
+ },
+ "heroe": "respaldo",
+ "hero": [
+  {
+   "f": "recursos/bay-respaldo.webp",
+   "alfa": 1
+  }
+ ],
+ "hero_alt": "Respaldo de cama de hierro forjado de Creaciones Bay",
+ "variantes": [
+  {
+   "n": "Blanco",
+   "color": "#FFFFFF",
+   "pared": "#26807B",
+   "sobre": "#FFFFFF"
+  },
+  {
+   "n": "Negro",
+   "color": "#1D1E20",
+   "pared": "#E9E2D6",
+   "sobre": "#141A19"
+  },
+  {
+   "n": "Gris",
+   "color": "#969CA1",
+   "pared": "#24343C",
+   "sobre": "#FFFFFF"
+  },
+  {
+   "n": "Rojo",
+   "color": "#B8231E",
+   "pared": "#F3E3D6",
+   "sobre": "#141A19"
+  },
+  {
+   "n": "Dorado",
+   "color": "#CBA04A",
+   "pared": "#1D3A33",
+   "sobre": "#FFFFFF"
+  },
+  {
+   "n": "Marrón",
+   "color": "#5E3D2A",
+   "pared": "#EBCBAA",
+   "sobre": "#141A19"
+  }
+ ],
+ "variante_titulo": "Elegí el color del hierro",
+ "variante_wa": "Hola! Vi la página de Creaciones Bay y quiero consultar por una cama de hierro en color {}.",
+ "lugar": "Buenos Aires 1395, local 17, Tigre",
+ "titular": "Camas de hierro artesanales",
+ "bajada": "Las pintamos con epoxi al horno en el color que elijas y tienen 5 años de garantía.",
+ "boton": "Pedir precio",
+ "boton2": "Ver los modelos",
+ "modo": "consulta",
+ "medida": 1,
+ "unidad": [
+  "modelo",
+  "modelos"
+ ],
+ "datos": [
+  [
+   "escudo",
+   "Garantía de 5 años",
+   "En camas, cunas y carrocamas"
+  ],
+  [
+   "fabrica",
+   "Herrería artesanal",
+   "Hierro, acero y aluminio"
+  ],
+  [
+   "camion",
+   "Llevamos y armamos",
+   "En CABA y Gran Buenos Aires"
+  ],
+  [
+   "pin",
+   "Buenos Aires 1395",
+   "Galería Buenos Aires Delta, local 17, Tigre"
+  ]
+ ],
+ "cats_titulo": "Qué estás buscando",
+ "cats": [
+  [
+   "Camas de 2 plazas",
+   {
+    "f": "89073d_45060bd92031400490c712141a45d842~mv2.jpg",
+    "r": [
+     4,
+     8,
+     96,
+     74
+    ],
+    "pos": "center 55%"
+   }
+  ],
+  [
+   "Camas de 1 plaza",
+   {
+    "f": "89073d_c3257a37bdac40cdbb5f097e6f5489af~mv2.jpg",
+    "pos": "center 30%"
+   }
+  ],
+  [
+   "Cuchetas y carrocamas",
+   {
+    "f": "89073d_4d1b257b36cb44d881ccd5c138d24a48~mv2.jpg",
+    "pos": "center 30%"
+   }
+  ],
+  [
+   "Cunas",
+   {
+    "f": "89073d_6056acc7064741efb76fba042df5b44c~mv2.jpg",
+    "pos": "center 55%"
+   }
+  ],
+  [
+   "Mesas y recibidores",
+   {
+    "f": "89073d_d9ae475b756d4d9d8d5aa0257129d55d~mv2.jpg",
+    "pos": "center"
+   }
+  ]
+ ],
+ "productos_titulo": "Los modelos",
+ "productos_texto": "Elegí la medida y el color. Sumá a tu consulta los que te gustan y te pasamos el precio.",
+ "cols": 4,
+ "ar": "1/1",
+ "bandas": [
+  {
+   "f": {
+    "f": "89073d_98a2db1ec3f44f32be4e05e277dfb50c~mv2.jpg",
+    "pos": "center 35%"
+   },
+   "alt": "Respaldo de hierro y madera en el taller de Creaciones Bay",
+   "titulo": "Del taller a tu casa",
+   "texto": "Podés retirar tu cama por el taller o por el local. Si estás en CABA o en Gran Buenos Aires, la llevamos nosotros y te la dejamos armada.",
+   "lista": [
+    "Entrega y armado propios en CABA y GBA",
+    "Al interior, por transporte",
+    "También hacemos otras medidas"
+   ],
+   "boton": "Consultar la entrega",
+   "wa_texto": "Hola! Vi la página de Creaciones Bay y quiero consultar por la entrega."
+  },
+  {
+   "f": {
+    "f": "89073d_6056acc7064741efb76fba042df5b44c~mv2.jpg",
+    "pos": "center 60%"
+   },
+   "alt": "Cuna de hierro negra con tablas de madera",
+   "der": 1,
+   "clara": 1,
+   "titulo": "Cunas que se desarman",
+   "texto": "Miden 1,40 x 0,80 m, tienen dos alturas y se desarman por completo. Las hacemos en blanco, gris, negro o rojo.",
+   "lista": [
+    "Dos niveles de altura",
+    "Pintura epoxi al horno",
+    "Garantía de 5 años"
+   ],
+   "boton": "Consultar por cunas",
+   "wa_texto": "Hola! Vi la página de Creaciones Bay y quiero consultar por las cunas de hierro."
+  }
+ ],
+ "nosotros": {
+  "f": {
+   "f": "89073d_7b53b1a4f9654dc8b4dc45a889cada77~mv2.jpg",
+   "pos": "40% center"
+  },
+  "alt": "Cama de hierro negra de Creaciones Bay",
+  "titulo": "Hechas para durar",
+  "texto": [
+   "En Creaciones Bay hacemos herrería artesanal. Trabajamos con materiales de primera mano y cuidamos cada etapa, desde el diseño inicial hasta el último control de calidad.",
+   "La pintura epoxi al horno le da al hierro una terminación delicada y mucha resistencia a los roces y golpes de todos los días."
+  ],
+  "cifras": [
+   [
+    "5",
+    "años de garantía"
+   ],
+   [
+    "6",
+    "colores de pintura"
+   ],
+   [
+    "22",
+    "modelos en esta página"
+   ]
+  ]
+ },
+ "pasos_titulo": "Cómo pedir la tuya",
+ "pasos": [
+  [
+   "Elegí el modelo",
+   "Marcá la medida del colchón y el color del hierro."
+  ],
+  [
+   "Mandanos la consulta",
+   "Te contestamos por WhatsApp con el precio y la fecha de entrega."
+  ],
+  [
+   "La recibís armada",
+   "En CABA y GBA la llevamos y la armamos. También podés retirarla."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Hacen envíos?",
+   "Sí. En CABA y Gran Buenos Aires la llevamos nosotros y te la armamos. Al interior va por transporte. El envío tiene costo aparte."
+  ],
+  [
+   "¿Cuánto demoran?",
+   "Algunos modelos se entregan a los 60 días. Escribinos y te decimos la fecha del que te gustó."
+  ],
+  [
+   "¿Qué garantía tienen?",
+   "Cinco años en camas, cunas y carrocamas."
+  ],
+  [
+   "¿En qué colores vienen?",
+   "Blanco, gris, negro y rojo. Algunos modelos también van en marrón o dorado."
+  ],
+  [
+   "¿Puedo retirarla?",
+   "Sí, por el taller o por el local: Buenos Aires 1395, Galería Buenos Aires Delta, local 17, Tigre."
+  ]
+ ],
+ "donde": {
+  "titulo": "Vení a conocerlas",
+  "dir": "Buenos Aires 1395, Galería Buenos Aires Delta, local 17, Tigre",
+  "info": [
+   [
+    "wa",
+    "11 3446-2181",
+    "WhatsApp. Consultanos el horario antes de venir"
+   ],
+   [
+    "mail",
+    "creacionesbay@gmail.com",
+    "Mandanos la medida del colchón por mail"
+   ]
+  ],
+  "mapa": "Buenos Aires 1395, Tigre, Provincia de Buenos Aires"
+ },
+ "redes": {
+  "ig": "creacionesbay",
+  "fb": "creacionesbay17"
+ },
+ "cierre": {
+  "f": {
+   "f": "89073d_45060bd92031400490c712141a45d842~mv2.jpg",
+   "r": [
+    0,
+    0,
+    100,
+    74
+   ],
+   "pos": "center 60%"
+  },
+  "titulo": "¿Qué cama te gustó?",
+  "texto": "Pasanos la medida del colchón y el color, y te contestamos con el precio.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Buenos Aires 1395, local 17, Tigre · Herrería artesanal",
+ "orden": [
+  "datos",
+  "cats",
+  "productos",
+  "banda0",
+  "nosotros",
+  "banda1",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "nosotros",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "pide": "¿Qué medida y color?",
+ "ejemplo": "Ej.: colchón de 190 x 140, en blanco",
+ "productos": [
+  {
+   "n": "Cama de hierro forjado",
+   "c": "Camas de 2 plazas",
+   "d": "Volutas en el respaldo y la piecera",
+   "x": "Respaldo y piecera con volutas de hierro forjado. Pintura epoxi al horno. Consultanos por otras medidas y colores.",
+   "f": [
+    {
+     "f": "89073d_9a547b41dd67495aaa0ce325b8bf8991~mv2.jpg",
+     "r": [
+      2,
+      28,
+      98,
+      100
+     ]
+    },
+    "89073d_45060bd92031400490c712141a45d842~mv2.jpg",
+    "89073d_27045ca7a855419db77ff6254744f98e~mv2.jpg",
+    "89073d_f7878a07cd014d80a6ec231c58dc9cfc~mv2.jpg"
+   ],
+   "t": [
+    "190 x 140 cm",
+    "200 x 160 cm",
+    "200 x 180 cm",
+    "200 x 200 cm"
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Cama Ball de 2 plazas",
+   "c": "Camas de 2 plazas",
+   "d": "Respaldo curvo con bochas de acero",
+   "x": "Cama de hierro con apliques de acero torneado. Pintura epoxi al horno. Garantía de 5 años.",
+   "f": [
+    {
+     "f": "89073d_c6d78ce9d4344c6ab6b421645795f948~mv2.jpg",
+     "r": [
+      12,
+      0,
+      92,
+      100
+     ]
+    },
+    "89073d_a2ec05e463cb456eb88de389ffea9695~mv2.jpg",
+    "89073d_7c2ef259dcf1440a80e29bdeaa16bad6~mv2.jpg"
+   ],
+   "t": [
+    "190 x 140 cm"
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro",
+    "Rojo"
+   ]
+  },
+  {
+   "n": "Cama Gold",
+   "c": "Camas de 2 plazas",
+   "d": "Arcos y bochas doradas",
+   "x": "Respaldo y piecera de hierro, con arcos y remates dorados. Pintura epoxi al horno. Consultanos por otras medidas y colores.",
+   "f": [
+    {
+     "f": "89073d_03865f7e98704b2f8e358bd61f48a07c~mv2.jpg",
+     "r": [
+      16,
+      0,
+      100,
+      100
+     ]
+    },
+    "89073d_f81db87dfb3242e49c5a4fb5767ea1bd~mv2.jpg",
+    "89073d_172cd1f6e9cc4edb87f52d9b973b7add~mv2.jpg",
+    "89073d_ee19bf51bc74416eb5b53405bebf0de2~mv2.jpg",
+    "89073d_2191dc1003d64b9ea070682e820e3990~mv2.jpg"
+   ],
+   "t": [
+    "190 x 140 cm",
+    "200 x 160 cm",
+    "200 x 180 cm",
+    "200 x 200 cm"
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Cama Manitos curva de 2 plazas",
+   "c": "Camas de 2 plazas",
+   "d": "Apliques de aluminio",
+   "x": "Cama de hierro de respaldo curvo, con apliques de aluminio. Pintura epoxi al horno. Garantía de 5 años.",
+   "f": [
+    {
+     "f": "89073d_cdec3ee916244506acf4cf47e09e54e6~mv2.jpg",
+     "r": [
+      0,
+      8,
+      100,
+      88
+     ]
+    },
+    "89073d_7b53b1a4f9654dc8b4dc45a889cada77~mv2.jpg",
+    "89073d_d051d2b59dbe468f99a7850df060fc0b~mv2.jpg",
+    "89073d_88051fcea8d441e6ad3be5129d6d3368~mv2.jpg",
+    "89073d_38a6cee45b5f47edb19f65c029b20cb6~mv2.jpg"
+   ],
+   "t": [
+    "190 x 140 cm",
+    "200 x 160 cm",
+    "200 x 180 cm",
+    "200 x 200 cm"
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro",
+    "Rojo"
+   ]
+  },
+  {
+   "n": "Cama Manitos recta de 2 plazas",
+   "c": "Camas de 2 plazas",
+   "d": "Respaldo recto, apliques de aluminio",
+   "x": "Respaldo de caño en líneas rectas, con apliques de aluminio. La pintura epoxi al horno le da más resistencia a los roces y golpes de todos los días.",
+   "f": [
+    {
+     "f": "89073d_095d4c8060df43af8870cb08afdad9b4~mv2.jpg",
+     "r": [
+      12,
+      0,
+      84,
+      96
+     ]
+    },
+    "89073d_c07397ed92584ab68a598d1799ceef57~mv2.jpg",
+    "89073d_8c0742f4fca34dbca0632db560dba1be~mv2.jpg",
+    "89073d_0a50e49fac4c48bea7badcf78f30115f~mv2.jpg"
+   ],
+   "t": [
+    "190 x 140 cm",
+    "200 x 160 cm",
+    "200 x 180 cm",
+    "200 x 200 cm"
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro",
+    "Rojo",
+    "Marrón",
+    "Dorado"
+   ]
+  },
+  {
+   "n": "Cama de hierro y madera",
+   "c": "Camas de 2 plazas",
+   "d": "Columnas de madera torneada",
+   "x": "Respaldo de hierro con columnas de madera torneada. Consultanos por medidas y colores.",
+   "f": [
+    {
+     "f": "89073d_eb611882579f4c82b0ee960022a0d757~mv2.png",
+     "r": [
+      0,
+      0,
+      97,
+      100
+     ]
+    },
+    "89073d_0014ad75775d409a8df7a735204e6a9c~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Cama de hierro y madera, modelo Arco",
+   "c": "Camas de 2 plazas",
+   "d": "Respaldo bajo y columnas de madera",
+   "x": "Respaldo de hierro con columnas de madera torneada. Consultanos por medidas y colores.",
+   "f": [
+    {
+     "f": "89073d_e21784995acf43c3b35fee073942b68b~mv2.jpg",
+     "r": [
+      12,
+      0,
+      90,
+      100
+     ]
+    },
+    "89073d_e2629737880c4c7387dfc62b19afe5f8~mv2.jpg",
+    "89073d_98a2db1ec3f44f32be4e05e277dfb50c~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Cama con dosel",
+   "c": "Camas de 2 plazas",
+   "d": "Cuatro columnas y marco de hierro",
+   "x": "Cama de hierro con dosel. Pintura epoxi al horno. Consultanos por otras medidas y colores.",
+   "f": [
+    {
+     "f": "89073d_fc5ecba29dca41caa95e62e7c1c80bde~mv2.jpg",
+     "r": [
+      8,
+      0,
+      84,
+      100
+     ]
+    }
+   ],
+   "t": [
+    "190 x 140 cm",
+    "200 x 160 cm",
+    "200 x 180 cm",
+    "200 x 200 cm"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Cama Ball de 1 plaza",
+   "c": "Camas de 1 plaza",
+   "d": "Respaldo curvo con bochas de acero",
+   "x": "Un modelo sencillo y elegante: respaldo de caño curvado con bolitas de acero torneado. Pintura epoxi al horno.",
+   "f": [
+    {
+     "f": "89073d_5a047231300047b7af83c7e5053edf50~mv2.jpg",
+     "r": [
+      4,
+      0,
+      100,
+      96
+     ]
+    },
+    "89073d_c3257a37bdac40cdbb5f097e6f5489af~mv2.jpg",
+    "89073d_c175e83b7f8740e19fec1031bc07f86a~mv2.jpg"
+   ],
+   "t": [
+    "190 x 80 cm",
+    "190 x 90 cm",
+    "190 x 100 cm"
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro",
+    "Rojo",
+    "Marrón",
+    "Dorado"
+   ]
+  },
+  {
+   "n": "Cama Manitos de 1 plaza",
+   "c": "Camas de 1 plaza",
+   "d": "Respaldo curvo, apliques de aluminio",
+   "x": "Respaldo de caño curvado, adornado con manitos de aluminio. Pintura epoxi al horno.",
+   "f": [
+    "89073d_513060a4163c4f61b219fcecde6343f0~mv2.jpg",
+    "89073d_6ce373bcf86a4471a2ab1a849e4c956a~mv2.jpg",
+    "89073d_8bb1795f3752492190673e2a5cc9711c~mv2.jpg",
+    "89073d_954215c2b55a4fe58c4b2fc4cb1956b2~mv2.jpg"
+   ],
+   "t": [
+    "190 x 80 cm",
+    "190 x 90 cm",
+    "190 x 100 cm"
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro",
+    "Rojo",
+    "Marrón",
+    "Dorado"
+   ]
+  },
+  {
+   "n": "Cama curva simple",
+   "c": "Camas de 1 plaza",
+   "d": "1 plaza, sin apliques",
+   "x": "Respaldo de caño curvado, liso. La pintura epoxi al horno le da una terminación delicada y más resistencia a los golpes de todos los días.",
+   "f": [
+    "89073d_7e316a5fe37947e5ade223b59607d163~mv2.jpg"
+   ],
+   "t": [
+    "190 x 80 cm",
+    "190 x 90 cm",
+    "190 x 100 cm"
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro",
+    "Rojo",
+    "Marrón",
+    "Dorado"
+   ]
+  },
+  {
+   "n": "Cama Soles",
+   "c": "Camas de 1 plaza",
+   "d": "1 plaza, con cuatro barandas",
+   "x": "Cama de una plaza con cuatro barandas soles. No es extensible. Pintura epoxi al horno. Garantía de 5 años.",
+   "f": [
+    {
+     "f": "89073d_57f5c4bba7cf47e8ad1c94e41c1cdfb3~mv2.jpg",
+     "r": [
+      4,
+      0,
+      96,
+      100
+     ]
+    },
+    "89073d_3578d876cfc54162911f347babdb4b8c~mv2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro",
+    "Rojo"
+   ]
+  },
+  {
+   "n": "Cama cucheta",
+   "c": "Cuchetas y carrocamas",
+   "d": "Para colchones de 190 x 80 cm",
+   "x": "Mide 1,90 m de alto, con 1 m entre camas. La escalera va al piso o entre camas, y la baranda se cambia de lado para que elijas dónde ponerla. Patas de caño de 1 pulgada y respaldos de 3/4, con adornos de hierro macizo.",
+   "f": [
+    {
+     "f": "89073d_4d1b257b36cb44d881ccd5c138d24a48~mv2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      96
+     ]
+    },
+    "89073d_39155dfa6f754545b432e9c0441708f7~mv2.jpg",
+    "89073d_676f4545bc3b44e09df5bd31d148265e~mv2.jpg",
+    "89073d_612923d49d8648d194df86969b0b25e2~mv2.jpg",
+    "89073d_18f4d9e544184ec680f885f295534434~mv2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Cama Ball con carrocama",
+   "c": "Cuchetas y carrocamas",
+   "d": "Con tapa de chapa",
+   "x": "Cama de hierro de respaldo curvo con apliques de acero torneado, y carrocama con tapa de chapa. Pintura epoxi al horno. Garantía de 5 años.",
+   "f": [
+    {
+     "f": "89073d_35ac2c13a94442739fe890fee7272d6e~mv2.jpg",
+     "r": [
+      8,
+      0,
+      100,
+      100
+     ]
+    },
+    "89073d_44333c1d9c364d09b324a1acf3851059~mv2.jpg",
+    "89073d_668ec544bd8941c890b5ec7ad31e1717~mv2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro",
+    "Rojo"
+   ]
+  },
+  {
+   "n": "Cama Manitos con carrocama",
+   "c": "Cuchetas y carrocamas",
+   "d": "Con tapa de chapa",
+   "x": "Cama de hierro de respaldo curvo con apliques de aluminio, y carrocama con tapa de chapa. Pintura epoxi al horno. Garantía de 5 años.",
+   "f": [
+    {
+     "f": "89073d_517ce23a9f3f4d34914c8ad7592339a9~mv2.jpg",
+     "r": [
+      14,
+      0,
+      92,
+      100
+     ]
+    },
+    "89073d_6e76d6c23d1d4c1eb59a0b5a0af56ae1~mv2.jpg",
+    "89073d_5ae7855536f747ee896d54a1e54b2856~mv2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro",
+    "Rojo"
+   ]
+  },
+  {
+   "n": "Cuna Ball",
+   "c": "Cunas",
+   "d": "1,40 x 0,80 m, doble altura",
+   "x": "Cuna de hierro con apliques de acero torneado. Tiene doble altura y se desarma por completo. Pintura epoxi al horno. Garantía de 5 años.",
+   "f": [
+    {
+     "f": "89073d_806a76b26f664767a071a901453b2e85~mv2.jpg",
+     "r": [
+      16,
+      6,
+      92,
+      100
+     ]
+    },
+    "89073d_6056acc7064741efb76fba042df5b44c~mv2.jpg",
+    "89073d_d29d3592ebff448a9ed896274824946a~mv2.jpg",
+    "89073d_09e7f236db0a4009ba4c5649c81a61a6~mv2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro",
+    "Rojo"
+   ]
+  },
+  {
+   "n": "Cuna simple",
+   "c": "Cunas",
+   "d": "1,40 x 0,80 m, dos alturas",
+   "x": "Cuna de hierro con dos niveles de altura. Se desarma por completo. No incluye el cambiador. Pintura epoxi al horno. Garantía de 5 años.",
+   "f": [
+    {
+     "f": "89073d_4d176be8d19c4a99addf8650d993cf0f~mv2.jpg",
+     "r": [
+      0,
+      22,
+      100,
+      97
+     ]
+    }
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro",
+    "Rojo"
+   ]
+  },
+  {
+   "n": "Mesa de comedor",
+   "c": "Mesas y recibidores",
+   "d": "Tapa de madera, patas en marco",
+   "x": "Mesa de comedor de hierro y madera.",
+   "f": [
+    {
+     "f": "89073d_d5718716dc8e4b4bb19ed7237ba8290f~mv2.jpg",
+     "r": [
+      6,
+      0,
+      90,
+      100
+     ]
+    },
+    "89073d_d9ae475b756d4d9d8d5aa0257129d55d~mv2.jpg",
+    "89073d_499acd1e929842e5a43597a1a4b73910~mv2.jpg",
+    "89073d_cf123f62f0d44ff48eb01ebe378e9098~mv2.png",
+    "89073d_6e15e18e97584649bef63d88de94b679~mv2.jpg"
+   ],
+   "t": [
+    "120 x 60 cm",
+    "120 x 80 cm",
+    "140 x 80 cm"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Mesa de comedor doble",
+   "c": "Mesas y recibidores",
+   "d": "Con listón de hierro al medio",
+   "x": "Mesa grande, con la tapa dividida por un listón de hierro. Consultanos por las medidas.",
+   "f": [
+    "89073d_4e101bfbd76b4d3a98b7417df9ab533d~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Mesa de comedor de patas rectas",
+   "c": "Mesas y recibidores",
+   "d": "Hierro y madera",
+   "x": "Mesa de comedor de cuatro patas. Consultanos por las medidas.",
+   "f": [
+    "89073d_cf0e307935bc48dba644d044f16fb715~mv2.png",
+    "89073d_2d64ee36fb104832966c2102b278ae4d~mv2.png",
+    "89073d_a0354c2fa9374637a98287d3be1f6fae~mv2.jpg",
+    "89073d_4fa86dcaaf47497aa244602072288f12~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Mesa ratona de chapa",
+   "c": "Mesas y recibidores",
+   "d": "80 x 70 cm y 40 de alto",
+   "x": "Mesa ratona de chapa. Mide 80 x 70 cm y 40 cm de alto. Pintada con epoxi al horno.",
+   "f": [
+    {
+     "f": "89073d_bf616266ce9c402fa99d455cd2726312~mv2.jpg",
+     "r": [
+      0,
+      30,
+      100,
+      100
+     ]
+    },
+    "89073d_9ce07138256f46a6afd9944fec7e1e03~mv2.jpg",
+    "89073d_0a61857a07324b8ea0c7923385e0b979~mv2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Espejo y recibidor",
+   "c": "Mesas y recibidores",
+   "d": "Espejo de 60 cm y mesa de 80 x 25",
+   "x": "Espejo de planchuela de 60 cm de diámetro y mesa de arrime de chapa de 80 x 25 cm y 85 de alto. También viene con espejo de 40 cm. Pintura epoxi al horno.",
+   "f": [
+    {
+     "f": "89073d_d6213518135d432caab66150403a8463~mv2.jpg",
+     "r": [
+      4,
+      6,
+      100,
+      80
+     ]
+    },
+    "89073d_34fecd025fc8471b9bb14219869f6392~mv2.jpg",
+    "89073d_3eb53d6d4b524eb282c28c530811f835~mv2.jpg",
+    "89073d_54a29b2e74be4693bea240a3136c9ee3~mv2.jpg",
+    "89073d_4bcefb6f88234bf99fea14a0cb031357~mv2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Negro"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 {% macro ico(id) %}<svg class="ico" aria-hidden="true"><use href="#i-{{ id }}"/></svg>{% endmacro %}
 {% macro img(f, alt='', urgente=False, sizes='(min-width:900px) 50vw, 100vw') %}<img src="{{ f.src }}"{% if f.chica %} srcset="{{ f.chica }} {{ f.wc }}w, {{ f.src }} {{ f.w }}w" sizes="{{ sizes }}"{% endif %} width="{{ f.w }}" height="{{ f.h }}" alt="{{ alt }}"{% if urgente %} fetchpriority="high"{% else %} loading="lazy" decoding="async"{% endif %}{% if f.pos %} style="object-position:{{ f.pos }}"{% endif %}>{% endmacro %}
-{% macro marca() %}{% if n.logo %}<img class="logo" src="{{ n.logo.src }}" width="{{ n.logo.w }}" height="{{ n.logo.h }}" alt="{{ n.nombre }}" style="height:{{ n.logo.alto }}px">{% if n.logo.con_nombre %}<span class="marca-grande"{% if n.marca_igual %} style="text-transform:none"{% endif %}>{{ n.marca }}</span>{% endif %}{% else %}<span class="marca-grande"{% if n.marca_igual %} style="text-transform:none"{% endif %}>{{ n.marca }}</span>{% endif %}{% endmacro %}
+{% macro sello() %}<span class="sello" aria-hidden="true">{% for l in n.sello or '' %}<i>{{ l }}</i>{% endfor %}</span>{% endmacro %}
+{% macro marca() %}{% if n.sello %}{{ sello() }}{% endif %}{% if n.logo %}<img class="logo" src="{{ n.logo.src }}" width="{{ n.logo.w }}" height="{{ n.logo.h }}" alt="{{ n.nombre }}" style="height:{{ n.logo.alto }}px">{% if n.logo.con_nombre %}<span class="marca-grande"{% if n.marca_igual %} style="text-transform:none"{% endif %}>{{ n.marca }}</span>{% endif %}{% else %}<span class="marca-grande"{% if n.marca_igual %} style="text-transform:none"{% endif %}>{{ n.marca }}</span>{% endif %}{% endmacro %}
 {% macro boton_wa(texto, clase='') %}<a class="btn btn-wa {{ clase }}" href="{{ wa_general }}" target="_blank" rel="noopener">{{ ico('wa') }}{{ texto }}</a>{% endmacro %}
 <!doctype html>
 <html lang="es-AR">
@@ -100,6 +101,178 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(-
 .mosaico-fotos div{display:grid;gap:10px;align-content:start}
 .mosaico-fotos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--rfoto);background:var(--bg2)}
 .mosaico-fotos div:first-child img:first-child,.mosaico-fotos div:last-child img:last-child{aspect-ratio:4/5}
+{% if n.heroe == 'corredizo' %}
+/* Corredizo: un placard de verdad al que se le corren las puertas */
+.corredizo{--piso:74px;padding:30px 0 0;background:linear-gradient(180deg,var(--bg2) 0 calc(100% - var(--piso) - 9px),var(--card) 0 calc(100% - var(--piso)),var(--madera) 0)}
+.corredizo .envase{display:grid;gap:28px}
+.escena{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:5%;padding-bottom:30px}
+.mueble{position:relative;margin:0;width:min(74%,330px);filter:drop-shadow(0 14px 12px rgba(20,14,10,.24))}
+.mueble>img,.al-lado{width:100%;height:auto}
+.al-lado{width:min(20%,88px);filter:drop-shadow(0 9px 8px rgba(20,14,10,.24))}
+.hojas{position:absolute;left:6%;top:7.2%;width:86%;height:85.4%;overflow:hidden;clip-path:polygon(0 0,100% 0,98.3% 100%,2.5% 100%)}
+.hoja{position:absolute;top:0;width:51.5%;height:100%;max-width:none;transition:transform 1.15s cubic-bezier(.32,.72,.18,1);box-shadow:0 0 0 1px rgba(60,66,70,.35),0 0 16px rgba(20,24,28,.34)}
+.hoja-a{left:0;transform:translateX(94%)}
+.hoja-b{right:0}
+.corrido .hoja-a{transform:none}
+.corrido .hoja-b{transform:translateX(-94%)}
+.correr{position:absolute;left:50%;bottom:-6px;transform:translate(-50%,50%);display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 20px;border:0;border-radius:var(--rbtn);background:var(--ink);color:var(--bg);font:700 15px/1 var(--ft);white-space:nowrap;cursor:pointer;z-index:2}
+.correr .ico{width:20px;height:20px}
+.correr:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){.hoja-a{animation:abrir 1.5s .8s cubic-bezier(.32,.72,.18,1) backwards}@keyframes abrir{from{transform:none}}}
+@media (min-width:900px){
+  .corredizo{--piso:96px;padding:44px 0 0}
+  .corredizo .envase{grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);gap:50px;align-items:end}
+  .corredizo .envase>div:first-child{align-self:center;padding-bottom:calc(var(--piso) + 30px)}
+  .mueble{width:min(72%,470px)}
+  .al-lado{width:min(20%,124px)}
+  .escena{padding-bottom:44px}
+}
+{% elif n.heroe == 'vidriera' %}
+/* Vidriera: el cartel, el toldo y los muebles detrás del vidrio */
+.cartel{background:var(--dark);color:var(--dark-ink);text-align:center;padding:36px 0 40px}
+.cartel h1{color:var(--acc);max-width:17ch;margin-inline:auto}
+.cartel .lugar{color:var(--dark-ink)}
+.cartel .bajada{color:var(--dark-ink);opacity:.9;margin-inline:auto}
+.cartel .acciones{justify-content:center}
+.cartel .btn-linea{color:var(--dark-ink)}
+.toldo{position:relative;z-index:1;filter:drop-shadow(0 12px 9px rgba(8,16,24,.26))}
+.toldo i{--t:44px;display:block;height:70px;background:linear-gradient(180deg,rgba(0,0,0,.2),rgba(0,0,0,0) 46%),linear-gradient(90deg,var(--toldo) 50%,#fff 0) 50% 0/calc(var(--t)*2) 100%;-webkit-mask:radial-gradient(circle at 50% calc(100% - var(--t)/2),#000 calc(var(--t)/2 - .5px),#0000 calc(var(--t)/2)) calc(50% + var(--t)/2) 0/var(--t) 100% repeat-x,linear-gradient(#000 0 0) 0 0/100% calc(100% - var(--t)/2) no-repeat;mask:radial-gradient(circle at 50% calc(100% - var(--t)/2),#000 calc(var(--t)/2 - .5px),#0000 calc(var(--t)/2)) calc(50% + var(--t)/2) 0/var(--t) 100% repeat-x,linear-gradient(#000 0 0) 0 0/100% calc(100% - var(--t)/2) no-repeat}
+.vidrio{background:var(--bg2);margin-top:-70px;padding:104px 0 34px}
+.vidrio .envase{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.vidrio img{width:100%;aspect-ratio:1/1.12;object-fit:cover;border-radius:var(--rfoto);background:var(--card)}
+@media (min-width:900px){
+  .cartel{padding:56px 0 58px}
+  .toldo i{--t:60px;height:92px}
+  .vidrio{margin-top:-92px;padding:132px 0 46px}
+  .vidrio .envase{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+}
+{% elif n.heroe == 'cuelga' %}
+/* Cuelga: las fotos bajan del techo como si fueran lámparas */
+.cuelga{text-align:center;padding:0 0 46px;overflow:hidden}
+.cuelga-fotos{display:grid;grid-template-columns:1fr 1.16fr 1fr;gap:clamp(10px,2.6vw,34px);align-items:start;width:min(1060px,100%);margin:0 auto 30px}
+.cuelga-fotos img{width:100%;aspect-ratio:3/4.7;object-fit:cover;border-radius:0 0 999px 999px;background:var(--bg2)}
+.cuelga-fotos img:nth-child(2){aspect-ratio:3/5.1}
+.cuelga-fotos img:nth-child(3){aspect-ratio:3/4}
+.cuelga .bajada{margin-inline:auto}
+.cuelga .acciones{justify-content:center}
+@media (min-width:900px){
+  .cuelga{padding-bottom:78px}
+  .cuelga-fotos{margin-bottom:-116px}
+  .cuelga-fotos img{aspect-ratio:3/3.9}
+  .cuelga-fotos img:nth-child(2){aspect-ratio:3/2.7}
+  .cuelga-fotos img:nth-child(3){aspect-ratio:3/4.4}
+  .cuelga-texto{position:relative;max-width:400px;margin-inline:auto}
+}
+@media (prefers-reduced-motion:no-preference){.cuelga-fotos img{animation:bajar .9s cubic-bezier(.2,.8,.3,1) backwards}.cuelga-fotos img:nth-child(1){animation-delay:.12s}.cuelga-fotos img:nth-child(3){animation-delay:.24s}@keyframes bajar{from{transform:translateY(-100%)}}}
+{% elif n.heroe == 'pliegues' %}
+/* Pliegues: el muestrario de telas; la que se toca se abre */
+.pliegues{padding:30px 0 46px;overflow:hidden}
+.pliegues .envase{display:grid;gap:36px}
+.muestra{position:relative;filter:drop-shadow(0 20px 20px rgba(24,16,8,.24))}
+.muestra::before,.muestra::after{content:"";position:absolute;top:-15px;width:22px;height:34px;border-radius:5px 5px 3px 3px;background:linear-gradient(90deg,#2b2b2b,#0c0c0c 60%,#333);z-index:30;box-shadow:0 3px 4px rgba(0,0,0,.4)}
+.muestra::before{left:13%}
+.muestra::after{right:13%}
+.rotulo{position:relative;z-index:25;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:10px;align-items:center;padding:20px 13px 14px;border-radius:7px 7px 0 0;background:linear-gradient(108deg,#D22F1A 0,#EE7B1C 30%,#F9BE1B 65%,#8d8d8d 65.2%,#161616 67%)}
+.rotulo p{display:grid;gap:1px;background:#fff;border-radius:9px;padding:6px 12px 5px;min-width:0}
+.rotulo small{font:700 11px/1.2 var(--ft);color:#A83E08}
+.rotulo b{font:400 25px/1.05 var(--fm);color:#161616;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rotulo .sello{display:none}
+.telas{--z:13px;display:flex;flex-direction:column;height:470px;background:#161616;-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/var(--z) 100%;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/var(--z) 100%}
+.tela{position:relative;flex:1 1 0;min-height:0;margin:0 0 -6px;padding:0;border:0;background:#161616;border-radius:0 0 50% 50%/0 0 9px 9px;overflow:hidden;cursor:pointer;transition:flex-grow .55s cubic-bezier(.3,.75,.2,1);box-shadow:0 5px 7px -1px rgba(0,0,0,.44)}
+.tela img{width:100%;height:100%;object-fit:fill}
+.tela::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.36) 0,rgba(0,0,0,.05) 17%,rgba(255,255,255,.1) 48%,rgba(255,255,255,0) 74%,rgba(0,0,0,.24) 100%);transition:opacity .2s}
+.tela:hover::after{opacity:.35}
+.tela[aria-pressed=true]{flex-grow:4.6}
+.tela span{position:absolute;left:16px;bottom:18px;z-index:1;background:#fff;color:#161616;font:400 24px/1 var(--fm);padding:8px 14px 6px;border-radius:9px;opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s}
+.tela[aria-pressed=true] span{opacity:1;transform:none;transition-delay:.2s}
+.tela:focus-visible{outline:4px solid var(--acc);outline-offset:-5px}
+@media (min-width:900px){
+  .pliegues{padding:0 0 70px}
+  .pliegues .envase{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:70px;align-items:center}
+  .muestra{padding-top:15px}
+  .muestra::before,.muestra::after{top:0}
+  .rotulo{padding:24px 20px 17px;gap:14px;grid-template-columns:auto minmax(0,1.5fr) minmax(0,1fr)}
+  .rotulo .sello{display:inline-flex}
+  .rotulo b{font-size:32px}
+  .rotulo .sello i{--p:54px}
+  .telas{height:min(68svh,600px)}
+}
+{% elif n.heroe == 'elegir' %}
+/* Elegir: el mismo mueble en sus telas; al tocar una cambia el mueble y el fondo */
+.elegir{background:var(--tono);padding:28px 0 0;transition:background-color .6s ease;overflow:hidden}
+.elegir .envase{display:grid;gap:8px}
+.elegir .bajada{color:var(--ink);opacity:.82}
+.elegir-escena{position:relative;display:grid;justify-items:center;padding-bottom:26px}
+.elegir-fotos{position:relative;width:min(100%,430px);aspect-ratio:1/1.16}
+.elegir-fotos::before{content:"";position:absolute;left:12%;right:14%;bottom:1%;height:15%;background:radial-gradient(50% 50% at 50% 50%,rgba(20,16,10,.3),rgba(20,16,10,0))}
+.variante{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 100%;mix-blend-mode:multiply;opacity:0;transform:translateX(9%) rotate(3deg);transition:opacity .45s ease,transform .7s cubic-bezier(.2,.8,.25,1)}
+.variante.viva{opacity:1;transform:none}
+.elegir-telas{position:relative;z-index:1;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:20px}
+.elegir-tela{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 13px 0 6px;border:2px solid transparent;border-radius:999px;background:rgba(255,255,255,.66);color:var(--ink);font:700 15.5px/1 var(--ft);cursor:pointer;transition:border-color .2s,background-color .2s}
+.elegir-tela i{width:32px;height:32px;border-radius:50%;background:center/cover;box-shadow:inset 0 0 0 1px rgba(0,0,0,.14)}
+.elegir-tela[aria-pressed=true]{border-color:var(--ink);background:#fff}
+.elegir-tela:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (min-width:900px){
+  .elegir{padding:0}
+  .elegir .envase{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center;min-height:min(80svh,700px)}
+  .elegir-texto{padding:60px 0}
+  .elegir-escena{padding:30px 0 36px}
+  .elegir-telas{gap:12px}
+  .elegir-tela{padding:0 19px 0 8px;min-height:54px}
+  .elegir-fotos{width:min(100%,calc(min(80svh,700px)*.68))}
+}
+{% elif n.heroe == 'respaldo' %}
+/* Respaldo: un respaldo de cama de hierro de verdad, que se pinta del color que se elige */
+.respaldo{--luz:rgba(255,255,255,.13);background:radial-gradient(75% 70% at 50% 42%,var(--luz),rgba(255,255,255,0)),var(--pared);color:var(--sobre);text-align:center;padding:34px 0 0;transition:background-color .7s ease,color .5s ease;overflow:hidden}
+.respaldo .lugar,.respaldo .bajada,.respaldo .btn-linea{color:inherit}
+.respaldo .bajada{opacity:.94;margin-inline:auto;max-width:50ch}
+.respaldo h1{max-width:18ch;margin-inline:auto}
+.respaldo .acciones{justify-content:center}
+.respaldo .btn-wa{background:var(--sobre);color:var(--pared);transition:background-color .6s,color .6s,transform .15s}
+.cama{position:relative;width:min(100%,900px);margin:34px auto 0;filter:drop-shadow(0 12px 9px rgba(0,18,16,.3))}
+.pieza{position:relative;background:var(--hierro);-webkit-mask:var(--forma) center/100% 100% no-repeat;mask:var(--forma) center/100% 100% no-repeat;transition:background-color .7s ease}
+.pieza img{width:100%;height:auto;mix-blend-mode:multiply}
+.colcha{position:relative;z-index:1;width:min(96%,880px);margin:-34px auto 0;padding:24px 14px 26px;background:var(--bg);color:var(--ink);border-radius:26px 26px 0 0;box-shadow:0 -10px 22px rgba(0,18,16,.16)}
+.colcha p{font-weight:700;font-size:16px;margin-bottom:14px}
+.colcha b{font-weight:700}
+.pinturas{display:flex;justify-content:center;gap:clamp(8px,2.4vw,16px)}
+.pintura{width:46px;height:46px;padding:0;border-radius:50%;border:3px solid var(--bg);background:var(--c);box-shadow:0 0 0 1.5px color-mix(in srgb,var(--ink) 26%,transparent);cursor:pointer;transition:box-shadow .2s,transform .2s}
+.pintura:hover{transform:scale(1.07)}
+.pintura[aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+.pintura:focus-visible{outline:3px solid var(--acc);outline-offset:5px}
+@media (min-width:900px){
+  .respaldo{padding-top:58px}
+  .cama{margin-top:18px}
+  .colcha{margin-top:-58px;padding:30px 30px 28px;border-radius:44px 44px 0 0}
+  .pintura{width:52px;height:52px}
+}
+{% endif %}
+{% if n.sello %}
+.sello{display:inline-flex;gap:3px;flex:none}
+.sello i{--p:36px;display:grid;place-items:center;width:calc(var(--p)*.82);height:var(--p);border-radius:4px;background:linear-gradient(180deg,transparent calc(50% - 1px),rgba(255,255,255,.5) calc(50% - 1px) calc(50% + 1px),transparent calc(50% + 1px)),#161616;color:#F3832B;font:800 calc(var(--p)*.74)/1 var(--ft)}
+{% endif %}
+{% if n.luz %}
+/* La cadenita: prende y apaga la luz de toda la página */
+html.dia{ {{ luz_css | safe }} }
+.partido-foto{position:relative}
+.partido-foto img{filter:brightness(.4) saturate(.95);transition:filter .5s}
+.dia .partido-foto img{filter:none}
+.partido-foto::after{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(circle at {{ n.luz.x }}% {{ n.luz.y }}%,rgba(255,214,150,.95) 0,rgba(255,176,84,.62) 9%,rgba(255,150,50,.24) 26%,rgba(255,140,40,0) 52%)}
+.dia .partido-foto::after{opacity:.5}
+html:not(.dia) .prod-foto img,html:not(.dia) .cat img,html:not(.dia) .nos-foto img{filter:brightness(.86)}
+.cadena{position:absolute;top:0;right:9%;z-index:2;display:grid;justify-items:center;gap:0;padding:0 14px 14px;border:0;background:none;color:#fff;font:700 15px/1 var(--ft);cursor:pointer;transition:transform .16s}
+.cadena i{width:2px;height:92px;background:repeating-linear-gradient(180deg,#F6D9A6 0 4px,rgba(246,217,166,.25) 4px 7px)}
+.cadena b{width:15px;height:23px;border-radius:7px 7px 9px 9px;background:#F6D9A6;margin-bottom:12px}
+.cadena span{background:rgba(16,14,12,.78);padding:11px 15px;border-radius:var(--rbtn)}
+.cadena:active{transform:translateY(13px)}
+.cadena:focus-visible{outline:3px solid #F6D9A6;outline-offset:-4px;border-radius:12px}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+html.dia::view-transition-new(root){animation:luz .95s ease-out}
+html:not(.dia)::view-transition-old(root){z-index:1;animation:luz .6s ease-in reverse both}
+@keyframes luz{from{clip-path:circle(0 at var(--vx) var(--vy))}to{clip-path:circle(150vmax at var(--vx) var(--vy))}}
+@media (min-width:900px){.cadena i{height:150px}}
+@media (prefers-reduced-motion:no-preference){.cadena{animation:balanceo 2.6s 1.2s ease-in-out 2;transform-origin:50% 0}@keyframes balanceo{25%{transform:rotate(3.5deg)}75%{transform:rotate(-3.5deg)}}}
+{% endif %}
 
 .mov{background:var(--dark);color:var(--dark-ink);overflow:hidden;padding:15px 0;user-select:none}
 .pista{display:flex;width:max-content;animation:correr 38s linear infinite}
@@ -208,6 +381,9 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(-
 .pie-chico{font-size:13px}
 .wa-flotante{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(0,0,0,.45);z-index:30;transition:transform .15s}
 .wa-flotante:hover{transform:scale(1.06)}
+{% if n.variantes %}
+.arriba .wa-flotante{opacity:0;pointer-events:none}
+{% endif %}
 .wa-flotante .ico{width:31px;height:31px}
 
 @media (max-width:899px){
@@ -325,8 +501,34 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(-
 <section class="hero trio"><div class="envase">{{ texto_hero() }}<div class="trio-fotos">{% for f in hero %}{{ img(f, n.hero_alt if loop.first else '', loop.index < 3, '(min-width:900px) 34vw, 42vw') }}{% endfor %}</div></div></section>
 {% elif n.heroe == 'mosaico' %}
 <section class="hero mosaico"><div class="envase"><div>{{ texto_hero() }}</div><div class="mosaico-fotos"><div>{{ img(hero[0], n.hero_alt, True, '(min-width:900px) 24vw, 48vw') }}{{ img(hero[1], '', False, '(min-width:900px) 24vw, 48vw') }}</div><div>{{ img(hero[2], '', True, '(min-width:900px) 24vw, 48vw') }}{{ img(hero[3], '', False, '(min-width:900px) 24vw, 48vw') }}</div></div></div></section>
+{% elif n.heroe == 'corredizo' %}
+<section class="hero corredizo"><div class="envase"><div>{{ texto_hero() }}</div><div class="escena"><figure class="mueble" id="mueble">{{ img(hero[0], n.hero_alt, True, '(min-width:900px) 470px, 74vw') }}<div class="hojas" aria-hidden="true"><img class="hoja hoja-a" src="{{ hero[1].src }}" width="{{ hero[1].w }}" height="{{ hero[1].h }}" alt=""><img class="hoja hoja-b" src="{{ hero[2].src }}" width="{{ hero[2].w }}" height="{{ hero[2].h }}" alt=""></div><button type="button" class="correr" id="correr">{{ ico('cambio') }}Correr las puertas</button></figure>{% if hero[3] %}<img class="al-lado" src="{{ hero[3].src }}" width="{{ hero[3].w }}" height="{{ hero[3].h }}" alt="">{% endif %}</div></div></section>
+<script>document.getElementById('correr').addEventListener('click',function(){document.getElementById('mueble').classList.toggle('corrido')})</script>
+{% elif n.heroe == 'vidriera' %}
+<section class="hero vidriera"><div class="cartel"><div class="envase">{{ texto_hero() }}</div></div><div class="toldo" aria-hidden="true"><i></i></div><div class="vidrio"><div class="envase">{% for f in hero %}{{ img(f, n.hero_alt if loop.first else '', loop.index < 3, '(min-width:900px) 24vw, 48vw') }}{% endfor %}</div></div></section>
+{% elif n.heroe == 'cuelga' %}
+<section class="hero cuelga"><div class="envase"><div class="cuelga-fotos">{% for f in hero %}{{ img(f, n.hero_alt if loop.first else '', True, '(min-width:900px) 34vw, 36vw') }}{% endfor %}</div><div class="cuelga-texto">{{ texto_hero() }}</div></div></section>
+{% elif n.heroe == 'pliegues' %}
+<section class="hero pliegues" id="variantes"><div class="envase"><div class="pliegues-texto">{{ texto_hero() }}</div><div class="muestra"><div class="rotulo">{{ sello() }}<p><small>Artículo</small><b>{{ n.articulo }}</b></p><p><small>Color</small><b class="v-nombre">{{ n.variantes[n.abre or 0].n }}</b></p></div><div class="telas" role="group" aria-label="Colores de {{ n.articulo }}">{% for f in hero %}<button type="button" class="tela" data-v="{{ n.variantes[loop.index0].n }}" aria-label="{{ n.variantes[loop.index0].n }}" aria-pressed="{{ 'true' if loop.index0 == (n.abre or 0) else 'false' }}" style="z-index:{{ 21 - loop.index }}"><img src="{{ f.src }}" width="{{ f.w }}" height="{{ f.h }}" alt=""><span>{{ n.variantes[loop.index0].n }}</span></button>{% endfor %}</div></div></div></section>
+{% elif n.heroe == 'elegir' %}
+<section class="hero elegir" id="variantes" style="--tono:{{ n.variantes[0].fondo }}"><div class="envase"><div class="elegir-texto">{{ texto_hero() }}</div><div class="elegir-escena"><div class="elegir-fotos">{% for f in hero %}<img class="variante{{ ' viva' if loop.first }}" src="{{ f.src }}" width="{{ f.w }}" height="{{ f.h }}" alt="{{ n.hero_alt }}, {{ n.variantes[loop.index0].n | lower }}"{% if loop.first %} fetchpriority="high"{% endif %}>{% endfor %}</div><div class="elegir-telas" role="group" aria-label="{{ n.variante_titulo }}">{% for v in n.variantes %}<button type="button" class="elegir-tela" data-v="{{ v.n }}" data-css="--tono:{{ v.fondo }}" aria-pressed="{{ 'true' if loop.first else 'false' }}"><i style="background-color:{{ v.color }}"></i>{{ v.n }}</button>{% endfor %}</div></div></div></section>
+{% elif n.heroe == 'respaldo' %}
+<section class="hero respaldo" id="variantes" style="--pared:{{ n.variantes[0].pared }};--hierro:{{ n.variantes[0].color }};--sobre:{{ n.variantes[0].sobre }}"><div class="envase">{{ texto_hero() }}<div class="cama"><div class="pieza" style="--forma:url({{ hero[0].src }})"><img src="{{ hero[0].src }}" width="{{ hero[0].w }}" height="{{ hero[0].h }}" alt="{{ n.hero_alt }}" fetchpriority="high"></div></div><div class="colcha"><p>{{ n.variante_titulo }}: <b class="v-nombre">{{ n.variantes[0].n }}</b></p><div class="pinturas" role="group" aria-label="{{ n.variante_titulo }}">{% for v in n.variantes %}<button type="button" class="pintura" data-v="{{ v.n }}" data-css="--pared:{{ v.pared }};--hierro:{{ v.color }};--sobre:{{ v.sobre }}" aria-label="{{ v.n }}" title="{{ v.n }}" aria-pressed="{{ 'true' if loop.first else 'false' }}" style="--c:{{ v.color }}"></button>{% endfor %}</div></div></div></section>
 {% else %}
-<section class="hero partido"><div class="envase"><div class="partido-texto">{{ texto_hero() }}</div><div class="partido-foto">{{ img(hero[0], n.hero_alt, True) }}</div></div></section>
+<section class="hero partido"><div class="envase"><div class="partido-texto">{{ texto_hero() }}</div><div class="partido-foto">{{ img(hero[0], n.hero_alt, True) }}{% if n.luz %}<button type="button" class="cadena" id="cadena" aria-pressed="false"><i></i><b></b><span>Prendé la luz</span></button>{% endif %}</div></div></section>
+{% if n.luz %}
+<script>(function(){var h=document.documentElement,c=document.getElementById('cadena'),m=document.querySelector('meta[name=theme-color]'),n=m.content;
+function cambiar(){var d=h.classList.toggle('dia');c.setAttribute('aria-pressed',d);c.lastElementChild.textContent=d?'Apagá la luz':'Prendé la luz';m.content=d?'{{ n.luz.bg }}':n}
+c.addEventListener('click',function(){var r=c.parentNode.getBoundingClientRect();h.style.setProperty('--vx',r.left+r.width*{{ n.luz.x / 100 }}+'px');h.style.setProperty('--vy',r.top+r.height*{{ n.luz.y / 100 }}+'px');
+if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.startViewTransition(cambiar);else cambiar()})})()</script>
+{% endif %}
+{% endif %}
+{% if n.variantes %}
+<script>(function(){var s=document.getElementById('variantes'),b=[].slice.call(s.querySelectorAll('[data-v]')),f=[].slice.call(s.querySelectorAll('.variante')),n=s.querySelector('.v-nombre'),a=s.querySelector('.btn-wa'),m={{ n.variante_wa | tojson }},i={{ n.abre or 0 }},t;
+var r=document.documentElement;new IntersectionObserver(function(e){r.classList.toggle('arriba',e[0].isIntersecting)},{threshold:.35}).observe(s);
+function poner(k){i=k;b.forEach(function(x,j){x.setAttribute('aria-pressed',j===k)});f.forEach(function(x,j){x.classList.toggle('viva',j===k)});if(b[k].dataset.css)s.style.cssText=b[k].dataset.css;if(n)n.textContent=b[k].dataset.v}
+b.forEach(function(x,j){x.addEventListener('click',function(){clearInterval(t);poner(j);a.href='https://wa.me/{{ n.wa }}?text='+encodeURIComponent(m.replace('{}',x.dataset.v.toLowerCase()))})});
+{% if n.pase %}if(!matchMedia('(prefers-reduced-motion:reduce)').matches){var p={{ n.pase }};t=setInterval(function(){poner(p.shift());if(!p.length)clearInterval(t)},2100)}{% endif %}})()</script>
 {% endif %}
 {% if n.cinta %}
 <div class="mov" aria-hidden="true"><div class="pista">{% for _ in range(2) %}<span>{% for _ in range(3) %}{% for w in n.cinta %}{{ w }}<i></i>{% endfor %}{% endfor %}</span>{% endfor %}</div></div>

@@ -569,3 +569,11 @@ web: La Nuova Casa (fábrica de sillones y muebles, Gavilán 1616, CABA; @mueble
 web: SC Muebles (muebles de madera y hierro, Ituzaingó; @scmuebles en IG; tenía una Tiendanube, está suspendida; muestra https://sc-muebles.vercel.app) · 5491164880580
 web: Lerual (fábrica de muebles, La Rioja 1887, Quilmes; @lerual.distincionenmuebles en IG; compró lerual.com.ar y solo tiene un cartel de "Estamos preparando algo"; muestra https://lerual-muebles.vercel.app) · 5491164677678
 web: Burton (fábrica de mates y bombillas, Ciudadela; @burtonfabricadematesybombillas en IG; muestra https://burton-mates.vercel.app) · 5491137787085
+# 24/12/2026, novena tanda (más fábricas y mayoristas que tenían una página gratis de Wix; se entregan con su página de muestra)
+web: Anfil Luz y Deco (fábrica de lámparas, showroom con cita previa, no publica la dirección; vende en Mercado Libre; muestra https://anfil-luz-y-deco.vercel.app) · 5491133714508
+web: Los 4 Hnos (fábrica de placares y muebles, Pedro Morán 840, Lomas del Mirador; muestra https://los-4-hnos.vercel.app) · 5491159319727
+web: La Clorinda Iluminación (fábrica de lámparas y tulipas, Sudamérica 1632, Santos Lugares; muestra https://la-clorinda.vercel.app) · 5491131238705
+web: Carpintería Monteverde (puertas y muebles, Av. Monteverde 7573, Burzaco; muestra https://carpinteria-monteverde.vercel.app) · 5491123114461
+web: Textil Yacuiba (telas por rollo cerrado, Bacacay 3350, Flores; muestra https://textil-yacuiba.vercel.app) · 5491122814428
+web: Mixtura Hierro y Madera (fábrica de muebles, Av. Intendente Arnoldi 193, San Fernando; @mixtura_hierroymadera en IG; muestra https://mixtura-hierro-y-madera.vercel.app) · 5491125775205
+web: Creaciones Bay (camas de hierro, Buenos Aires 1395, local 17, Tigre; @creacionesbay en IG; tuvo tienda en Empretienda y en Tiendanube, las dos desactivadas; su tarjeta dice 1134462481 y la página 1134462181; muestra https://creaciones-bay.vercel.app) · 5491134462181

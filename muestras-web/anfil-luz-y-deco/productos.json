@@ -1,0 +1,1417 @@
+[
+ {
+  "id": "adela",
+  "nombre": "Adela",
+  "detalle": "80 cm de ancho x 38 cm de alto",
+  "descripcion": "Se teje en hilo de yute o de polipropileno. Mide 38 cm de alto por 80 cm de ancho.",
+  "categoria": "Colgantes tejidos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Yute",
+   "Negro",
+   "Blanco",
+   "Marfil",
+   "Habano",
+   "Chocolate"
+  ],
+  "fotos": [
+   {
+    "src": "img/c01393b24a.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/a0300e6326.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/f84382fd79.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sara-50",
+  "nombre": "Sara 50",
+  "detalle": "50 cm de diámetro x 35 cm de alto",
+  "descripcion": "Se teje en hilo de yute o de polipropileno. Mide 35 cm de alto por 50 cm de diámetro. No incluye la lámpara.",
+  "categoria": "Colgantes tejidos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Yute",
+   "Negro",
+   "Blanco",
+   "Marfil",
+   "Habano",
+   "Chocolate",
+   "Gris",
+   "Tostado"
+  ],
+  "fotos": [
+   {
+    "src": "img/c4de1cf18c.webp",
+    "w": 496,
+    "h": 505,
+    "cubre": 1
+   },
+   {
+    "src": "img/11cb116bf7.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/264f640d2d.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/436fea606d.webp",
+    "w": 700,
+    "h": 655,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "joaquina",
+  "nombre": "Joaquina",
+  "detalle": "77 cm de diámetro x 28 cm de alto",
+  "descripcion": "Tejida en cordón de polipropileno. Da luz directa y difusa. Mide 77 cm de diámetro por 28 cm de alto.",
+  "categoria": "Colgantes tejidos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco",
+   "Gris",
+   "Habano",
+   "Marfil"
+  ],
+  "fotos": [
+   {
+    "src": "img/81b6301cb9.webp",
+    "w": 700,
+    "h": 720,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "antonita",
+  "nombre": "Antonita",
+  "detalle": "30 cm de diámetro x 30 cm de alto",
+  "descripcion": "Se teje en hilo de yute o de polipropileno. Mide 30 cm de diámetro por 30 cm de alto. El colgante también puede ir con cadena: consultanos el precio.",
+  "categoria": "Colgantes tejidos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Yute",
+   "Negro",
+   "Blanco",
+   "Marfil",
+   "Habano",
+   "Chocolate"
+  ],
+  "fotos": [
+   {
+    "src": "img/3e77645fbb.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/bddc8df839.webp",
+    "w": 700,
+    "h": 875,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "giselita",
+  "nombre": "Giselita",
+  "detalle": "30 cm de diámetro x 25 cm de alto",
+  "descripcion": "Se teje en hilo de yute o de polipropileno. Mide 30 cm de diámetro por 25 cm de alto. También puede ir con cadena: consultanos el precio.",
+  "categoria": "Colgantes tejidos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Yute",
+   "Negro",
+   "Blanco",
+   "Marfil",
+   "Habano",
+   "Chocolate"
+  ],
+  "fotos": [
+   {
+    "src": "img/db511096ec.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/e68ac94d3b.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "malena",
+  "nombre": "Malena",
+  "detalle": "Tejida, con portalámparas a tono",
+  "descripcion": "Colgante tejido con el aro y el portalámparas del mismo tono. Pedinos las medidas por WhatsApp.",
+  "categoria": "Colgantes tejidos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Yute",
+   "Negro",
+   "Blanco",
+   "Marfil",
+   "Habano",
+   "Chocolate"
+  ],
+  "fotos": [
+   {
+    "src": "img/bde72b4c0c.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/2caafb4ff4.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/b59bfe4681.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cayetana",
+  "nombre": "Cayetana",
+  "detalle": "Con el hilo suelto en el borde",
+  "descripcion": "Colgante tejido en forma de campana, con flecos abajo. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Colgantes tejidos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2f00ec388d.webp",
+    "w": 700,
+    "h": 840,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "maria",
+  "nombre": "María",
+  "detalle": "Tres cilindros tejidos",
+  "descripcion": "Colgante de tres cuerpos tejidos, uno sobre otro. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Colgantes tejidos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4651ab82fd.webp",
+    "w": 700,
+    "h": 934,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "annete",
+  "nombre": "Annete",
+  "detalle": "50 cm de diámetro x 32 cm de alto",
+  "descripcion": "Lámpara de madera con listones curvos. Mide 32 cm de alto por 50 cm de diámetro.",
+  "categoria": "Línea madera",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Natural",
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/2887dfe30b.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/0020cd11ef.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/6c7b04492c.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/20ac03cf76.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/37b9ae218c.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "charlotte",
+  "nombre": "Charlotte",
+  "detalle": "38 cm de diámetro x 22 cm de alto",
+  "descripcion": "Lámpara de madera. Mide 22 cm de alto por 38 cm de diámetro.",
+  "categoria": "Línea madera",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Natural",
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/b8e11b529f.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "amellie",
+  "nombre": "Amellie",
+  "detalle": "En dos tamaños",
+  "descripcion": "Lámpara de madera de listones rectos. La chica mide 28 cm de alto por 45 de diámetro y la grande, 28 por 50.",
+  "categoria": "Línea madera",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "Chica: 45 cm de diámetro",
+    "s": null
+   },
+   {
+    "t": "Grande: 50 cm de diámetro",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Natural",
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/e8d2ed944d.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "camillie",
+  "nombre": "Camillie",
+  "detalle": "Forma de botella, de cuello alto",
+  "descripcion": "Lámpara de madera de listones curvos, con el cuello alto. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Línea madera",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/895aca0a44.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cajon-4",
+  "nombre": "Cajón 4",
+  "detalle": "Cuatro luces",
+  "descripcion": "Colgante rectangular con cuatro luces a la vista. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Colgantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/c6d98264df.webp",
+    "w": 496,
+    "h": 318,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cajon-3",
+  "nombre": "Cajón 3",
+  "detalle": "Tres luces",
+  "descripcion": "Colgante rectangular con tres luces a la vista. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Colgantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/9728eaab5f.webp",
+    "w": 540,
+    "h": 353,
+    "cubre": 1
+   },
+   {
+    "src": "img/361d3ce460.webp",
+    "w": 540,
+    "h": 284,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cajon-5",
+  "nombre": "Cajón 5",
+  "detalle": "Cinco luces",
+  "descripcion": "Colgante rectangular con cinco luces a la vista. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Colgantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/05d51e3002.webp",
+    "w": 496,
+    "h": 475,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "plano",
+  "nombre": "Plano",
+  "detalle": "Tres luces sobre un marco",
+  "descripcion": "Colgante de marco rectangular con las luces en el centro. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Colgantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d765fb3cda.webp",
+    "w": 700,
+    "h": 726,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "egipcio",
+  "nombre": "Egipcio",
+  "detalle": "60 cm de largo x 20 cm de alto",
+  "descripcion": "Colgante en zigzag. Mide 60 cm de largo por 20 cm de alto.",
+  "categoria": "Colgantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "3 luces",
+    "s": null
+   },
+   {
+    "t": "4 luces",
+    "s": null
+   },
+   {
+    "t": "5 luces",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/5d800d3ea5.webp",
+    "w": 700,
+    "h": 748,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cubo",
+  "nombre": "Cubo",
+  "detalle": "16 cm de lado",
+  "descripcion": "Colgante de hierro de 16 cm de cada lado. No incluye la lámpara.",
+  "categoria": "Colgantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/881fe68765.webp",
+    "w": 496,
+    "h": 503,
+    "cubre": 1
+   },
+   {
+    "src": "img/ced31b3407.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/f1ae945f89.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cubo-2",
+  "nombre": "Cubo 2",
+  "detalle": "Dos cubos de 16 cm",
+  "descripcion": "Colgante de hierro con dos cubos de 16 cm de lado. No incluye las lámparas.",
+  "categoria": "Colgantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco",
+   "Chocolate"
+  ],
+  "fotos": [
+   {
+    "src": "img/d577e1b78f.webp",
+    "w": 496,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cubo-3",
+  "nombre": "Cubo 3",
+  "detalle": "Tres cubos de 16 cm",
+  "descripcion": "Colgante de hierro con tres cubos de 16 cm de lado. No incluye las lámparas.",
+  "categoria": "Colgantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco",
+   "Chocolate"
+  ],
+  "fotos": [
+   {
+    "src": "img/1aaf484449.webp",
+    "w": 496,
+    "h": 373,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "medusa",
+  "nombre": "Medusa",
+  "detalle": "De alambre, en tres tamaños",
+  "descripcion": "Colgante de alambre. La grande mide 56 cm de alto por 50 de ancho; la mediana, 44 por 34, y la chica, 22 por 22.",
+  "categoria": "Colgantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "Chica: 22 x 22 cm",
+    "s": null
+   },
+   {
+    "t": "Mediana: 44 x 34 cm",
+    "s": null
+   },
+   {
+    "t": "Grande: 56 x 50 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco",
+   "Chocolate"
+  ],
+  "fotos": [
+   {
+    "src": "img/6a5c543ba3.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/7122e8e094.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/c2eb23ed12.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/44c7221319.webp",
+    "w": 622,
+    "h": 929,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "galponera",
+  "nombre": "Galponera",
+  "detalle": "De hierro, en cuatro diámetros",
+  "descripcion": "Colgante de hierro con pantalla de galpón.",
+  "categoria": "Colgantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "25 cm",
+    "s": null
+   },
+   {
+    "t": "30 cm",
+    "s": null
+   },
+   {
+    "t": "40 cm",
+    "s": null
+   },
+   {
+    "t": "45 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco",
+   "Chocolate"
+  ],
+  "fotos": [
+   {
+    "src": "img/ba4d99c18d.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/75ef3f7066.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/4cdb88ffd4.webp",
+    "w": 582,
+    "h": 582,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "galponerita",
+  "nombre": "Galponerita",
+  "detalle": "Campana chica",
+  "descripcion": "Colgante con pantalla de campana. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Colgantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/b75d7f5cec.webp",
+    "w": 696,
+    "h": 696,
+    "cubre": 1
+   },
+   {
+    "src": "img/bab8c3f358.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "atomo",
+  "nombre": "Átomo",
+  "detalle": "Cromado, con brazos rectos",
+  "descripcion": "Colgante cromado con luces hacia todos los lados. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Colgantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/0cd464985e.webp",
+    "w": 700,
+    "h": 947,
+    "cubre": 1
+   },
+   {
+    "src": "img/299b3d4ca2.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/22413d8fa0.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "explosion",
+  "nombre": "Explosión",
+  "detalle": "Brazos curvos y muchas luces",
+  "descripcion": "Colgante de brazos curvos, pensado para ambientes grandes. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Colgantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/dbbf74045e.webp",
+    "w": 700,
+    "h": 695,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "plafon-de-techo",
+  "nombre": "Plafón de techo",
+  "detalle": "Cuatro luces",
+  "descripcion": "Va pegado al techo, con cuatro brazos. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Colgantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/f25f32d696.webp",
+    "w": 684,
+    "h": 687,
+    "cubre": 1
+   },
+   {
+    "src": "img/ddec73a6db.webp",
+    "w": 700,
+    "h": 585,
+    "cubre": 1
+   },
+   {
+    "src": "img/98fc0dcf2c.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aplique-lola",
+  "nombre": "Aplique Lola",
+  "detalle": "Tejido, de 20 cm de alto",
+  "descripcion": "Se teje en hilo de yute o de polipropileno. Mide 20 cm de alto, 12 de diámetro arriba y 16 abajo. Se vende por unidad.",
+  "categoria": "Apliques",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Yute",
+   "Negro",
+   "Blanco",
+   "Marfil",
+   "Habano",
+   "Chocolate"
+  ],
+  "fotos": [
+   {
+    "src": "img/7946c55dd2.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/dd160ac730.webp",
+    "w": 700,
+    "h": 802,
+    "cubre": 1
+   },
+   {
+    "src": "img/511ffe1218.webp",
+    "w": 700,
+    "h": 505,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aplique-oslo",
+  "nombre": "Aplique Oslo",
+  "detalle": "29 cm de largo",
+  "descripcion": "Mide 29 cm de largo. No incluye la lámpara.",
+  "categoria": "Apliques",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/823c3b8d79.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/5ae6d63417.webp",
+    "w": 689,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aplique-conico",
+  "nombre": "Aplique Cónico",
+  "detalle": "Pantalla cónica",
+  "descripcion": "Aplique de pared con brazo curvo y pantalla cónica. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Apliques",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/9999f6ee8b.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/917a619624.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/e6d7007882.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/b42339e723.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aplique-galponerita",
+  "nombre": "Aplique Galponerita",
+  "detalle": "Campana chica, brazo curvo",
+  "descripcion": "La misma pantalla del colgante Galponerita, para la pared. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Apliques",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Chocolate"
+  ],
+  "fotos": [
+   {
+    "src": "img/7d47d4b9db.webp",
+    "w": 478,
+    "h": 468,
+    "cubre": 1
+   },
+   {
+    "src": "img/931e4c47a2.webp",
+    "w": 201,
+    "h": 187,
+    "cubre": 1
+   },
+   {
+    "src": "img/b23d17e63a.webp",
+    "w": 671,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aplique-galponera",
+  "nombre": "Aplique Galponera",
+  "detalle": "Pantalla de galpón, brazo curvo",
+  "descripcion": "La pantalla Galponera, para la pared. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Apliques",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ad6fc674fe.webp",
+    "w": 700,
+    "h": 547,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aplique-globo",
+  "nombre": "Aplique Globo",
+  "detalle": "Dos globos",
+  "descripcion": "Aplique de dos luces con globos blancos.",
+  "categoria": "Apliques",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/43e1fc0ed8.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aplique-diamante-de-hierro",
+  "nombre": "Aplique Diamante de hierro",
+  "detalle": "16 cm de alto x 15 de diámetro",
+  "descripcion": "Aplique de hierro. Mide 16 cm de alto por 15 de diámetro.",
+  "categoria": "Apliques",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/a13122a51e.webp",
+    "w": 700,
+    "h": 694,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aplique-diamante-de-alambre",
+  "nombre": "Aplique Diamante de alambre",
+  "detalle": "También en óxido",
+  "descripcion": "Aplique de alambre. El de la foto es color óxido.",
+  "categoria": "Apliques",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Óxido",
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/e2f3b8288e.webp",
+    "w": 493,
+    "h": 493,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aplique-gota",
+  "nombre": "Aplique Gota",
+  "detalle": "De alambre",
+  "descripcion": "Aplique de alambre con forma de gota.",
+  "categoria": "Apliques",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/74cd0afa41.webp",
+    "w": 700,
+    "h": 875,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aplique-manzana",
+  "nombre": "Aplique Manzana",
+  "detalle": "Flejes curvos",
+  "descripcion": "Aplique de pared con la lámpara a la vista.",
+  "categoria": "Apliques",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/bc2604770f.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aplique-redondo",
+  "nombre": "Aplique Redondo",
+  "detalle": "Flejes en forma de globo",
+  "descripcion": "Aplique de pared con la lámpara a la vista. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Apliques",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/6b70404359.webp",
+    "w": 700,
+    "h": 693,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aplique-de-hierro",
+  "nombre": "Aplique de Hierro",
+  "detalle": "Alargado, con flejes",
+  "descripcion": "Aplique de pared para lámparas de filamento. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Apliques",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/1d7fbd897c.webp",
+    "w": 700,
+    "h": 701,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aplique-cuadrado",
+  "nombre": "Aplique Cuadrado",
+  "detalle": "De hierro",
+  "descripcion": "Aplique de hierro con marco cuadrado.",
+  "categoria": "Apliques",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/ed8e147828.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aplique-doble",
+  "nombre": "Aplique Doble",
+  "detalle": "Dos luces",
+  "descripcion": "Aplique de dos luces sobre una base rectangular. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Apliques",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4d8258d406.webp",
+    "w": 700,
+    "h": 745,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aplique-simple",
+  "nombre": "Aplique Simple",
+  "detalle": "De hierro, con la lámpara a la vista",
+  "descripcion": "Aplique de hierro de brazo curvo.",
+  "categoria": "Apliques",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/ac7e5b6f26.webp",
+    "w": 570,
+    "h": 822,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "velador-de-madera",
+  "nombre": "Velador de Madera",
+  "detalle": "Con la lámpara a la vista",
+  "descripcion": "Velador de listones de madera, para una lámpara grande. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Veladores y de pie",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/27679b6947.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/cfb9198f1d.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/0a72a5ed60.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/04d98073a4.webp",
+    "w": 700,
+    "h": 895,
+    "cubre": 1
+   },
+   {
+    "src": "img/8353ed0f74.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "lampara-de-pie-nordica",
+  "nombre": "Lámpara de pie Nórdica",
+  "detalle": "Con trípode de madera",
+  "descripcion": "Lámpara de pie con pantalla de tela y tres patas de madera. Pedinos las medidas y los colores por WhatsApp.",
+  "categoria": "Veladores y de pie",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/cce89943ee.webp",
+    "w": 700,
+    "h": 867,
+    "cubre": 1
+   },
+   {
+    "src": "img/4fb63667d6.webp",
+    "w": 445,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "velador-cobre",
+  "nombre": "Velador Cobre",
+  "detalle": "40 cm de alto",
+  "descripcion": "Velador con pantalla de arpillera. Mide 40 cm de alto y la pantalla, 14 de diámetro.",
+  "categoria": "Veladores y de pie",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/6a241b4deb.webp",
+    "w": 700,
+    "h": 707,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "velador-blanco-y-negro",
+  "nombre": "Velador Blanco y Negro",
+  "detalle": "40 cm de alto",
+  "descripcion": "Mide 40 cm de alto y la pantalla, 14 de diámetro.",
+  "categoria": "Veladores y de pie",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/db866e4cae.webp",
+    "w": 482,
+    "h": 397,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "velador-redondo",
+  "nombre": "Velador Redondo",
+  "detalle": "De chapa",
+  "descripcion": "Velador de chapa con pantalla en forma de globo.",
+  "categoria": "Veladores y de pie",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/546f5f4647.webp",
+    "w": 496,
+    "h": 713,
+    "cubre": 1
+   },
+   {
+    "src": "img/fba53bfa3c.webp",
+    "w": 668,
+    "h": 980,
+    "cubre": 1
+   },
+   {
+    "src": "img/59f78d947d.webp",
+    "w": 660,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "velador-de-base-plana",
+  "nombre": "Velador de base plana",
+  "detalle": "Brazo curvo",
+  "descripcion": "Velador de brazo curvo con la lámpara a la vista.",
+  "categoria": "Veladores y de pie",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/4e7fef9ddc.webp",
+    "w": 462,
+    "h": 528,
+    "cubre": 1
+   }
+  ]
+ }
+]

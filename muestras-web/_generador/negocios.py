@@ -15,8 +15,15 @@ Una foto se escribe como "archivo" (el nombre que tiene en su página) o como
 {"f": archivo, "r": [x0, y0, x1, y1], "pos": "center 30%", "foco": 60}:
   r     recorte, en porcentajes de la foto;
   pos   qué parte se ve cuando el lugar es más chico que la foto;
-  foco  solo en la primera foto de un producto: altura (en %) del recorte que se ve en la grilla.
-Formas de la portada: portada (foto entera), trio (3 fotos), mosaico (4 fotos), partido (foto al borde).
+  foco  solo en la primera foto de un producto: altura (en %) del recorte que se ve en la grilla;
+  alfa  1 si la foto está recortada y tiene que quedar sin fondo;
+  lienzo  "1/1", "4/5"...: la foto entra completa y se rellena con el color de su borde hasta esa forma.
+Formas de la portada: portada (foto entera), trio (3 fotos), mosaico (4 fotos), partido (foto al borde),
+corredizo (un placard abierto, sus dos puertas y un mueble al lado), vidriera (cartel, toldo y 4 fotos; el tema
+lleva «toldo»), cuelga (3 fotos paradas que bajan del techo) y tres con «variantes» para tocar: pliegues (un muestrario de telas
+dobladas; una foto por color), elegir (el mismo mueble en varias telas, sobre fondo blanco) y respaldo (una pieza de hierro
+recortada que se pinta de cada color). Las fotos de pliegues y respaldo se preparan con recortar.py. Con «luz» en partido, la página arranca de noche y se
+prende con una cadenita: {"x", "y"} es dónde está la lámpara en la foto y «dia» son los colores con la luz prendida.
 """
 import base64
 import hashlib
@@ -117,6 +124,8 @@ class Fotos:
 
     @staticmethod
     def original(archivo):
+        if archivo.startswith('recursos/'):
+            return Image.open(AQUI / archivo)
         guardada = CACHE / hashlib.sha1(archivo.encode()).hexdigest()
         if not guardada.exists():
             CACHE.mkdir(parents=True, exist_ok=True)
@@ -138,6 +147,14 @@ class Fotos:
         if s.get('r'):
             x0, y0, x1, y1 = (v / 100 for v in s['r'])
             im = im.crop((round(x0 * im.width), round(y0 * im.height), round(x1 * im.width), round(y1 * im.height)))
+        if s.get('lienzo'):
+            a, b = (float(v) for v in s['lienzo'].split('/'))
+            im = im.convert('RGB')
+            ancho, alto = max(im.width, round(im.height * a / b)), max(im.height, round(im.width * b / a))
+            borde = im.resize((1, 1), Image.BOX, (0, 0, max(4, im.width // 50), im.height)).getpixel((0, 0))
+            base = Image.new('RGB', (ancho, alto), borde)
+            base.paste(im, ((ancho - im.width) // 2, (alto - im.height) // 2))
+            im = base
         return s, im
 
     def poner(self, im, nombre, calidad):
@@ -153,13 +170,15 @@ class Fotos:
             alto = round(im.width / forma)
             y = round((im.height - alto) * s.get('foco', 50) / 100)
             im = im.crop((0, y, im.width, y + alto))
-        if im.mode in ('RGBA', 'LA', 'P'):
+        if s.get('alfa'):
+            im = im.convert('RGBA')
+        elif im.mode in ('RGBA', 'LA', 'P'):
             im = im.convert('RGBA')
             fondo = Image.new('RGBA', im.size, (255, 255, 255, 255))
             fondo.alpha_composite(im)
             im = fondo
-        im = im.convert('RGB')
-        clave = json.dumps([s['f'], s.get('r'), s.get('foco') if forma else None, forma, maximo, calidad])
+        im = im if s.get('alfa') else im.convert('RGB')
+        clave = json.dumps([s['f'], s.get('r'), s.get('foco') if forma else None, forma, maximo, calidad] + (['alfa'] if s.get('alfa') else []) + ([s['lienzo']] if s.get('lienzo') else []))
         nombre = hashlib.sha1(clave.encode()).hexdigest()[:10]
         grande = im.copy()
         grande.thumbnail((maximo, round(maximo * 1.4)), Image.LANCZOS)
@@ -203,7 +222,7 @@ def tema_de(n):
 
 def css_vars(t):
     claves = ['bg', 'bg2', 'ink', 'muted', 'line', 'card', 'acc', 'acc_ink', 'acc_text', 'acc_soft', 'dark', 'dark_ink',
-              'fd', 'ft', 'fdw', 'fds', 'fdc', 'fdt', 'rfoto', 'rbtn']
+              'fd', 'ft', 'fdw', 'fds', 'fdc', 'fdt', 'rfoto', 'rbtn'] + [k for k in ('toldo', 'madera', 'fm') if k in t]
     extra = {'fdl': t.get('fdl', '1.02'), 'fde': t.get('fde', 'normal'), 'fvs': t.get('fvs', 'normal'), 'esc': t.get('esc', '1'),
              'acc-osc': t.get('acc_osc', t['acc']), 'acc-osc-ink': t.get('acc_osc_ink', t['acc_ink'])}  # el botón sobre fondo oscuro
     return ';'.join([*(f"--{k.replace('_', '-')}:{t[k]}" for k in claves), *(f'--{k}:{v}' for k, v in extra.items())])
@@ -224,14 +243,14 @@ def productos_de(n, fotos):
         assert all(len(t[0] if isinstance(t, list) else t) <= 32 for t in p.get('t', [])) and all(len(c) <= 30 for c in p.get('col', [])), p['n']
         lista = []
         for i, spec in enumerate(p.get('f', [])):
-            corta = i == 0 and forma > 1 and not (isinstance(spec, dict) and spec.get('r'))
+            corta = i == 0 and forma > 1 and not (isinstance(spec, dict) and (spec.get('r') or spec.get('lienzo')))
             f = fotos.guardar(spec, n.get('px', 700), forma=forma if corta else None, calidad=n.get('calidad', 68))
             lista.append({'src': f['src'], 'w': f['w'], 'h': f['h'], 'cubre': 1})
             if corta and isinstance(spec, dict) and 'foco' in spec:
                 e = fotos.guardar(spec, n.get('px', 700), calidad=n.get('calidad', 68))
                 lista.append({'src': e['src'], 'w': e['w'], 'h': e['h'], 'cubre': 1})
         salida.append({
-            'id': codigo(p.get('id') or p['n'], usados), 'nombre': p['n'], 'detalle': p.get('d', ''), 'descripcion': p.get('x', ''),
+            'id': codigo(p.get('id') or p['n'], usados), 'nombre': p['n'].strip(), 'detalle': p.get('d', '').strip(), 'descripcion': p.get('x', '').strip(),
             'categoria': p.get('c', ''), 'precio': p.get('p'), 'precioMayor': p.get('m'), 'oferta': p.get('o'),
             'talles': [{'t': t[0], 's': t[1]} if isinstance(t, list) else {'t': t, 's': None} for t in p.get('t', [])],
             'stock': p.get('s') if not p.get('t') else None, 'colores': p.get('col', []), 'fotos': lista[:8]})
@@ -387,9 +406,14 @@ def generar(slug, raiz, env):
     d = n['wa'][-8:]
     pref = '' if n['wa'].startswith('5411') and len(n['wa']) == 12 else '11-'
     catalogo = {'tienda': tienda_de(n), 'ajustes': ajustes_de(n), 'productos': publico}
+    luz_css = ''
+    if n.get('luz'):
+        dia = n['luz']['dia']
+        n['luz']['bg'] = dia['bg']
+        luz_css = ';'.join(f"--{k.replace('_', '-')}:{v}" for k, v in dia.items())
     vistos = [s['que'] for s in orden]
     html = env.get_template('plantilla-negocio.html').render(
-        n=n, t=t, url=f'https://{slug}.vercel.app/', css_vars=css_vars(t), iconos=ICONOS, hero=hero,
+        n=n, t=t, luz_css=luz_css, url=f'https://{slug}.vercel.app/', css_vars=css_vars(t), iconos=ICONOS, hero=hero,
         hero_sizes='100vw' if ancha else '(min-width:900px) 50vw, 100vw', fuentes_url=f"https://fonts.googleapis.com/css2?{t['fuentes']}&display=swap",
         orden=orden, menu=[MENU[k] for k in n.get('menu', ['productos', 'nosotros', 'pasos', 'preguntas', 'donde']) if k in vistos], cats=cats,
         tarjetas=tarjetas, cols=n.get('cols', 4), ar=n.get('ar', '1/1'), redes=redes,

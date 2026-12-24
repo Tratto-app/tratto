@@ -1,0 +1,988 @@
+[
+ {
+  "id": "cama-de-hierro-forjado",
+  "nombre": "Cama de hierro forjado",
+  "detalle": "Volutas en el respaldo y la piecera",
+  "descripcion": "Respaldo y piecera con volutas de hierro forjado. Pintura epoxi al horno. Consultanos por otras medidas y colores.",
+  "categoria": "Camas de 2 plazas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "190 x 140 cm",
+    "s": null
+   },
+   {
+    "t": "200 x 160 cm",
+    "s": null
+   },
+   {
+    "t": "200 x 180 cm",
+    "s": null
+   },
+   {
+    "t": "200 x 200 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/159f080050.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/4823a50bdf.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/5356f9dec2.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/864465986b.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-ball-de-2-plazas",
+  "nombre": "Cama Ball de 2 plazas",
+  "detalle": "Respaldo curvo con bochas de acero",
+  "descripcion": "Cama de hierro con apliques de acero torneado. Pintura epoxi al horno. Garantía de 5 años.",
+  "categoria": "Camas de 2 plazas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "190 x 140 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro",
+   "Rojo"
+  ],
+  "fotos": [
+   {
+    "src": "img/a75c92baec.webp",
+    "w": 700,
+    "h": 656,
+    "cubre": 1
+   },
+   {
+    "src": "img/be38de06ef.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/a27b3255f2.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-gold",
+  "nombre": "Cama Gold",
+  "detalle": "Arcos y bochas doradas",
+  "descripcion": "Respaldo y piecera de hierro, con arcos y remates dorados. Pintura epoxi al horno. Consultanos por otras medidas y colores.",
+  "categoria": "Camas de 2 plazas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "190 x 140 cm",
+    "s": null
+   },
+   {
+    "t": "200 x 160 cm",
+    "s": null
+   },
+   {
+    "t": "200 x 180 cm",
+    "s": null
+   },
+   {
+    "t": "200 x 200 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/6a5cc0e869.webp",
+    "w": 700,
+    "h": 625,
+    "cubre": 1
+   },
+   {
+    "src": "img/a24edf686d.webp",
+    "w": 700,
+    "h": 394,
+    "cubre": 1
+   },
+   {
+    "src": "img/74a0ed3ca3.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/d5d891fc5f.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/cbb4936d68.webp",
+    "w": 551,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-manitos-curva-de-2-plazas",
+  "nombre": "Cama Manitos curva de 2 plazas",
+  "detalle": "Apliques de aluminio",
+  "descripcion": "Cama de hierro de respaldo curvo, con apliques de aluminio. Pintura epoxi al horno. Garantía de 5 años.",
+  "categoria": "Camas de 2 plazas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "190 x 140 cm",
+    "s": null
+   },
+   {
+    "t": "200 x 160 cm",
+    "s": null
+   },
+   {
+    "t": "200 x 180 cm",
+    "s": null
+   },
+   {
+    "t": "200 x 200 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro",
+   "Rojo"
+  ],
+  "fotos": [
+   {
+    "src": "img/ab97c25d6e.webp",
+    "w": 700,
+    "h": 747,
+    "cubre": 1
+   },
+   {
+    "src": "img/886bc1f029.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/bd36190db5.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/85f12dd7c5.webp",
+    "w": 551,
+    "h": 980,
+    "cubre": 1
+   },
+   {
+    "src": "img/09ba4f82b9.webp",
+    "w": 490,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-manitos-recta-de-2-plazas",
+  "nombre": "Cama Manitos recta de 2 plazas",
+  "detalle": "Respaldo recto, apliques de aluminio",
+  "descripcion": "Respaldo de caño en líneas rectas, con apliques de aluminio. La pintura epoxi al horno le da más resistencia a los roces y golpes de todos los días.",
+  "categoria": "Camas de 2 plazas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "190 x 140 cm",
+    "s": null
+   },
+   {
+    "t": "200 x 160 cm",
+    "s": null
+   },
+   {
+    "t": "200 x 180 cm",
+    "s": null
+   },
+   {
+    "t": "200 x 200 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro",
+   "Rojo",
+   "Marrón",
+   "Dorado"
+  ],
+  "fotos": [
+   {
+    "src": "img/a6ea66aa6d.webp",
+    "w": 700,
+    "h": 706,
+    "cubre": 1
+   },
+   {
+    "src": "img/ca179fe6f3.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/74ecca1b15.webp",
+    "w": 670,
+    "h": 971,
+    "cubre": 1
+   },
+   {
+    "src": "img/806a25232c.webp",
+    "w": 551,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-de-hierro-y-madera",
+  "nombre": "Cama de hierro y madera",
+  "detalle": "Columnas de madera torneada",
+  "descripcion": "Respaldo de hierro con columnas de madera torneada. Consultanos por medidas y colores.",
+  "categoria": "Camas de 2 plazas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/a7d0fcdd65.webp",
+    "w": 579,
+    "h": 575,
+    "cubre": 1
+   },
+   {
+    "src": "img/0fb118545b.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-de-hierro-y-madera-modelo-arco",
+  "nombre": "Cama de hierro y madera, modelo Arco",
+  "detalle": "Respaldo bajo y columnas de madera",
+  "descripcion": "Respaldo de hierro con columnas de madera torneada. Consultanos por medidas y colores.",
+  "categoria": "Camas de 2 plazas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/22ec66260c.webp",
+    "w": 700,
+    "h": 673,
+    "cubre": 1
+   },
+   {
+    "src": "img/9cb1555f52.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/6bfe6850a0.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-con-dosel",
+  "nombre": "Cama con dosel",
+  "detalle": "Cuatro columnas y marco de hierro",
+  "descripcion": "Cama de hierro con dosel. Pintura epoxi al horno. Consultanos por otras medidas y colores.",
+  "categoria": "Camas de 2 plazas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "190 x 140 cm",
+    "s": null
+   },
+   {
+    "t": "200 x 160 cm",
+    "s": null
+   },
+   {
+    "t": "200 x 180 cm",
+    "s": null
+   },
+   {
+    "t": "200 x 200 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/958a3ab173.webp",
+    "w": 700,
+    "h": 691,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-ball-de-1-plaza",
+  "nombre": "Cama Ball de 1 plaza",
+  "detalle": "Respaldo curvo con bochas de acero",
+  "descripcion": "Un modelo sencillo y elegante: respaldo de caño curvado con bolitas de acero torneado. Pintura epoxi al horno.",
+  "categoria": "Camas de 1 plaza",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "190 x 80 cm",
+    "s": null
+   },
+   {
+    "t": "190 x 90 cm",
+    "s": null
+   },
+   {
+    "t": "190 x 100 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro",
+   "Rojo",
+   "Marrón",
+   "Dorado"
+  ],
+  "fotos": [
+   {
+    "src": "img/788fef9da2.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/589d97f3a3.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/75b2928ed5.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-manitos-de-1-plaza",
+  "nombre": "Cama Manitos de 1 plaza",
+  "detalle": "Respaldo curvo, apliques de aluminio",
+  "descripcion": "Respaldo de caño curvado, adornado con manitos de aluminio. Pintura epoxi al horno.",
+  "categoria": "Camas de 1 plaza",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "190 x 80 cm",
+    "s": null
+   },
+   {
+    "t": "190 x 90 cm",
+    "s": null
+   },
+   {
+    "t": "190 x 100 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro",
+   "Rojo",
+   "Marrón",
+   "Dorado"
+  ],
+  "fotos": [
+   {
+    "src": "img/27cdb24b42.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/88c4d6e6ed.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/abc70743d2.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/6d57a7b463.webp",
+    "w": 700,
+    "h": 513,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-curva-simple",
+  "nombre": "Cama curva simple",
+  "detalle": "1 plaza, sin apliques",
+  "descripcion": "Respaldo de caño curvado, liso. La pintura epoxi al horno le da una terminación delicada y más resistencia a los golpes de todos los días.",
+  "categoria": "Camas de 1 plaza",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "190 x 80 cm",
+    "s": null
+   },
+   {
+    "t": "190 x 90 cm",
+    "s": null
+   },
+   {
+    "t": "190 x 100 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro",
+   "Rojo",
+   "Marrón",
+   "Dorado"
+  ],
+  "fotos": [
+   {
+    "src": "img/60069c87b1.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-soles",
+  "nombre": "Cama Soles",
+  "detalle": "1 plaza, con cuatro barandas",
+  "descripcion": "Cama de una plaza con cuatro barandas soles. No es extensible. Pintura epoxi al horno. Garantía de 5 años.",
+  "categoria": "Camas de 1 plaza",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro",
+   "Rojo"
+  ],
+  "fotos": [
+   {
+    "src": "img/0de76750bd.webp",
+    "w": 700,
+    "h": 571,
+    "cubre": 1
+   },
+   {
+    "src": "img/bef5262243.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-cucheta",
+  "nombre": "Cama cucheta",
+  "detalle": "Para colchones de 190 x 80 cm",
+  "descripcion": "Mide 1,90 m de alto, con 1 m entre camas. La escalera va al piso o entre camas, y la baranda se cambia de lado para que elijas dónde ponerla. Patas de caño de 1 pulgada y respaldos de 3/4, con adornos de hierro macizo.",
+  "categoria": "Cuchetas y carrocamas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/b16650b712.webp",
+    "w": 700,
+    "h": 896,
+    "cubre": 1
+   },
+   {
+    "src": "img/9eacb614b5.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/f7cf438a47.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/a5c028975c.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/df9d7775c2.webp",
+    "w": 700,
+    "h": 393,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-ball-con-carrocama",
+  "nombre": "Cama Ball con carrocama",
+  "detalle": "Con tapa de chapa",
+  "descripcion": "Cama de hierro de respaldo curvo con apliques de acero torneado, y carrocama con tapa de chapa. Pintura epoxi al horno. Garantía de 5 años.",
+  "categoria": "Cuchetas y carrocamas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro",
+   "Rojo"
+  ],
+  "fotos": [
+   {
+    "src": "img/481b31d46a.webp",
+    "w": 700,
+    "h": 571,
+    "cubre": 1
+   },
+   {
+    "src": "img/a3bbceedc7.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/5b77a353a9.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-manitos-con-carrocama",
+  "nombre": "Cama Manitos con carrocama",
+  "detalle": "Con tapa de chapa",
+  "descripcion": "Cama de hierro de respaldo curvo con apliques de aluminio, y carrocama con tapa de chapa. Pintura epoxi al horno. Garantía de 5 años.",
+  "categoria": "Cuchetas y carrocamas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro",
+   "Rojo"
+  ],
+  "fotos": [
+   {
+    "src": "img/711c4dad89.webp",
+    "w": 700,
+    "h": 673,
+    "cubre": 1
+   },
+   {
+    "src": "img/60b61ff98f.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/14f5c637b3.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cuna-ball",
+  "nombre": "Cuna Ball",
+  "detalle": "1,40 x 0,80 m, doble altura",
+  "descripcion": "Cuna de hierro con apliques de acero torneado. Tiene doble altura y se desarma por completo. Pintura epoxi al horno. Garantía de 5 años.",
+  "categoria": "Cunas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro",
+   "Rojo"
+  ],
+  "fotos": [
+   {
+    "src": "img/1e8045b572.webp",
+    "w": 700,
+    "h": 649,
+    "cubre": 1
+   },
+   {
+    "src": "img/be0d07a433.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/46e5875259.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/458655bf8d.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cuna-simple",
+  "nombre": "Cuna simple",
+  "detalle": "1,40 x 0,80 m, dos alturas",
+  "descripcion": "Cuna de hierro con dos niveles de altura. Se desarma por completo. No incluye el cambiador. Pintura epoxi al horno. Garantía de 5 años.",
+  "categoria": "Cunas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro",
+   "Rojo"
+  ],
+  "fotos": [
+   {
+    "src": "img/f7de0229a6.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-de-comedor",
+  "nombre": "Mesa de comedor",
+  "detalle": "Tapa de madera, patas en marco",
+  "descripcion": "Mesa de comedor de hierro y madera.",
+  "categoria": "Mesas y recibidores",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "120 x 60 cm",
+    "s": null
+   },
+   {
+    "t": "120 x 80 cm",
+    "s": null
+   },
+   {
+    "t": "140 x 80 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/8b4974f0e0.webp",
+    "w": 700,
+    "h": 625,
+    "cubre": 1
+   },
+   {
+    "src": "img/6516adfb9c.webp",
+    "w": 700,
+    "h": 509,
+    "cubre": 1
+   },
+   {
+    "src": "img/03d9de8efb.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/ba6f80b81e.webp",
+    "w": 700,
+    "h": 608,
+    "cubre": 1
+   },
+   {
+    "src": "img/cdfe5b1b13.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-de-comedor-doble",
+  "nombre": "Mesa de comedor doble",
+  "detalle": "Con listón de hierro al medio",
+  "descripcion": "Mesa grande, con la tapa dividida por un listón de hierro. Consultanos por las medidas.",
+  "categoria": "Mesas y recibidores",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/78fca8867c.webp",
+    "w": 474,
+    "h": 474,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-de-comedor-de-patas-rectas",
+  "nombre": "Mesa de comedor de patas rectas",
+  "detalle": "Hierro y madera",
+  "descripcion": "Mesa de comedor de cuatro patas. Consultanos por las medidas.",
+  "categoria": "Mesas y recibidores",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/7cd4d401cb.webp",
+    "w": 700,
+    "h": 683,
+    "cubre": 1
+   },
+   {
+    "src": "img/72495c581b.webp",
+    "w": 700,
+    "h": 437,
+    "cubre": 1
+   },
+   {
+    "src": "img/958e5d7a71.webp",
+    "w": 700,
+    "h": 482,
+    "cubre": 1
+   },
+   {
+    "src": "img/65cbf7dbc3.webp",
+    "w": 651,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-ratona-de-chapa",
+  "nombre": "Mesa ratona de chapa",
+  "detalle": "80 x 70 cm y 40 de alto",
+  "descripcion": "Mesa ratona de chapa. Mide 80 x 70 cm y 40 cm de alto. Pintada con epoxi al horno.",
+  "categoria": "Mesas y recibidores",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/d7ade4c68f.webp",
+    "w": 700,
+    "h": 653,
+    "cubre": 1
+   },
+   {
+    "src": "img/c622e8ff66.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/8051aa77ed.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "espejo-y-recibidor",
+  "nombre": "Espejo y recibidor",
+  "detalle": "Espejo de 60 cm y mesa de 80 x 25",
+  "descripcion": "Espejo de planchuela de 60 cm de diámetro y mesa de arrime de chapa de 80 x 25 cm y 85 de alto. También viene con espejo de 40 cm. Pintura epoxi al horno.",
+  "categoria": "Mesas y recibidores",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/4d859e011e.webp",
+    "w": 700,
+    "h": 719,
+    "cubre": 1
+   },
+   {
+    "src": "img/6d40cdd4be.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/93bdc876a1.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/cafa125918.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/42505c798e.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ }
+]

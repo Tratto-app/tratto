@@ -1,0 +1,740 @@
+[
+ {
+  "id": "silla-cruz-x6",
+  "nombre": "Silla cruz (x6)",
+  "detalle": "Juego de seis, pino macizo",
+  "descripcion": "Juego de seis sillas de pino macizo. Clásica, resistente y versátil.",
+  "categoria": "Sillas y mesas",
+  "precio": 153600,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/de39d1f49d.webp",
+    "w": 689,
+    "h": 980,
+    "cubre": 1
+   },
+   {
+    "src": "img/86170a15e8.webp",
+    "w": 534,
+    "h": 516,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "silla-abanico-x6",
+  "nombre": "Silla abanico (x6)",
+  "detalle": "Juego de seis, pino macizo",
+  "descripcion": "Juego de seis sillas de pino macizo. Respaldo con varillas en abanico.",
+  "categoria": "Sillas y mesas",
+  "precio": 153600,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4cfa31fd96.webp",
+    "w": 648,
+    "h": 929,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "silla-corazon-x6",
+  "nombre": "Silla corazón (x6)",
+  "detalle": "Juego de seis, pino macizo",
+  "descripcion": "Juego de seis sillas de pino macizo. Respaldo calado con dos corazones.",
+  "categoria": "Sillas y mesas",
+  "precio": 153600,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/7e2d1952fa.webp",
+    "w": 612,
+    "h": 922,
+    "cubre": 1
+   },
+   {
+    "src": "img/f657328d57.webp",
+    "w": 621,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "silla-trebol-x6",
+  "nombre": "Silla trébol (x6)",
+  "detalle": "Juego de seis, pino macizo",
+  "descripcion": "Juego de seis sillas de pino macizo. Respaldo calado con un trébol.",
+  "categoria": "Sillas y mesas",
+  "precio": 153600,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/8a4077d23d.webp",
+    "w": 579,
+    "h": 846,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "silla-corona-x6",
+  "nombre": "Silla corona (x6)",
+  "detalle": "Juego de seis, pino macizo",
+  "descripcion": "Juego de seis sillas de pino macizo. Respaldo calado con una corona.",
+  "categoria": "Sillas y mesas",
+  "precio": 153600,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2989d4687b.webp",
+    "w": 688,
+    "h": 979,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "silla-estandar-x6",
+  "nombre": "Silla estándar (x6)",
+  "detalle": "Juego de seis, pino macizo",
+  "descripcion": "Juego de seis sillas de pino macizo. Respaldo de dos travesaños.",
+  "categoria": "Sillas y mesas",
+  "precio": 130200,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/bdf66c30c8.webp",
+    "w": 564,
+    "h": 804,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cajonera-de-4-cajones",
+  "nombre": "Cajonera de 4 cajones",
+  "detalle": "Pino macizo",
+  "descripcion": "Cuatro cajones amplios para ordenar ropa y accesorios sin ocupar demasiado lugar.",
+  "categoria": "Cajoneras y cómodas",
+  "precio": 57000,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/a9ef989334.webp",
+    "w": 447,
+    "h": 623,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cajonera-de-5-cajones",
+  "nombre": "Cajonera de 5 cajones",
+  "detalle": "Pino macizo",
+  "descripcion": "Cinco cajones espaciosos en un mueble angosto.",
+  "categoria": "Cajoneras y cómodas",
+  "precio": 64500,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/7eb39a07b0.webp",
+    "w": 521,
+    "h": 748,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cajonera-de-6-cajones",
+  "nombre": "Cajonera de 6 cajones",
+  "detalle": "Pino macizo",
+  "descripcion": "Seis cajones del mismo tamaño, para ropa, accesorios y objetos personales.",
+  "categoria": "Cajoneras y cómodas",
+  "precio": 67500,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/327f9e9386.webp",
+    "w": 482,
+    "h": 690,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cajonera-con-puerta",
+  "nombre": "Cajonera con puerta",
+  "detalle": "Siete cajones y puerta lateral",
+  "descripcion": "Siete cajones amplios y una puerta al costado, para tener todo en un solo mueble.",
+  "categoria": "Cajoneras y cómodas",
+  "precio": 127500,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/b8e976fe09.webp",
+    "w": 699,
+    "h": 980,
+    "cubre": 1
+   },
+   {
+    "src": "img/27922b5d17.webp",
+    "w": 700,
+    "h": 854,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "comoda-de-0-80-m",
+  "nombre": "Cómoda de 0,80 m",
+  "detalle": "Pino macizo, seis cajones",
+  "descripcion": "Cómoda de pino macizo de 80 cm de ancho.",
+  "categoria": "Cajoneras y cómodas",
+  "precio": 84000,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/36e81595ab.webp",
+    "w": 468,
+    "h": 603,
+    "cubre": 1
+   },
+   {
+    "src": "img/90d4f34151.webp",
+    "w": 545,
+    "h": 642,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "ropero-estandar",
+  "nombre": "Ropero estándar",
+  "detalle": "Pino macizo, dos puertas y tres cajones",
+  "descripcion": "Barras para colgar, estantes y cajones. En pino macizo, con las vetas a la vista y la terminación que elijas.",
+  "categoria": "Roperos y placares",
+  "precio": 172000,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/0026af7457.webp",
+    "w": 642,
+    "h": 931,
+    "cubre": 1
+   },
+   {
+    "src": "img/6c73ad371d.webp",
+    "w": 581,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bajomesada-de-pino-a-medida",
+  "nombre": "Bajomesada de pino a medida",
+  "detalle": "Con especiero que se desliza",
+  "descripcion": "Bajomesada de pino macizo hecha para aprovechar cada rincón de la cocina. La hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/765044ab22.webp",
+    "w": 670,
+    "h": 957,
+    "cubre": 1
+   },
+   {
+    "src": "img/87dd2c6244.webp",
+    "w": 700,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/3d2d320f65.webp",
+    "w": 534,
+    "h": 516,
+    "cubre": 1
+   },
+   {
+    "src": "img/feca924d70.webp",
+    "w": 534,
+    "h": 516,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bajomesada-combinada",
+  "nombre": "Bajomesada combinada",
+  "detalle": "Cajones con correderas y puertas blancas",
+  "descripcion": "Pino con frentes de melamina. La hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d77f13b5a0.webp",
+    "w": 362,
+    "h": 516,
+    "cubre": 1
+   },
+   {
+    "src": "img/fc4cf1825a.webp",
+    "w": 534,
+    "h": 516,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bajomesada-estandar",
+  "nombre": "Bajomesada estándar",
+  "detalle": "Pino, con cajones y puertas",
+  "descripcion": "Bajomesada de pino con puertas y cajonera. La hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/1c9e3b2307.webp",
+    "w": 362,
+    "h": 516,
+    "cubre": 1
+   },
+   {
+    "src": "img/cd4a600419.webp",
+    "w": 534,
+    "h": 516,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bajomesada-larga",
+  "nombre": "Bajomesada larga",
+  "detalle": "Frentes oscuros con perfil claro",
+  "descripcion": "Cajones y varias puertas, para una cocina de punta a punta. La hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/818d908fdb.webp",
+    "w": 465,
+    "h": 662,
+    "cubre": 1
+   },
+   {
+    "src": "img/3b87466674.webp",
+    "w": 700,
+    "h": 428,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "vanitory",
+  "nombre": "Vanitory",
+  "detalle": "Pino, con cajón y estante abierto",
+  "descripcion": "Mueble de baño en pino, con lugar para las toallas abajo. Lo hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/cfa98373e0.webp",
+    "w": 361,
+    "h": 516,
+    "cubre": 1
+   },
+   {
+    "src": "img/d758b9052d.webp",
+    "w": 534,
+    "h": 516,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-aventura",
+  "nombre": "Cama aventura",
+  "detalle": "Escalera con cajones y guardado abajo",
+  "descripcion": "Resuelve el orden y el espacio en el cuarto de los chicos: tiene cajones, lugares de guardado y una escalera donde entran los juguetes. La hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+  "categoria": "Camas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/8dc44b95fb.webp",
+    "w": 631,
+    "h": 906,
+    "cubre": 1
+   },
+   {
+    "src": "img/769bfda1c1.webp",
+    "w": 700,
+    "h": 583,
+    "cubre": 1
+   },
+   {
+    "src": "img/126a13288b.webp",
+    "w": 534,
+    "h": 516,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cama-baulera",
+  "nombre": "Cama baulera",
+  "detalle": "Cajones a los dos lados",
+  "descripcion": "Cama de madera con un gran espacio de guardado abajo. La hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+  "categoria": "Camas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/db8b8f228a.webp",
+    "w": 318,
+    "h": 459,
+    "cubre": 1
+   },
+   {
+    "src": "img/fcef780626.webp",
+    "w": 430,
+    "h": 459,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "ropero-de-tres-puertas",
+  "nombre": "Ropero de tres puertas",
+  "detalle": "Pino, con cajones y puerta chica",
+  "descripcion": "Con la distribución que necesites: cajones, estantes y barras para colgar. Lo hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+  "categoria": "Roperos y placares",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d5f606c820.webp",
+    "w": 687,
+    "h": 980,
+    "cubre": 1
+   },
+   {
+    "src": "img/cb543444fd.webp",
+    "w": 529,
+    "h": 516,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "placard-de-melamina",
+  "nombre": "Placard de melamina",
+  "detalle": "Puertas corredizas",
+  "descripcion": "Con cubos, cajones y puertas que corren. Lo hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+  "categoria": "Roperos y placares",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/dc58024f4a.webp",
+    "w": 362,
+    "h": 516,
+    "cubre": 1
+   },
+   {
+    "src": "img/0f77db4a3f.webp",
+    "w": 529,
+    "h": 516,
+    "cubre": 1
+   },
+   {
+    "src": "img/bc03dc72cf.webp",
+    "w": 440,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "rack-flotante",
+  "nombre": "Rack flotante",
+  "detalle": "Pino con frentes negros",
+  "descripcion": "Va colgado de la pared, con lugar para los equipos. Lo hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+  "categoria": "Living y estudio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/416a58a629.webp",
+    "w": 361,
+    "h": 516,
+    "cubre": 1
+   },
+   {
+    "src": "img/4f348ee9bb.webp",
+    "w": 534,
+    "h": 516,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mueble-funcional",
+  "nombre": "Mueble funcional",
+  "detalle": "Rack, zapatero y juguetero en uno",
+  "descripcion": "Combina la calidez del pino con la practicidad de la melamina: es rack, zapatero y juguetero. Lo hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+  "categoria": "Living y estudio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/6ffaf3bcc1.webp",
+    "w": 522,
+    "h": 745,
+    "cubre": 1
+   },
+   {
+    "src": "img/abc9bedac6.webp",
+    "w": 700,
+    "h": 315,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "escritorio-en-l",
+  "nombre": "Escritorio en L",
+  "detalle": "Con cajonera",
+  "descripcion": "Escritorio esquinero con cajones y estantes al costado. Lo hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+  "categoria": "Living y estudio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/298a60eeb9.webp",
+    "w": 362,
+    "h": 516,
+    "cubre": 1
+   },
+   {
+    "src": "img/fa83fa2017.webp",
+    "w": 534,
+    "h": 516,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "juguetero",
+  "nombre": "Juguetero",
+  "detalle": "Con cajones que salen",
+  "descripcion": "Estantes arriba y cajones grandes abajo, para que los chicos ordenen solos. Lo hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+  "categoria": "Living y estudio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/04f424300d.webp",
+    "w": 362,
+    "h": 516,
+    "cubre": 1
+   },
+   {
+    "src": "img/d0958b2282.webp",
+    "w": 534,
+    "h": 516,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "zapatero",
+  "nombre": "Zapatero",
+  "detalle": "Puertas que se vuelcan",
+  "descripcion": "También sirve de botinero. Las puertas se vuelcan hacia adelante. Lo hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+  "categoria": "Living y estudio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f72adf1287.webp",
+    "w": 362,
+    "h": 516,
+    "cubre": 1
+   },
+   {
+    "src": "img/24e34ea680.webp",
+    "w": 534,
+    "h": 516,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "comoda-exclusiva",
+  "nombre": "Cómoda exclusiva",
+  "detalle": "Frentes claros y laterales de pino",
+  "descripcion": "Cinco cajones y un lateral con estantes detrás de la puerta. La hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+  "categoria": "Cajoneras y cómodas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/66553f85e3.webp",
+    "w": 362,
+    "h": 516,
+    "cubre": 1
+   },
+   {
+    "src": "img/ccefaf3eab.webp",
+    "w": 534,
+    "h": 516,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-de-pino",
+  "nombre": "Mesa de pino",
+  "detalle": "La combinás con las sillas que quieras",
+  "descripcion": "Mesa de pino macizo. En la foto, con sillas cruz. La hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+  "categoria": "Sillas y mesas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f36715bf19.webp",
+    "w": 361,
+    "h": 516,
+    "cubre": 1
+   },
+   {
+    "src": "img/86170a15e8.webp",
+    "w": 534,
+    "h": 516,
+    "cubre": 1
+   }
+  ]
+ }
+]

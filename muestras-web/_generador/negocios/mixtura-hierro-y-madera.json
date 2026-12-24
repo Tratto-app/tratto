@@ -1,0 +1,505 @@
+{
+ "slug": "mixtura-hierro-y-madera",
+ "nombre": "Mixtura Hierro y Madera",
+ "marca": "Mixtura",
+ "marca_igual": 1,
+ "rubro": "Fábrica de muebles de hierro y madera",
+ "zona": "Av. Intendente Arnoldi 193, San Fernando",
+ "wa": "5491125775205",
+ "fuente": "https://mixturahierroymadera.wixsite.com/website",
+ "leido": "2026-12-24",
+ "tema": "nautico",
+ "colores": {
+  "bg": "#FFFFFF",
+  "bg2": "#F3F1E8",
+  "ink": "#26292C",
+  "muted": "#5A5F65",
+  "line": "#DFDCD0",
+  "acc": "#40586D",
+  "acc_ink": "#FFFFFF",
+  "acc_text": "#40586D",
+  "acc_soft": "#F6E3B2",
+  "dark": "#26292C",
+  "dark_ink": "#F7F5EE",
+  "acc_osc": "#EBC35A",
+  "acc_osc_ink": "#26292C"
+ },
+ "titulo": "Mixtura · Muebles de hierro y madera en San Fernando",
+ "descripcion": "Empresa familiar que diseña y fabrica muebles en hierro y madera: sillas tapizadas, mesas, barras a medida y pérgolas. Por mayor y menor. San Fernando.",
+ "logo": {
+  "f": "252c6b_bb8038069e4142b199487e94bb247776~mv2.jpg",
+  "r": [
+   28,
+   9,
+   71,
+   57.5
+  ],
+  "alfa": "#566B7B",
+  "fondo": "#F0EEE1",
+  "tinte": "#4A6377",
+  "alto": 40,
+  "con_nombre": 1
+ },
+ "heroe": "elegir",
+ "hero": [
+  {
+   "f": "252c6b_d274ecd5aa6f49b88ab1ea0eed06cbc5~mv2.jpg",
+   "r": [
+    13,
+    15.5,
+    87,
+    78
+   ]
+  },
+  {
+   "f": "252c6b_143f0ca22104438bb8806faba9efff32~mv2.jpg",
+   "r": [
+    8,
+    24,
+    94,
+    94
+   ]
+  },
+  {
+   "f": "252c6b_e39b7524762140dbacc6f7f3939667e3~mv2.jpg",
+   "r": [
+    15.5,
+    19,
+    83.5,
+    96.5
+   ]
+  }
+ ],
+ "hero_alt": "Silla Tucumán de Mixtura tapizada en pana",
+ "variantes": [
+  {
+   "n": "Mostaza",
+   "color": "#D8A640",
+   "fondo": "#F6E2AC"
+  },
+  {
+   "n": "Beige",
+   "color": "#CBB8A6",
+   "fondo": "#EADFD3"
+  },
+  {
+   "n": "Gris",
+   "color": "#77767B",
+   "fondo": "#D9DDE1"
+  }
+ ],
+ "variante_titulo": "Elegí la tela",
+ "variante_wa": "Hola! Vi la página de Mixtura y quiero consultar por la silla Tucumán en color {}.",
+ "pase": [
+  1,
+  2,
+  0
+ ],
+ "lugar": "Av. Intendente Arnoldi 193, San Fernando",
+ "titular": "Hierro, madera y la tela que elijas",
+ "bajada": "Somos una empresa familiar. Diseñamos y fabricamos muebles para tu casa, tu oficina o tu local.",
+ "boton": "Pedir precio",
+ "boton2": "Ver los muebles",
+ "modo": "consulta",
+ "medida": 1,
+ "unidad": [
+  "modelo",
+  "modelos"
+ ],
+ "datos": [
+  [
+   "fabrica",
+   "Fabricación propia",
+   "Diseñamos cada mueble"
+  ],
+  [
+   "etiqueta",
+   "Por mayor y menor",
+   "Desde una unidad"
+  ],
+  [
+   "tarjeta",
+   "Tarjeta, efectivo o transferencia",
+   "Elegís cómo pagar"
+  ],
+  [
+   "pin",
+   "Av. Intendente Arnoldi 193",
+   "San Fernando"
+  ]
+ ],
+ "cats_titulo": "Qué estás buscando",
+ "cats": [
+  [
+   "Mesas",
+   {
+    "f": "252c6b_1825b654d7be42ffa6043e8b70edfe07~mv2.jpg",
+    "pos": "20% center"
+   }
+  ],
+  [
+   "Barras",
+   {
+    "f": "252c6b_56131edbb8f94fb6a073b242cc29f118~mv2.jpg",
+    "pos": "center 62%"
+   }
+  ],
+  [
+   "Sillas",
+   {
+    "f": "252c6b_10fc6f80cb5e452d8240cbc9d03c67ac~mv2.jpg",
+    "r": [
+     28,
+     0,
+     75,
+     100
+    ],
+    "pos": "center 40%"
+   }
+  ],
+  [
+   "Pérgolas",
+   {
+    "f": "252c6b_fe842be5dc8148a68e76d70ab19e8fbf~mv2.jpg",
+    "pos": "center 20%"
+   }
+  ]
+ ],
+ "productos_titulo": "Los muebles",
+ "productos_texto": "Elegí medida, color y terminación, y te pasamos el precio por WhatsApp.",
+ "cols": 3,
+ "ar": "1/1",
+ "bandas": [
+  {
+   "f": {
+    "f": "252c6b_1825b654d7be42ffa6043e8b70edfe07~mv2.jpg",
+    "pos": "30% center"
+   },
+   "alt": "Restaurante con mesas de pata central de Mixtura",
+   "titulo": "Para bares y restaurantes",
+   "texto": "Mesas bar, sillas y barras mostrador, por unidad o por mayor. Contanos cuántos cubiertos tenés y te armamos la propuesta.",
+   "lista": [
+    "Mesas de 60 x 60 y 70 x 70 cm",
+    "Barras rectas o en L, por metro",
+    "Pintura al horno"
+   ],
+   "boton": "Consultar para mi local",
+   "wa_texto": "Hola! Vi la página de Mixtura y quiero consultar por muebles para un local."
+  },
+  {
+   "f": {
+    "f": "252c6b_10fc6f80cb5e452d8240cbc9d03c67ac~mv2.jpg",
+    "pos": "center 40%"
+   },
+   "alt": "Carta de catorce colores de pana",
+   "der": 1,
+   "clara": 1,
+   "titulo": "Catorce panas para elegir",
+   "texto": "La silla Tucumán va en pana o en lino antidesgarro. Mirá la carta y decinos cuál te gusta.",
+   "lista": [
+    "Pana en catorce colores",
+    "Lino antidesgarro",
+    "Estructura de hierro"
+   ],
+   "boton": "Pedir la carta de telas",
+   "wa_texto": "Hola! Vi la página de Mixtura y quiero ver la carta de telas para la silla Tucumán."
+  }
+ ],
+ "nosotros": {
+  "f": {
+   "f": "252c6b_56131edbb8f94fb6a073b242cc29f118~mv2.jpg",
+   "pos": "center 58%"
+  },
+  "alt": "Mesa alta y banquetas de hierro y madera en un patio",
+  "titulo": "Una empresa familiar de San Fernando",
+  "texto": [
+   "Nos dedicamos al diseño y la fabricación de muebles en hierro y madera.",
+   "Cuidamos la calidad de lo que hacemos y también las entregas. Trabajamos con materia prima de primera, y te asesoramos de manera personalizada."
+  ]
+ },
+ "pasos_titulo": "Cómo pedir",
+ "pasos": [
+  [
+   "Elegí el mueble",
+   "Marcá la medida, la madera o la tela que preferís."
+  ],
+  [
+   "Mandanos la consulta",
+   "Te contestamos por WhatsApp con el precio y el plazo."
+  ],
+  [
+   "Pagás como te quede cómodo",
+   "Tarjeta, efectivo o transferencia. Coordinamos la entrega."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Venden por mayor?",
+   "Sí, vendemos por mayor y menor."
+  ],
+  [
+   "¿Hacen barras a medida?",
+   "Sí, rectas o en L. Se cotizan por metro lineal, con 40 cm de ancho y 1,05 m de alto."
+  ],
+  [
+   "¿La pérgola viene armada?",
+   "Es desmontable. Se entrega lista para colocar y es fácil de armar. La podés pedir con media sombra."
+  ],
+  [
+   "¿En qué telas viene la silla?",
+   "En pana o en lino antidesgarro. La carta de panas tiene catorce colores."
+  ],
+  [
+   "¿Cómo se paga?",
+   "Con tarjeta, en efectivo o por transferencia."
+  ]
+ ],
+ "donde": {
+  "titulo": "Dónde estamos",
+  "dir": "Av. Intendente Arnoldi 193, San Fernando, Buenos Aires",
+  "info": [
+   [
+    "wa",
+    "11 2577-5205",
+    "WhatsApp. Consultanos el horario antes de venir"
+   ],
+   [
+    "mail",
+    "mixturahierroymadera@gmail.com",
+    "Mandanos fotos o medidas por mail"
+   ]
+  ],
+  "mapa": "Avenida Intendente Arnoldi 193, San Fernando, Provincia de Buenos Aires"
+ },
+ "redes": {
+  "ig": "mixtura_hierroymadera",
+  "fb": "mixturahierroymadera"
+ },
+ "cierre": {
+  "titulo": "¿Qué mueble te hacemos?",
+  "texto": "Contanos la medida, la madera y el lugar, y te respondemos por WhatsApp.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Av. Intendente Arnoldi 193, San Fernando · Muebles de hierro y madera",
+ "orden": [
+  "datos",
+  "productos",
+  "banda0",
+  "nosotros",
+  "banda1",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "nosotros",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "pide": "¿Qué medida y terminación?",
+ "ejemplo": "Ej.: 4 sillas en pana mostaza",
+ "productos": [
+  {
+   "n": "Silla Tucumán",
+   "c": "Sillas",
+   "d": "Hierro y tapizado en pana o lino",
+   "x": "Estructura de hierro de 3/4 y 1,2 mm de espesor. Tapizada en pana o lino antidesgarro, en el color que elijas de la carta.",
+   "col": [
+    "Rojo",
+    "Bordó",
+    "Naranja",
+    "Rosa viejo",
+    "Natural",
+    "Beige",
+    "Cacao",
+    "Brown",
+    "Francia",
+    "Zafiro",
+    "Verde agua",
+    "Gris claro",
+    "Grafito",
+    "Negro"
+   ],
+   "f": [
+    {
+     "f": "252c6b_d274ecd5aa6f49b88ab1ea0eed06cbc5~mv2.jpg",
+     "r": [
+      8,
+      13,
+      92,
+      80
+     ],
+     "lienzo": "1/1"
+    },
+    {
+     "f": "252c6b_e39b7524762140dbacc6f7f3939667e3~mv2.jpg",
+     "r": [
+      12,
+      16,
+      88,
+      98
+     ],
+     "lienzo": "1/1"
+    },
+    {
+     "f": "252c6b_143f0ca22104438bb8806faba9efff32~mv2.jpg",
+     "r": [
+      4,
+      21,
+      97,
+      97
+     ],
+     "lienzo": "1/1"
+    },
+    "252c6b_10fc6f80cb5e452d8240cbc9d03c67ac~mv2.jpg",
+    "252c6b_e8178f3a13694e528ca81fbb18970362~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Mesa Córdoba",
+   "c": "Mesas",
+   "d": "Comedor, patas en cruz",
+   "x": "Mesa de comedor con patas en cruz. Estructura de hierro de 70 x 70 o 100 x 100 mm, con pintura al horno. La tapa puede ser de eucalipto natural o color roble, con laca, o de madera enchapada.",
+   "t": [
+    "140 x 90 cm",
+    "160 x 90 cm",
+    "180 x 90 cm"
+   ],
+   "col": [
+    "Eucalipto natural",
+    "Roble",
+    "Nogal",
+    "Negro",
+    "Paraíso",
+    "Blanco"
+   ],
+   "f": [
+    {
+     "f": "252c6b_bb8008b583524b96938b559a88363ed2~mv2.jpg",
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Mesa bar de eucalipto",
+   "c": "Mesas",
+   "d": "Pata central y tapa con laca",
+   "x": "Caño central de 3 pulgadas y disco de 40 cm de diámetro y 10 mm de espesor, con pintura al horno. Tapa de eucalipto con laca.",
+   "t": [
+    "60 x 60 cm",
+    "70 x 70 cm"
+   ],
+   "f": [
+    {
+     "f": "252c6b_8dedf8c0f0fe41d7bef1e458ee14b73c~mv2.jpg",
+     "r": [
+      1,
+      22,
+      99,
+      92
+     ],
+     "lienzo": "1/1"
+    },
+    {
+     "f": "252c6b_da8a07619cc84028abb761aac503168c~mv2.jpg",
+     "r": [
+      1,
+      22,
+      99,
+      95
+     ],
+     "lienzo": "1/1"
+    },
+    {
+     "f": "252c6b_b652d6270af8424cbcfc1a23eebb99fe~mv2.jpg",
+     "r": [
+      1,
+      26,
+      99,
+      97
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Mesa bar enchapada",
+   "c": "Mesas",
+   "d": "Pata central, 75 cm de alto",
+   "x": "Caño central de 3 pulgadas y base de 40 cm de diámetro y 10 mm de espesor, con pintura al horno. Tapa de madera enchapada.",
+   "t": [
+    "60 x 60 cm",
+    "70 x 70 cm"
+   ],
+   "col": [
+    "Blanco",
+    "Negro",
+    "Cedro"
+   ],
+   "f": [
+    {
+     "f": "252c6b_ca15ff271dc8404d8e5a38b5f06b6264~mv2.jpg",
+     "r": [
+      1,
+      15,
+      99,
+      86
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Barra mostrador",
+   "c": "Barras",
+   "d": "A medida, con tapa de madera",
+   "x": "Estructura de madera con estante, revestida en chapa negra o gris. Tapa de eucalipto con laca, color roble o natural. Va con 40 cm de ancho y 1,05 m de alto, y se cotiza por metro lineal.",
+   "t": [
+    "Recta",
+    "En L"
+   ],
+   "col": [
+    "Chapa negra",
+    "Chapa gris"
+   ],
+   "f": [
+    {
+     "f": "252c6b_bf1e1f933eb44f37b8b593e841c4682b~mv2.jpg",
+     "r": [
+      0,
+      30,
+      100,
+      76
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Pérgola desmontable",
+   "c": "Pérgolas",
+   "d": "3 x 3 m y 2,50 de alto",
+   "x": "Mide 3 x 3 m y 2,50 m de alto. Bases de hierro con pintura al horno y tirantes de pino tratado de 3 x 3. Se entrega lista para colocar y es fácil de armar. La podés pedir con media sombra.",
+   "t": [
+    "Sin media sombra",
+    "Con media sombra"
+   ],
+   "f": [
+    {
+     "f": "252c6b_fe842be5dc8148a68e76d70ab19e8fbf~mv2.jpg",
+     "lienzo": "1/1"
+    },
+    {
+     "f": "252c6b_873ffeddd4014f83846bd79dce3b3c56~mv2.png",
+     "lienzo": "1/1"
+    },
+    {
+     "f": "252c6b_fa494864ae4848278f905142d40342fb~mv2.png",
+     "lienzo": "1/1"
+    }
+   ]
+  }
+ ]
+}

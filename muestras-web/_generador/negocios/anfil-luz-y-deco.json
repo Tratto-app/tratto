@@ -1,0 +1,909 @@
+{
+ "slug": "anfil-luz-y-deco",
+ "nombre": "Anfil Luz y Deco",
+ "marca": "Anfil Luz y Deco",
+ "rubro": "Fábrica de iluminación",
+ "zona": "Showroom con cita previa, Buenos Aires",
+ "wa": "5491133714508",
+ "fuente": "https://anfilluzydeco.wixsite.com/anfilluzydeco",
+ "leido": "2026-12-24",
+ "tema": "luz",
+ "titulo": "Anfil Luz y Deco · Lámparas tejidas, de madera y de hierro",
+ "descripcion": "Una familia que fabrica lámparas: colgantes tejidos, línea de madera, apliques y veladores. Elegís el modelo y el color y te pasamos el precio por WhatsApp.",
+ "heroe": "partido",
+ "hero": [
+  {
+   "f": "4236a9_a2614f7c79da4d95af9c701c4c0901d2~mv2.jpg",
+   "pos": "center 30%"
+  }
+ ],
+ "hero_alt": "Velador de listones de madera de Anfil con la lámpara prendida",
+ "luz": {
+  "x": 51,
+  "y": 24,
+  "dia": {
+   "bg": "#EEF0F1",
+   "bg2": "#E0E4E6",
+   "ink": "#17181A",
+   "muted": "#53595E",
+   "line": "#CFD5D9",
+   "card": "#FFFFFF",
+   "acc": "#F2B763",
+   "acc_ink": "#21150A",
+   "acc_text": "#7E4A06",
+   "acc_soft": "#FBE6C4",
+   "dark": "#17181A",
+   "dark_ink": "#F6F1E8"
+  }
+ },
+ "lugar": "Showroom con cita previa",
+ "lugar_ico": "tienda",
+ "titular": "Lámparas hechas en familia",
+ "bajada": "Fabricamos colgantes tejidos, apliques, veladores y lámparas de madera. Elegís el modelo, el hilo y el color, y te pasamos el precio por WhatsApp.",
+ "boton": "Pedir precio",
+ "boton2": "Ver las lámparas",
+ "modo": "consulta",
+ "medida": 1,
+ "unidad": [
+  "modelo",
+  "modelos"
+ ],
+ "datos": [
+  [
+   "fabrica",
+   "Fabricación propia",
+   "Una familia que hace iluminación"
+  ],
+  [
+   "etiqueta",
+   "47 modelos",
+   "Tejidos, de madera y de hierro"
+  ],
+  [
+   "tienda",
+   "Showroom",
+   "Con cita previa"
+  ],
+  [
+   "wa",
+   "Te asesoramos",
+   "Ninguna consulta es molestia"
+  ]
+ ],
+ "cats_titulo": "Qué querés iluminar",
+ "cats": [
+  [
+   "Colgantes tejidos",
+   {
+    "f": "4236a9_6135d25005e24a8795c6bf3355097057~mv2.jpg",
+    "pos": "center 40%"
+   }
+  ],
+  [
+   "Línea madera",
+   "4236a9_b3c31044f36048fc9e51cc9b129b871b~mv2.jpg"
+  ],
+  [
+   "Colgantes",
+   "4236a9_52ca8e9eeffd4b34abdbf65c18ca1aff~mv2.jpg"
+  ],
+  [
+   "Apliques",
+   {
+    "f": "4236a9_b9aca885897c40709a917475b5b0a438~mv2.jpg",
+    "pos": "center 40%"
+   }
+  ],
+  [
+   "Veladores y de pie",
+   {
+    "f": "4236a9_eeeb8332905a4ee696b43c9ec5aff504~mv2.jpg",
+    "pos": "center 40%"
+   }
+  ]
+ ],
+ "productos_titulo": "Todos los modelos",
+ "productos_texto": "Sumá a tu consulta los que te gustan, con el color y la medida. Te respondemos con el precio.",
+ "cols": 4,
+ "ar": "1/1",
+ "bandas": [
+  {
+   "f": {
+    "f": "4236a9_1fe005dd652142ce954b93ded1fbf11d~mv2.jpeg",
+    "pos": "center 60%"
+   },
+   "alt": "Tres lámparas Giselita tejidas en yute, de distintos tamaños",
+   "clara": 1,
+   "titulo": "El mismo modelo, en el hilo que elijas",
+   "texto": "Las lámparas tejidas se hacen en yute o en hilo de polipropileno. Cambia el hilo y cambia todo el ambiente.",
+   "lista": [
+    "Yute",
+    "Negro, chocolate o habano",
+    "Marfil o blanco"
+   ],
+   "boton": "Consultar por una tejida",
+   "wa_texto": "Hola! Vi la página de Anfil y quiero consultar por las lámparas tejidas."
+  },
+  {
+   "f": "4236a9_a479dc00ae9a42528b12a613619d42ea~mv2.jpeg",
+   "alt": "Lámparas Annete de madera en negro, natural y blanco",
+   "der": 1,
+   "titulo": "Madera que deja pasar la luz",
+   "texto": "Los listones van separados y la luz sale por el medio. Vienen en madera natural, en negro y en blanco.",
+   "lista": [
+    "Annete, de 50 cm de diámetro",
+    "Amellie, en dos tamaños",
+    "Charlotte, de 38 cm"
+   ],
+   "boton": "Consultar por la línea madera",
+   "wa_texto": "Hola! Vi la página de Anfil y quiero consultar por las lámparas de madera."
+  }
+ ],
+ "nosotros": {
+  "f": {
+   "f": "4236a9_297847c8e74949659e360734412581e1~mv2.jpeg",
+   "pos": "center 45%"
+  },
+  "alt": "Showroom de Anfil con lámparas colgadas y prendidas",
+  "titulo": "Una familia que hace iluminación",
+  "texto": [
+   "Nos dedicamos a la fabricación y la venta de iluminación, con asesoramiento y buena atención.",
+   "En el showroom podés ver las lámparas prendidas. La visita es con cita previa, así te atendemos con tiempo."
+  ],
+  "cifras": [
+   [
+    "47",
+    "modelos para elegir"
+   ],
+   [
+    "6",
+    "colores de hilo"
+   ],
+   [
+    "3",
+    "terminaciones de madera"
+   ]
+  ]
+ },
+ "pasos_titulo": "Cómo pedir",
+ "pasos": [
+  [
+   "Elegí los modelos",
+   "Sumá a tu consulta las lámparas que te gustan, con el color y la medida."
+  ],
+  [
+   "Te pasamos el precio",
+   "Te respondemos por WhatsApp y te ayudamos a elegir si tenés dudas."
+  ],
+  [
+   "Las ves prendidas",
+   "Coordinamos la visita al showroom, siempre con cita previa."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Puedo ver las lámparas antes de comprar?",
+   "Sí, en el showroom y con cita previa. Escribinos por WhatsApp y coordinamos el día y la hora."
+  ],
+  [
+   "¿En qué colores se hacen las tejidas?",
+   "En yute o en hilo de polipropileno negro, blanco, marfil, habano o chocolate. Algunos modelos también van en gris."
+  ],
+  [
+   "¿Vienen con la lámpara puesta?",
+   "En la Sara 50, los Cubos y el aplique Oslo no está incluida. Para el resto, preguntanos por el modelo que te gusta."
+  ],
+  [
+   "¿El colgante puede ir con cadena?",
+   "Sí, en la Antonita y la Giselita. El precio se consulta aparte."
+  ],
+  [
+   "¿De qué son las lámparas?",
+   "Hay tejidas en yute y polipropileno, de madera, de hierro, de alambre y de chapa. El material está en cada modelo."
+  ]
+ ],
+ "donde": {
+  "titulo": "Vení a verlas prendidas",
+  "dir": "La visita al showroom es con cita previa",
+  "info": [
+   [
+    "wa",
+    "11 3371-4508",
+    "Escribinos y coordinamos día y hora"
+   ],
+   [
+    "mail",
+    "anfil.luzydeco@gmail.com",
+    "Mandanos una foto del lugar y te asesoramos"
+   ]
+  ],
+  "f": {
+   "f": "4236a9_dbdfae6f35454e18bceecaf07eefaf9d~mv2.jpeg",
+   "pos": "center 40%"
+  },
+  "alt": "Lámparas de pie y colgantes en el showroom de Anfil"
+ },
+ "redes": {
+  "ig": "anfil.luzydeco",
+  "fb": "anfilluzydeco"
+ },
+ "cierre": {
+  "f": {
+   "f": "4236a9_96117593ac854346b1869fe7d630d4ec~mv2.jpg",
+   "pos": "center 45%"
+  },
+  "titulo": "¿Qué lugar querés iluminar?",
+  "texto": "Contanos cómo es el ambiente y te ayudamos a elegir la lámpara.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Fábrica de iluminación · Showroom con cita previa",
+ "orden": [
+  "datos",
+  "cats",
+  "productos",
+  "banda0",
+  "nosotros",
+  "banda1",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "nosotros",
+  "preguntas",
+  "donde"
+ ],
+ "pide": "¿Qué color y medida?",
+ "ejemplo": "Ej.: en yute, para el comedor",
+ "productos": [
+  {
+   "n": "Adela",
+   "c": "Colgantes tejidos",
+   "d": "80 cm de ancho x 38 cm de alto",
+   "x": "Se teje en hilo de yute o de polipropileno. Mide 38 cm de alto por 80 cm de ancho.",
+   "f": [
+    "4236a9_96117593ac854346b1869fe7d630d4ec~mv2.jpg",
+    "4236a9_235e5f5b162342518afb8ed59e2422ab~mv2.jpg",
+    "4236a9_6135d25005e24a8795c6bf3355097057~mv2.jpg"
+   ],
+   "col": [
+    "Yute",
+    "Negro",
+    "Blanco",
+    "Marfil",
+    "Habano",
+    "Chocolate"
+   ]
+  },
+  {
+   "n": "Sara 50",
+   "c": "Colgantes tejidos",
+   "d": "50 cm de diámetro x 35 cm de alto",
+   "x": "Se teje en hilo de yute o de polipropileno. Mide 35 cm de alto por 50 cm de diámetro. No incluye la lámpara.",
+   "f": [
+    "4236a9_bbda182f0e9b4d1f8278cce3459c44aa~mv2.jpeg",
+    "4236a9_12ee3d19f86142c08fac71b29f9a7301~mv2.png",
+    "4236a9_d208aac3ab574196ae7690bacee09a73~mv2.jpg",
+    "4236a9_42194bcf00d647ceb2c8811ac0d4ca89~mv2.jpg"
+   ],
+   "col": [
+    "Yute",
+    "Negro",
+    "Blanco",
+    "Marfil",
+    "Habano",
+    "Chocolate",
+    "Gris",
+    "Tostado"
+   ]
+  },
+  {
+   "n": "Joaquina",
+   "c": "Colgantes tejidos",
+   "d": "77 cm de diámetro x 28 cm de alto",
+   "x": "Tejida en cordón de polipropileno. Da luz directa y difusa. Mide 77 cm de diámetro por 28 cm de alto.",
+   "f": [
+    "4236a9_503b5af72db34f919cce5e29ff44fa11~mv2.jpg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Habano",
+    "Marfil"
+   ]
+  },
+  {
+   "n": "Antonita",
+   "c": "Colgantes tejidos",
+   "d": "30 cm de diámetro x 30 cm de alto",
+   "x": "Se teje en hilo de yute o de polipropileno. Mide 30 cm de diámetro por 30 cm de alto. El colgante también puede ir con cadena: consultanos el precio.",
+   "f": [
+    "4236a9_29c339fb56534fb6aa99c5b0e9aef787~mv2.jpeg",
+    "4236a9_69f5c1a48f2e4fdbadf9b44baa9bad2e~mv2.jpeg"
+   ],
+   "col": [
+    "Yute",
+    "Negro",
+    "Blanco",
+    "Marfil",
+    "Habano",
+    "Chocolate"
+   ]
+  },
+  {
+   "n": "Giselita",
+   "c": "Colgantes tejidos",
+   "d": "30 cm de diámetro x 25 cm de alto",
+   "x": "Se teje en hilo de yute o de polipropileno. Mide 30 cm de diámetro por 25 cm de alto. También puede ir con cadena: consultanos el precio.",
+   "f": [
+    "4236a9_1fe005dd652142ce954b93ded1fbf11d~mv2.jpeg",
+    "4236a9_c7a7721e28c448fa8a3f8cc82335fff8~mv2.jpeg"
+   ],
+   "col": [
+    "Yute",
+    "Negro",
+    "Blanco",
+    "Marfil",
+    "Habano",
+    "Chocolate"
+   ]
+  },
+  {
+   "n": "Malena",
+   "c": "Colgantes tejidos",
+   "d": "Tejida, con portalámparas a tono",
+   "x": "Colgante tejido con el aro y el portalámparas del mismo tono. Pedinos las medidas por WhatsApp.",
+   "f": [
+    "4236a9_a5588673db4f41f5bd6dcc77cbd10542~mv2.jpeg",
+    "4236a9_535d1828634d4c3799c12bc81cba6f30~mv2.jpeg",
+    "4236a9_80dd757d54ae4164a64bcc80c152bc15~mv2.jpeg"
+   ],
+   "col": [
+    "Yute",
+    "Negro",
+    "Blanco",
+    "Marfil",
+    "Habano",
+    "Chocolate"
+   ]
+  },
+  {
+   "n": "Cayetana",
+   "c": "Colgantes tejidos",
+   "d": "Con el hilo suelto en el borde",
+   "x": "Colgante tejido en forma de campana, con flecos abajo. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_a4357e6875584412aba23c0919c4a774~mv2.jpg"
+   ]
+  },
+  {
+   "n": "María",
+   "c": "Colgantes tejidos",
+   "d": "Tres cilindros tejidos",
+   "x": "Colgante de tres cuerpos tejidos, uno sobre otro. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_158308c931154b65b5cf48d998939731~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Annete",
+   "c": "Línea madera",
+   "d": "50 cm de diámetro x 32 cm de alto",
+   "x": "Lámpara de madera con listones curvos. Mide 32 cm de alto por 50 cm de diámetro.",
+   "f": [
+    "4236a9_255ee76ede85424483b6519dd3717234~mv2.jpg",
+    "4236a9_b3c31044f36048fc9e51cc9b129b871b~mv2.jpg",
+    "4236a9_a46aed2af1734fefbf9604b7589f76d0~mv2.jpg",
+    "4236a9_a479dc00ae9a42528b12a613619d42ea~mv2.jpeg",
+    "4236a9_736830307a8f455584b51c9e6291cd87~mv2.jpeg"
+   ],
+   "col": [
+    "Natural",
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Charlotte",
+   "c": "Línea madera",
+   "d": "38 cm de diámetro x 22 cm de alto",
+   "x": "Lámpara de madera. Mide 22 cm de alto por 38 cm de diámetro.",
+   "f": [
+    "4236a9_0ebbf45f70d24a78b180d3563f72719c~mv2.jpg"
+   ],
+   "col": [
+    "Natural",
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Amellie",
+   "c": "Línea madera",
+   "d": "En dos tamaños",
+   "x": "Lámpara de madera de listones rectos. La chica mide 28 cm de alto por 45 de diámetro y la grande, 28 por 50.",
+   "f": [
+    "4236a9_b85f5fa526534a2fa701be9b6ced575b~mv2.jpg"
+   ],
+   "t": [
+    "Chica: 45 cm de diámetro",
+    "Grande: 50 cm de diámetro"
+   ],
+   "col": [
+    "Natural",
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Camillie",
+   "c": "Línea madera",
+   "d": "Forma de botella, de cuello alto",
+   "x": "Lámpara de madera de listones curvos, con el cuello alto. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_d527f5044e3547138806ff8c80fc4912~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Cajón 4",
+   "c": "Colgantes",
+   "d": "Cuatro luces",
+   "x": "Colgante rectangular con cuatro luces a la vista. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_52ca8e9eeffd4b34abdbf65c18ca1aff~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Cajón 3",
+   "c": "Colgantes",
+   "d": "Tres luces",
+   "x": "Colgante rectangular con tres luces a la vista. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_d48c867f9f4a45d79de5ec7ab3e77195~mv2.jpeg",
+    "4236a9_407be433627f4697bdadf41649d1efe4~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Cajón 5",
+   "c": "Colgantes",
+   "d": "Cinco luces",
+   "x": "Colgante rectangular con cinco luces a la vista. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_b55766f8a1794a3d83e402de2562b3af~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Plano",
+   "c": "Colgantes",
+   "d": "Tres luces sobre un marco",
+   "x": "Colgante de marco rectangular con las luces en el centro. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_ec32bad10b624241b027193321f19f40~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Egipcio",
+   "c": "Colgantes",
+   "d": "60 cm de largo x 20 cm de alto",
+   "x": "Colgante en zigzag. Mide 60 cm de largo por 20 cm de alto.",
+   "f": [
+    "4236a9_7667a10322314af689d57db54810ba5c~mv2.jpg"
+   ],
+   "t": [
+    "3 luces",
+    "4 luces",
+    "5 luces"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Cubo",
+   "c": "Colgantes",
+   "d": "16 cm de lado",
+   "x": "Colgante de hierro de 16 cm de cada lado. No incluye la lámpara.",
+   "f": [
+    "4236a9_32323600b61b40bfba19049a2b310920~mv2.jpeg",
+    "4236a9_7ce90ca867ba409bb8b7d3a512d6bb35~mv2.jpg",
+    "4236a9_adfa0375700d4569bef0f39e3c60a9cd~mv2.jpeg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Cubo 2",
+   "c": "Colgantes",
+   "d": "Dos cubos de 16 cm",
+   "x": "Colgante de hierro con dos cubos de 16 cm de lado. No incluye las lámparas.",
+   "f": [
+    "4236a9_c95b29adaa18435a8af330d3252188a4~mv2.jpeg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco",
+    "Chocolate"
+   ]
+  },
+  {
+   "n": "Cubo 3",
+   "c": "Colgantes",
+   "d": "Tres cubos de 16 cm",
+   "x": "Colgante de hierro con tres cubos de 16 cm de lado. No incluye las lámparas.",
+   "f": [
+    "4236a9_6a8d3f3c3cdd4bf381a74bd974bf12a1~mv2.jpeg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco",
+    "Chocolate"
+   ]
+  },
+  {
+   "n": "Medusa",
+   "c": "Colgantes",
+   "d": "De alambre, en tres tamaños",
+   "x": "Colgante de alambre. La grande mide 56 cm de alto por 50 de ancho; la mediana, 44 por 34, y la chica, 22 por 22.",
+   "f": [
+    "4236a9_fd7dca42cb844ba893546a707e6f6374~mv2.jpeg",
+    "4236a9_393618b749d34676917f165b3a84eb61~mv2.jpeg",
+    "4236a9_fffd6b06a37b44ba89e5ba8220ef076d~mv2.jpeg",
+    "4236a9_561f609941e649e599f124745428959a~mv2.jpg"
+   ],
+   "t": [
+    "Chica: 22 x 22 cm",
+    "Mediana: 44 x 34 cm",
+    "Grande: 56 x 50 cm"
+   ],
+   "col": [
+    "Negro",
+    "Blanco",
+    "Chocolate"
+   ]
+  },
+  {
+   "n": "Galponera",
+   "c": "Colgantes",
+   "d": "De hierro, en cuatro diámetros",
+   "x": "Colgante de hierro con pantalla de galpón.",
+   "f": [
+    "4236a9_b259d59089604d2cab5b219865a52010~mv2.jpg",
+    "4236a9_ddace32ffc184dd5ab643dc6128e6655~mv2.jpg",
+    "4236a9_8fdb2600bb9242749d4a2cf6badfc688~mv2.jpg"
+   ],
+   "t": [
+    "25 cm",
+    "30 cm",
+    "40 cm",
+    "45 cm"
+   ],
+   "col": [
+    "Negro",
+    "Blanco",
+    "Chocolate"
+   ]
+  },
+  {
+   "n": "Galponerita",
+   "c": "Colgantes",
+   "d": "Campana chica",
+   "x": "Colgante con pantalla de campana. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_eaad88db41534308a924fe790ceb09c9~mv2.jpg",
+    "4236a9_fb1b27bee3da4b14b9f46ae4c822bb8a~mv2.jpg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Átomo",
+   "c": "Colgantes",
+   "d": "Cromado, con brazos rectos",
+   "x": "Colgante cromado con luces hacia todos los lados. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_56f6d46a2d4440b7a42fcb77feed1c29~mv2.jpeg",
+    "4236a9_c846b3956d9f430381d5b2a69934c0b3~mv2.jpeg",
+    "4236a9_ed76a7e083604cf280c375f54b3bdb4a~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Explosión",
+   "c": "Colgantes",
+   "d": "Brazos curvos y muchas luces",
+   "x": "Colgante de brazos curvos, pensado para ambientes grandes. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_f002803c90cb4944a5b77e1791c4e4ef~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Plafón de techo",
+   "c": "Colgantes",
+   "d": "Cuatro luces",
+   "x": "Va pegado al techo, con cuatro brazos. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_6f47a77fd33044bda7f98b842f16d0a6~mv2.jpg",
+    "4236a9_eeda8e5794f445b7aa004256c40216b2~mv2.png",
+    "4236a9_542d27405e8543cdb1263974da7eb682~mv2.jpg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Aplique Lola",
+   "c": "Apliques",
+   "d": "Tejido, de 20 cm de alto",
+   "x": "Se teje en hilo de yute o de polipropileno. Mide 20 cm de alto, 12 de diámetro arriba y 16 abajo. Se vende por unidad.",
+   "f": [
+    "4236a9_b9aca885897c40709a917475b5b0a438~mv2.jpg",
+    "4236a9_78fadfbab5e342ee8e2b84b5e14ad60b~mv2.jpg",
+    "4236a9_a5f32a14b4294973b53fc23e557cc8cb~mv2.jpg"
+   ],
+   "col": [
+    "Yute",
+    "Negro",
+    "Blanco",
+    "Marfil",
+    "Habano",
+    "Chocolate"
+   ]
+  },
+  {
+   "n": "Aplique Oslo",
+   "c": "Apliques",
+   "d": "29 cm de largo",
+   "x": "Mide 29 cm de largo. No incluye la lámpara.",
+   "f": [
+    "4236a9_efa72b7a937b4fccae15ed0103cb51b4~mv2.jpg",
+    "4236a9_96d85ac86ad440fa8a573332aedd8453~mv2.jpg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Aplique Cónico",
+   "c": "Apliques",
+   "d": "Pantalla cónica",
+   "x": "Aplique de pared con brazo curvo y pantalla cónica. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_bf009a470a554b8b9cad74d9eb3c413e~mv2.jpg",
+    "4236a9_5ab04f8d7ed04f0e85f5d050e962ceea~mv2.jpeg",
+    "4236a9_f235496ca4dc43a5ab5b8812e09173ae~mv2.jpg",
+    "4236a9_e881285a57aa44e4ba3da2be19a5128f~mv2.jpeg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Aplique Galponerita",
+   "c": "Apliques",
+   "d": "Campana chica, brazo curvo",
+   "x": "La misma pantalla del colgante Galponerita, para la pared. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_9f31652e2c914aa39d5349d2e800dccd~mv2.jpg",
+    "4236a9_98ef33eb386f4f53aa7e9f23c210eb12~mv2.jpeg",
+    "4236a9_ec996946b6be45b385a93ca10c001cdc~mv2.jpg"
+   ],
+   "col": [
+    "Negro",
+    "Chocolate"
+   ]
+  },
+  {
+   "n": "Aplique Galponera",
+   "c": "Apliques",
+   "d": "Pantalla de galpón, brazo curvo",
+   "x": "La pantalla Galponera, para la pared. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_45a39ca3012942f9899df8a400c8e1fb~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Aplique Globo",
+   "c": "Apliques",
+   "d": "Dos globos",
+   "x": "Aplique de dos luces con globos blancos.",
+   "f": [
+    "4236a9_8bc422d86f174d4f8bda2a9898efbe7c~mv2.jpeg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Aplique Diamante de hierro",
+   "c": "Apliques",
+   "d": "16 cm de alto x 15 de diámetro",
+   "x": "Aplique de hierro. Mide 16 cm de alto por 15 de diámetro.",
+   "f": [
+    "4236a9_84fe92894e1441d4932b7141d96c7f1c~mv2.jpg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Aplique Diamante de alambre",
+   "c": "Apliques",
+   "d": "También en óxido",
+   "x": "Aplique de alambre. El de la foto es color óxido.",
+   "f": [
+    "4236a9_16333e278a6842c794bdbc1f846b8a2e~mv2.jpeg"
+   ],
+   "col": [
+    "Óxido",
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Aplique Gota",
+   "c": "Apliques",
+   "d": "De alambre",
+   "x": "Aplique de alambre con forma de gota.",
+   "f": [
+    "4236a9_24617253031a4fbca9cf51b58c5c2481~mv2.jpeg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Aplique Manzana",
+   "c": "Apliques",
+   "d": "Flejes curvos",
+   "x": "Aplique de pared con la lámpara a la vista.",
+   "f": [
+    "4236a9_bc496092d2154b149eae1f2b799a3355~mv2.jpg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Aplique Redondo",
+   "c": "Apliques",
+   "d": "Flejes en forma de globo",
+   "x": "Aplique de pared con la lámpara a la vista. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_45508cdc8fc0432f904ae61c3b2f33cb~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Aplique de Hierro",
+   "c": "Apliques",
+   "d": "Alargado, con flejes",
+   "x": "Aplique de pared para lámparas de filamento. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_502db6d764f74905b583f9d5b7c9a4a1~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Aplique Cuadrado",
+   "c": "Apliques",
+   "d": "De hierro",
+   "x": "Aplique de hierro con marco cuadrado.",
+   "f": [
+    "4236a9_90b5ae1aa64f4f82b5b4fbb1cc8844d4~mv2.jpeg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Aplique Doble",
+   "c": "Apliques",
+   "d": "Dos luces",
+   "x": "Aplique de dos luces sobre una base rectangular. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_871c473aa26c43b4be24f2854c467c5c~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Aplique Simple",
+   "c": "Apliques",
+   "d": "De hierro, con la lámpara a la vista",
+   "x": "Aplique de hierro de brazo curvo.",
+   "f": [
+    "4236a9_057269a1c6e44b319710a039d9e187ba~mv2.jpg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Velador de Madera",
+   "c": "Veladores y de pie",
+   "d": "Con la lámpara a la vista",
+   "x": "Velador de listones de madera, para una lámpara grande. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    "4236a9_23c4b379d51647b2a26a3b3d7351e505~mv2.jpg",
+    "4236a9_a2614f7c79da4d95af9c701c4c0901d2~mv2.jpg",
+    "4236a9_eeeb8332905a4ee696b43c9ec5aff504~mv2.jpg",
+    "4236a9_c8068db08d964063b250b3835ebe055f~mv2.png",
+    "4236a9_d41adb68c478429baf22359c0f3340e6~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Lámpara de pie Nórdica",
+   "c": "Veladores y de pie",
+   "d": "Con trípode de madera",
+   "x": "Lámpara de pie con pantalla de tela y tres patas de madera. Pedinos las medidas y los colores por WhatsApp.",
+   "f": [
+    {
+     "f": "4236a9_bc249c0b69f34d198d45ea1e7acf2da6~mv2.jpg",
+     "foco": 30
+    },
+    "4236a9_21108595f6f240fca7346acc99751f63~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Velador Cobre",
+   "c": "Veladores y de pie",
+   "d": "40 cm de alto",
+   "x": "Velador con pantalla de arpillera. Mide 40 cm de alto y la pantalla, 14 de diámetro.",
+   "f": [
+    "4236a9_c709e423f9f14b21991a5dc8def7547c~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Velador Blanco y Negro",
+   "c": "Veladores y de pie",
+   "d": "40 cm de alto",
+   "x": "Mide 40 cm de alto y la pantalla, 14 de diámetro.",
+   "f": [
+    "4236a9_a1ff138180df4a91bdebc1a81fcdd3a3~mv2.jpeg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Velador Redondo",
+   "c": "Veladores y de pie",
+   "d": "De chapa",
+   "x": "Velador de chapa con pantalla en forma de globo.",
+   "f": [
+    "4236a9_cc24885d07924580ae8277220190749b~mv2.jpeg",
+    "4236a9_b2fa3306157b41a09a413e2f68221368~mv2.jpeg",
+    "4236a9_ebe9a04239984214ba21bf37877b04b8~mv2.jpeg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Velador de base plana",
+   "c": "Veladores y de pie",
+   "d": "Brazo curvo",
+   "x": "Velador de brazo curvo con la lámpara a la vista.",
+   "f": [
+    "4236a9_712b426167c840b3b8970223adfcd3ad~mv2.jpg"
+   ],
+   "col": [
+    "Negro",
+    "Blanco"
+   ]
+  }
+ ]
+}

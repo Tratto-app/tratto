@@ -1,0 +1,507 @@
+{
+ "slug": "los-4-hnos",
+ "nombre": "Los 4 Hnos",
+ "rubro": "Fábrica de placares a medida",
+ "zona": "Pedro Morán 840, Lomas del Mirador",
+ "wa": "5491159319727",
+ "fuente": "https://placardlos4hermano.wixsite.com/misitio",
+ "leido": "2026-12-24",
+ "tema": "corredera",
+ "titulo": "Los 4 Hnos · Fábrica de placares en Lomas del Mirador",
+ "descripcion": "Placares, mesitas de luz e interiores a medida en melamina de 18 mm. Fabricamos e instalamos. Presupuesto sin cargo por WhatsApp.",
+ "logo": {
+  "f": "9905ef_ce646e6df8ec4a428216538ac18322e7~mv2_d_2373_1984_s_2.png",
+  "r": [
+   18,
+   0,
+   83,
+   66
+  ],
+  "alto": 54,
+  "con_nombre": 1
+ },
+ "icono": "logo",
+ "heroe": "corredizo",
+ "hero": [
+  {
+   "f": "9905ef_8a07274578a54d83b3c42c98a639f17e~mv2.png",
+   "alfa": 1
+  },
+  {
+   "f": "9905ef_450c65b3b6c2470ca49ff927444a55df~mv2.png",
+   "r": [
+    6.8,
+    7.6,
+    47.4,
+    93.4
+   ]
+  },
+  {
+   "f": "9905ef_450c65b3b6c2470ca49ff927444a55df~mv2.png",
+   "r": [
+    49,
+    7.4,
+    95.2,
+    94
+   ]
+  },
+  {
+   "f": "9905ef_756334c5a9c44cf9b8792fb20b36be38~mv2.png",
+   "alfa": 1
+  }
+ ],
+ "hero_alt": "Placard blanco de 1,50 metros con cubos, cajones y barrales",
+ "lugar": "Pedro Morán 840, Lomas del Mirador",
+ "titular": "Placares hechos por cuatro hermanos",
+ "bajada": "Aprendimos el oficio de nuestro padre. Fabricamos e instalamos placares, mesitas de luz e interiores a medida.",
+ "boton": "Pedir presupuesto",
+ "boton2": "Ver placares",
+ "modo": "consulta",
+ "medida": 1,
+ "unidad": [
+  "modelo",
+  "modelos"
+ ],
+ "datos": [
+  [
+   "regla",
+   "Fabricamos e instalamos",
+   "Todo a medida"
+  ],
+  [
+   "escudo",
+   "Melamina de 18 mm",
+   "Materiales de primera calidad"
+  ],
+  [
+   "etiqueta",
+   "Presupuesto sin cargo",
+   "Te lo pasamos por WhatsApp"
+  ],
+  [
+   "pin",
+   "Pedro Morán 840",
+   "Visitas con cita previa"
+  ]
+ ],
+ "cats_titulo": "Qué estás buscando",
+ "cats": [
+  [
+   "Placares completos",
+   {
+    "f": "9905ef_69225d63da694539b6771ae0f413b373~mv2.png",
+    "pos": "center 60%"
+   }
+  ],
+  [
+   "Trabajos a medida",
+   {
+    "f": "9905ef_dedff47d19d447f89aaa49b72ad10f60~mv2.jpg",
+    "pos": "center 60%"
+   }
+  ],
+  [
+   "Mesitas de luz",
+   "9905ef_3ffc19bcf61c46cba10a34c568f60758~mv2.png"
+  ],
+  [
+   "Torres para interior",
+   {
+    "f": "9905ef_b08ad96905064e84936bb9941063897a~mv2.png",
+    "pos": "center 60%"
+   }
+  ]
+ ],
+ "productos_titulo": "Modelos y trabajos hechos",
+ "productos_texto": "Sumá a tu consulta los que te gustan, con la medida de tu lugar, y te pasamos el presupuesto por WhatsApp.",
+ "cols": 4,
+ "ar": "3/4",
+ "bandas": [
+  {
+   "f": "9905ef_34c33b9e14624dfabdb9cce5067c9564~mv2.jpg",
+   "alt": "Placas de melamina en distintos tonos de madera",
+   "clara": 1,
+   "titulo": "Más de 30 colores de melamina",
+   "texto": "Además del blanco, hay cuatro líneas de diseños y texturas para que el placard vaya con tu dormitorio.",
+   "lista": [
+    "Madera clásica: haya, cedro, cerezo, tabaco",
+    "Nature: teka ártico, nogal terracota, venezia",
+    "Hilados: lino blanco, seda giorno, lino negro",
+    "Nórdica: helsinki, báltico, teka oslo"
+   ],
+   "boton": "Consultar por los colores",
+   "wa_texto": "Hola! Vi la página de Los 4 Hnos y quiero consultar por los colores de melamina."
+  },
+  {
+   "f": {
+    "f": "https://static.wixstatic.com/media/9905ef_3041683448294b52a99eadbbc8a5986b~mv2.jpg/v1/fit/w_3600,h_3600,q_88/a.jpg",
+    "r": [
+     71.2,
+     0.6,
+     98.8,
+     51.4
+    ],
+    "pos": "center 80%"
+   },
+   "alt": "Taller de Los 4 Hnos con la máquina que pega los tapacantos",
+   "der": 1,
+   "titulo": "Así están hechos por dentro",
+   "texto": "Un placard se abre y se cierra todos los días. Por eso cuidamos lo que no se ve en la foto.",
+   "lista": [
+    "Muebles atornillados",
+    "Tapacantos de PVC pegados con máquina",
+    "Cajones revestidos, con correderas metálicas",
+    "Puertas sobre rieles de aluminio"
+   ],
+   "boton": "Pedir presupuesto",
+   "wa_texto": "Hola! Vi la página de Los 4 Hnos y quiero un presupuesto para un placard."
+  }
+ ],
+ "nosotros": {
+  "f": {
+   "f": "https://static.wixstatic.com/media/9905ef_3041683448294b52a99eadbbc8a5986b~mv2.jpg/v1/fit/w_3600,h_3600,q_88/a.jpg",
+   "r": [
+    42.2,
+    0.6,
+    69.8,
+    51.4
+   ]
+  },
+  "alt": "Placas de melamina en el taller de Los 4 Hnos",
+  "titulo": "Un oficio que viene de familia",
+  "texto": [
+   "Somos una empresa chica, dirigida y atendida por sus dueños: una familia que aprendió el oficio de su padre.",
+   "Llevamos varios años fabricando muebles en melamina, con compromiso, seriedad y calidad."
+  ]
+ },
+ "pasos_titulo": "De tu pared al placard",
+ "pasos": [
+  [
+   "Mandanos la medida",
+   "Con una foto del lugar y las medidas por WhatsApp alcanza para empezar."
+  ],
+  [
+   "Te pasamos el presupuesto",
+   "Sin cargo, con el color y los interiores que elijas."
+  ],
+  [
+   "Lo fabricamos y lo instalamos",
+   "Sale del taller a tu medida y lo dejamos colocado."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Hacen placares a medida?",
+   "Sí. Los modelos de la página son un punto de partida: fabricamos e instalamos según el lugar que tengas."
+  ],
+  [
+   "¿Qué colores hay?",
+   "Blanco y más de 30 diseños en cuatro líneas: madera clásica, Nature, Hilados y Nórdica. Te mostramos las muestras cuando pidas el presupuesto."
+  ],
+  [
+   "Ya tengo el placard, ¿puedo cambiar solo el interior?",
+   "Sí. Para eso está la torre: un módulo de 0,62 x 1,80 x 0,45 m con cubos y cajones, que también se hace a medida."
+  ],
+  [
+   "¿Las puertas son corredizas?",
+   "Sí, en todos los placares completos. Corren sobre rieles de aluminio."
+  ],
+  [
+   "¿Puedo ir al taller?",
+   "Sí, con cita previa. Escribinos por WhatsApp y coordinamos la visita. Estamos en Pedro Morán 840, Lomas del Mirador."
+  ]
+ ],
+ "donde": {
+  "titulo": "Coordiná tu visita",
+  "dir": "Pedro Morán 840, Lomas del Mirador, Buenos Aires",
+  "info": [
+   [
+    "reloj",
+    "Con cita previa",
+    "Escribinos antes de venir y te esperamos"
+   ],
+   [
+    "wa",
+    "11 5931-9727",
+    "WhatsApp"
+   ],
+   [
+    "mail",
+    "placardlos4hermanos@gmail.com",
+    "Mandanos fotos o medidas por mail"
+   ]
+  ],
+  "mapa": "Pedro Morán 840, B1752 Lomas del Mirador, Provincia de Buenos Aires"
+ },
+ "cierre": {
+  "f": {
+   "f": "9905ef_8b5a035206e64f1993f4081fb417bc9a~mv2_d_3024_4032_s_4_2.jpg",
+   "pos": "center 50%"
+  },
+  "titulo": "¿Cuánto mide tu pared?",
+  "texto": "Mandanos la medida y una foto. El presupuesto es sin cargo.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Pedro Morán 840, Lomas del Mirador · Fábrica de placares a medida",
+ "orden": [
+  "datos",
+  "cats",
+  "productos",
+  "banda0",
+  "nosotros",
+  "banda1",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "nosotros",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "pide": "¿Qué medida y color?",
+ "ejemplo": "Ej.: 1,80 m de ancho, nogal",
+ "productos": [
+  {
+   "n": "Placard de 1,50 m",
+   "c": "Placares completos",
+   "d": "1,50 x 1,82 x 0,60 m, dos puertas",
+   "x": "Mide 1,50 m de ancho, 1,82 de alto y 0,60 de profundidad, en melamina de 18 mm. Dos puertas que corren sobre rieles de aluminio, cubos y estante. Todo atornillado, con cajones revestidos, correderas metálicas y barrales ovales de aluminio. ",
+   "f": [
+    "9905ef_8a07274578a54d83b3c42c98a639f17e~mv2.png",
+    "9905ef_450c65b3b6c2470ca49ff927444a55df~mv2.png"
+   ],
+   "col": [
+    "Blanco",
+    "Madera clásica",
+    "Línea Nature",
+    "Línea Hilados",
+    "Línea Nórdica"
+   ]
+  },
+  {
+   "n": "Placard de 1,20 m",
+   "c": "Placares completos",
+   "d": "1,20 x 1,82 x 0,60 m, dos puertas",
+   "x": "Mide 1,20 m de ancho, 1,82 de alto y 0,60 de profundidad. Dos puertas que corren sobre rieles de aluminio, cubos, estante y un estante que se desliza para los zapatos. Todo atornillado, con cajones revestidos, correderas metálicas y barrales ovales de aluminio. ",
+   "f": [
+    "9905ef_69225d63da694539b6771ae0f413b373~mv2.png",
+    "9905ef_93ecba24373442f28c8c393fa76ca8a8~mv2.png"
+   ],
+   "col": [
+    "Blanco",
+    "Madera clásica",
+    "Línea Nature",
+    "Línea Hilados",
+    "Línea Nórdica"
+   ]
+  },
+  {
+   "n": "Placard de 1 m",
+   "c": "Placares completos",
+   "d": "1,00 x 1,82 x 0,55 m, dos puertas",
+   "x": "Mide 1 m de ancho, 1,82 de alto y 0,55 de profundidad. Dos puertas que corren sobre rieles de aluminio, estantes, cajones revestidos con correderas metálicas y barral oval de aluminio.",
+   "f": [
+    "9905ef_0c1503bea2294fb49cd813de847f4064~mv2.png",
+    "9905ef_13fe9918e8e24b0a89fa9477276aa959~mv2.png"
+   ],
+   "col": [
+    "Blanco",
+    "Madera clásica",
+    "Línea Nature",
+    "Línea Hilados",
+    "Línea Nórdica"
+   ]
+  },
+  {
+   "n": "Placard de 1,20 m con baulera",
+   "c": "Placares completos",
+   "d": "Llega a 2,40 m de alto, cuatro puertas",
+   "x": "El placard mide 1,20 m de ancho, 1,82 de alto y 0,60 de profundidad. Con la baulera individual arriba llega a los 2,40 m. Cuatro puertas que corren sobre rieles de aluminio, seis cubos, un estante, dos cajones revestidos y un estante que se desliza para los zapatos.",
+   "f": [
+    "9905ef_2e8be8da6e3b45f3a0aee9bc876e7266~mv2.png",
+    "9905ef_559952ba45e64814804073e518cdf1fe~mv2.png"
+   ],
+   "col": [
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Mesita de luz de 40 cm",
+   "c": "Mesitas de luz",
+   "d": "40 x 60 x 36 cm",
+   "x": "Mide 40 cm de ancho, 60 de alto y 36 de profundidad. Totalmente atornillada, con cajones revestidos y correderas metálicas. Hay diferentes diseños.",
+   "f": [
+    "9905ef_756334c5a9c44cf9b8792fb20b36be38~mv2.png",
+    "9905ef_3ffc19bcf61c46cba10a34c568f60758~mv2.png"
+   ],
+   "col": [
+    "Blanco",
+    "Madera clásica",
+    "Línea Nature",
+    "Línea Hilados",
+    "Línea Nórdica"
+   ]
+  },
+  {
+   "n": "Mesita de luz de 25 cm",
+   "c": "Mesitas de luz",
+   "d": "25 x 60 x 30 cm",
+   "x": "Para lugares angostos: mide 25 cm de ancho, 60 de alto y 30 de profundidad. Cajón revestido con correderas metálicas.",
+   "f": [
+    "9905ef_54aca23e9784450bbac989fbcdb28b2b~mv2.png",
+    "9905ef_e0ab61f97f2d49a0b4ddd1e34a6f6a47~mv2.png"
+   ],
+   "col": [
+    "Blanco",
+    "Madera clásica",
+    "Línea Nature",
+    "Línea Hilados",
+    "Línea Nórdica"
+   ]
+  },
+  {
+   "n": "Torre para interior de placard",
+   "c": "Torres para interior",
+   "d": "0,62 x 1,80 x 0,45 m",
+   "x": "Un módulo para armar el interior del placard que ya tenés. Mide 0,62 m de ancho, 1,80 de alto y 0,45 de profundidad, en melamina de 18 mm color blanco. También se hace a medida.",
+   "f": [
+    "9905ef_b08ad96905064e84936bb9941063897a~mv2.png",
+    "9905ef_40366396161b457b9a26019d4124825f~mv2.png"
+   ],
+   "col": [
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Placard esquinero",
+   "c": "Trabajos a medida",
+   "d": "Dos cuerpos en L",
+   "x": "Dos cuerpos que se encuentran en el rincón, con cubos, barrales y cajones. Lo hicimos a medida: contanos cuánto mide tu lugar y te pasamos el presupuesto.",
+   "f": [
+    "9905ef_dedff47d19d447f89aaa49b72ad10f60~mv2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Madera clásica",
+    "Línea Nature",
+    "Línea Hilados",
+    "Línea Nórdica"
+   ]
+  },
+  {
+   "n": "Placard con puertas símil madera",
+   "c": "Trabajos a medida",
+   "d": "Puertas corredizas y torre con cajones",
+   "x": "Puertas corredizas símil madera, con cubos, barrales y cajones adentro. Lo hicimos a medida: contanos cuánto mide tu lugar y te pasamos el presupuesto.",
+   "f": [
+    "9905ef_d8d870d5b78845239471fc98982d7f9d~mv2_d_2784_3582_s_4_2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Madera clásica",
+    "Línea Nature",
+    "Línea Hilados",
+    "Línea Nórdica"
+   ]
+  },
+  {
+   "n": "Interior de cuatro cuerpos",
+   "c": "Trabajos a medida",
+   "d": "Cubos, barrales y cajoneras",
+   "x": "Un frente completo para guardar la ropa de toda la familia. Lo hicimos a medida: contanos cuánto mide tu lugar y te pasamos el presupuesto.",
+   "f": [
+    "9905ef_8b5a035206e64f1993f4081fb417bc9a~mv2_d_3024_4032_s_4_2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Madera clásica",
+    "Línea Nature",
+    "Línea Hilados",
+    "Línea Nórdica"
+   ]
+  },
+  {
+   "n": "Placard abierto",
+   "c": "Trabajos a medida",
+   "d": "Sin puertas, con todo a mano",
+   "x": "Estantes, barral en el centro y lugar para el calzado abajo. Lo hicimos a medida: contanos cuánto mide tu lugar y te pasamos el presupuesto.",
+   "f": [
+    "9905ef_99af8d6862df4d3999e03e7bdacc12fa~mv2_d_3024_4032_s_4_2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Madera clásica",
+    "Línea Nature",
+    "Línea Hilados",
+    "Línea Nórdica"
+   ]
+  },
+  {
+   "n": "Placard con cajonera",
+   "c": "Trabajos a medida",
+   "d": "Tres cuerpos en tono claro",
+   "x": "Un cuerpo para colgar largo, otro con doble barral y cajones a la altura de la mano. Lo hicimos a medida: contanos cuánto mide tu lugar y te pasamos el presupuesto.",
+   "f": [
+    "9905ef_5a226bb073264237a3d490c09eb24d02~mv2_d_3024_4032_s_4_2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Madera clásica",
+    "Línea Nature",
+    "Línea Hilados",
+    "Línea Nórdica"
+   ]
+  },
+  {
+   "n": "Placard, cajonera y cubos",
+   "c": "Trabajos a medida",
+   "d": "Divide y guarda",
+   "x": "Un placard, una cajonera y cubos a la vista, en un solo mueble. Lo hicimos a medida: contanos cuánto mide tu lugar y te pasamos el presupuesto.",
+   "f": [
+    "9905ef_0fea2138d82445ecbf7587fedb3848a1~mv2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Madera clásica",
+    "Línea Nature",
+    "Línea Hilados",
+    "Línea Nórdica"
+   ]
+  },
+  {
+   "n": "Placard ancho con cajoneras",
+   "c": "Trabajos a medida",
+   "d": "Dos cuerpos con cajones abajo",
+   "x": "Lugar para colgar, estantes y varios cajones. Lo hicimos a medida: contanos cuánto mide tu lugar y te pasamos el presupuesto.",
+   "f": [
+    "9905ef_226629715f9c452881c6ad7410cdcbac~mv2_d_2742_3486_s_4_2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Madera clásica",
+    "Línea Nature",
+    "Línea Hilados",
+    "Línea Nórdica"
+   ]
+  },
+  {
+   "n": "Interior con puerta corrediza",
+   "c": "Trabajos a medida",
+   "d": "Torre con estantes y cajones",
+   "x": "Torre de estantes y cajones detrás de una puerta corrediza. Lo hicimos a medida: contanos cuánto mide tu lugar y te pasamos el presupuesto.",
+   "f": [
+    "9905ef_f52bbf30790d45b28a1f1d96062b1a66~mv2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Madera clásica",
+    "Línea Nature",
+    "Línea Hilados",
+    "Línea Nórdica"
+   ]
+  }
+ ]
+}

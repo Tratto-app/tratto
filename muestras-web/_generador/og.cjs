@@ -79,7 +79,10 @@ function htmlOGNegocio(n, t) {
   const base = path.join(RAIZ, n.slug);
   const html = fs.readFileSync(path.join(base, 'index.html'), 'utf8');
   const hero = [...html.match(/<section class="hero [\s\S]*?<\/section>/)[0].matchAll(/ src="(img\/[^"]+)"/g)].map((m) => m[1]);
-  const cual = n.heroe === 'trio' ? 1 : 0;
+  const cual = n.heroe === 'trio' || n.heroe === 'cuelga' ? 1 : 0;
+  const entera = ['corredizo', 'elegir', 'respaldo'].includes(n.heroe); // un mueble recortado: se ve completo
+  const fondo = n.heroe === 'elegir' ? n.variantes[0].fondo : n.heroe === 'respaldo' ? n.variantes[0].pared : t.bg2;
+  const telas = n.heroe === 'pliegues' ? hero.map((f, i) => `<i style="flex:${i === (n.abre || 0) ? 4 : 1};background-image:url('file://${base}/${f}')"></i>`).join('') : '';
   const archivo = (f) => (typeof f === 'string' ? f : f.f);
   const prods = JSON.parse(fs.readFileSync(path.join(base, 'productos.json'), 'utf8'));
   const chicas = prods.filter((p, i) => p.fotos.length && archivo(n.productos[i].f[0]) !== archivo(n.hero[cual])).slice(0, 4).map((p) => p.fotos[0].src);
@@ -92,7 +95,8 @@ function htmlOGNegocio(n, t) {
 *{box-sizing:border-box;margin:0}
 body{width:1200px;height:630px;overflow:hidden;background:${t.bg};font-family:${t.ft};color:${t.ink}}
 .og{display:grid;grid-template-columns:500px 1fr;height:630px}
-.foto{background:url('file://${base}/${hero[cual]}') ${(typeof n.hero[cual] === 'object' && n.hero[cual].pos) || 'center'}/cover}
+.foto{display:flex;flex-direction:column;background-blend-mode:${n.heroe === 'elegir' ? 'multiply' : 'normal'};background:${entera ? fondo : ''} url('file://${base}/${hero[cual]}') ${entera ? 'center/84% no-repeat' : ((typeof n.hero[cual] === 'object' && n.hero[cual].pos) || 'center') + '/cover'}}
+.foto i{background-size:100% 100%;box-shadow:inset 0 9px 9px -5px rgba(0,0,0,.5)}
 .tx{padding:54px 56px 52px;display:flex;flex-direction:column;min-width:0}
 .ojal{font-weight:700;font-size:23px;color:${t.acc_text}}
 .marca{display:flex;align-items:center;gap:22px;margin-top:22px;min-width:0}
@@ -102,7 +106,7 @@ body{width:1200px;height:630px;overflow:hidden;background:${t.bg};font-family:${
 .prods{display:flex;gap:14px;margin-top:auto}
 .prods div{width:136px;height:136px;background:center/cover;border-radius:12px;border:1px solid ${t.line}}
 .pill{margin-top:26px;align-self:flex-start;background:${t.acc};color:${t.acc_ink};font-weight:700;font-size:24px;padding:16px 28px;border-radius:${t.rbtn}}
-</style></head><body><div class="og"><div class="foto"></div><div class="tx">
+</style></head><body><div class="og"><div class="foto">${telas}</div><div class="tx">
 <div class="ojal">${esc(n.rubro)}</div>
 <div class="marca">${logo ? `<img src="file://${base}/${logo}">` : ''}${conNombre ? `<div class="grande">${esc(n.marca || n.nombre)}</div>` : ''}</div>
 <div class="tit">${esc(n.titular)}</div>

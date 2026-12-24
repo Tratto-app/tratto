@@ -1,0 +1,495 @@
+[
+ {
+  "id": "morley-viscosa-baston-ancho",
+  "nombre": "Morley viscosa bastón ancho",
+  "detalle": "14 colores en la foto",
+  "descripcion": "Tejido de punto acanalado, de bastón ancho. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Jersey, morley y vaplex",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Gris oscuro",
+   "Gris claro",
+   "Negro",
+   "Lila",
+   "Rosa viejo",
+   "Verde militar",
+   "Arena",
+   "Mostaza",
+   "Marrón",
+   "Amarillo",
+   "Rosa",
+   "Blanco",
+   "Rojo",
+   "Tostado"
+  ],
+  "fotos": [
+   {
+    "src": "img/6fa4b4b241.webp",
+    "w": 629,
+    "h": 706,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "jersey-24-1-peinado",
+  "nombre": "Jersey 24/1 peinado",
+  "detalle": "Rinde 3,30",
+  "descripcion": "Jersey de algodón peinado, título 24/1. Rinde 3,30. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Jersey, morley y vaplex",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/1b961cb4f4.webp",
+    "w": 578,
+    "h": 725,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "jersey-30-1-peinado",
+  "nombre": "Jersey 30/1 peinado",
+  "detalle": "Rinde 3,90",
+  "descripcion": "Jersey de algodón peinado, título 30/1. Rinde 3,90. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Jersey, morley y vaplex",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/78f6b0252a.webp",
+    "w": 610,
+    "h": 759,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "vaplex-con-lycra",
+  "nombre": "Vaplex con lycra",
+  "detalle": "Jaspeado, 6 colores en la foto",
+  "descripcion": "Tejido jaspeado con lycra. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Jersey, morley y vaplex",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro y blanco",
+   "Gris",
+   "Blanco y negro",
+   "Turquesa",
+   "Violeta"
+  ],
+  "fotos": [
+   {
+    "src": "img/4acca27d1c.webp",
+    "w": 700,
+    "h": 809,
+    "cubre": 1
+   },
+   {
+    "src": "img/c4eb969e89.webp",
+    "w": 625,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "spun",
+  "nombre": "Spun",
+  "detalle": "6 colores en la foto",
+  "descripcion": "Tejido de punto liviano. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Jersey, morley y vaplex",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Celeste",
+   "Salmón",
+   "Blanco",
+   "Negro",
+   "Crudo",
+   "Rosa"
+  ],
+  "fotos": [
+   {
+    "src": "img/e6ed703572.webp",
+    "w": 700,
+    "h": 569,
+    "cubre": 1
+   },
+   {
+    "src": "img/afe1c39729.webp",
+    "w": 700,
+    "h": 364,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "rustico-premium-sublimable",
+  "nombre": "Rústico premium sublimable",
+  "detalle": "10 colores en la foto",
+  "descripcion": "Rústico apto para sublimar. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Rústicos y frizas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Amarillo",
+   "Rosa",
+   "Camel",
+   "Gris",
+   "Naranja",
+   "Verde agua",
+   "Rojo",
+   "Verde militar",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/dfce36519a.webp",
+    "w": 655,
+    "h": 499,
+    "cubre": 1
+   },
+   {
+    "src": "img/ead471e010.webp",
+    "w": 690,
+    "h": 861,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "rustico-sublimable-importado",
+  "nombre": "Rústico sublimable importado",
+  "detalle": "10 colores en la foto",
+  "descripcion": "Rústico importado, apto para sublimar. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Rústicos y frizas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Amarillo",
+   "Rosa",
+   "Camel",
+   "Gris",
+   "Naranja",
+   "Verde agua",
+   "Rojo",
+   "Verde militar",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/1351a112db.webp",
+    "w": 487,
+    "h": 394,
+    "cubre": 1
+   },
+   {
+    "src": "img/b5bc9c6ec5.webp",
+    "w": 512,
+    "h": 668,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "rustico-peinado-liviano",
+  "nombre": "Rústico peinado liviano",
+  "detalle": "9 colores en la foto",
+  "descripcion": "Rústico peinado de poco peso. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Rústicos y frizas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Crudo",
+   "Amarillo",
+   "Rosa",
+   "Verde agua",
+   "Lila",
+   "Rojo",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/9648103277.webp",
+    "w": 700,
+    "h": 761,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "friza-premium-sublimable",
+  "nombre": "Friza premium sublimable",
+  "detalle": "Rinde 1,85 · Ancho 0,90 m",
+  "descripcion": "Friza apta para sublimar. Rinde 1,85 y tiene 0,90 m de ancho. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Rústicos y frizas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/50033a001b.webp",
+    "w": 571,
+    "h": 715,
+    "cubre": 1
+   },
+   {
+    "src": "img/83bab5b958.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "friza-invisible-peinada",
+  "nombre": "Friza invisible peinada",
+  "detalle": "Rinde 1,75",
+  "descripcion": "Friza invisible peinada. Rinde 1,75. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Rústicos y frizas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/973e02a9b7.webp",
+    "w": 700,
+    "h": 871,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "microfibra-termica-con-lycra",
+  "nombre": "Microfibra térmica con lycra",
+  "detalle": "Rinde 2,50 · Ancho 1,50 m",
+  "descripcion": "Microfibra térmica con lycra. Rinde 2,50 y tiene 1,50 m de ancho. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Telas de abrigo",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ba19114c5f.webp",
+    "w": 700,
+    "h": 870,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "corderito-bifaz",
+  "nombre": "Corderito bifaz",
+  "detalle": "14 colores en la foto",
+  "descripcion": "Corderito de los dos lados, suave y de mucho abrigo. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Telas de abrigo",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/e57f9aeafb.webp",
+    "w": 700,
+    "h": 492,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "jersey-con-piel-al-tono",
+  "nombre": "Jersey con piel al tono",
+  "detalle": "10 colores en la foto",
+  "descripcion": "Jersey por fuera y piel del mismo tono por dentro. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Telas de abrigo",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Gris melange",
+   "Marino",
+   "Militar",
+   "Bordó",
+   "Camel",
+   "Coral",
+   "Rojo"
+  ],
+  "fotos": [
+   {
+    "src": "img/8cd909ee3c.webp",
+    "w": 700,
+    "h": 696,
+    "cubre": 1
+   },
+   {
+    "src": "img/979d7b1eab.webp",
+    "w": 700,
+    "h": 609,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "morley-lanilla",
+  "nombre": "Morley lanilla",
+  "detalle": "Muchos colores en la foto",
+  "descripcion": "Morley de lanilla, para prendas de media estación e invierno. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Telas de abrigo",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/a0b1184e75.webp",
+    "w": 476,
+    "h": 582,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "lanilla-jaspeada",
+  "nombre": "Lanilla jaspeada",
+  "detalle": "Muchos colores en la foto",
+  "descripcion": "Lanilla con jaspeado fino. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Telas de abrigo",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/8b63c80685.webp",
+    "w": 700,
+    "h": 814,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bengalina-lisa",
+  "nombre": "Bengalina lisa",
+  "detalle": "10 colores en la foto",
+  "descripcion": "Bengalina lisa. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Bengalina y fibranas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Blanco",
+   "Beige",
+   "Rosa",
+   "Azul marino",
+   "Rojo",
+   "Rojo oscuro",
+   "Verde militar",
+   "Gris",
+   "Camel"
+  ],
+  "fotos": [
+   {
+    "src": "img/57f7a8879d.webp",
+    "w": 700,
+    "h": 937,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "fibrana-poplin-estampada",
+  "nombre": "Fibrana poplin estampada",
+  "detalle": "Hojas y flores",
+  "descripcion": "Tela plana, liviana y con caída. En la foto, estampado de hojas y flores. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Bengalina y fibranas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ef47164db2.webp",
+    "w": 700,
+    "h": 807,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "fibrana-rayon-estampada",
+  "nombre": "Fibrana rayón estampada",
+  "detalle": "Hojas grandes",
+  "descripcion": "Tela plana, liviana y con caída. En la foto, estampado de hojas grandes. Se vende por rollo cerrado. Preguntanos por colores, precio y disponibilidad.",
+  "categoria": "Bengalina y fibranas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f6ca24f3dd.webp",
+    "w": 700,
+    "h": 771,
+    "cubre": 1
+   }
+  ]
+ }
+]

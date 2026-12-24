@@ -1,0 +1,790 @@
+{
+ "slug": "la-clorinda",
+ "nombre": "La Clorinda Iluminación",
+ "marca": "La Clorinda",
+ "rubro": "Fábrica de lámparas artesanales",
+ "zona": "Sudamérica 1632, Santos Lugares",
+ "wa": "5491131238705",
+ "fuente": "https://laclorinda.wixsite.com/iluminacion",
+ "leido": "2026-12-24",
+ "tema": "farol",
+ "titulo": "La Clorinda · Lámparas artesanales en Santos Lugares",
+ "descripcion": "Fábrica familiar de lámparas y apliques de madera y hierro. Más de 10 años, por mayor y menor, con envíos a todo el país. Sudamérica 1632, Santos Lugares.",
+ "logo": {
+  "f": "dd0990_d02897defa0b43b9b31ea7946e173d3a~mv2.png",
+  "alto": 62
+ },
+ "icono": "logo",
+ "heroe": "cuelga",
+ "hero": [
+  {
+   "f": "dd0990_8ce14f909c1841339ea253c7d4fce3ae~mv2.jpg",
+   "pos": "center bottom"
+  },
+  {
+   "f": "dd0990_479481203b084be29599799bc1c9302e~mv2.jpg",
+   "pos": "center 90%"
+  },
+  {
+   "f": "dd0990_a966b0f730314fe5ada8d3e7e433f487~mv2.jpg",
+   "pos": "center bottom"
+  }
+ ],
+ "hero_alt": "Lámpara colgante con tulipa acanalada de La Clorinda",
+ "lugar": "Sudamérica 1632, Santos Lugares",
+ "titular": "Madera, hierro y luz",
+ "bajada": "Somos una familia que fabrica lámparas artesanales hace más de 10 años. Vendemos por mayor y menor, con envíos a todo el país.",
+ "boton": "Pedir precio",
+ "boton2": "Ver las lámparas",
+ "modo": "consulta",
+ "medida": 1,
+ "opcion": "Tulipa",
+ "unidad": [
+  "modelo",
+  "modelos"
+ ],
+ "datos": [
+  [
+   "fabrica",
+   "Somos fabricantes",
+   "Más de 10 años de trabajo artesanal"
+  ],
+  [
+   "etiqueta",
+   "Por mayor y menor",
+   "Para tu casa o para tu negocio"
+  ],
+  [
+   "camion",
+   "Envíos a todo el país",
+   "Coordinamos por WhatsApp"
+  ],
+  [
+   "reloj",
+   "Lunes a sábados de 9 a 20",
+   "Sudamérica 1632"
+  ]
+ ],
+ "cats_titulo": "Qué lámpara buscás",
+ "cats": [
+  [
+   "Colgantes de madera",
+   {
+    "f": "dd0990_f9be98d39ed74773a1b021612e724e4f~mv2.jpg",
+    "pos": "center 60%"
+   }
+  ],
+  [
+   "Colgantes de hierro",
+   {
+    "f": "dd0990_893da818f8e74776b934fbbedc62b1c3~mv2.jpg",
+    "pos": "center 40%"
+   }
+  ],
+  [
+   "De pared",
+   {
+    "f": "dd0990_1a2815636ee147249267160b1ead1e76~mv2.jpg",
+    "pos": "center"
+   }
+  ],
+  [
+   "Con pantalla de tela",
+   {
+    "f": "dd0990_513dcef7fe6345e0a628beb709eb30e8~mv2.jpg",
+    "pos": "center 65%"
+   }
+  ],
+  [
+   "Tulipas y cuadros",
+   {
+    "f": "dd0990_e748cdc64918475eae129cdc05833d9e~mv2.jpg",
+    "pos": "center"
+   }
+  ]
+ ],
+ "productos_titulo": "Todos los modelos",
+ "productos_texto": "Cada lámpara tiene su número. Sumá a tu consulta las que te gustan, con la tulipa que preferís, y te pasamos el precio.",
+ "cols": 4,
+ "ar": "6/5",
+ "bandas": [
+  {
+   "f": {
+    "f": "dd0990_81171fb7d1ac4be9aa7c92ad57b92479~mv2.jpg",
+    "pos": "center 55%"
+   },
+   "alt": "Tulipa acanalada transparente",
+   "clara": 1,
+   "titulo": "La tulipa la elegís vos",
+   "texto": "La misma lámpara cambia mucho con otra tulipa. Tenemos gran variedad, también para reponer la que se te rompió.",
+   "lista": [
+    "Acanaladas, blancas o transparentes",
+    "Campana blanca, satinada o veteada",
+    "Pantallas de tela"
+   ],
+   "boton": "Consultar por tulipas",
+   "wa_texto": "Hola! Vi la página de La Clorinda y quiero consultar por las tulipas."
+  },
+  {
+   "f": {
+    "f": "dd0990_b60e22e574424bd5a6e8c713aa04f2cb~mv2.jpg",
+    "pos": "center 60%"
+   },
+   "alt": "Lámpara de madera de seis luces sobre una pared de ladrillo",
+   "der": 1,
+   "titulo": "Para tu casa o para tu negocio",
+   "texto": "Vendemos por mayor y menor. Si tenés un local, un restaurante o revendés iluminación, contanos cuántas necesitás.",
+   "lista": [
+    "Diseños propios",
+    "Venta por mayor y menor",
+    "Envíos a todo el país"
+   ],
+   "boton": "Consultar por mayor",
+   "wa_texto": "Hola! Vi la página de La Clorinda y quiero consultar por compras por mayor."
+  }
+ ],
+ "nosotros": {
+  "f": {
+   "f": "dd0990_1a53c1626dd4419fb9193999c7f85d75~mv2.jpeg",
+   "pos": "center 40%"
+  },
+  "alt": "Araña de hierro y apliques de madera en el local de La Clorinda",
+  "titulo": "Una empresa familiar de Santos Lugares",
+  "texto": [
+   "Hace más de 10 años que nos dedicamos a la fabricación artesanal y la venta de artículos para iluminación.",
+   "Hacemos lámparas y apliques, colgantes y de pared, con diseños únicos y exclusivos."
+  ],
+  "cifras": [
+   [
+    "+10",
+    "años fabricando lámparas"
+   ],
+   [
+    "32",
+    "modelos para elegir"
+   ],
+   [
+    "6",
+    "días de atención por semana"
+   ]
+  ]
+ },
+ "pasos_titulo": "Cómo pedir",
+ "pasos": [
+  [
+   "Anotá el número",
+   "Cada modelo tiene su código. Sumá a tu consulta los que te gustan."
+  ],
+  [
+   "Elegí la tulipa",
+   "Te mostramos las que tenemos y te pasamos el precio por WhatsApp."
+  ],
+  [
+   "Retirás o te la enviamos",
+   "Pasás por Santos Lugares o coordinamos el envío a cualquier punto del país."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Venden por mayor?",
+   "Sí, por mayor y menor. Contanos qué modelos y cuántas unidades necesitás y te pasamos el precio."
+  ],
+  [
+   "¿Hacen envíos?",
+   "Sí, a todo el país. El envío se coordina por WhatsApp."
+  ],
+  [
+   "¿Las lámparas las fabrican ustedes?",
+   "Sí. Somos fabricantes: hacemos lámparas y apliques artesanales, con diseños propios."
+  ],
+  [
+   "¿Puedo elegir la tulipa?",
+   "Sí. Hay acanaladas y campana, en blanco, transparente, satinado y veteado. También hacemos modelos con pantalla de tela."
+  ],
+  [
+   "¿Cuándo puedo pasar?",
+   "De lunes a sábados de 9 a 20, en Sudamérica 1632, Santos Lugares."
+  ]
+ ],
+ "donde": {
+  "titulo": "Vení a verlas colgadas",
+  "dir": "Sudamérica 1632, Santos Lugares, Buenos Aires",
+  "info": [
+   [
+    "reloj",
+    "Lunes a sábados de 9 a 20",
+    "Te esperamos en el local"
+   ],
+   [
+    "wa",
+    "11 3123-8705",
+    "WhatsApp"
+   ],
+   [
+    "mail",
+    "laclorindailuminacion@hotmail.com",
+    "Mandanos fotos o medidas por mail"
+   ]
+  ],
+  "mapa": "Sudamérica 1632, Santos Lugares, Provincia de Buenos Aires"
+ },
+ "redes": {
+  "ig": "iluminacionclorinda",
+  "fb": "clorinda2017"
+ },
+ "cierre": {
+  "f": {
+   "f": "dd0990_bc86d5acc71c4a92a03b5a15458ad12e~mv2.jpg",
+   "pos": "center 60%"
+  },
+  "titulo": "¿Qué lámpara te gustó?",
+  "texto": "Pasanos el número del modelo y te contestamos con el precio.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Sudamérica 1632, Santos Lugares · Fábrica de lámparas artesanales",
+ "orden": [
+  "datos",
+  "cats",
+  "productos",
+  "banda0",
+  "nosotros",
+  "banda1",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "nosotros",
+  "preguntas",
+  "donde"
+ ],
+ "pide": "¿Qué tulipa querés?",
+ "ejemplo": "Ej.: acanalada blanca, para el comedor",
+ "productos": [
+  {
+   "n": "Colgante LC 9",
+   "c": "Colgantes de madera",
+   "d": "Tres luces, madera y cadena",
+   "x": "Fabricación artesanal en madera. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    "dd0990_bce0dcc2a0704fe49cdede43a27dd957~mv2.jpg",
+    "dd0990_5983b7ef34594045b8d8060283f9e184~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 5",
+   "c": "Colgantes de madera",
+   "d": "Una luz, madera y herrajes curvos",
+   "x": "Fabricación artesanal en madera, con herrajes curvos. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    "dd0990_b8aa99172ea2475aa72717db09e793f3~mv2.jpg",
+    "dd0990_479481203b084be29599799bc1c9302e~mv2.jpg",
+    "dd0990_7808793530b0495eac5e90c6005c68fa~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 13",
+   "c": "Colgantes de madera",
+   "d": "Cuatro luces en cruz, con herrajes",
+   "x": "Fabricación artesanal en madera. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    "dd0990_041906ea38264453a8a8c9539e08cdbb~mv2.jpg",
+    "dd0990_33c047f1e56e46f9bb5486e7f947f91f~mv2.jpg",
+    "dd0990_6b9451cf126c4630ad03e1a2dc52330e~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 8",
+   "c": "Colgantes de madera",
+   "d": "Dos luces, madera y herrajes curvos",
+   "x": "Fabricación artesanal en madera, con herrajes curvos. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    "dd0990_0594512351e748af88a459b9017fb3d4~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 25",
+   "c": "Colgantes de madera",
+   "d": "Seis luces, tres travesaños",
+   "x": "Fabricación artesanal en madera. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    "dd0990_b60e22e574424bd5a6e8c713aa04f2cb~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 12",
+   "c": "Colgantes de madera",
+   "d": "Cuatro luces en cruz, madera y cadena",
+   "x": "Fabricación artesanal en madera. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    "dd0990_28a1f60a9cb4421d86ce0177200a6b6a~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 14",
+   "c": "Colgantes de madera",
+   "d": "Cuatro luces en cruz, madera y cadena",
+   "x": "Fabricación artesanal en madera. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    "dd0990_f9be98d39ed74773a1b021612e724e4f~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 10",
+   "c": "Colgantes de madera",
+   "d": "Tres luces, madera y herrajes curvos",
+   "x": "Fabricación artesanal en madera, con herrajes curvos. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    "dd0990_4f58a7c1f41847a2b3cfa93285553a98~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 7",
+   "c": "Colgantes de madera",
+   "d": "Dos luces, madera y cadena",
+   "x": "Fabricación artesanal en madera. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    "dd0990_4ad92419a18844f9aeaf3f70cbbb17db~mv2.jpg",
+    "dd0990_bd50cd9fe2e945e2868d557ce96c3360~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 6",
+   "c": "Colgantes de madera",
+   "d": "Dos luces, madera y cadena",
+   "x": "Fabricación artesanal en madera. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    "dd0990_667ecd0ac8454115a13763b18261f63a~mv2.jpg",
+    "dd0990_b186e1c150c34d128d00691f1889df6d~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 24",
+   "c": "Colgantes de madera",
+   "d": "Dos luces, madera corta",
+   "x": "Fabricación artesanal en madera. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    "dd0990_4eec4cbcad4a4d2a9ffa9f0aef909e5f~mv2.jpg",
+    "dd0990_99232a73f8094087bb3021eea6158c5f~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 4",
+   "c": "Colgantes de madera",
+   "d": "Una luz, madera y cadena",
+   "x": "Fabricación artesanal en madera. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    {
+     "f": "dd0990_c2919bbc9dbf4df2af20071d64ff2fd5~mv2.jpg",
+     "foco": 80
+    },
+    "dd0990_3981e61fb2d04010b44edd9b4a4a0830~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 23",
+   "c": "Colgantes de madera",
+   "d": "Una luz, cruz chica de madera",
+   "x": "Fabricación artesanal en madera. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    {
+     "f": "dd0990_e4782d3d28e24998ad7d100492baa353~mv2.jpg",
+     "foco": 100
+    }
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Araña LC 21",
+   "c": "Colgantes de hierro",
+   "d": "Cuatro luces",
+   "x": "Fabricación artesanal en hierro. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    {
+     "f": "dd0990_39cf934e73e64dfdb75c46d8be208e2f~mv2.jpg",
+     "foco": 52
+    }
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 20",
+   "c": "Colgantes de hierro",
+   "d": "Tres luces",
+   "x": "Fabricación artesanal en hierro. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    "dd0990_78044e309de5438dadcdeaa56f392dfd~mv2.jpg",
+    "dd0990_893da818f8e74776b934fbbedc62b1c3~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 19",
+   "c": "Colgantes de hierro",
+   "d": "Dos luces",
+   "x": "Fabricación artesanal en hierro. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    "dd0990_0708fb3eba6246b9ae7c87b9d96ebdf3~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 18",
+   "c": "Colgantes de hierro",
+   "d": "Dos luces",
+   "x": "Fabricación artesanal en hierro. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    {
+     "f": "dd0990_a92099b92c25460097ba22fd5f404f11~mv2.jpg",
+     "r": [
+      0,
+      0,
+      90,
+      100
+     ]
+    },
+    "dd0990_a92099b92c25460097ba22fd5f404f11~mv2.jpg",
+    "dd0990_bc86d5acc71c4a92a03b5a15458ad12e~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 17",
+   "c": "Colgantes de hierro",
+   "d": "Una luz",
+   "x": "Fabricación artesanal en hierro. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    {
+     "f": "dd0990_0bc23c32a08c49e8b4297e7398502a80~mv2.jpg",
+     "foco": 88
+    }
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Colgante LC 22",
+   "c": "Colgantes de hierro",
+   "d": "Una luz, con cadena",
+   "x": "Un colgante de cadena y florón. Con cada tulipa parece otra lámpara. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    {
+     "f": "dd0990_a966b0f730314fe5ada8d3e7e433f487~mv2.jpg",
+     "foco": 95
+    },
+    "dd0990_8ce14f909c1841339ea253c7d4fce3ae~mv2.jpg",
+    "dd0990_8e17c0ca8122481682d4c317420793f6~mv2.jpg",
+    "dd0990_57823474183f4b14ad19639d28ffa2f6~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Aplique LC 2",
+   "c": "De pared",
+   "d": "Dos luces, base de madera",
+   "x": "Fabricación artesanal en madera. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    "dd0990_fedd007c76324ac2b265e057a8c7d3b3~mv2.jpg",
+    "dd0990_1a2815636ee147249267160b1ead1e76~mv2.jpg",
+    "dd0990_c5e4a50070a740bf99c1a2dbeaa606a8~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Aplique LC 1",
+   "c": "De pared",
+   "d": "Una luz, base de madera",
+   "x": "Fabricación artesanal en madera. Elegís la tulipa. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    {
+     "f": "dd0990_47e11465353c4e558b80c5e4da083cad~mv2.jpg",
+     "foco": 58
+    },
+    "dd0990_8d47af24d4c04a6386fd3ffd2817c2d2~mv2.jpg",
+    "dd0990_71fa6778c7664f42a4bc93672801f7b3~mv2.jpg",
+    "dd0990_0611cbfd2661468aad94d38d39c0df90~mv2.jpg",
+    "dd0990_56af1474c86144b58efb5fe453b59e71~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada"
+   ]
+  },
+  {
+   "n": "Aplique LC 30",
+   "c": "De pared",
+   "d": "Pantalla de tela, base horizontal",
+   "x": "Fabricación artesanal, con pantalla de tela. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    {
+     "f": "dd0990_d94e401d5ca74f74bbe0dd1852f6a6cc~mv2.jpeg",
+     "foco": 26
+    }
+   ]
+  },
+  {
+   "n": "Aplique LC 31",
+   "c": "De pared",
+   "d": "Pantalla de tela, base vertical",
+   "x": "Fabricación artesanal, con pantalla de tela. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    {
+     "f": "dd0990_2d8dd20d16ee4c71bda7b902a8cb1309~mv2.jpeg",
+     "foco": 46
+    }
+   ]
+  },
+  {
+   "n": "Colgante LC 32",
+   "c": "Con pantalla de tela",
+   "d": "Pantalla estampada en blanco y negro",
+   "x": "Fabricación artesanal, con pantalla de tela. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    {
+     "f": "dd0990_777c1ad415e04fc9b941c470dd113c18~mv2.jpg",
+     "foco": 90
+    },
+    "dd0990_513dcef7fe6345e0a628beb709eb30e8~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Colgante LC 33",
+   "c": "Con pantalla de tela",
+   "d": "Pantalla de tela rústica",
+   "x": "Fabricación artesanal, con pantalla de tela. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    {
+     "f": "dd0990_6fc253a0b03d4814aea222e3fa1e055f~mv2.jpg",
+     "foco": 60
+    },
+    "dd0990_513dcef7fe6345e0a628beb709eb30e8~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Colgante LC 34",
+   "c": "Con pantalla de tela",
+   "d": "Pantalla blanca",
+   "x": "Fabricación artesanal, con pantalla de tela. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    {
+     "f": "dd0990_199e4fbe6ee34834b24813f057a5e228~mv2.jpg",
+     "foco": 62
+    },
+    "dd0990_513dcef7fe6345e0a628beb709eb30e8~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Araña LC 39",
+   "c": "Con pantalla de tela",
+   "d": "Hierro, cuatro pantallas",
+   "x": "Fabricación artesanal, con pantalla de tela. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    {
+     "f": "dd0990_1a53c1626dd4419fb9193999c7f85d75~mv2.jpeg",
+     "foco": 12
+    }
+   ]
+  },
+  {
+   "n": "Colgante LC 38",
+   "c": "Con pantalla de tela",
+   "d": "Madera, dos pantallas",
+   "x": "Fabricación artesanal, con pantalla de tela. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    {
+     "f": "dd0990_a83ac41258a743afa99b4105e9417f55~mv2.jpeg",
+     "foco": 62
+    }
+   ]
+  },
+  {
+   "n": "Colgante LC 35",
+   "c": "Con pantalla de tela",
+   "d": "Cruz de madera y pantalla cónica",
+   "x": "Fabricación artesanal, con pantalla de tela. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    {
+     "f": "dd0990_167ed0ef1a4e493195364050f5489c53~mv2.jpeg",
+     "foco": 14
+    }
+   ]
+  },
+  {
+   "n": "Tulipas sueltas",
+   "c": "Tulipas y cuadros",
+   "d": "Acanaladas y campana",
+   "x": "Tenemos gran variedad de tulipas para cambiar la que se rompió o renovar una lámpara. Mandanos una foto de la tuya y te decimos cuál va.",
+   "f": [
+    "dd0990_e748cdc64918475eae129cdc05833d9e~mv2.jpg",
+    "dd0990_c48ee23b5a9246fbb67db8639e829f60~mv2.jpg",
+    "dd0990_81171fb7d1ac4be9aa7c92ad57b92479~mv2.jpg",
+    "dd0990_b439ffb79bc046fe9f21dbc1963ed5bf~mv2.jpg",
+    "dd0990_6b9c15d6b6e5480aa83472cb7891b6b7~mv2.jpg",
+    "dd0990_3844eeb4a49b43a6b5f339e29c3392ac~mv2.jpg",
+    "dd0990_fe26c428d4f647e9a63e0526ac32ba8e~mv2.jpg",
+    "dd0990_467f17cf444e44ebab1325c2f5da11e8~mv2.jpg"
+   ],
+   "col": [
+    "Acanalada blanca",
+    "Acanalada transparente",
+    "Campana blanca",
+    "Campana satinada",
+    "Campana veteada",
+    "Campana celeste"
+   ]
+  },
+  {
+   "n": "Cuadro 4 macetas",
+   "c": "Tulipas y cuadros",
+   "d": "Madera y hierro",
+   "x": "Cuadro de pared para cuatro macetas. Fabricación artesanal. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    "dd0990_227850e02c0f41f49bd75e2ca34faad1~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Cuadro porta maceta",
+   "c": "Tulipas y cuadros",
+   "d": "Hierro, para una maceta",
+   "x": "Cuadro de pared para una maceta, con mariposa. Fabricación artesanal. Pedinos las medidas y el precio por WhatsApp.",
+   "f": [
+    "dd0990_fd68a4a8acc34f6a947ef901deb32cc0~mv2.jpg"
+   ]
+  }
+ ]
+}

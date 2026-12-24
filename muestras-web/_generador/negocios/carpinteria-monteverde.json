@@ -1,0 +1,930 @@
+{
+ "slug": "carpinteria-monteverde",
+ "nombre": "Carpintería Monteverde",
+ "marca": "Monteverde",
+ "rubro": "Fábrica de muebles de pino y a medida",
+ "zona": "Av. Monteverde 7573, Burzaco",
+ "wa": "5491123114461",
+ "fuente": "https://comprasonlinecm.wixsite.com/carpinteria",
+ "leido": "2026-12-24",
+ "tema": "obra",
+ "colores": {
+  "bg": "#FBF9F5",
+  "bg2": "#F1E8D9",
+  "ink": "#1B1A17",
+  "muted": "#5A5448",
+  "line": "#E1D7C4",
+  "acc": "#FFCB05",
+  "acc_ink": "#1B1A17",
+  "acc_text": "#0B52A0",
+  "acc_soft": "#FFF0B3",
+  "dark": "#17191B",
+  "dark_ink": "#F7F4EC",
+  "toldo": "#0F62BE"
+ },
+ "titulo": "Carpintería Monteverde · Muebles de pino en Burzaco",
+ "descripcion": "Sillas, cajoneras, roperos y muebles a medida en pino macizo, a precio de fábrica. Más de 50 años de experiencia familiar. Av. Monteverde 7573, Burzaco.",
+ "logo": {
+  "f": "8016a3_678a2b1654a9439bafb782ede58f8d5d~mv2.png",
+  "alto": 56
+ },
+ "heroe": "vidriera",
+ "hero": [
+  {
+   "f": "8016a3_5ba84fd311614082a7fb268cbf6a8222~mv2.jpg",
+   "r": [
+    18,
+    21.5,
+    80,
+    86
+   ]
+  },
+  {
+   "f": "8016a3_b2e73be528584302996a76f9bb8e863b~mv2.jpg",
+   "pos": "center 60%"
+  },
+  {
+   "f": "8016a3_975e9475394f458883b67a762b1a92ea~mv2.jpg",
+   "r": [
+    20.5,
+    21.5,
+    79.5,
+    86
+   ]
+  },
+  {
+   "f": "8016a3_f430451fccee4489a00b8e315090b316~mv2.jpg",
+   "pos": "center 30%"
+  }
+ ],
+ "hero_alt": "Mesa de pino con sillas cruz de Carpintería Monteverde",
+ "lugar": "Av. Monteverde 7573, Burzaco",
+ "titular": "Muebles de pino a precio de fábrica",
+ "bajada": "Más de 50 años de experiencia familiar. Elegí uno de la tienda o pedilo a tu medida.",
+ "boton": "Pedir presupuesto",
+ "boton2": "Ver muebles y precios",
+ "unidad": [
+  "mueble",
+  "muebles"
+ ],
+ "medida": 1,
+ "datos": [
+  [
+   "fabrica",
+   "Más de 50 años",
+   "De experiencia familiar"
+  ],
+  [
+   "etiqueta",
+   "Precios de fábrica",
+   "Atendida por sus dueños"
+  ],
+  [
+   "regla",
+   "Muebles a medida",
+   "Presupuesto sin compromiso"
+  ],
+  [
+   "pin",
+   "Av. Monteverde 7573",
+   "Burzaco"
+  ]
+ ],
+ "cats_titulo": "Qué mueble buscás",
+ "cats": [
+  [
+   "Sillas y mesas",
+   {
+    "f": "8016a3_17c61be3c92d435dbab3dda2e3786f15~mv2.jpg",
+    "r": [
+     16.5,
+     21.5,
+     83.2,
+     86
+    ],
+    "pos": "center 40%"
+   }
+  ],
+  [
+   "Cajoneras y cómodas",
+   {
+    "f": "8016a3_322f0186b5c74f0ea7eeca06d48a8309~mv2.jpg",
+    "r": [
+     16.5,
+     21.5,
+     83.2,
+     86
+    ],
+    "pos": "center 60%"
+   }
+  ],
+  [
+   "Roperos y placares",
+   {
+    "f": "8016a3_f430451fccee4489a00b8e315090b316~mv2.jpg",
+    "pos": "center 40%"
+   }
+  ],
+  [
+   "Cocina y baño",
+   {
+    "f": "8016a3_2e805065486643b79928847d38514f14~mv2.jpg",
+    "pos": "center 40%"
+   }
+  ],
+  [
+   "Camas",
+   {
+    "f": "8016a3_f232a9cf8cf74a97992ef32c8d820b35~mv2.jpg",
+    "pos": "center 60%"
+   }
+  ],
+  [
+   "Living y estudio",
+   {
+    "f": "8016a3_7c9ad5ea0457433b9ec735ad396894e7~mv2.jpg",
+    "pos": "center 60%"
+   }
+  ]
+ ],
+ "productos_titulo": "Muebles y precios",
+ "productos_texto": "Los de la tienda tienen el precio a la vista. Los que van a medida se cotizan según tu lugar.",
+ "cols": 4,
+ "ar": "7/10",
+ "ajustes": {
+  "aviso": "Los precios pueden cambiar sin previo aviso."
+ },
+ "bandas": [
+  {
+   "f": {
+    "f": "8016a3_7c9ad5ea0457433b9ec735ad396894e7~mv2.jpg",
+    "pos": "52% 60%"
+   },
+   "alt": "Mueble de pino y melamina con cajones abiertos",
+   "clara": 1,
+   "titulo": "Cada hogar es un mundo",
+   "texto": "Por eso hacemos bajomesadas, frentes de cocina, alacenas, camas infantiles y racks a tu medida. También para comercios.",
+   "lista": [
+    "Pino macizo, melamina o los dos juntos",
+    "Materiales y herrajes de primera calidad",
+    "Presupuesto sin compromiso"
+   ],
+   "boton": "Pedir presupuesto",
+   "wa_texto": "Hola! Vi la página de Carpintería Monteverde y quiero un presupuesto para un mueble a medida."
+  }
+ ],
+ "nosotros": {
+  "f": {
+   "f": "8016a3_4a8435a1d757437c80d8fbbbaba5cfd0~mv2.jpg",
+   "pos": "55% center"
+  },
+  "alt": "Frente de Carpintería Monteverde en Burzaco, con su cartel amarillo y toldo azul",
+  "titulo": "Más de 50 años en familia",
+  "texto": [
+   "Fabricamos muebles para casas y comercios. La carpintería está atendida por sus propios dueños.",
+   "Queremos que tengas una buena experiencia y que estés tranquilo. Por eso diseñamos el mueble con vos."
+  ],
+  "cifras": [
+   [
+    "+50",
+    "años de experiencia familiar"
+   ],
+   [
+    "28",
+    "muebles en esta página"
+   ]
+  ]
+ },
+ "pasos_titulo": "Un mueble a tu medida",
+ "pasos": [
+  [
+   "Contanos qué necesitás",
+   "Mandanos una foto del lugar y las medidas por WhatsApp."
+  ],
+  [
+   "Elegí materiales y terminación",
+   "Pino macizo, melamina o los dos juntos."
+  ],
+  [
+   "Recibís la propuesta detallada",
+   "Sin compromiso. Si te cierra, lo fabricamos."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿De qué madera son los muebles?",
+   "Los de la tienda son de pino macizo. A medida también trabajamos con melamina, o combinando las dos cosas."
+  ],
+  [
+   "¿Hacen muebles a medida?",
+   "Sí: bajomesadas, alacenas, placares, camas, racks, escritorios, vanitorys y mostradores para comercios."
+  ],
+  [
+   "¿El presupuesto se paga?",
+   "No. Es sin compromiso: nos contás qué necesitás y te mandamos la propuesta."
+  ],
+  [
+   "¿Las sillas se venden sueltas?",
+   "El precio de la página es por el juego de seis."
+  ],
+  [
+   "¿En qué horario atienden?",
+   "De lunes a viernes de 8 a 13 y de 15 a 18. Los sábados, de 8 a 13 y de 16 a 18."
+  ]
+ ],
+ "donde": {
+  "titulo": "Vení a la carpintería",
+  "dir": "Av. Monteverde 7573, Burzaco, Buenos Aires",
+  "info": [
+   [
+    "reloj",
+    "Lunes a viernes de 8 a 13 y de 15 a 18",
+    "Sábados de 8 a 13 y de 16 a 18"
+   ],
+   [
+    "wa",
+    "11 2311-4461",
+    "WhatsApp"
+   ],
+   [
+    "tel",
+    "011 5083-2098",
+    "Teléfono"
+   ],
+   [
+    "mail",
+    "comprasonlinecm@gmail.com",
+    "Mandanos fotos o medidas por mail"
+   ]
+  ],
+  "mapa": "Avenida Monteverde 7573, Burzaco, Provincia de Buenos Aires"
+ },
+ "redes": {
+  "ig": "carpinteriamonteverde",
+  "fb": "carpinteria.monteverde"
+ },
+ "cierre": {
+  "f": {
+   "f": "8016a3_2e805065486643b79928847d38514f14~mv2.jpg",
+   "pos": "center 40%"
+  },
+  "titulo": "¿Qué mueble te falta?",
+  "texto": "Mandanos la medida o una foto de lo que buscás y te respondemos por WhatsApp.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Av. Monteverde 7573, Burzaco · Muebles de pino y a medida",
+ "orden": [
+  "datos",
+  "cats",
+  "productos",
+  "banda0",
+  "nosotros",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "nosotros",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "pide": "¿Qué medida o terminación?",
+ "ejemplo": "Ej.: 1,20 m de ancho, sin barniz",
+ "productos": [
+  {
+   "n": "Silla cruz (x6)",
+   "c": "Sillas y mesas",
+   "d": "Juego de seis, pino macizo",
+   "x": "Juego de seis sillas de pino macizo. Clásica, resistente y versátil.",
+   "f": [
+    {
+     "f": "8016a3_aef71841cbe24b8d83d637d3fb3205ae~mv2.jpg",
+     "r": [
+      0,
+      12,
+      100,
+      92
+     ]
+    },
+    {
+     "f": "8016a3_5ba84fd311614082a7fb268cbf6a8222~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      83.2,
+      86
+     ]
+    }
+   ],
+   "p": 153600
+  },
+  {
+   "n": "Silla abanico (x6)",
+   "c": "Sillas y mesas",
+   "d": "Juego de seis, pino macizo",
+   "x": "Juego de seis sillas de pino macizo. Respaldo con varillas en abanico.",
+   "f": [
+    {
+     "f": "8016a3_34413d2c08584f6190c43535f14a879e~mv2.jpg",
+     "r": [
+      0,
+      11,
+      100,
+      91.5
+     ]
+    }
+   ],
+   "p": 153600
+  },
+  {
+   "n": "Silla corazón (x6)",
+   "c": "Sillas y mesas",
+   "d": "Juego de seis, pino macizo",
+   "x": "Juego de seis sillas de pino macizo. Respaldo calado con dos corazones.",
+   "f": [
+    {
+     "f": "8016a3_851cb59d7d374891be24ddcd0d26f3ab~mv2.jpg",
+     "r": [
+      0,
+      11,
+      100,
+      90.5
+     ]
+    },
+    "8016a3_9a061384d8f041c7bd02807993378612~mv2.jpg"
+   ],
+   "p": 153600
+  },
+  {
+   "n": "Silla trébol (x6)",
+   "c": "Sillas y mesas",
+   "d": "Juego de seis, pino macizo",
+   "x": "Juego de seis sillas de pino macizo. Respaldo calado con un trébol.",
+   "f": [
+    {
+     "f": "8016a3_e264718a5cbf45e8b69058be3506ed6a~mv2.jpg",
+     "r": [
+      0,
+      12,
+      100,
+      90
+     ]
+    }
+   ],
+   "p": 153600
+  },
+  {
+   "n": "Silla corona (x6)",
+   "c": "Sillas y mesas",
+   "d": "Juego de seis, pino macizo",
+   "x": "Juego de seis sillas de pino macizo. Respaldo calado con una corona.",
+   "f": [
+    {
+     "f": "8016a3_a7f32b80958a421dbc1670554e9e949f~mv2.jpg",
+     "r": [
+      0,
+      8,
+      100,
+      93
+     ]
+    }
+   ],
+   "p": 153600
+  },
+  {
+   "n": "Silla estándar (x6)",
+   "c": "Sillas y mesas",
+   "d": "Juego de seis, pino macizo",
+   "x": "Juego de seis sillas de pino macizo. Respaldo de dos travesaños.",
+   "f": [
+    {
+     "f": "8016a3_d00f1c11ef16455caabecd2ce7f4a977~mv2.jpg",
+     "r": [
+      0,
+      9.5,
+      100,
+      91.5
+     ]
+    }
+   ],
+   "p": 130200
+  },
+  {
+   "n": "Cajonera de 4 cajones",
+   "c": "Cajoneras y cómodas",
+   "d": "Pino macizo",
+   "x": "Cuatro cajones amplios para ordenar ropa y accesorios sin ocupar demasiado lugar.",
+   "f": [
+    {
+     "f": "8016a3_46a14dc98c8c497c8ba6734dd42f5b96~mv2.jpg",
+     "r": [
+      9,
+      6,
+      91,
+      100
+     ]
+    }
+   ],
+   "p": 57000
+  },
+  {
+   "n": "Cajonera de 5 cajones",
+   "c": "Cajoneras y cómodas",
+   "d": "Pino macizo",
+   "x": "Cinco cajones espaciosos en un mueble angosto.",
+   "f": [
+    {
+     "f": "8016a3_f5afbd1ed0874523a5075e455f0a55d6~mv2.jpg",
+     "r": [
+      0,
+      5,
+      100,
+      97
+     ]
+    }
+   ],
+   "p": 64500
+  },
+  {
+   "n": "Cajonera de 6 cajones",
+   "c": "Cajoneras y cómodas",
+   "d": "Pino macizo",
+   "x": "Seis cajones del mismo tamaño, para ropa, accesorios y objetos personales.",
+   "f": [
+    {
+     "f": "8016a3_05905d34ba5e4d6fac68e5afe9850c36~mv2.jpg",
+     "r": [
+      0,
+      3,
+      100,
+      100
+     ]
+    }
+   ],
+   "p": 67500
+  },
+  {
+   "n": "Cajonera con puerta",
+   "c": "Cajoneras y cómodas",
+   "d": "Siete cajones y puerta lateral",
+   "x": "Siete cajones amplios y una puerta al costado, para tener todo en un solo mueble.",
+   "f": [
+    {
+     "f": "8016a3_c956f737eefe44ffa66662bdd7ae23f0~mv2.jpg",
+     "r": [
+      0,
+      0,
+      87,
+      100
+     ]
+    },
+    "8016a3_c956f737eefe44ffa66662bdd7ae23f0~mv2.jpg"
+   ],
+   "p": 127500
+  },
+  {
+   "n": "Cómoda de 0,80 m",
+   "c": "Cajoneras y cómodas",
+   "d": "Pino macizo, seis cajones",
+   "x": "Cómoda de pino macizo de 80 cm de ancho.",
+   "f": [
+    {
+     "f": "8016a3_b2e73be528584302996a76f9bb8e863b~mv2.jpg",
+     "r": [
+      6,
+      6,
+      92,
+      100
+     ]
+    },
+    "8016a3_b2e73be528584302996a76f9bb8e863b~mv2.jpg"
+   ],
+   "p": 84000
+  },
+  {
+   "n": "Ropero estándar",
+   "c": "Roperos y placares",
+   "d": "Pino macizo, dos puertas y tres cajones",
+   "x": "Barras para colgar, estantes y cajones. En pino macizo, con las vetas a la vista y la terminación que elijas.",
+   "f": [
+    {
+     "f": "8016a3_2b472072148d41fe82dd67616407cdd5~mv2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      86
+     ]
+    },
+    "8016a3_2b472072148d41fe82dd67616407cdd5~mv2.jpg"
+   ],
+   "p": 172000
+  },
+  {
+   "n": "Bajomesada de pino a medida",
+   "c": "Cocina y baño",
+   "d": "Con especiero que se desliza",
+   "x": "Bajomesada de pino macizo hecha para aprovechar cada rincón de la cocina. La hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+   "f": [
+    {
+     "f": "8016a3_2e805065486643b79928847d38514f14~mv2.jpg",
+     "r": [
+      14,
+      0,
+      81.5,
+      100
+     ]
+    },
+    "8016a3_2e805065486643b79928847d38514f14~mv2.jpg",
+    {
+     "f": "8016a3_a6e1488efea94c9e864bb56229ca219d~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      83.2,
+      86
+     ]
+    },
+    {
+     "f": "8016a3_22b30f47440d46ee8314b0540293792f~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      83.2,
+      86
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Bajomesada combinada",
+   "c": "Cocina y baño",
+   "d": "Cajones con correderas y puertas blancas",
+   "x": "Pino con frentes de melamina. La hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+   "f": [
+    {
+     "f": "8016a3_44bd296fe3f64a448c9d05280400f557~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      61.7,
+      86
+     ]
+    },
+    {
+     "f": "8016a3_44bd296fe3f64a448c9d05280400f557~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      83.2,
+      86
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Bajomesada estándar",
+   "c": "Cocina y baño",
+   "d": "Pino, con cajones y puertas",
+   "x": "Bajomesada de pino con puertas y cajonera. La hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+   "f": [
+    {
+     "f": "8016a3_fdf9649946d44d2f99b32c05c2c2af1d~mv2.jpg",
+     "r": [
+      37.8,
+      21.5,
+      83.0,
+      86
+     ]
+    },
+    {
+     "f": "8016a3_fdf9649946d44d2f99b32c05c2c2af1d~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      83.2,
+      86
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Bajomesada larga",
+   "c": "Cocina y baño",
+   "d": "Frentes oscuros con perfil claro",
+   "x": "Cajones y varias puertas, para una cocina de punta a punta. La hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+   "f": [
+    {
+     "f": "8016a3_1afa390c034d429490bc1ea87b8be20c~mv2.jpg",
+     "r": [
+      1,
+      0,
+      44,
+      100
+     ]
+    },
+    "8016a3_1afa390c034d429490bc1ea87b8be20c~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Vanitory",
+   "c": "Cocina y baño",
+   "d": "Pino, con cajón y estante abierto",
+   "x": "Mueble de baño en pino, con lugar para las toallas abajo. Lo hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+   "f": [
+    {
+     "f": "8016a3_975e9475394f458883b67a762b1a92ea~mv2.jpg",
+     "r": [
+      27.2,
+      21.5,
+      72.4,
+      86
+     ]
+    },
+    {
+     "f": "8016a3_975e9475394f458883b67a762b1a92ea~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      83.2,
+      86
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Cama aventura",
+   "c": "Camas",
+   "d": "Escalera con cajones y guardado abajo",
+   "x": "Resuelve el orden y el espacio en el cuarto de los chicos: tiene cajones, lugares de guardado y una escalera donde entran los juguetes. La hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+   "f": [
+    {
+     "f": "8016a3_f232a9cf8cf74a97992ef32c8d820b35~mv2.jpg",
+     "r": [
+      0,
+      0,
+      58,
+      100
+     ]
+    },
+    "8016a3_f232a9cf8cf74a97992ef32c8d820b35~mv2.jpg",
+    {
+     "f": "8016a3_5a1212ff18574b138bf7c9ff70943892~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      83.2,
+      86
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Cama baulera",
+   "c": "Camas",
+   "d": "Cajones a los dos lados",
+   "x": "Cama de madera con un gran espacio de guardado abajo. La hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+   "f": [
+    {
+     "f": "8016a3_1fc37e73291a4f909062dddd0fa92909~mv2.jpg",
+     "r": [
+      13,
+      0,
+      87,
+      100
+     ]
+    },
+    "8016a3_1fc37e73291a4f909062dddd0fa92909~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Ropero de tres puertas",
+   "c": "Roperos y placares",
+   "d": "Pino, con cajones y puerta chica",
+   "x": "Con la distribución que necesites: cajones, estantes y barras para colgar. Lo hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+   "f": [
+    {
+     "f": "8016a3_f430451fccee4489a00b8e315090b316~mv2.jpg",
+     "r": [
+      3,
+      0,
+      97,
+      100
+     ]
+    },
+    {
+     "f": "8016a3_608e4cdaa80a4c56a2d641fe534ff83c~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      82.6,
+      86
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Placard de melamina",
+   "c": "Roperos y placares",
+   "d": "Puertas corredizas",
+   "x": "Con cubos, cajones y puertas que corren. Lo hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+   "f": [
+    {
+     "f": "8016a3_3e6b9cd6378c45409ce45fe9aeabed33~mv2.jpg",
+     "r": [
+      18.5,
+      21.5,
+      63.7,
+      86
+     ]
+    },
+    {
+     "f": "8016a3_3e6b9cd6378c45409ce45fe9aeabed33~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      82.6,
+      86
+     ]
+    },
+    "8016a3_a7a613b2717748cf8f10aa6a99ba58af~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Rack flotante",
+   "c": "Living y estudio",
+   "d": "Pino con frentes negros",
+   "x": "Va colgado de la pared, con lugar para los equipos. Lo hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+   "f": [
+    {
+     "f": "8016a3_8244654c6980413ebeb7b71dffc2c7d5~mv2.jpg",
+     "r": [
+      17.2,
+      21.5,
+      62.4,
+      86
+     ]
+    },
+    {
+     "f": "8016a3_8244654c6980413ebeb7b71dffc2c7d5~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      83.2,
+      86
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Mueble funcional",
+   "c": "Living y estudio",
+   "d": "Rack, zapatero y juguetero en uno",
+   "x": "Combina la calidez del pino con la practicidad de la melamina: es rack, zapatero y juguetero. Lo hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+   "f": [
+    {
+     "f": "8016a3_7c9ad5ea0457433b9ec735ad396894e7~mv2.jpg",
+     "r": [
+      40,
+      6,
+      69,
+      98
+     ]
+    },
+    "8016a3_7c9ad5ea0457433b9ec735ad396894e7~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Escritorio en L",
+   "c": "Living y estudio",
+   "d": "Con cajonera",
+   "x": "Escritorio esquinero con cajones y estantes al costado. Lo hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+   "f": [
+    {
+     "f": "8016a3_da03ebbed6b343dcab995649029c4a1e~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      61.7,
+      86
+     ]
+    },
+    {
+     "f": "8016a3_da03ebbed6b343dcab995649029c4a1e~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      83.2,
+      86
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Juguetero",
+   "c": "Living y estudio",
+   "d": "Con cajones que salen",
+   "x": "Estantes arriba y cajones grandes abajo, para que los chicos ordenen solos. Lo hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+   "f": [
+    {
+     "f": "8016a3_2431f1f2ef54414b892f5c1f8ebf4f81~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      61.7,
+      86
+     ]
+    },
+    {
+     "f": "8016a3_2431f1f2ef54414b892f5c1f8ebf4f81~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      83.2,
+      86
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Zapatero",
+   "c": "Living y estudio",
+   "d": "Puertas que se vuelcan",
+   "x": "También sirve de botinero. Las puertas se vuelcan hacia adelante. Lo hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+   "f": [
+    {
+     "f": "8016a3_69730ee74aac4f4eb813dddf84d7b951~mv2.jpg",
+     "r": [
+      18.5,
+      21.5,
+      63.7,
+      86
+     ]
+    },
+    {
+     "f": "8016a3_69730ee74aac4f4eb813dddf84d7b951~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      83.2,
+      86
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Cómoda exclusiva",
+   "c": "Cajoneras y cómodas",
+   "d": "Frentes claros y laterales de pino",
+   "x": "Cinco cajones y un lateral con estantes detrás de la puerta. La hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+   "f": [
+    {
+     "f": "8016a3_6a013ccf54eb424d95d88ab5ddd492c1~mv2.jpg",
+     "r": [
+      37.8,
+      21.5,
+      83.0,
+      86
+     ]
+    },
+    {
+     "f": "8016a3_6a013ccf54eb424d95d88ab5ddd492c1~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      83.2,
+      86
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Mesa de pino",
+   "c": "Sillas y mesas",
+   "d": "La combinás con las sillas que quieras",
+   "x": "Mesa de pino macizo. En la foto, con sillas cruz. La hacemos a medida. Contanos qué lugar tenés y te pasamos el presupuesto.",
+   "f": [
+    {
+     "f": "8016a3_5ba84fd311614082a7fb268cbf6a8222~mv2.jpg",
+     "r": [
+      23.2,
+      21.5,
+      68.4,
+      86
+     ]
+    },
+    {
+     "f": "8016a3_5ba84fd311614082a7fb268cbf6a8222~mv2.jpg",
+     "r": [
+      16.5,
+      21.5,
+      83.2,
+      86
+     ]
+    }
+   ]
+  }
+ ]
+}

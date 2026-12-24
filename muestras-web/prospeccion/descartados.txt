@@ -838,3 +838,7 @@ web: Borgia (ropa de mujer importada, Paso 685, Once; @borgia.ropa en IG) · 549
 web: RCL / Todosogas (sogas) · tiene web (rclsogas.com)
 web: Borcal (textil) · tiene dominio propio (borcal.com.ar)
 web: Javina (ropa por mayor) · inactivo: la página muestra la temporada 2021
+web: Cerosol · 1165479091 · tiene web (cerosol.mitiendanube.com)
+web: Ginger · 1126529443 · tiene web (gingerba.com)
+web: Marrolandia · 1127730288 · tiene web (marrolandia.com)
+web: Industrias Albano · 1147505494 · tiene web (industriasalbano.com)

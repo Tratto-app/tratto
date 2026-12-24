@@ -98,6 +98,13 @@ un proyecto de Vercel con raíz `muestras-web/<proyecto>` y se publica en
 | sc-muebles | SC Muebles (Ituzaingó, madera y hierro a medida) | https://sc-muebles.vercel.app |
 | lerual-muebles | Lerual (Quilmes, fábrica de muebles) | https://lerual-muebles.vercel.app |
 | burton-mates | Burton (Ciudadela, fábrica de mates y bombillas) | https://burton-mates.vercel.app |
+| anfil-luz-y-deco | Anfil Luz y Deco (fábrica de lámparas, showroom con cita) | https://anfil-luz-y-deco.vercel.app |
+| los-4-hnos | Los 4 Hnos (Lomas del Mirador, fábrica de placares) | https://los-4-hnos.vercel.app |
+| la-clorinda | La Clorinda Iluminación (Santos Lugares, fábrica de lámparas) | https://la-clorinda.vercel.app |
+| carpinteria-monteverde | Carpintería Monteverde (Burzaco, puertas y muebles) | https://carpinteria-monteverde.vercel.app |
+| textil-yacuiba | Textil Yacuiba (Flores, telas por rollo) | https://textil-yacuiba.vercel.app |
+| mixtura-hierro-y-madera | Mixtura Hierro y Madera (San Fernando, fábrica de muebles) | https://mixtura-hierro-y-madera.vercel.app |
+| creaciones-bay | Creaciones Bay (Tigre, camas de hierro) | https://creaciones-bay.vercel.app |
 
 Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cinta
 "Página de muestra" con vencimiento el 16/12/2026 y `noindex` para que Google no
