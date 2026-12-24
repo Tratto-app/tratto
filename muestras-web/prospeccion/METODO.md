@@ -126,6 +126,15 @@ la misma lista) y quedate con los puestos que no figuran en el del mes.
   tapados por "Consultá". Para sumar puestos: agregarlos en `puestos.json`, correr
   `python3 generar.py <carpeta de páginas>` y `node og.cjs`, y publicar cada carpeta en
   Vercel como las otras muestras.
+- Cuarta tanda (24/12/2026): 16 puestos más de las reservas, con su muestra ya publicada.
+  Ese día bajaron los catálogos de abril (calzado), mayo (indumentaria) y junio (abrigos);
+  los de agosto, octubre y diciembre mostraban la página de espera, así que no se tocaron.
+  Si la detección confunde el color de los precios con el de la ropa (ropa rosa con
+  precios celestes, jeans con precios lilas, una remera gris con precios naranjas), en la
+  fuente va `"etiqueta": "celeste"` (o lima, naranja, lila). No se arman muestras con
+  productos de marcas o personajes con licencia: Biankyteens quedó sin muestra porque el
+  pantalón de la foto principal tiene las tres tiras de una marca, y a Elisa Calzados se le
+  sacaron las pantuflas de un personaje.
 
 ## Mayoristas de Flores en Google Maps (21/12/2026)
 

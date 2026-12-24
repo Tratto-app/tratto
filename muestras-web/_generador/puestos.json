@@ -3051,5 +3051,1015 @@
     "detalle": "Beige"
    }
   ]
+ },
+ {
+  "slug": "alex-kids",
+  "nombre": "Alex Kids",
+  "marca": [
+   "Alex",
+   "Kids"
+  ],
+  "tema": "suave",
+  "colores": {
+   "acc": "#B03A5E",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#B03A5E",
+   "acc_soft": "#F8DDE6"
+  },
+  "wa": "5491158944790",
+  "pasillo": "8",
+  "local": "170",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Ropa para chicos",
+  "titular": "Pantalones y buzos para chicos",
+  "bajada": "Pantalones anchos, pantalones estampados y buzos con volados para chicos. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Pantalones",
+   "Estampados",
+   "Buzos"
+  ],
+  "cinta": [
+   "Pantalones anchos",
+   "Estampados",
+   "Buzos con volados",
+   "Pasillo 8 · Local 170"
+  ],
+  "hero_alt": "Pantalón ancho beige con buzo blanco",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-31",
+    "etiqueta": "celeste"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Pantalón estampado",
+    "detalle": "Verde agua"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Pantalón estampado",
+    "detalle": "Rosa"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Buzo con volados",
+    "detalle": "Rosa"
+   }
+  ]
+ },
+ {
+  "slug": "calzados-angie",
+  "nombre": "Calzados Angie",
+  "marca": [
+   "Angie",
+   "Calzados"
+  ],
+  "tema": "cuero",
+  "colores": {
+   "acc": "#5E3A6E",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#5E3A6E",
+   "acc_soft": "#ECDDF0"
+  },
+  "wa": "5491138035741",
+  "pasillo": "5",
+  "local": "45",
+  "planta": "alta",
+  "ig": "calzadosangieJM",
+  "tiktok": "",
+  "rubro": "Calzado de mujer",
+  "titular": "Botas y botinetas de mujer",
+  "bajada": "Botas altas con hebillas, botinetas y botinetas con plataforma. Escribinos y te pasamos precio y números.",
+  "consulta": "precio y números",
+  "chips": [
+   "Botas altas",
+   "Botinetas",
+   "Plataforma"
+  ],
+  "cinta": [
+   "Botas altas",
+   "Botinetas",
+   "Con plataforma",
+   "Planta alta · Local 45"
+  ],
+  "hero_alt": "Botas altas negras con hebillas",
+  "fuentes": [
+   {
+    "pagina": "2026-04-calzado/p-05"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Botineta caña ancha",
+    "detalle": "Negra, con plataforma"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Botineta con hebilla",
+    "detalle": "Negra, taco de madera"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Botineta con elástico",
+    "detalle": "Negra, con plataforma"
+   }
+  ]
+ },
+ {
+  "slug": "deyge-calzados",
+  "nombre": "Deyge",
+  "marca": [
+   "Deyge",
+   "Calzado"
+  ],
+  "tema": "suave",
+  "colores": {
+   "acc": "#7B5236",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#7B5236",
+   "acc_soft": "#F0E2D6"
+  },
+  "wa": "5491161729708",
+  "pasillo": "5",
+  "local": "15",
+  "planta": "alta",
+  "ig": "",
+  "tiktok": "deyge15",
+  "rubro": "Pantuflas y suecos",
+  "titular": "Pantuflas y suecos abrigados",
+  "bajada": "Pantuflas con piel, suecos forrados y pantuflas de peluche para estar en casa. Escribinos y te pasamos precio y números.",
+  "consulta": "precio y números",
+  "chips": [
+   "Pantuflas",
+   "Suecos",
+   "Peluche"
+  ],
+  "cinta": [
+   "Pantuflas",
+   "Suecos forrados",
+   "De peluche",
+   "Planta alta · Local 15"
+  ],
+  "hero_alt": "Pantuflas grises con piel marrón",
+  "fuentes": [
+   {
+    "pagina": "2026-04-calzado/p-06"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Suecos forrados",
+    "detalle": "Negros, forro escocés"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Pantuflas de peluche",
+    "detalle": "Con carita de perrito"
+   }
+  ]
+ },
+ {
+  "slug": "elisa-calzados",
+  "nombre": "Elisa Calzados",
+  "marca": [
+   "Elisa",
+   "Calzados"
+  ],
+  "tema": "suave",
+  "colores": {
+   "acc": "#E08A2E",
+   "acc_ink": "#141414",
+   "acc_text": "#9A5512",
+   "acc_soft": "#FBE5CC"
+  },
+  "wa": "5491136113211",
+  "pasillo": "7",
+  "local": "57",
+  "planta": "alta",
+  "ig": "",
+  "tiktok": "calzadoselisa",
+  "rubro": "Pantuflas",
+  "titular": "Pantuflas de peluche",
+  "bajada": "Pantuflas de peluche con caritas y pantuflas con piel, para estar abrigados en casa. Escribinos y te pasamos precio y números.",
+  "consulta": "precio y números",
+  "chips": [
+   "Pantuflas",
+   "Peluche",
+   "Con piel"
+  ],
+  "cinta": [
+   "Pantuflas de peluche",
+   "Con caritas",
+   "Con piel",
+   "Planta alta · Local 57"
+  ],
+  "hero_alt": "Pantuflas de peluche con carita de gato",
+  "fuentes": [
+   {
+    "pagina": "2026-04-calzado/p-12"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Pantuflas de peluche",
+    "detalle": "Rosas, con carita"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Pantuflas con piel",
+    "detalle": "Negras, con cordón"
+   }
+  ]
+ },
+ {
+  "slug": "calzados-valeria",
+  "nombre": "Calzados Valeria",
+  "marca": [
+   "Valeria",
+   "Calzados"
+  ],
+  "tema": "urbano",
+  "colores": {
+   "acc": "#6A45AE",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#6A45AE",
+   "acc_soft": "#E9E0F7"
+  },
+  "wa": "5491123069678",
+  "pasillo": "9",
+  "local": "32",
+  "planta": "alta",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Calzado",
+  "titular": "Zapatillas con plataforma y borcegos",
+  "bajada": "Zapatillas blancas y negras con plataforma y borcegos con cordones. Escribinos y te pasamos precio y números.",
+  "consulta": "precio y números",
+  "chips": [
+   "Zapatillas",
+   "Plataforma",
+   "Borcegos"
+  ],
+  "cinta": [
+   "Zapatillas",
+   "Con plataforma",
+   "Borcegos",
+   "Planta alta · Local 32"
+  ],
+  "hero_alt": "Zapatillas blancas con plataforma",
+  "fuentes": [
+   {
+    "pagina": "2026-04-calzado/p-21"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Zapatillas con plataforma",
+    "detalle": "Negras"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Borcegos con cordones",
+    "detalle": "Negros"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Zapatillas con plataforma",
+    "detalle": "Blancas, detalle plateado"
+   }
+  ]
+ },
+ {
+  "slug": "vimuz-indumentaria",
+  "nombre": "Vimuz",
+  "marca": [
+   "Vimuz",
+   "Indumentaria"
+  ],
+  "tema": "urbano",
+  "colores": {
+   "acc": "#6CACE4",
+   "acc_ink": "#141414",
+   "acc_text": "#2B6CA3",
+   "acc_soft": "#DCEBF8"
+  },
+  "wa": "5491128528500",
+  "pasillo": "6",
+  "local": "83",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "vimuz.indumentaria",
+  "rubro": "Remeras y buzos",
+  "titular": "Remeras y buzos con estampas argentinas",
+  "bajada": "Remeras y buzos estampados con la bandera, el sol y el escudo. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Remeras",
+   "Buzos",
+   "Estampados"
+  ],
+  "cinta": [
+   "Remeras",
+   "Buzos",
+   "Estampas argentinas",
+   "Pasillo 6 · Local 83"
+  ],
+  "hero_alt": "Remera negra con estampa de Argentina",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-17",
+    "etiqueta": "naranja"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Buzo estampado",
+    "detalle": "Blanco, con el sol"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Remera estampada",
+    "detalle": "Blanca"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Buzo estampado",
+    "detalle": "Negro, con el escudo"
+   }
+  ]
+ },
+ {
+  "slug": "her-lau",
+  "nombre": "Her-Lau",
+  "marca": [
+   "Her-Lau",
+   "Indumentaria"
+  ],
+  "tema": "suave",
+  "colores": {
+   "acc": "#B07A45",
+   "acc_ink": "#141414",
+   "acc_text": "#8A5A2B",
+   "acc_soft": "#F3E6D6"
+  },
+  "wa": "5491156660947",
+  "pasillo": "7",
+  "local": "200",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "creaciones.herlans",
+  "rubro": "Conjuntos",
+  "titular": "Conjuntos de campera y pantalón",
+  "bajada": "Conjuntos de campera con capucha y pantalón jogger, en color camel. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Conjuntos",
+   "Camperas",
+   "Joggers"
+  ],
+  "cinta": [
+   "Conjuntos",
+   "Campera con capucha",
+   "Jogger",
+   "Pasillo 7 · Local 200"
+  ],
+  "hero_alt": "Conjunto de campera con capucha y pantalón camel",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-21"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Campera corta con capucha",
+    "detalle": "Camel, del conjunto"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Pantalón jogger",
+    "detalle": "Camel, del conjunto"
+   }
+  ]
+ },
+ {
+  "slug": "creaciones-doble-a",
+  "nombre": "Creaciones Doble A",
+  "marca": [
+   "Doble A",
+   "Creaciones"
+  ],
+  "tema": "elegante",
+  "colores": {
+   "acc": "#7A1F3D",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#7A1F3D",
+   "acc_soft": "#F2DCE3"
+  },
+  "wa": "5491165547452",
+  "pasillo": "9",
+  "local": "113",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Vestidos de fiesta",
+  "titular": "Vestidos largos de fiesta",
+  "bajada": "Vestidos largos con brillo, de un hombro y con escote en V. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Vestidos largos",
+   "De fiesta"
+  ],
+  "cinta": [
+   "Vestidos largos",
+   "De fiesta",
+   "Con brillo",
+   "Pasillo 9 · Local 113"
+  ],
+  "hero_alt": "Vestido largo negro con brillo y tajo",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-45",
+    "tapas": [
+     [
+      750,
+      343,
+      852,
+      412
+     ]
+    ],
+    "cajas": [
+     [
+      688,
+      205,
+      856,
+      672
+     ],
+     [
+      690,
+      908,
+      984,
+      1302
+     ]
+    ]
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Vestido de un hombro",
+    "detalle": "Rojo, largo"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Vestido con escote en V",
+    "detalle": "Verde azulado, largo"
+   }
+  ]
+ },
+ {
+  "slug": "lucky-nay",
+  "nombre": "Lucky Nay",
+  "marca": [
+   "Lucky Nay",
+   "Jeans"
+  ],
+  "tema": "denim",
+  "colores": {
+   "acc": "#2F5D9E",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#2F5D9E",
+   "acc_soft": "#DCE6F4"
+  },
+  "wa": "5491135164368",
+  "pasillo": "10",
+  "local": "150 y 152",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Jeans",
+  "titular": "Jeans anchos y cargo",
+  "bajada": "Jeans anchos, cargo y con cinto, en celeste, azul y negro nevado. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Jeans anchos",
+   "Cargo",
+   "Nevados"
+  ],
+  "cinta": [
+   "Jeans anchos",
+   "Cargo",
+   "Nevados",
+   "Pasillo 10 · Locales 150 y 152"
+  ],
+  "hero_alt": "Jean ancho azul",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-48",
+    "etiqueta": "lila"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Jean cargo",
+    "detalle": "Celeste, con cordón"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Jean cargo nevado",
+    "detalle": "Negro"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Jean con cinto",
+    "detalle": "Celeste"
+   }
+  ]
+ },
+ {
+  "slug": "buffalo-dorado",
+  "nombre": "Buffalo Dorado",
+  "marca": [
+   "Buffalo",
+   "Dorado"
+  ],
+  "tema": "invierno",
+  "colores": {
+   "acc": "#C9A13B",
+   "acc_ink": "#141414",
+   "acc_text": "#7D5B14",
+   "acc_soft": "#F5EAD0"
+  },
+  "wa": "5491176196220",
+  "pasillo": "8",
+  "local": "56",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "buffalo.dorado",
+  "rubro": "Sweaters de hombre",
+  "titular": "Sweaters de hombre",
+  "bajada": "Sweaters con medio cierre, rayados, lisos y con escote en V. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Sweaters",
+   "Medio cierre",
+   "Escote en V"
+  ],
+  "cinta": [
+   "Sweaters",
+   "Medio cierre",
+   "Rayados",
+   "Escote en V",
+   "Pasillo 8 · Local 56"
+  ],
+  "hero_alt": "Sweater gris de hombre con medio cierre",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-53"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Sweater rayado",
+    "detalle": "Azul, bordó y blanco"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Sweater liso",
+    "detalle": "Azul marino"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Sweater escote en V",
+    "detalle": "Azul francia"
+   }
+  ]
+ },
+ {
+  "slug": "jr-buzos",
+  "nombre": "JR",
+  "marca": [
+   "JR",
+   "Indumentaria"
+  ],
+  "tema": "urbano",
+  "colores": {
+   "acc": "#556B2F",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#556B2F",
+   "acc_soft": "#E4EAD6"
+  },
+  "wa": "5491165847329",
+  "pasillo": "8",
+  "local": "27",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Buzos y sweaters",
+  "titular": "Buzos y sweaters",
+  "bajada": "Sweaters rayados, buzos con capucha y buzos estampados. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Sweaters",
+   "Buzos",
+   "Rayados"
+  ],
+  "cinta": [
+   "Sweaters rayados",
+   "Buzos con capucha",
+   "Estampados",
+   "Pasillo 8 · Local 27"
+  ],
+  "hero_alt": "Sweater rayado gris y blanco con el sol",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-32"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Buzo estampado",
+    "detalle": "Gris topo"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Buzo con capucha",
+    "detalle": "Marrón, con el sol"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Sweater rayado",
+    "detalle": "Negro y blanco"
+   }
+  ]
+ },
+ {
+  "slug": "gigantes-del-reino",
+  "nombre": "Gigantes del Reino",
+  "marca": [
+   "Gigantes",
+   "del Reino"
+  ],
+  "tema": "invierno",
+  "colores": {
+   "acc": "#2E3A4F",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#2E3A4F",
+   "acc_soft": "#DDE2EA"
+  },
+  "wa": "5491128012679",
+  "pasillo": "6",
+  "local": "186 C",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "gigantes.del.reino",
+  "rubro": "Camperas de hombre",
+  "titular": "Camperas y buzos de hombre",
+  "bajada": "Camperas con capucha, a cuadros y lisas, y buzos de hombre. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Camperas",
+   "Con capucha",
+   "Buzos"
+  ],
+  "cinta": [
+   "Camperas",
+   "A cuadros",
+   "Con capucha",
+   "Buzos",
+   "Pasillo 6 · Local 186 C"
+  ],
+  "hero_alt": "Hombre con campera a cuadros con capucha",
+  "fuentes": [
+   {
+    "pagina": "2026-06-abrigos/p-07"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Campera con capucha",
+    "detalle": "Gris oscuro"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Buzo cuello redondo",
+    "detalle": "Bordó"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Campera con capucha",
+    "detalle": "Beige"
+   }
+  ]
+ },
+ {
+  "slug": "eap-importados",
+  "nombre": "EAP Importados",
+  "marca": [
+   "EAP",
+   "Importados"
+  ],
+  "tema": "invierno",
+  "colores": {
+   "acc": "#7A5C3E",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#7A5C3E",
+   "acc_soft": "#EFE5D9"
+  },
+  "wa": "5491125630149",
+  "pasillo": "8",
+  "local": "174",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "eap.importados",
+  "rubro": "Camperas importadas",
+  "titular": "Camperas importadas de mujer",
+  "bajada": "Camperas inflables, de jean y tipo aviador, con capucha o cuello abrigado. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Inflables",
+   "De jean",
+   "Aviador"
+  ],
+  "cinta": [
+   "Camperas inflables",
+   "De jean",
+   "Tipo aviador",
+   "Pasillo 8 · Local 174"
+  ],
+  "hero_alt": "Mujer con campera inflable color crema",
+  "fuentes": [
+   {
+    "pagina": "2026-06-abrigos/p-14"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Campera inflable de jean",
+    "detalle": "Con capucha"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Campera tipo aviador",
+    "detalle": "Negra, cuello marrón"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Campera de jean",
+    "detalle": "Celeste, capucha blanca"
+   }
+  ]
+ },
+ {
+  "slug": "creaciones-yesy",
+  "nombre": "Creaciones Yesy",
+  "marca": [
+   "Yesy",
+   "Creaciones"
+  ],
+  "tema": "invierno",
+  "colores": {
+   "acc": "#2D6A8E",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#2D6A8E",
+   "acc_soft": "#DAEAF3"
+  },
+  "wa": "5491134303218",
+  "pasillo": "3",
+  "local": "79",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Camperas",
+  "titular": "Camperas y chalecos inflables",
+  "bajada": "Camperas y chalecos inflables, en talles del 4 al 16 y del 1 al 7. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Camperas",
+   "Chalecos",
+   "Inflables"
+  ],
+  "cinta": [
+   "Camperas inflables",
+   "Chalecos",
+   "Talles del 4 al 16",
+   "Talles del 1 al 7",
+   "Pasillo 3 · Local 79"
+  ],
+  "hero_alt": "Mujer con campera inflable estampada con capucha",
+  "fuentes": [
+   {
+    "pagina": "2026-06-abrigos/p-16"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Chaleco inflable",
+    "detalle": "Gris"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Campera inflable",
+    "detalle": "Negra"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Campera inflable",
+    "detalle": "Rosa metalizada, con capucha"
+   }
+  ],
+  "extra": [
+   "También en pasillo 7, local 70",
+   "Talles del 4 al 16 y del 1 al 7"
+  ]
+ },
+ {
+  "slug": "alicia-mayorista",
+  "nombre": "Alicia Mayorista",
+  "marca": [
+   "Alicia",
+   "Mayorista"
+  ],
+  "tema": "suave",
+  "colores": {
+   "acc": "#4F5E6D",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#4F5E6D",
+   "acc_soft": "#E1E6EB"
+  },
+  "wa": "5491156468792",
+  "pasillo": "3",
+  "local": "18",
+  "planta": "alta",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Pantuflas y botas",
+  "titular": "Pantuflas y botas, del 24 al 48",
+  "bajada": "Botas con puño escocés, pantuflas de peluche y pantuflas abiertas, en talles del 24 al 48. Escribinos y te pasamos precio y números.",
+  "consulta": "precio y números",
+  "chips": [
+   "Pantuflas",
+   "Botas",
+   "Talles del 24 al 48"
+  ],
+  "cinta": [
+   "Pantuflas",
+   "Botas",
+   "De peluche",
+   "Talles del 24 al 48",
+   "Planta alta · Local 18"
+  ],
+  "hero_alt": "Botas negras con puño escocés",
+  "fuentes": [
+   {
+    "pagina": "2026-06-abrigos/p-20"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Pantuflas cerradas",
+    "detalle": "Marrones"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Pantuflas de peluche",
+    "detalle": "Con carita de perrito"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Pantuflas abiertas",
+    "detalle": "Azules, con guarda"
+   },
+   {
+    "f": 0,
+    "n": 4,
+    "nombre": "Pantuflas abiertas",
+    "detalle": "Grises"
+   }
+  ],
+  "extra": [
+   "Talles del 24 al 48",
+   "Preguntá por tu número"
+  ]
+ },
+ {
+  "slug": "luqui-importados",
+  "nombre": "Luqui Importados",
+  "marca": [
+   "Luqui",
+   "Importados"
+  ],
+  "tema": "invierno",
+  "colores": {
+   "acc": "#B8361F",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#B8361F",
+   "acc_soft": "#FBDCD5"
+  },
+  "wa": "5491122691762",
+  "pasillo": "5",
+  "local": "108",
+  "planta": "baja",
+  "ig": "luquiimportados",
+  "tiktok": "",
+  "rubro": "Camperas para chicos",
+  "titular": "Camperas inflables para chicos",
+  "bajada": "Camperas inflables con capucha para chicos, en rosa, rojo, verde y beige. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Camperas",
+   "Inflables",
+   "Con capucha"
+  ],
+  "cinta": [
+   "Camperas inflables",
+   "Con capucha",
+   "Para chicos",
+   "Pasillo 5 · Local 108"
+  ],
+  "hero_alt": "Nene con campera inflable verde con capucha",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-03"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Campera con capucha",
+    "detalle": "Rosa, con piel en la capucha"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Campera inflable",
+    "detalle": "Roja, con capucha"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Campera con capucha",
+    "detalle": "Beige y negra"
+   }
+  ]
  }
 ]

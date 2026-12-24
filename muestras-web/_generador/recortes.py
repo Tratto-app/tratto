@@ -252,14 +252,16 @@ def _parche(crop, caja, acento, texto_color, texto='Consultá'):
 
 
 def recortar(ruta_pagina, acento, texto_color, salida_hero, salida_prod, lienzo=(420, 360), fondo=(255, 255, 255), caja_hero=None,
-             cajas_prod=None, tapas=None):
+             cajas_prod=None, tapas=None, etiqueta=None):
     img = Image.open(ruta_pagina).convert('RGB')
     # tapas: precios que la detección no encuentra (por ejemplo, encima de un producto del mismo color)
     for t in tapas or []:
         img = _parche(img, t, acento, texto_color)
     banda = color_banda(img)
     caja = foto_principal(img, banda)
-    etiqueta = color_etiqueta(img, banda)
+    # etiqueta: color de las etiquetas de precio puesto a mano (nombre de PALETA), cuando la
+    # detección lo confunde con el de los productos (por ejemplo, ropa rosa y etiquetas celestes)
+    etiqueta = PALETA[etiqueta] if isinstance(etiqueta, str) else (etiqueta or color_etiqueta(img, banda))
     tope = tope_etiqueta(img, caja, etiqueta)
     x0, y0, x1, y1 = caja
     y_fin = y1

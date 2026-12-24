@@ -60,6 +60,22 @@ un proyecto de Vercel con raíz `muestras-web/<proyecto>` y se publica en
 | deltha-jeans | Deltha Jeans (Punta Mogote) | https://deltha-jeans.vercel.app |
 | black-x-bsas | Black (Punta Mogote) | https://black-x-bsas.vercel.app |
 | creaciones-poma | Poma (Punta Mogote) | https://creaciones-poma.vercel.app |
+| alex-kids | Alex Kids (Punta Mogote) | https://alex-kids.vercel.app |
+| calzados-angie | Calzados Angie (Punta Mogote) | https://calzados-angie.vercel.app |
+| deyge-calzados | Deyge (Punta Mogote) | https://deyge-calzados.vercel.app |
+| elisa-calzados | Elisa Calzados (Punta Mogote) | https://elisa-calzados.vercel.app |
+| calzados-valeria | Calzados Valeria (Punta Mogote) | https://calzados-valeria.vercel.app |
+| vimuz-indumentaria | Vimuz (Punta Mogote) | https://vimuz-indumentaria.vercel.app |
+| her-lau | Her-Lau (Punta Mogote) | https://her-lau.vercel.app |
+| creaciones-doble-a | Creaciones Doble A (Punta Mogote) | https://creaciones-doble-a.vercel.app |
+| lucky-nay | Lucky Nay (Punta Mogote) | https://lucky-nay.vercel.app |
+| buffalo-dorado | Buffalo Dorado (Punta Mogote) | https://buffalo-dorado.vercel.app |
+| jr-buzos | JR (Punta Mogote) | https://jr-buzos.vercel.app |
+| gigantes-del-reino | Gigantes del Reino (Punta Mogote) | https://gigantes-del-reino.vercel.app |
+| eap-importados | EAP Importados (Punta Mogote) | https://eap-importados.vercel.app |
+| creaciones-yesy | Creaciones Yesy (Punta Mogote) | https://creaciones-yesy.vercel.app |
+| alicia-mayorista | Alicia Mayorista (Punta Mogote) | https://alicia-mayorista.vercel.app |
+| luqui-importados | Luqui Importados (Punta Mogote) | https://luqui-importados.vercel.app |
 
 Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cinta
 "Página de muestra" con vencimiento el 16/12/2026 y `noindex` para que Google no

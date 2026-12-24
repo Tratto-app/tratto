@@ -526,3 +526,20 @@ pm: Calzados Tomás (calzado de mujer, Punta Mogote, pasillo 7, local 20, planta
 pm: Deltha Jeans (jeans, Punta Mogote, pasillo 7, local 180, planta baja; @delthajeans en IG; catálogo de mayo; muestra https://deltha-jeans.vercel.app) · 5491168081446
 pm: Black (ropa, Punta Mogote, pasillo 8, local 40, planta baja; @blackxbsas en IG; catálogo de mayo; muestra https://black-x-bsas.vercel.app) · 5491123198331
 pm: Poma (ropa, Punta Mogote, pasillo 10, local 46, planta baja; @creacionespoma en TikTok; catálogo de junio; muestra https://creaciones-poma.vercel.app) · 5491166195584
+# 24/12/2026, cuarta tanda (catálogos de abril a junio de Punta Mogote, La Salada: puestos de reservas que no estaban en las listas; se entregan con su página de muestra ya publicada)
+pm: Alex Kids (ropa para chicos, Punta Mogote, pasillo 8, local 170, planta baja; catálogo de mayo; muestra https://alex-kids.vercel.app) · 5491158944790
+pm: Calzados Angie (calzado de mujer, Punta Mogote, pasillo 5, local 45, planta alta; @calzadosangieJM en IG; catálogo de abril; muestra https://calzados-angie.vercel.app) · 5491138035741
+pm: Deyge (pantuflas y suecos, Punta Mogote, pasillo 5, local 15, planta alta; @deyge15 en TikTok; catálogo de abril; muestra https://deyge-calzados.vercel.app) · 5491161729708
+pm: Elisa Calzados (pantuflas, Punta Mogote, pasillo 7, local 57, planta alta; @calzadoselisa en TikTok; catálogo de abril; muestra https://elisa-calzados.vercel.app) · 5491136113211
+pm: Calzados Valeria (calzado, Punta Mogote, pasillo 9, local 32, planta alta; catálogo de abril; muestra https://calzados-valeria.vercel.app) · 5491123069678
+pm: Vimuz (remeras y buzos, Punta Mogote, pasillo 6, local 83, planta baja; @vimuz.indumentaria en TikTok; catálogo de mayo; muestra https://vimuz-indumentaria.vercel.app) · 5491128528500
+pm: Her-Lau (conjuntos, Punta Mogote, pasillo 7, local 200, planta baja; @creaciones.herlans en TikTok; catálogo de mayo; muestra https://her-lau.vercel.app) · 5491156660947
+pm: Creaciones Doble A (vestidos de fiesta, Punta Mogote, pasillo 9, local 113, planta baja; catálogo de mayo; muestra https://creaciones-doble-a.vercel.app) · 5491165547452
+pm: Lucky Nay (jeans, Punta Mogote, pasillo 10, locales 150 y 152, planta baja; catálogo de mayo; muestra https://lucky-nay.vercel.app) · 5491135164368
+pm: Buffalo Dorado (sweaters de hombre, Punta Mogote, pasillo 8, local 56, planta baja; @buffalo.dorado en TikTok; catálogo de mayo; muestra https://buffalo-dorado.vercel.app) · 5491176196220
+pm: JR (buzos y sweaters, Punta Mogote, pasillo 8, local 27, planta baja; catálogo de mayo; muestra https://jr-buzos.vercel.app) · 5491165847329
+pm: Gigantes del Reino (camperas de hombre, Punta Mogote, pasillo 6, local 186 C, planta baja; @gigantes.del.reino en TikTok; catálogo de junio; muestra https://gigantes-del-reino.vercel.app) · 5491128012679
+pm: EAP Importados (camperas importadas, Punta Mogote, pasillo 8, local 174, planta baja; @eap.importados en TikTok; catálogo de junio; muestra https://eap-importados.vercel.app) · 5491125630149
+pm: Creaciones Yesy (camperas, Punta Mogote, pasillo 3, local 79; también en pasillo 7, local 70, planta baja; catálogo de junio; muestra https://creaciones-yesy.vercel.app) · 5491134303218
+pm: Alicia Mayorista (pantuflas y botas, Punta Mogote, pasillo 3, local 18, planta alta; catálogo de junio; muestra https://alicia-mayorista.vercel.app) · 5491156468792
+pm: Luqui Importados (camperas para chicos, Punta Mogote, pasillo 5, local 108, planta baja; @luquiimportados en IG; catálogo de mayo; muestra https://luqui-importados.vercel.app) · 5491122691762

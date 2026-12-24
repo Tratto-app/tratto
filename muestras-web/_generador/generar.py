@@ -13,7 +13,9 @@ y el ícono de cada muestra.
 
 Campos opcionales de cada puesto: "tipo": "puesto" (si en el catálogo dice puesto y no local);
 en cada fuente, "cajas" (los productos marcados a mano, cuando la detección parte uno alto en dos)
-y "tapas" (precios que no se detectan solos, por ejemplo encima de un producto del mismo color).
+y "tapas" (precios que no se detectan solos, por ejemplo encima de un producto del mismo color);
+"etiqueta": "celeste" (o lima, naranja, lila) fija el color de los precios cuando la detección lo
+confunde con el de la ropa.
 Todas las coordenadas son de la página de 1024 x 1460.
 """
 import json
@@ -106,7 +108,8 @@ def generar(p, paginas, env):
     for i, f in enumerate(p['fuentes']):
         ruta = paginas / f"{f['pagina']}.jpg"
         recortes.recortar(str(ruta), acc, acc_ink, str(tmp / f'h{i}.webp'), str(tmp / f'f{i}-p{{n}}.webp'),
-                          caja_hero=f.get('caja_hero'), cajas_prod=f.get('cajas'), tapas=f.get('tapas'))
+                          caja_hero=f.get('caja_hero'), cajas_prod=f.get('cajas'), tapas=f.get('tapas'),
+                          etiqueta=f.get('etiqueta'))
         heroes.append(tmp / f'h{i}.webp')
     shutil.copy(heroes[p.get('hero', 0)], img / 'hero.webp')
     hero_w, hero_h = Image.open(img / 'hero.webp').size
