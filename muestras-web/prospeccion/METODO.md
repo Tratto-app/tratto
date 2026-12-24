@@ -160,6 +160,10 @@ la misma lista) y quedate con los puestos que no figuran en el del mes.
   de Calzados PYS y Creaciones Sayly (en abril compartían el local 34) se manda una sola.
   luz-jeans.vercel.app respondió 403 una vez, así que se usó luz-denim (su TikTok). En las capturas
   de celular, una imagen grande puede salir en blanco porque carga al bajar: en la página se ve bien.
+  Con eso se terminaron los catálogos bajados (abril, mayo y junio). Las 58 reservas de Punta
+  Mogote que quedan salen de los catálogos de diciembre (30), octubre y noviembre (26) y julio y
+  agosto: si la web sigue con la página de espera, la persona los baja desde el celular y los sube
+  al chat o a Drive, y se arman igual (`catalogo-pm.py` y `generar.py`).
 
 ## Mayoristas de Flores en Google Maps (21/12/2026)
 
