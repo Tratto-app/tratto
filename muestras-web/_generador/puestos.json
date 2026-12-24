@@ -4857,5 +4857,408 @@
     "detalle": "Blanco, con osito"
    }
   ]
+ },
+ {
+  "slug": "laika-ropa",
+  "nombre": "Laika",
+  "marca": [
+   "Laika",
+   "Indumentaria"
+  ],
+  "tema": "elegante",
+  "colores": {
+   "acc": "#8C4A1E",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#8C4A1E",
+   "acc_soft": "#F5E6DA"
+  },
+  "wa": "5491135152233",
+  "pasillo": "6",
+  "local": "47",
+  "tipo": "puesto",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Ropa de mujer",
+  "titular": "Blazers, pantalones y camisacos",
+  "bajada": "Conjuntos de blazer y pantalón, pantalones anchos, remeras y camisacos, en talles del 1 al 5. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Blazers",
+   "Pantalones anchos",
+   "Talles del 1 al 5"
+  ],
+  "cinta": [
+   "Blazers",
+   "Pantalones",
+   "Remeras",
+   "Camisacos",
+   "Pasillo 6 · Puesto 47"
+  ],
+  "hero_alt": "Modelo con conjunto negro de blazer y pantalón",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-15",
+    "caja_hero": [
+     56,
+     223,
+     660,
+     872
+    ]
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Remera",
+    "detalle": "Blanca, manga corta"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Pantalón ancho",
+    "detalle": "Negro"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Camisaco",
+    "detalle": "Marrón, con bolsillos"
+   }
+  ],
+  "extra": [
+   "Talles del 1 al 5",
+   "Preguntá por tu talle"
+  ]
+ },
+ {
+  "slug": "merce-importados",
+  "nombre": "Merce Importados",
+  "marca": [
+   "Merce",
+   "Importados"
+  ],
+  "tema": "invierno",
+  "colores": {
+   "acc": "#24364F",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#24364F",
+   "acc_soft": "#DFE5EE"
+  },
+  "wa": "5491130235666",
+  "pasillo": "8",
+  "local": "95",
+  "tipo": "puesto",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Ropa de hombre",
+  "titular": "Camperas, buzos y cargos",
+  "bajada": "Camperas rompevientos con capucha, buzos canguro y pantalones cargo, en talles del S al 3XL. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Camperas",
+   "Buzos",
+   "Del S al 3XL"
+  ],
+  "cinta": [
+   "Camperas",
+   "Rompevientos",
+   "Buzos canguro",
+   "Pantalones cargo",
+   "Talles del S al 3XL",
+   "Pasillo 8 · Puesto 95"
+  ],
+  "hero_alt": "Modelo con campera rompeviento blanca y azul con capucha",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-29"
+   },
+   {
+    "pagina": "2026-06-abrigos/p-08",
+    "cajas": [
+     [
+      700,
+      222,
+      990,
+      490
+     ]
+    ]
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Campera con capucha",
+    "detalle": "Camuflada, gris claro"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Pantalón cargo",
+    "detalle": "Verde oliva"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Buzo canguro",
+    "detalle": "Negro, con capucha"
+   },
+   {
+    "f": 1,
+    "n": 1,
+    "nombre": "Campera rompeviento",
+    "detalle": "Negra, con capucha"
+   }
+  ],
+  "destacado": {
+   "f": 1,
+   "ojal": "Buzos",
+   "titulo": "Buzos canguro con capucha",
+   "texto": "Preguntá por colores y talles. Te respondemos por WhatsApp.",
+   "alt": "Modelo con buzo canguro azul con capucha"
+  },
+  "extra": [
+   "Talles del S al 3XL",
+   "Preguntá por tu talle"
+  ]
+ },
+ {
+  "slug": "luz-denim",
+  "nombre": "Luz Jeans",
+  "marca": [
+   "Luz",
+   "Jeans"
+  ],
+  "tema": "denim",
+  "colores": {
+   "acc": "#2C4D7F",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#2C4D7F",
+   "acc_soft": "#E0E7F1"
+  },
+  "wa": "5491130997740",
+  "pasillo": "9",
+  "local": "80",
+  "tipo": "puesto",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "luzdenim",
+  "rubro": "Jeans",
+  "titular": "Jeans mom, baggy y oxford",
+  "bajada": "Jeans mom negros, baggy azules y oxford negros. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Mom",
+   "Baggy",
+   "Oxford"
+  ],
+  "cinta": [
+   "Jeans",
+   "Mom",
+   "Baggy",
+   "Oxford",
+   "Pasillo 9 · Puesto 80"
+  ],
+  "hero_alt": "Modelo con jean mom negro",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-34",
+    "cajas": [
+     [
+      706,
+      245,
+      992,
+      664
+     ],
+     [
+      722,
+      740,
+      992,
+      1196
+     ]
+    ]
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "caja": [
+     130,
+     225,
+     620,
+     800
+    ],
+    "nombre": "Jean mom",
+    "detalle": "Negro, tiro alto"
+   },
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Jean baggy",
+    "detalle": "Azul"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Jean oxford",
+    "detalle": "Negro"
+   }
+  ]
+ },
+ {
+  "slug": "pantera-jean",
+  "nombre": "Pantera Jean",
+  "marca": [
+   "Pantera",
+   "Jean"
+  ],
+  "tema": "urbano",
+  "colores": {
+   "acc": "#4B3A6E",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#4B3A6E",
+   "acc_soft": "#E9E4F2"
+  },
+  "wa": "5491162560337",
+  "pasillo": "10",
+  "local": "92",
+  "tipo": "puesto",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "",
+  "rubro": "Jeans",
+  "titular": "Jeans con strass, nevados y anchos",
+  "bajada": "Jeans anchos con strass, jeans nevados y jeans anchos azul oscuro. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Con strass",
+   "Nevados",
+   "Anchos"
+  ],
+  "cinta": [
+   "Jeans",
+   "Con strass",
+   "Nevados",
+   "Anchos",
+   "Pasillo 10 · Puesto 92"
+  ],
+  "hero_alt": "Modelo con jean ancho negro con strass",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-46"
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Jean nevado con recortes",
+    "detalle": "Azul y gris, deshilachado"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Jean nevado",
+    "detalle": "Gris claro"
+   },
+   {
+    "f": 0,
+    "n": 3,
+    "nombre": "Jean ancho",
+    "detalle": "Azul oscuro"
+   }
+  ]
+ },
+ {
+  "slug": "ac-kids",
+  "nombre": "AC Kids",
+  "marca": [
+   "AC",
+   "Kids"
+  ],
+  "tema": "suave",
+  "colores": {
+   "acc": "#2F6B3A",
+   "acc_ink": "#FFFFFF",
+   "acc_text": "#2F6B3A",
+   "acc_soft": "#E3F1E6"
+  },
+  "wa": "5491131226176",
+  "pasillo": "8",
+  "local": "133",
+  "tipo": "puesto",
+  "planta": "baja",
+  "ig": "",
+  "tiktok": "a_c_kids",
+  "rubro": "Ropa infantil",
+  "titular": "Conjuntos de buzo y pantalón",
+  "bajada": "Conjuntos infantiles de buzo y pantalón, estampados y con volados. Escribinos y te pasamos precio y talles.",
+  "consulta": "precio y talles",
+  "chips": [
+   "Conjuntos",
+   "Estampados",
+   "Infantil"
+  ],
+  "cinta": [
+   "Conjuntos",
+   "Buzo y pantalón",
+   "Estampados",
+   "Ropa infantil",
+   "Pasillo 8 · Puesto 133"
+  ],
+  "hero_alt": "Conjunto infantil de buzo y pantalón con estampa de vaca",
+  "fuentes": [
+   {
+    "pagina": "2026-05-indumentaria/p-52",
+    "caja_hero": [
+     56,
+     223,
+     661,
+     1090
+    ],
+    "cajas": [
+     [
+      668,
+      240,
+      1020,
+      656
+     ],
+     [
+      668,
+      733,
+      1012,
+      1214
+     ]
+    ]
+   }
+  ],
+  "productos": [
+   {
+    "f": 0,
+    "caja": [
+     70,
+     300,
+     650,
+     1080
+    ],
+    "nombre": "Conjunto estampa de vaca",
+    "detalle": "Blanco y negro, con puntilla"
+   },
+   {
+    "f": 0,
+    "n": 1,
+    "nombre": "Conjunto con estrellas",
+    "detalle": "Azul marino, con volado"
+   },
+   {
+    "f": 0,
+    "n": 2,
+    "nombre": "Conjunto estampado",
+    "detalle": "Celeste y lila, con volado"
+   }
+  ]
  }
 ]

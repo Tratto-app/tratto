@@ -88,6 +88,11 @@ un proyecto de Vercel con raíz `muestras-web/<proyecto>` y se publica en
 | calzados-pys | Calzados PYS (Punta Mogote) | https://calzados-pys.vercel.app |
 | creaciones-sayly | Creaciones Sayly (Punta Mogote) | https://creaciones-sayly.vercel.app |
 | wene-bebes | Wene (Punta Mogote) | https://wene-bebes.vercel.app |
+| laika-ropa | Laika (Punta Mogote) | https://laika-ropa.vercel.app |
+| merce-importados | Merce Importados (Punta Mogote) | https://merce-importados.vercel.app |
+| luz-denim | Luz Jeans (Punta Mogote) | https://luz-denim.vercel.app |
+| pantera-jean | Pantera Jean (Punta Mogote) | https://pantera-jean.vercel.app |
+| ac-kids | AC Kids (Punta Mogote) | https://ac-kids.vercel.app |
 
 Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cinta
 "Página de muestra" con vencimiento el 16/12/2026 y `noindex` para que Google no

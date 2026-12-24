@@ -93,7 +93,8 @@ la misma lista) y quedate con los puestos que no figuran en el del mes.
   arreglando. Va al final (`revisar-web.sh` la marca como EN ARREGLO).
 - **Mismo puesto, otra marca:** el pasillo 6, puesto 2, planta alta salió con tres
   marcas distintas en tres meses (Universo Calzados, Calzados Morena y Mathea). Puede
-  ser el mismo dueño, así que no se entregan dos marcas del mismo puesto. Lo mismo con
+  ser el mismo dueño, así que no se entregan dos marcas del mismo puesto (antes de entregar,
+  `python3 -I mismo-puesto.py pasillo/número/planta` o `--reservas`). Lo mismo con
   números casi iguales (11-2630-5891 de Dulce Mica y 11-2630-5950 de Baby Luu): pueden
   ser de la misma familia.
 - **Tiendas de otro lado:** además de las de Brasil, aparecieron tiendas con el mismo
@@ -149,6 +150,16 @@ la misma lista) y quedate con los puestos que no figuran en el del mes.
   personaje. Con el tema oscuro (`sport`), `acc_soft` va oscuro y `acc_text` claro, y conviene
   fijar `dark` con el color de la marca (si no, la cinta de arriba queda azul). La tarjeta de
   WhatsApp ahora dice "Puesto" cuando el puesto tiene `"tipo": "puesto"`.
+- Séptima tanda (24/12/2026): se cruzaron los catálogos de mayo y junio con las reservas y
+  salieron Laika, Merce Importados, Luz Jeans, Pantera Jean y AC Kids. Quedaron sin muestra
+  La García Rock (remeras de bandas con el nombre y la cara del Indio Solari), M.R. Sport y Agua
+  Azul (la foto principal es un buzo con el sol de Argentina), Me Gusta (una sola foto, con la otra
+  campera encimada) y Baby Luu (número casi igual al de Dulce Mica). Error de la sexta tanda: Mathea
+  y Calzados Morena se entregaron aunque comparten puesto con Universo Calzados, porque el cruce se
+  hizo solo por número. Desde ahora también se cruza el puesto con `mismo-puesto.py`. Por lo mismo,
+  de Calzados PYS y Creaciones Sayly (en abril compartían el local 34) se manda una sola.
+  luz-jeans.vercel.app respondió 403 una vez, así que se usó luz-denim (su TikTok). En las capturas
+  de celular, una imagen grande puede salir en blanco porque carga al bajar: en la página se ve bien.
 
 ## Mayoristas de Flores en Google Maps (21/12/2026)
 
