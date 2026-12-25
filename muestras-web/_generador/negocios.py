@@ -22,11 +22,12 @@ Formas de la portada: portada (foto entera), trio (3 fotos), mosaico (4 fotos), 
 corredizo (un placard abierto, sus dos puertas y un mueble al lado), vidriera (cartel, toldo y 4 fotos; el tema
 lleva «toldo»), cuelga (3 fotos paradas que bajan del techo) y tres con «variantes» para tocar: pliegues (un muestrario de telas
 dobladas; una foto por color), elegir (el mismo mueble en varias telas, sobre fondo blanco) y respaldo (una pieza de hierro
-recortada que se pinta de cada color). Otras cuatro: armar (una prenda que se pinta, tela y vivos por separado; «variantes» son
+recortada que se pinta de cada color). Otras cinco: armar (una prenda que se pinta, tela y vivos por separado; «variantes» son
 los colores y «abre», los dos del comienzo), looks (una foto de campaña por accesorio, con «mini» y «brillos» [x, y, tamaño]),
-hamaca (el título sentado en una hamaca que se empuja; «plasticos» son sus colores) y paredes (franjas de color que se abren y
-muestran el mueble; cada variante lleva «pared» y «sobre»). Las fotos de pliegues, respaldo, armar y hamaca se preparan con recortar.py. Con «luz» en partido, la página arranca de noche y se
-prende con una cadenita: {"x", "y"} es dónde está la lámpara en la foto y «dia» son los colores con la luz prendida.
+hamaca (el título sentado en una hamaca que se empuja; «plasticos» son sus colores), paredes (franjas de color que se abren y
+muestran el mueble; cada variante lleva «pared» y «sobre») y medida (una pantalla de tela dibujada a escala por lampara.js, que se
+estira a la medida pedida, se pinta de cada tela y se prende; no lleva fotos). Las fotos de pliegues, respaldo, armar y hamaca se
+preparan con recortar.py. Con «luz» en partido, la página arranca de noche y se prende con una cadenita: {"x", "y"} es dónde está la lámpara en la foto y «dia» son los colores con la luz prendida.
 """
 import base64
 import hashlib
@@ -391,7 +392,7 @@ def generar(slug, raiz, env):
 
     ancha = n['heroe'] == 'portada'
     capas = n['heroe'] in ('armar', 'hamaca')  # van una encima de otra: todas del mismo tamaño
-    hero = [fotos.guardar(f, 1800 if ancha else 1200, 860 if ancha else None if capas else 700, 74) for f in n['hero']]
+    hero = [fotos.guardar(f, 1800 if ancha else 1200, 860 if ancha else None if capas else 700, 74) for f in n.get('hero', [])]
     for v in n.get('variantes', []):
         if v.get('mini'):
             v['mini'] = fotos.guardar(v['mini'], 260, calidad=80)

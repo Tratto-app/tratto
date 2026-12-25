@@ -582,3 +582,5 @@ web: Ápex Ambos (ambos médicos a medida, sin dirección a la vista; muestra ht
 web: il Nero Accesorios (bijouterie por mayor, Buenos Aires, sin dirección a la vista; tuvo tienda en Tiendanube, suspendida; muestra https://il-nero-accesorios.vercel.app) · 5491126657762
 web: Rincón del Juego (fábrica de juegos infantiles, Ciudadela; @rincondeljuego en IG; tuvo tiendas en Tiendanube, suspendidas; muestra https://rincon-del-juego.vercel.app) · 5491127559710
 web: Muebleds (muebles de melamina por pedido, Glew; @muebleds en IG; muestra https://muebleds.vercel.app) · 5491132047534
+# 25/12/2026, undécima tanda (más fábricas y mayoristas que tenían una página gratis de Wix; se entregan con su página de muestra)
+web: MBS Artesanías (fábrica de lámparas y pantallas de tela, Ezeiza 2902, Villa Pueyrredón; tiene una tienda en Tiendanube cerrada con contraseña, "la estamos renovando"; otro teléfono 1160076014; muestra https://mbs-artesanias.vercel.app) · 5491159378679

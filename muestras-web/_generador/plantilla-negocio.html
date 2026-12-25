@@ -34,7 +34,9 @@
 <link rel="preload" as="style" href="{{ fuentes_url }}">
 <link rel="stylesheet" href="{{ fuentes_url }}" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="{{ fuentes_url }}"></noscript>
+{% if hero %}
 <link rel="preload" as="image" href="{{ hero[0].src }}"{% if hero[0].chica %} imagesrcset="{{ hero[0].chica }} {{ hero[0].wc }}w, {{ hero[0].src }} {{ hero[0].w }}w" imagesizes="{{ hero_sizes }}"{% endif %} fetchpriority="high">
+{% endif %}
 <style>
 :root{ {{ css_vars | safe }} }
 *,*::before,*::after{box-sizing:border-box}
@@ -387,6 +389,54 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(-
   .muro span{left:50%;top:auto;bottom:26px;transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;font-size:18px}
   .muro b{left:24px;bottom:24px;font-size:18px;padding:13px 19px}
 }
+{% elif n.heroe == 'medida' %}
+/* Medida: una pantalla dibujada a escala que se estira con las perillas o tirando de las esquinas, se pinta y se prende */
+.medida{background:var(--pared);color:var(--sobre);overflow:hidden;padding-bottom:30px;transition:background-color .55s ease,color .4s ease}
+.medida.prendida{background:color-mix(in srgb,var(--pared) 38%,#120d1a);--sobre:#fff!important;--contra:#1B1420!important}
+.medida .envase{display:flex;flex-direction:column;align-items:stretch}
+.medida .lugar,.medida .bajada,.medida .btn-linea{color:inherit}
+.medida h1{font-size:calc(min(10.1vw,60px)*var(--esc));margin:8px 0 14px}
+.medida .bajada{order:1;margin-top:18px}
+.medida .acciones{margin-top:18px;gap:10px}
+.medida .btn-wa{background:var(--sobre);color:var(--contra);white-space:nowrap;font-size:clamp(14px,4.15vw,17px);padding-inline:clamp(16px,6vw,28px)}
+.techo{order:-1;position:relative;height:clamp(252px,35svh,300px);margin:0 -20px;touch-action:pan-y}
+.techo canvas{position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
+.tirar{position:absolute;left:-24px;top:-24px;width:48px;height:48px;touch-action:none;cursor:ew-resize}
+.tirar-b{cursor:nwse-resize}
+.tirar::before{content:"";position:absolute;inset:13px;border-radius:50%;background:#fff;border:3px solid #1B1420;box-shadow:0 3px 8px rgba(0,0,0,.28);transition:transform .15s}
+.tirar:hover::before{transform:scale(1.18)}
+.prender{position:absolute;right:20px;top:16px;display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 17px;border:2px solid currentColor;border-radius:999px;background:none;color:inherit;font:700 15px/1 var(--ft);cursor:pointer}
+.prender::before{content:"";width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 2px currentColor}
+.prender[aria-pressed=true]::before{background:#FFD54A;box-shadow:0 0 0 4px rgba(255,213,74,.32)}
+.mandos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.perilla{border:2px solid currentColor;border-radius:18px;padding:8px 5px 5px;text-align:center}
+.perilla span{display:block;font:600 13.5px/1.1 var(--ft)}
+.perilla div{display:flex;align-items:center;justify-content:space-between}
+.perilla output{font:var(--fdw) 23px/1 var(--fd);letter-spacing:-.02em}
+.perilla button{width:36px;height:38px;padding:0;border:0;border-radius:50%;background:none;color:inherit;font:600 25px/1 var(--ft);cursor:pointer}
+.perilla button:hover{background:color-mix(in srgb,currentColor 15%,transparent)}
+.tintas{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:7px;margin-top:15px}
+.tinta{aspect-ratio:1;padding:0;border:0;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(60,40,70,.24);cursor:pointer;transition:transform .15s}
+.tinta:hover{transform:scale(1.08)}
+.tinta[aria-pressed=true]{outline:2.5px solid var(--sobre);outline-offset:2px}
+.medida button:focus-visible,.medida .btn:focus-visible{outline:3px solid var(--sobre);outline-offset:3px}
+@media (min-width:900px){
+  .medida{padding:0}
+  .medida .envase{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);grid-template-rows:1fr repeat(6,auto) 1fr;column-gap:46px;min-height:min(88svh,780px)}
+  .medida .envase>*{grid-column:1}
+  .medida .lugar{grid-row:2}
+  .medida h1{grid-row:3;font-size:calc(clamp(56px,5.9vw,84px)*var(--esc));margin:16px 0 20px}
+  .medida .bajada{grid-row:4;margin:0}
+  .mandos{grid-row:5;max-width:470px;gap:12px;margin-top:28px}
+  .tintas{grid-row:6;max-width:470px;gap:12px;margin-top:20px}
+  .medida .acciones{grid-row:7;margin-top:26px}
+  .medida .envase .techo{grid-area:1/2/-1/3;height:auto;margin:0}
+  .prender{top:26px;right:0}
+  .perilla{padding:11px 8px 8px}
+  .perilla span{font-size:15px}
+  .perilla output{font-size:29px}
+  .perilla button{width:42px;height:42px;font-size:28px}
+}
 {% endif %}
 {% if n.sello %}
 .sello{display:inline-flex;gap:3px;flex:none}
@@ -442,6 +492,11 @@ html:not(.dia)::view-transition-old(root){z-index:1;animation:luz .6s ease-in re
 .cat strong{font-size:18px;line-height:1.2}
 .cat small{font-size:14px;line-height:1.3;color:rgba(255,255,255,.9)}
 .cats-grilla .cat:first-child:nth-last-child(odd){grid-column:1/-1;aspect-ratio:16/10}
+{% if n.cats_claras %}
+.cat{color:var(--ink);background:var(--bg2)}
+.cat::after{display:none}
+.cat small{color:inherit}
+{% endif %}
 
 .grilla{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .prod{background:var(--card);border:1px solid var(--line);border-radius:calc(var(--rfoto) + 2px);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
@@ -692,6 +747,44 @@ b.addEventListener('click',function(e){if(e.detail)return;pintar();v+=17;mover()
 if(!quieto)setTimeout(function(){v=9;mover()},700)})()</script>
 {% elif n.heroe == 'paredes' %}
 <section class="hero paredes" id="variantes"><div class="envase">{{ texto_hero() }}</div><div class="muros" role="group" aria-label="{{ n.variante_titulo }}">{% for f in hero %}{% set v = n.variantes[loop.index0] %}<button type="button" class="muro" data-v="{{ v.n }}" aria-label="{{ v.n }}" aria-pressed="{{ 'true' if loop.index0 == (n.abre or 0) else 'false' }}" style="--pared:{{ v.pared }};--sobre:{{ v.sobre }}">{{ img(f, '', True, '(min-width:900px) 760px, 100vw') }}<span>{{ v.corto or v.n }}</span><b>{{ v.n }}</b></button>{% endfor %}</div></section>
+{% elif n.heroe == 'medida' %}
+{% set v0 = n.variantes[n.abre[3]] %}
+<section class="hero medida" id="variantes" style="--pared:{{ v0.pared }};--sobre:{{ v0.sobre }};--contra:{{ v0.contra }}"><div class="envase"><p class="lugar">{{ ico(n.lugar_ico or 'pin') }}{{ n.lugar }}</p><h1>{{ n.titular }}</h1><p class="bajada">{{ n.bajada }}</p>
+<div class="techo" id="techo"><canvas role="img" aria-label="{{ n.hero_alt }}"></canvas><i class="tirar"></i><i class="tirar tirar-b"></i><button type="button" class="prender" aria-pressed="false">Prendela</button></div>
+<div class="mandos">{% for p in ['Arriba', 'Abajo', 'Alto'] %}<div class="perilla" role="group" aria-label="{{ p }}, en centímetros"><span>{{ p }}</span><div><button type="button" aria-label="{{ p }}: 5 centímetros menos">−</button><output>{{ n.abre[loop.index0] }}</output><button type="button" aria-label="{{ p }}: 5 centímetros más">+</button></div></div>{% endfor %}</div>
+<div class="tintas" role="group" aria-label="{{ n.variante_titulo }}">{% for v in n.variantes %}<button type="button" class="tinta" data-v="{{ v.n }}" data-c="{{ v.color }}" data-p="{{ v.pasa }}" data-css="--pared:{{ v.pared }};--sobre:{{ v.sobre }};--contra:{{ v.contra }}" aria-label="{{ v.n }}" title="{{ v.n }}" aria-pressed="{{ 'true' if loop.index0 == n.abre[3] else 'false' }}" style="--c:{{ v.color }}"></button>{% endfor %}</div>
+<div class="acciones"><a class="btn btn-wa" href="{{ wa_general }}" target="_blank" rel="noopener">{{ ico('wa') }}<span>{{ n.boton_color }} <span class="v-nombre">{{ v0.n | lower }}</span></span></a><a class="btn btn-linea" href="#productos">{{ n.boton2 or 'Ver productos' }}</a></div></div></section>
+<script>(function(){
+{% include 'lampara.js' %}
+var d=document,r=d.documentElement,s=d.getElementById('variantes'),t=d.getElementById('techo'),c=t.firstElementChild,x=c.getContext('2d'),q=function(k){return [].slice.call(s.querySelectorAll(k))},tin=q('.tinta'),out=q('output'),bot=q('.perilla button'),tir=q('.tirar'),pr=s.querySelector('.prender'),wa=s.querySelector('.btn-wa'),nom=s.querySelector('.v-nombre'),
+m={{ n.variante_wa | tojson }},M={{ n.abre }},lim=[[10,100],[10,100],[15,70]],quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,W=0,H=0,D=1,E=0,Y=0,v=M.slice(0,3),u=[0,0,0],C=rgb(M[3]),k=C.slice(),pasa=+tin[M[3]].dataset.p,l=0,L=0,g=null,z=false,a=0,tr=x.createPattern(tejido(d),'repeat'),o,tp,fila={{ n.pase }};
+function rgb(j){return [1,3,5].map(function(i){return parseInt(tin[j].dataset.c.substr(i,2),16)})}
+function chica(){return W<560}
+function escala(){var G=Math.max(M[0],M[1]),A=W*(chica()?.56:.66),f=Math.min(A/G,(H-(chica()?152:220))/(M[2]+G*.12));return Math.min(f,Math.pow(f,.62)*Math.pow(A/100,.38))}
+function arriba(){var p=chica()?95:112,b=chica()?50:78;return p+Math.max(0,(H-p-b-M[2]*escala()))*(chica()?.5:.42)}
+function pintar(){o={a:Math.max(3,v[0]),b:Math.max(3,v[1]),h:Math.max(5,v[2]),s:E,cx:W*.47,y:Y,color:k,luz:l,pasa:pasa,trama:tr,dpr:D};var f=getComputedStyle(s).fontFamily,ti=L?'#fff':/--sobre:([^;]+)/.exec(tin[M[3]].dataset.css)[1];x.setTransform(D,0,0,D,0,0);x.clearRect(0,0,W,H);lampara(x,W,H,o);cotas(x,o,ti,'700 '+(chica()?14.5:17)+'px '+f,[M[0]+' cm',M[1]+' cm',M[2]+' cm']);
+tir[0].style.transform='translate('+(o.cx+o.a*E/2)+'px,'+Y+'px)';tir[1].style.transform='translate('+(o.cx+o.b*E/2)+'px,'+(Y+o.h*E)+'px)'}
+function yo(){v=M.slice(0,3);u=[0,0,0];k=C.slice();pasa=+tin[M[3]].dataset.p;l=L;E=escala();Y=arriba();pintar()}
+function medir(){W=t.clientWidth;H=t.clientHeight;D=Math.min(2,window.devicePixelRatio||1);c.width=W*D;c.height=H*D;yo()}
+function paso(h){var b=Math.min((h-a)/1000,.033),i,n=0,f=function(p,q,w){return p+(q-p)*(1-Math.exp(-b*w))};a=h;
+for(i=0;i<3;i++){u[i]+=((M[i]-v[i])*210-u[i]*17)*b;v[i]+=u[i]*b;n+=Math.abs(M[i]-v[i])+Math.abs(u[i])*.1;k[i]=f(k[i],C[i],9);n+=Math.abs(C[i]-k[i])*.1}
+pasa=f(pasa,+tin[M[3]].dataset.p,9);l=f(l,L,7);if(!g){E=f(E,escala(),9);Y=f(Y,arriba(),9);n+=Math.abs(E-escala())*20+Math.abs(Y-arriba())*.3}n+=Math.abs(l-L)*20;
+if(n<.12&&!g){z=false;yo()}else{pintar();requestAnimationFrame(paso)}}
+function mover(){if(quieto)yo();else if(!z){z=true;a=performance.now();requestAnimationFrame(paso)}}
+function decir(){var n=tin[M[3]].dataset.v.toLowerCase(),e=M[0]===M[1]?M[0]+' cm de ancho y '+M[2]+' cm de alto':M[0]+' cm arriba, '+M[1]+' cm abajo y '+M[2]+' cm de alto';out.forEach(function(p,i){p.textContent=M[i]});nom.textContent=n;c.setAttribute('aria-label','Lámpara de '+e+', en '+n);wa.href='https://wa.me/{{ n.wa }}?text='+encodeURIComponent(m.replace('{medida}',e).replace('{color}',n))}
+function elegir(j){tin[M[3]].setAttribute('aria-pressed','false');M[3]=j;tin[j].setAttribute('aria-pressed','true');s.style.cssText=tin[j].dataset.css;C=rgb(j)}
+function mano(){clearTimeout(tp);fila=[];decir();mover()}
+function poner(i,n){M[i]=Math.max(lim[i][0],Math.min(lim[i][1],Math.round(n/5)*5))}
+function luz(){L=L?0:1;s.classList.toggle('prendida',!!L);pr.setAttribute('aria-pressed',!!L);pr.textContent=L?'Apagala':'Prendela';mano()}
+bot.forEach(function(b,j){b.addEventListener('click',function(){poner(j>>1,M[j>>1]+(j%2?5:-5));mano()})});
+tin.forEach(function(b,j){b.addEventListener('click',function(){elegir(j);mano()})});
+pr.addEventListener('click',luz);c.addEventListener('click',luz);
+tir.forEach(function(b,j){b.addEventListener('pointerdown',function(e){g={x:e.clientX,y:e.clientY,m:M.slice()};b.setPointerCapture(e.pointerId);e.preventDefault()});
+b.addEventListener('pointermove',function(e){if(!g)return;poner(j,g.m[j]+(e.clientX-g.x)/E*2);if(j)poner(2,g.m[2]+(e.clientY-g.y)/E);mano()});
+['pointerup','pointercancel'].forEach(function(n){b.addEventListener(n,function(){g=null;mover()})})});
+new IntersectionObserver(function(e){r.classList.toggle('arriba',e[0].isIntersecting)},{threshold:.3}).observe(s);
+new ResizeObserver(medir).observe(t);if(d.fonts)d.fonts.ready.then(function(){if(W)pintar()});
+decir();(function seguir(){var n=fila.shift();if(n&&!quieto)tp=setTimeout(function(){M=[n[0],n[1],n[2],M[3]];elegir(n[3]);decir();mover();seguir()},1900)})()})()</script>
 {% else %}
 <section class="hero partido"><div class="envase"><div class="partido-texto">{{ texto_hero() }}</div><div class="partido-foto">{{ img(hero[0], n.hero_alt, True) }}{% if n.luz %}<button type="button" class="cadena" id="cadena" aria-pressed="false"><i></i><b></b><span>Prendé la luz</span></button>{% endif %}</div></div></section>
 {% if n.luz %}
@@ -701,7 +794,7 @@ c.addEventListener('click',function(){var r=c.parentNode.getBoundingClientRect()
 if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.startViewTransition(cambiar);else cambiar()})})()</script>
 {% endif %}
 {% endif %}
-{% if n.variantes and n.heroe != 'armar' %}
+{% if n.variantes and n.heroe not in ('armar', 'medida') %}
 <script>(function(){var s=document.getElementById('variantes'),b=[].slice.call(s.querySelectorAll('[data-v]')),f=[].slice.call(s.querySelectorAll('.variante')),n=s.querySelector('.v-nombre'),a=s.querySelector('.btn-wa'),m={{ n.variante_wa | tojson }},i={{ n.abre or 0 }},t;
 var r=document.documentElement;new IntersectionObserver(function(e){r.classList.toggle('arriba',e[0].isIntersecting)},{threshold:.35}).observe(s);
 function poner(k){i=k;b.forEach(function(x,j){x.setAttribute('aria-pressed',j===k)});f.forEach(function(x,j){x.classList.toggle('viva',j===k)});if(b[k].dataset.css)s.style.cssText=b[k].dataset.css;if(n)n.textContent=b[k].dataset.v}

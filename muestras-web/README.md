@@ -109,6 +109,7 @@ un proyecto de Vercel con raíz `muestras-web/<proyecto>` y se publica en
 | il-nero-accesorios | il Nero Accesorios (bijouterie por mayor) | https://il-nero-accesorios.vercel.app |
 | rincon-del-juego | Rincón del Juego (Ciudadela, fábrica de juegos infantiles) | https://rincon-del-juego.vercel.app |
 | muebleds | Muebleds (Glew, muebles de melamina) | https://muebleds.vercel.app |
+| mbs-artesanias | MBS Artesanías (Villa Pueyrredón, fábrica de lámparas y pantallas de tela) | https://mbs-artesanias.vercel.app |
 
 Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cinta
 "Página de muestra" con vencimiento el 16/12/2026 y `noindex` para que Google no

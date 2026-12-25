@@ -1,0 +1,2045 @@
+{
+ "slug": "mbs-artesanias",
+ "nombre": "MBS Artesanías",
+ "marca": "MBS Artesanías",
+ "marca_igual": 1,
+ "rubro": "Fábrica de lámparas y pantallas de tela",
+ "zona": "Villa Pueyrredón, CABA",
+ "wa": "5491159378679",
+ "fuente": "https://mbsartesanias.wixsite.com/mbs-3",
+ "leido": "2026-12-25",
+ "tema": "pantallas",
+ "titulo": "MBS Artesanías · Fábrica de lámparas y pantallas de tela",
+ "descripcion": "Lámparas y pantallas de tela en 17 colores y en la medida que necesites. Probá el ancho, el alto y la tela, y pedí tu precio. Villa Pueyrredón, CABA.",
+ "logo": {
+  "f": "397398_7d75d14cbca3bb9fb65eabea5e96ee35.jpg",
+  "alto": 50,
+  "con_nombre": 1
+ },
+ "heroe": "medida",
+ "hero_alt": "Lámpara colgante de tela de MBS Artesanías, dibujada a escala",
+ "lugar": "Ezeiza 2902, Villa Pueyrredón",
+ "variantes": [
+  {
+   "n": "Blanco",
+   "color": "#F7F3EA",
+   "pasa": 1,
+   "pared": "#F6B8A6",
+   "sobre": "#1B1420",
+   "contra": "#FFFFFF"
+  },
+  {
+   "n": "Natural",
+   "color": "#EFDDB4",
+   "pasa": 0.95,
+   "pared": "#2C5A4C",
+   "sobre": "#FFFFFF",
+   "contra": "#1B1420"
+  },
+  {
+   "n": "Amarillo",
+   "color": "#FFD91C",
+   "pasa": 0.95,
+   "pared": "#1F5E66",
+   "sobre": "#FFFFFF",
+   "contra": "#1B1420"
+  },
+  {
+   "n": "Naranja",
+   "color": "#F67A22",
+   "pasa": 0.95,
+   "pared": "#BFE0F2",
+   "sobre": "#1B1420",
+   "contra": "#FFFFFF"
+  },
+  {
+   "n": "Rojo",
+   "color": "#DA1F2B",
+   "pasa": 0.8,
+   "pared": "#F9C9D6",
+   "sobre": "#1B1420",
+   "contra": "#FFFFFF"
+  },
+  {
+   "n": "Bordó",
+   "color": "#7A0A35",
+   "pasa": 0.35,
+   "pared": "#E9B7C6",
+   "sobre": "#1B1420",
+   "contra": "#FFFFFF"
+  },
+  {
+   "n": "Rosa",
+   "color": "#EBB4D4",
+   "pasa": 0.95,
+   "pared": "#B0302E",
+   "sobre": "#FFFFFF",
+   "contra": "#1B1420"
+  },
+  {
+   "n": "Fucsia",
+   "color": "#DA3FA6",
+   "pasa": 0.9,
+   "pared": "#FBD85D",
+   "sobre": "#1B1420",
+   "contra": "#FFFFFF"
+  },
+  {
+   "n": "Lila",
+   "color": "#C9A3E7",
+   "pasa": 0.95,
+   "pared": "#3B2A5E",
+   "sobre": "#FFFFFF",
+   "contra": "#1B1420"
+  },
+  {
+   "n": "Violeta",
+   "color": "#6F44B8",
+   "pasa": 0.6,
+   "pared": "#F9D9A0",
+   "sobre": "#1B1420",
+   "contra": "#FFFFFF"
+  },
+  {
+   "n": "Azul",
+   "color": "#1D3FA0",
+   "pasa": 0.42,
+   "pared": "#F8A68F",
+   "sobre": "#1B1420",
+   "contra": "#FFFFFF"
+  },
+  {
+   "n": "Celeste",
+   "color": "#8EB4DC",
+   "pasa": 0.95,
+   "pared": "#F5B27C",
+   "sobre": "#1B1420",
+   "contra": "#FFFFFF"
+  },
+  {
+   "n": "Turquesa",
+   "color": "#1F8BD1",
+   "pasa": 0.8,
+   "pared": "#FFE38A",
+   "sobre": "#1B1420",
+   "contra": "#FFFFFF"
+  },
+  {
+   "n": "Verde manzana",
+   "color": "#95D24F",
+   "pasa": 0.95,
+   "pared": "#F7C6DC",
+   "sobre": "#1B1420",
+   "contra": "#FFFFFF"
+  },
+  {
+   "n": "Verde oliva",
+   "color": "#337465",
+   "pasa": 0.5,
+   "pared": "#F4C7A1",
+   "sobre": "#1B1420",
+   "contra": "#FFFFFF"
+  },
+  {
+   "n": "Chocolate",
+   "color": "#5A3A0C",
+   "pasa": 0.15,
+   "pared": "#BFD9C6",
+   "sobre": "#1B1420",
+   "contra": "#FFFFFF"
+  },
+  {
+   "n": "Negro",
+   "color": "#1B1A1F",
+   "pasa": 0.05,
+   "pared": "#F5D04C",
+   "sobre": "#1B1420",
+   "contra": "#FFFFFF"
+  }
+ ],
+ "variante_titulo": "Color de la tela",
+ "variante_wa": "Hola! Quiero precio de una lámpara de tela de {medida}, en {color}.",
+ "abre": [
+  30,
+  45,
+  30,
+  7
+ ],
+ "pase": [
+  [
+   60,
+   60,
+   20,
+   12
+  ],
+  [
+   15,
+   45,
+   25,
+   4
+  ],
+  [
+   35,
+   35,
+   40,
+   2
+  ],
+  [
+   30,
+   45,
+   30,
+   7
+  ]
+ ],
+ "titular": "Decinos la medida",
+ "bajada": "Fabricamos lámparas y pantallas de tela en 17 colores. Probá el ancho, el alto y la tela, y pedí el precio de la tuya.",
+ "boton": "Pedir precio",
+ "boton_color": "Pedir precio en",
+ "boton2": "Ver los modelos",
+ "modo": "consulta",
+ "medida": 1,
+ "unidad": [
+  "modelo",
+  "modelos"
+ ],
+ "pide": "¿Otra medida o color?",
+ "ejemplo": "Ej.: 40-40/25 en violeta",
+ "orden": [
+  "datos",
+  "cats",
+  "banda0",
+  "productos",
+  "banda1",
+  "nosotros",
+  "banda2",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "nosotros",
+  "preguntas",
+  "donde"
+ ],
+ "datos": [
+  [
+   "fabrica",
+   "Somos fabricantes",
+   "Lámparas y pantallas de tela"
+  ],
+  [
+   "regla",
+   "La medida que necesites",
+   "Hacemos de 8 a 100 cm de ancho"
+  ],
+  [
+   "etiqueta",
+   "17 colores de tela",
+   "Y también estampadas"
+  ],
+  [
+   "pin",
+   "Villa Pueyrredón",
+   "Ezeiza 2902, CABA"
+  ]
+ ],
+ "cats_claras": 1,
+ "cats_titulo": "Qué estás buscando",
+ "cats": [
+  [
+   "Cilíndricas",
+   "recursos/mbs-tapa-99.webp"
+  ],
+  [
+   "Cónicas",
+   "recursos/mbs-tapa-143.webp"
+  ],
+  [
+   "Otras formas",
+   "recursos/mbs-tapa-214.webp"
+  ],
+  [
+   "De pie",
+   "recursos/mbs-tapa-281.webp"
+  ],
+  [
+   "Pantallas",
+   "recursos/mbs-tapa-568.webp"
+  ],
+  [
+   "Apliques",
+   "recursos/mbs-tapa-408.webp"
+  ],
+  [
+   "Veladores",
+   "recursos/mbs-tapa-513.webp"
+  ],
+  [
+   "Estampadas",
+   "recursos/mbs-tapa-581.webp"
+  ]
+ ],
+ "productos_titulo": "Los modelos",
+ "productos_texto": "Elegí la forma y el color. Si la necesitás en otra medida, escribila y te pasamos el precio.",
+ "cols": 4,
+ "ar": "4/5",
+ "px": 760,
+ "bandas": [
+  {
+   "f": "recursos/mbs-familia.webp",
+   "alt": "Cinco lámparas colgantes de tela de distintas formas y colores",
+   "titulo": "Cómo leer la medida",
+   "texto": "Cada modelo tiene tres números, por ejemplo 30-45/30. Son los centímetros de la pantalla.",
+   "lista": [
+    "30 es el ancho de arriba",
+    "45 es el ancho de abajo",
+    "30 es el alto"
+   ],
+   "boton": "Pedir una medida",
+   "wa_texto": "Hola! Vi la página de MBS Artesanías y quiero pedir una lámpara a medida."
+  },
+  {
+   "f": "recursos/mbs-mesa.webp",
+   "alt": "Tres pantallas de tela apoyadas: una cónica blanca, una turquesa y una roja",
+   "der": 1,
+   "clara": 1,
+   "titulo": "La pantalla sola, para la base que ya tenés",
+   "texto": "Si la de tu velador se rompió o se puso amarilla, no hace falta cambiar todo. Medí la que tenías y pedinos una igual o de otro color.",
+   "lista": [
+    "Rectas, cónicas y pagoda",
+    "Desde 8 cm de ancho",
+    "Armazón plateado o dorado"
+   ],
+   "boton": "Consultar por una pantalla",
+   "wa_texto": "Hola! Vi la página de MBS Artesanías y quiero consultar por una pantalla sola."
+  },
+  {
+   "f": "recursos/mbs-estampas.webp",
+   "alt": "Tres lámparas estampadas: con un mapa, con flores de colores y con flores sobre negro",
+   "titulo": "Con flores, con un mapa o con tu marca",
+   "texto": "Hacemos lámparas personalizadas y también para publicidad, cuadradas o en forma de tótem. Mandanos la idea y vemos cómo hacerla.",
+   "lista": [
+    "Telas estampadas",
+    "Mapas y planos",
+    "Lámparas y tótems para locales"
+   ],
+   "boton": "Contar mi idea",
+   "wa_texto": "Hola! Vi la página de MBS Artesanías y quiero consultar por una lámpara personalizada."
+  }
+ ],
+ "nosotros": {
+  "f": "recursos/mbs-pies.webp",
+  "alt": "Cuatro lámparas de pie de tela: azul, amarilla, a lunares y roja",
+  "titulo": "Iluminación para tu casa y para tu negocio",
+  "texto": [
+   "Somos una fábrica de lámparas y pantallas de tela de Villa Pueyrredón. Hacemos colgantes, veladores, apliques, lámparas de pie y pantallas sueltas.",
+   "La tela es de polipropileno con terminación de gross, y también trabajamos con arpillera, rafia y organza. El armazón es de hierro zincado, plateado o dorado."
+  ],
+  "cifras": [
+   [
+    "17",
+    "colores de tela"
+   ],
+   [
+    "72",
+    "modelos en esta página"
+   ],
+   [
+    "8 a 100",
+    "centímetros de ancho"
+   ]
+  ]
+ },
+ "pasos_titulo": "Cómo pedir la tuya",
+ "pasos": [
+  [
+   "Elegí la forma",
+   "Mirá los modelos o probá la medida arriba de todo."
+  ],
+  [
+   "Sumá la medida y el color",
+   "La hacemos en 17 colores de tela."
+  ],
+  [
+   "Mandanos la consulta",
+   "Te respondemos por WhatsApp con el precio."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Qué quiere decir 30-45/30?",
+   "Son los centímetros de la pantalla: 30 de ancho arriba, 45 de ancho abajo y 30 de alto. Si los dos primeros números son iguales, es recta."
+  ],
+  [
+   "¿Hacen otras medidas?",
+   "Sí. Fabricamos en variedad de medidas, tamaños y formas. Decinos cuál necesitás y te pasamos el precio."
+  ],
+  [
+   "¿Las lámparas vienen con el cable?",
+   "Las colgantes llevan portalámparas, cable blanco y florón. Los veladores y las de pie traen cable con ficha e interruptor. Las pantallas se venden solas."
+  ],
+  [
+   "¿De qué están hechas?",
+   "De tela de polipropileno con terminación de gross, sobre un armazón de hierro zincado plateado o dorado. También hay modelos con arpillera, rafia y organza."
+  ],
+  [
+   "¿Hacen lámparas con un estampado o un logo?",
+   "Sí, hacemos personalizadas y también para publicidad. Mandanos la imagen por WhatsApp y lo vemos."
+  ]
+ ],
+ "donde": {
+  "titulo": "Dónde estamos",
+  "dir": "Ezeiza 2902, Villa Pueyrredón, CABA",
+  "info": [
+   [
+    "pin",
+    "Ezeiza 2902",
+    "Villa Pueyrredón, Ciudad de Buenos Aires"
+   ],
+   [
+    "wa",
+    "11 5937-8679",
+    "Escribinos antes de venir"
+   ],
+   [
+    "mail",
+    "mbsartesanias@yahoo.com.ar",
+    "También por mail"
+   ]
+  ],
+  "mapa": "Ezeiza 2902, Villa Pueyrredón, CABA"
+ },
+ "cierre": {
+  "f": "recursos/mbs-familia.webp",
+  "titulo": "¿Ya sabés la medida?",
+  "texto": "Mandanos los tres números y el color. Te respondemos con el precio.",
+  "boton": "Pedir precio por WhatsApp"
+ },
+ "pie": "Fábrica de lámparas y pantallas de tela. Ezeiza 2902, Villa Pueyrredón, CABA.",
+ "productos": [
+  {
+   "n": "Lámpara cónica 10-40/20",
+   "c": "Cónicas",
+   "d": "10 cm arriba, 40 cm abajo y 20 cm de alto",
+   "x": "En la foto, fucsia. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-122.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara cilíndrica 50-50/20",
+   "c": "Cilíndricas",
+   "d": "50 cm de ancho y 20 cm de alto",
+   "x": "En la foto, amarilla. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-83.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara de pie 20-20/100",
+   "c": "De pie",
+   "d": "20 cm de ancho y 100 cm de alto",
+   "x": "En la foto, fucsia y azul, encendidas. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 2 portalámparas y cable blanco con ficha e interruptor. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-265.webp",
+    "recursos/mbs-266.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara cónica 30-45/30",
+   "c": "Cónicas",
+   "d": "30 cm arriba, 45 cm abajo y 30 cm de alto",
+   "x": "En la foto, roja. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-155.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Aplique curvo 30-30/20",
+   "c": "Apliques",
+   "d": "30 cm de ancho y 20 cm de alto",
+   "x": "En la foto, rojo. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas y cable redondo blanco. Lo hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-401.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara floreada 30-45/25",
+   "c": "Estampadas",
+   "d": "30 cm arriba, 45 cm abajo y 25 cm de alto",
+   "x": "Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1, 2 o 4 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-588.webp"
+   ]
+  },
+  {
+   "n": "Lámpara cilíndrica 35-35/40",
+   "c": "Cilíndricas",
+   "d": "35 cm de ancho y 40 cm de alto",
+   "x": "En la foto, blanca. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-57.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara cónica 20-45/30",
+   "c": "Cónicas",
+   "d": "20 cm arriba, 45 cm abajo y 30 cm de alto",
+   "x": "En la foto, turquesa. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-129.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara con mapa 45-45/50",
+   "c": "Estampadas",
+   "d": "45 cm de ancho y 50 cm de alto",
+   "x": "Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1, 2 o 4 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-585.webp"
+   ]
+  },
+  {
+   "n": "Lámpara triangular 45-45-45/30",
+   "c": "Otras formas",
+   "d": "45 cm de lado y 30 cm de alto",
+   "x": "En la foto, negra por fuera y dorada por dentro. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1, 2 o 4 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-262.webp"
+   ]
+  },
+  {
+   "n": "Aplique a rayas 20-20/20",
+   "c": "Apliques",
+   "d": "20 cm de ancho y 20 cm de alto",
+   "x": "Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva cable redondo blanco. Lo hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-597.webp"
+   ]
+  },
+  {
+   "n": "Pantalla pagoda 20-40/35",
+   "c": "Pantallas",
+   "d": "20 cm arriba, 40 cm abajo y 35 cm de alto",
+   "x": "En la foto, violeta. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-318.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara doble 40-40/20",
+   "c": "Cilíndricas",
+   "d": "Por fuera 40-40/20 y por dentro 35-35/25",
+   "x": "En la foto, marrón por fuera y naranja por dentro. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-261.webp"
+   ]
+  },
+  {
+   "n": "Lámpara cónica 45-55/60",
+   "c": "Cónicas",
+   "d": "45 cm arriba, 55 cm abajo y 60 cm de alto",
+   "x": "En la foto, amarilla. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-197.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Pantalla pagoda 15-35/35",
+   "c": "Pantallas",
+   "d": "15 cm arriba, 35 cm abajo y 35 cm de alto",
+   "x": "En la foto, blanca. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-289.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara cilíndrica 60-60/20",
+   "c": "Cilíndricas",
+   "d": "60 cm de ancho y 20 cm de alto",
+   "x": "En la foto, verde manzana. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-93.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara floreada 50-50/20",
+   "c": "Estampadas",
+   "d": "50 cm de ancho y 20 cm de alto",
+   "x": "Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1, 2 o 4 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-586.webp"
+   ]
+  },
+  {
+   "n": "Velador cilíndrico 20-20/25",
+   "c": "Veladores",
+   "d": "20 cm de ancho y 25 cm de alto",
+   "x": "En la foto, turquesa. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas y cable de 150 cm con ficha e interruptor. Lo hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-513.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara cuadrada 30-30/20",
+   "c": "Otras formas",
+   "d": "30 x 30 cm y 20 cm de alto",
+   "x": "En la foto, fucsia. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 o 2 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-206.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara cónica 20-35/30",
+   "c": "Cónicas",
+   "d": "20 cm arriba, 35 cm abajo y 30 cm de alto",
+   "x": "En la foto, violeta. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-139.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara cilíndrica 25-25/20",
+   "c": "Cilíndricas",
+   "d": "25 cm de ancho y 20 cm de alto",
+   "x": "En la foto, naranja con vivos rojos. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-41.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Pantalla de arpillera 45-45/25",
+   "c": "Pantallas",
+   "d": "45 cm de ancho y 25 cm de alto",
+   "x": "Tela de polipropileno y arpillera. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-333.webp"
+   ]
+  },
+  {
+   "n": "Pantalla con plano de ciudad 25-25/15",
+   "c": "Estampadas",
+   "d": "25 cm de ancho y 15 cm de alto",
+   "x": "Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-594.webp"
+   ]
+  },
+  {
+   "n": "Lámpara a franjas 30-30/25",
+   "c": "Cilíndricas",
+   "d": "30 cm de ancho y 25 cm de alto",
+   "x": "En la foto, blanca y azul. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-47.webp"
+   ]
+  },
+  {
+   "n": "Pantalla recta 25-25/20",
+   "c": "Pantallas",
+   "d": "25 cm de ancho y 20 cm de alto",
+   "x": "En la foto, turquesa. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-494.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara cuadrada 15-15/20",
+   "c": "Otras formas",
+   "d": "15 x 15 cm y 20 cm de alto",
+   "x": "En la foto, blanca. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-202.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Velador cilíndrico 13-13/25",
+   "c": "Veladores",
+   "d": "13 cm de ancho y 25 cm de alto",
+   "x": "En la foto, blanco con vivos naranjas y azul. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas y cable de 150 cm con ficha e interruptor. Lo hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-505.webp",
+    "recursos/mbs-503.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Pantalla de dos colores 45-45/30",
+   "c": "Pantallas",
+   "d": "45 cm de ancho y 30 cm de alto",
+   "x": "En la foto, negra por fuera y roja por dentro. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-339.webp"
+   ]
+  },
+  {
+   "n": "Lámpara cónica 40-50/55",
+   "c": "Cónicas",
+   "d": "40 cm arriba, 50 cm abajo y 55 cm de alto",
+   "x": "En la foto, verde manzana. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-185.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara de organza 40-40/20",
+   "c": "Cilíndricas",
+   "d": "40 cm de ancho y 20 cm de alto",
+   "x": "En la foto, violeta. Tela de polipropileno y organza. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-250.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Pantalla recta 20-20/15",
+   "c": "Pantallas",
+   "d": "20 cm de ancho y 15 cm de alto",
+   "x": "En la foto, rosa. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-482.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara cónica 25-45/30",
+   "c": "Cónicas",
+   "d": "25 cm arriba, 45 cm abajo y 30 cm de alto",
+   "x": "En la foto, blanca. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-140.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara cuadrada 70-70/20",
+   "c": "Otras formas",
+   "d": "70 x 70 cm y 20 cm de alto",
+   "x": "En la foto, roja. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1, 2 o 4 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-230.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Aplique curvo 10-25/20",
+   "c": "Apliques",
+   "d": "25 cm arriba, 10 cm abajo y 20 cm de alto",
+   "x": "En la foto, naranja y azul. Tela con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas y cable redondo blanco. Lo hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-411.webp",
+    "recursos/mbs-410.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara de pie a lunares 20-20/140",
+   "c": "De pie",
+   "d": "20 cm de ancho y 140 cm de alto",
+   "x": "Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 2 portalámparas y cable blanco con ficha e interruptor. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-269.webp"
+   ]
+  },
+  {
+   "n": "Lámpara cilíndrica 70-70/20",
+   "c": "Cilíndricas",
+   "d": "70 cm de ancho y 20 cm de alto",
+   "x": "En la foto, fucsia, y blanca con vivos negros. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-94.webp",
+    "recursos/mbs-99.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Pantalla pagoda 15-35/20",
+   "c": "Pantallas",
+   "d": "15 cm arriba, 35 cm abajo y 20 cm de alto",
+   "x": "En la foto, blanca. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-315.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara floreada 30-30/20",
+   "c": "Estampadas",
+   "d": "30 cm de ancho y 20 cm de alto",
+   "x": "Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1, 2 o 4 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-581.webp"
+   ]
+  },
+  {
+   "n": "Lámpara cuadrada 50-50/20",
+   "c": "Otras formas",
+   "d": "50 x 50 cm y 20 cm de alto",
+   "x": "En la foto, turquesa. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1, 2 o 4 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-222.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Pantalla cónica 30-45/25",
+   "c": "Pantallas",
+   "d": "30 cm arriba, 45 cm abajo y 25 cm de alto",
+   "x": "En la foto, violeta. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-568.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara de pie 25-25/140",
+   "c": "De pie",
+   "d": "25 cm de ancho y 140 cm de alto",
+   "x": "En la foto, roja. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 2 portalámparas y cable blanco con ficha e interruptor. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-284.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara a franjas 40-40/25",
+   "c": "Cilíndricas",
+   "d": "40 cm de ancho y 25 cm de alto",
+   "x": "En la foto, negra y roja. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-65.webp"
+   ]
+  },
+  {
+   "n": "Lámpara cónica 35-45/50",
+   "c": "Cónicas",
+   "d": "35 cm arriba, 45 cm abajo y 50 cm de alto",
+   "x": "En la foto, naranja. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-170.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara rectangular 80-25/20",
+   "c": "Otras formas",
+   "d": "80 x 25 cm y 20 cm de alto",
+   "x": "En la foto, blanca. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1, 2 o 4 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-247.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Pantalla de arpillera 25-25/15",
+   "c": "Pantallas",
+   "d": "25 cm de ancho y 15 cm de alto",
+   "x": "En la foto, con vivos naranjas. Tela de polipropileno y arpillera. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-487.webp"
+   ]
+  },
+  {
+   "n": "Velador cilíndrico 15-15/25",
+   "c": "Veladores",
+   "d": "15 cm de ancho y 25 cm de alto",
+   "x": "En la foto, violeta y verde manzana. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas y cable de 150 cm con ficha e interruptor. Lo hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-507.webp",
+    "recursos/mbs-508.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Pantalla floreada 15-15/30",
+   "c": "Estampadas",
+   "d": "15 cm de ancho y 30 cm de alto",
+   "x": "Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-590.webp"
+   ]
+  },
+  {
+   "n": "Lámpara cilíndrica 90-90/30",
+   "c": "Cilíndricas",
+   "d": "90 cm de ancho y 30 cm de alto",
+   "x": "En la foto, azul. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-105.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara ovalada 40-25/20",
+   "c": "Otras formas",
+   "d": "40 x 25 cm y 20 cm de alto",
+   "x": "En la foto, bordó. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-254.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Aplique curvo 20-20/40",
+   "c": "Apliques",
+   "d": "20 cm de ancho y 40 cm de alto",
+   "x": "En la foto, naranja. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 2 portalámparas y cable redondo blanco. Lo hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-397.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Pantalla recta 50-50/30",
+   "c": "Pantallas",
+   "d": "50 cm de ancho y 30 cm de alto",
+   "x": "En la foto, celeste. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-348.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara de pie 20-20/140",
+   "c": "De pie",
+   "d": "20 cm de ancho y 140 cm de alto",
+   "x": "En la foto, amarilla y azul. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 2 portalámparas y cable blanco con ficha e interruptor. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-273.webp",
+    "recursos/mbs-279.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara cilíndrica 20-20/40",
+   "c": "Cilíndricas",
+   "d": "20 cm de ancho y 40 cm de alto",
+   "x": "En la foto, turquesa. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-37.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara rectangular 25-40/20",
+   "c": "Otras formas",
+   "d": "Arriba 30 x 15 cm, abajo 40 x 25 cm y 20 cm de alto",
+   "x": "En la foto, azul. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 4 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-231.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara a franjas 50-50/40",
+   "c": "Estampadas",
+   "d": "50 cm de ancho y 40 cm de alto",
+   "x": "Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1, 2 o 4 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-587.webp"
+   ]
+  },
+  {
+   "n": "Lámpara de doble tela 40-40/25",
+   "c": "Cilíndricas",
+   "d": "40 cm de ancho y 25 cm de alto",
+   "x": "En la foto, blanca por fuera y roja por dentro. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-68.webp"
+   ]
+  },
+  {
+   "n": "Pantalla recta 55-55/25",
+   "c": "Pantallas",
+   "d": "55 cm de ancho y 25 cm de alto",
+   "x": "En la foto, bordó. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-354.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Aplique recto 35-15/35",
+   "c": "Apliques",
+   "d": "35 cm de frente, 15 cm de fondo y 35 cm de alto",
+   "x": "En la foto, rojo. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas y cable redondo blanco. Lo hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-408.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara cónica 13-45/22",
+   "c": "Cónicas",
+   "d": "13 cm arriba, 45 cm abajo y 22 cm de alto",
+   "x": "En la foto, naranja. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-123.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Pantalla cónica 15-35/20",
+   "c": "Pantallas",
+   "d": "15 cm arriba, 35 cm abajo y 20 cm de alto",
+   "x": "En la foto, roja con vivos violetas. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-437.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara cilíndrica 30-30/25",
+   "c": "Cilíndricas",
+   "d": "30 cm de ancho y 25 cm de alto",
+   "x": "En la foto, turquesa. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-49.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Pantalla pagoda floreada 15-35/30",
+   "c": "Estampadas",
+   "d": "15 cm arriba, 35 cm abajo y 30 cm de alto",
+   "x": "Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-601.webp"
+   ]
+  },
+  {
+   "n": "Pantalla cónica 15-30/35",
+   "c": "Pantallas",
+   "d": "15 cm arriba, 30 cm abajo y 35 cm de alto",
+   "x": "En la foto, blanca con vivos negros. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-434.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara pagoda 25-45/35",
+   "c": "Otras formas",
+   "d": "25 cm arriba, 45 cm abajo y 35 cm de alto",
+   "x": "En la foto, blanca. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-259.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara cónica a franjas 30-40/20",
+   "c": "Cónicas",
+   "d": "30 cm arriba, 40 cm abajo y 20 cm de alto",
+   "x": "En la foto, blanca con franjas. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-149.webp"
+   ]
+  },
+  {
+   "n": "Pantalla cuadrada 20-20/15",
+   "c": "Pantallas",
+   "d": "20 x 20 cm y 15 cm de alto",
+   "x": "En la foto, naranja. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-324.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara doble de arpillera 50-50/20",
+   "c": "Cilíndricas",
+   "d": "Por fuera 50-50/20 y por dentro 45-45/25",
+   "x": "En la foto, arpillera por fuera y blanca por dentro. Tela de polipropileno y arpillera, con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-260.webp"
+   ]
+  },
+  {
+   "n": "Lámpara náutica 40-40/20",
+   "c": "Estampadas",
+   "d": "40 cm de ancho y 20 cm de alto",
+   "x": "Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1, 2 o 4 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-583.webp"
+   ]
+  },
+  {
+   "n": "Pantalla recta 45-45/25",
+   "c": "Pantallas",
+   "d": "45 cm de ancho y 25 cm de alto",
+   "x": "En la foto, roja. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-331.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Lámpara cuadrada 40-40/20",
+   "c": "Otras formas",
+   "d": "40 x 40 cm y 20 cm de alto",
+   "x": "En la foto, lila. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1, 2 o 4 portalámparas, cable redondo blanco y florón de plástico. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-215.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Aplique curvo 20-20/30",
+   "c": "Apliques",
+   "d": "20 cm de ancho y 30 cm de alto",
+   "x": "En la foto, turquesa. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Lleva 1 portalámparas y cable redondo blanco. Lo hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-395.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Pantalla cónica 30-50/40",
+   "c": "Pantallas",
+   "d": "30 cm arriba, 50 cm abajo y 40 cm de alto",
+   "x": "En la foto, verde agua. Tela de polipropileno con terminación de gross. Armazón de hierro zincado, plateado o dorado. Es la pantalla sola, para la base que ya tenés. La hacemos también en otras medidas.",
+   "f": [
+    "recursos/mbs-577.webp"
+   ],
+   "col": [
+    "Blanco",
+    "Natural",
+    "Amarillo",
+    "Naranja",
+    "Rojo",
+    "Bordó",
+    "Rosa",
+    "Fucsia",
+    "Lila",
+    "Violeta",
+    "Azul",
+    "Celeste",
+    "Turquesa",
+    "Verde manzana",
+    "Verde oliva",
+    "Chocolate",
+    "Negro"
+   ]
+  }
+ ]
+}
