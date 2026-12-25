@@ -31,9 +31,15 @@ la lámina caliente baja, copia el molde y se llena; se elige qué va adentro, c
 trae «piezas», «colores», «abre», «pase» y «wa», y «hero» es la pieza sin fondo para quien no tiene WebGL). Y entrar (vehículos que se recorren: se
 toca la ventana y la cámara pasa adentro, con entrar.js; no lleva «hero»: cada variante trae «f» (la foto de afuera), «caja» (dónde está el
 vehículo, en %), «vidrio» (los puntos de la ventana, en %), «cuartos» (las fotos de adentro), «senal» (su cartel, ver SENALES), «toca», «pide» y, si en vez
-de ventana se levanta una tapa, «porton»; «pase» es el recorrido de muestra: [milisegundos, 'entrar' | 'salir' | número de ambiente | {"va": vehículo}]). Las fotos de pliegues, respaldo, armar y hamaca se
+de ventana se levanta una tapa, «porton»; «pase» es el recorrido de muestra: [milisegundos, 'entrar' | 'salir' | número de ambiente | {"va": vehículo}]). Y amanecer (una foto que vive el
+día entero, con amanecer.js: se arrastra el sol, cambian el cielo, la luz y el mar, y el techo del camper sube y se prende; tampoco lleva «hero», lleva
+«escena»: «g» y «c» son la foto y su máscara para compu y celular con [hoja, máscara, x0, escala, ancho, alto], «hora» con cuál arranca, «fin» en cuál termina
+la muestra, «frases» [noche, amanece, mañana, día], «arriba» y «abajo» lo que hace el botón del techo, «quieta» la foto para quien no tiene WebGL y «tarjeta» la de
+WhatsApp). Las fotos de pliegues, respaldo, armar y hamaca se
 preparan con recortar.py. Otras llaves: «camino» (los pasos sobre una ruta),
-«cierre.arriba» (la foto del final se ve entera abajo del texto; el valor es su object-position en el celular) y «wa_fmt» (el WhatsApp escrito, para los que no son del 11).
+«cierre.arriba» (la foto del final se ve entera abajo del texto; el valor es su object-position en el celular; con «sin_velo», sin oscurecerla),
+«postales» (una tira oscura de fotos que se corre: título, texto y fotos [foto, frase, alt]), «pasos_sol» (los pasos van de la noche al día), «de_a_uno» (un producto por renglón
+en el celular, para catálogos cortos) y «wa_fmt» (el WhatsApp escrito, para los que no son del 11).
 Con «luz» en partido, la página arranca de noche y se prende con una cadenita: {"x", "y"} es dónde está la lámpara en la foto y «dia» son los colores con la luz prendida.
 """
 import base64
@@ -95,7 +101,7 @@ SENALES = {
     'escapada': 'M12 29V20.5C14 12.5 21 7.5 30.5 7.5H54c3 0 4.5 1.5 4.5 4.5v17H43.2a6 6 0 0 0-11.9 0ZM19.5 13.5V26h8.5V13.5ZM2.5 26.3H12v2.7H2.5ZM55 6.3l7.3-4.1 1.2 2.2-6.7 3.8ZM41.3 30.5a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z',
 }
 MENU = {'cats': ('categorias', 'Categorías'), 'productos': ('productos', 'Productos'), 'nosotros': ('nosotros', 'Quiénes somos'),
-        'pasos': ('comprar', 'Cómo comprar'), 'preguntas': ('preguntas', 'Preguntas'), 'donde': ('donde', 'Dónde estamos')}
+        'pasos': ('comprar', 'Cómo comprar'), 'postales': ('postales', 'Viajes'), 'preguntas': ('preguntas', 'Preguntas'), 'donde': ('donde', 'Dónde estamos')}
 
 
 def pesos(v):
@@ -208,6 +214,15 @@ class Fotos:
             menor.thumbnail((chica, chica * 3), Image.LANCZOS)
             salida.update(chica=self.poner(menor, nombre + '-m', calidad, s['f']), wc=menor.width)
         return salida
+
+    def copiar(self, recurso):
+        """Un archivo de recursos/ que va tal cual a img/, con el nombre según lo que tiene adentro."""
+        datos = (AQUI / recurso).read_bytes()
+        destino = self.img / f"{hashlib.sha1(datos).hexdigest()[:10]}{Path(recurso).suffix}"
+        self.usadas.add(destino.name)
+        if not destino.exists():
+            destino.write_bytes(datos)
+        return f'img/{destino.name}'
 
     def logo(self, d):
         """El logo del negocio. Con «alfa» (color de la tinta) y «fondo» se le saca el fondo de color; «tinte» lo pinta de otro color y «redondo» lo recorta en círculo."""
@@ -360,8 +375,9 @@ def secciones(n, fotos):
             b.setdefault('boton', n['boton'])
             salida.append({'que': 'banda', 'b': b})
             claro = True
-        elif que == 'datos':
+        elif que in ('datos', 'postales'):
             salida.append({'que': que})
+            claro = claro or que == 'postales'
         else:
             # Los fondos se alternan para que cada parte se distinga, salvo que se pida otra cosa.
             fondo = n.get('fondos', {}).get(que, 'claro' if claro else 'alt')
@@ -417,6 +433,18 @@ def generar(slug, raiz, env):
             v['mini'] = fotos.guardar(v['mini'], 260, calidad=80)
     if n['heroe'] == 'entrar':
         hero = [n['variantes'][0]['f']]
+    if n.get('escena'):  # «amanecer»: la foto y su máscara para compu (g) y celular (c); «alfombra»: sus texturas; y las dos, cómo se ven quietas
+        escena = n['escena']
+        for k in 'gc':
+            if k in escena:
+                escena[k][:2] = [fotos.copiar(f) for f in escena[k][:2]]
+        for k in ('tejido', 'ramas', 'tela', 'tela90'):
+            if k in escena:
+                escena[k] = fotos.copiar(escena[k])
+        if 'sin' in escena:
+            escena['sin'] = [fotos.copiar(f) for f in escena['sin']]
+        for f in escena['quieta']:
+            f['src'] = fotos.copiar(f.pop('f'))
     uno, varios = n.get('unidad', ['producto', 'productos'])
     cats = []
     for (c, f), ancho in zip(n.get('cats', []), anchos(len(n.get('cats', [])))):
@@ -428,6 +456,8 @@ def generar(slug, raiz, env):
             p[2] = fotos.guardar(p[2], 900, 480)
     if n.get('nosotros'):
         n['nosotros']['f'] = fotos.guardar(n['nosotros']['f'], 1100, 700)
+    for p in n.get('postales', {}).get('fotos', []):
+        p[0] = fotos.guardar(p[0], 1400, 760)
     if n['cierre'].get('f'):
         n['cierre']['f'] = fotos.guardar(n['cierre']['f'], 1600, 800, 68)
     orden = secciones(n, fotos)

@@ -94,12 +94,24 @@ h1{font:${t.fdw} 62px/1.02 ${t.fd};letter-spacing:${t.fdt};margin:auto 0 18px;te
 <div class="x">${logo ? `<img src="${url(logo)}">` : `<b style="font-size:34px">${esc(n.nombre)}</b>`}<h1>${esc(n.titular)}</h1><p>${esc(n.rubro)}</p><div class="b">${esc(n.boton)} por WhatsApp</div></div></body></html>`;
 }
 
+// «amanecer»: la escena al amanecer, ya dibujada, con el título sobre el cielo oscuro de la izquierda
+function htmlOGAmanecer(n, t) {
+  return `<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?${t.fuentes}&display=block"><style>
+*{box-sizing:border-box;margin:0}body{width:1200px;height:630px;overflow:hidden;position:relative;font-family:${t.ft};color:#fff}
+.f{position:absolute;inset:0;width:1200px;height:630px;object-fit:cover}
+.x{position:absolute;left:58px;top:50px;bottom:52px;width:470px;display:flex;flex-direction:column;align-items:flex-start;text-shadow:0 2px 24px rgba(12,14,44,.55)}.x>b{font:600 34px/1 ${t.fd};letter-spacing:-.02em}
+h1{font:${t.fdw} 82px/.98 ${t.fd};letter-spacing:${t.fdt};margin:auto 0 18px}p{font-size:27px;line-height:1.34;margin-bottom:auto;max-width:390px;font-weight:500}
+.b{background:${t.acc};color:${t.acc_ink};font-weight:700;font-size:25px;padding:18px 30px;border-radius:${t.rbtn};text-shadow:none}</style></head><body>
+<img class="f" src="file://${path.join(__dirname, n.escena.tarjeta)}"><div class="x"><b>${esc(n.nombre)}</b><h1>${esc(n.titular)}</h1><p>${esc(n.rubro)}</p><div class="b">${esc(n.boton)}</div></div></body></html>`;
+}
+
 function htmlOGNegocio(n, t) {
   const base = path.join(RAIZ, n.slug);
   const html = fs.readFileSync(path.join(base, 'index.html'), 'utf8');
   const hero = [...html.match(/<section class="hero [\s\S]*?<\/section>/)[0].matchAll(/ src="(img\/[^"]+)"/g)].map((m) => m[1]);
   const cual = n.heroe === 'trio' || n.heroe === 'cuelga' ? 1 : 0;
   if (n.heroe === 'entrar') return htmlOGEntrar(n, t, base, html);
+  if (n.heroe === 'amanecer') return htmlOGAmanecer(n, t);
   const entera = ['corredizo', 'elegir', 'respaldo'].includes(n.heroe); // un mueble recortado: se ve completo
   const fondo = n.heroe === 'elegir' ? n.variantes[0].fondo : n.heroe === 'respaldo' ? n.variantes[0].pared : t.bg2;
   const mascaras = [...html.match(/<section class="hero [\s\S]*?<\/section>/)[0].matchAll(/url\((img\/[^)]+)\)/g)].map((m) => `data:image/webp;base64,${fs.readFileSync(path.join(base, m[1])).toString('base64')}`);  // las máscaras no cargan desde file://

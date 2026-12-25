@@ -1,0 +1,170 @@
+[
+ {
+  "id": "camper-pop-up-300",
+  "nombre": "Camper Pop Up 300",
+  "detalle": "Compacto y ultraliviano, para escaparse de a dos",
+  "descripcion": "Para viajar liviano. El techo se levanta cuando parás y baja para la ruta. Definimos con vos la distribución interior, el equipamiento y cada detalle de terminación. Incluye atención personalizada, post venta y soporte técnico.",
+  "categoria": "Pop up",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/8c3a1b28a8.webp",
+    "w": 1200,
+    "h": 900,
+    "cubre": 1
+   },
+   {
+    "src": "img/0a99db839f.webp",
+    "w": 1200,
+    "h": 1382,
+    "cubre": 1
+   },
+   {
+    "src": "img/115d42b82e.webp",
+    "w": 1200,
+    "h": 732,
+    "cubre": 1
+   },
+   {
+    "src": "img/35daadce48.webp",
+    "w": 1200,
+    "h": 1082,
+    "cubre": 1
+   },
+   {
+    "src": "img/fc143bd608.webp",
+    "w": 848,
+    "h": 1500,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "camper-300-de-techo-rigido",
+  "nombre": "Camper 300 de techo rígido",
+  "detalle": "Firme y simple, para viajar seguido",
+  "descripcion": "Estructura firme y duradera, con construcción ultraliviana. Da más sensación de protección y no hay nada que levantar al llegar. Pensado para viajes largos, escapadas frecuentes y uso intensivo. Te acompañamos durante toda la fabricación.",
+  "categoria": "Techo rígido",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/6ecadcfac3.webp",
+    "w": 1200,
+    "h": 802,
+    "cubre": 1
+   },
+   {
+    "src": "img/91e5051a11.webp",
+    "w": 1200,
+    "h": 580,
+    "cubre": 1
+   },
+   {
+    "src": "img/0b8e5b0b17.webp",
+    "w": 1200,
+    "h": 670,
+    "cubre": 1
+   },
+   {
+    "src": "img/e4b84e6842.webp",
+    "w": 1132,
+    "h": 1500,
+    "cubre": 1
+   },
+   {
+    "src": "img/436656dd08.webp",
+    "w": 845,
+    "h": 1500,
+    "cubre": 1
+   },
+   {
+    "src": "img/cc164a280e.webp",
+    "w": 852,
+    "h": 1500,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "camper-pop-up-360-para-doble-cabina",
+  "nombre": "Camper Pop Up 360 para doble cabina",
+  "detalle": "Para viajar en familia o con amigos",
+  "descripcion": "El más cómodo para compartir la aventura, con estructura ultraliviana y techo que se levanta. Lo armamos según cuántos viajan, el tipo de viaje y el equipamiento que quieras.",
+  "categoria": "Pop up",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/9f7b0f2745.webp",
+    "w": 1200,
+    "h": 897,
+    "cubre": 1
+   },
+   {
+    "src": "img/332808e0f2.webp",
+    "w": 1200,
+    "h": 1173,
+    "cubre": 1
+   },
+   {
+    "src": "img/5e7988d3fc.webp",
+    "w": 1196,
+    "h": 1500,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "camper-pop-up-360-para-cabina-simple",
+  "nombre": "Camper Pop Up 360 para cabina simple",
+  "detalle": "Más lugar adentro, con el peso bien abajo",
+  "descripcion": "El techo pop up suma espacio interior y mantiene el peso contenido y el centro de gravedad bajo. Se personaliza por completo, y después de la entrega seguís teniendo atención y soporte.",
+  "categoria": "Pop up",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/32200cd7e1.webp",
+    "w": 1200,
+    "h": 900,
+    "cubre": 1
+   },
+   {
+    "src": "img/32e71bcce6.webp",
+    "w": 1200,
+    "h": 1403,
+    "cubre": 1
+   },
+   {
+    "src": "img/1c10c7ff18.webp",
+    "w": 1200,
+    "h": 715,
+    "cubre": 1
+   },
+   {
+    "src": "img/128a31ed14.webp",
+    "w": 1200,
+    "h": 717,
+    "cubre": 1
+   }
+  ]
+ }
+]

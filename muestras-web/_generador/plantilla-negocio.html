@@ -508,6 +508,114 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(-
   .libre.dentro .asi{display:inline-flex}
 }
 @media (min-width:1100px) and (max-height:760px){.entrar .envase{padding:24px 0}.entrar h1{font-size:calc(50px*var(--esc));margin:8px 0 12px}.entrar .bajada{font-size:18px;line-height:1.45;margin-bottom:18px}.entrar .acciones{margin-top:18px}.senal b{aspect-ratio:1.3}}
+{% elif n.heroe == 'amanecer' %}
+/* Amanecer: una sola foto que vive el día entero; se arrastra el sol (amanecer.js) */
+.amanecer{position:relative;display:flex;flex-direction:column;padding-bottom:34px;background:var(--dark);color:var(--dark-ink)}
+.escena{position:relative;height:clamp(400px,55svh,540px);overflow:hidden;background:#3A3A72;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:ew-resize}
+.escena img,.escena canvas{position:absolute;inset:0;width:100%;height:100%;max-width:none;pointer-events:none}
+.escena img{object-fit:cover;object-position:50% 100%}
+.escena canvas{opacity:0;transition:opacity .5s}
+.viva .escena canvas{opacity:1}
+.tapa{position:absolute;padding:0;border:0;border-radius:14px;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.amanecer>.envase:not(.sol){display:contents}
+.amanecer .lugar,.amanecer h1{position:absolute;z-index:2;left:20px;pointer-events:none;transition:color .5s,text-shadow .5s;text-shadow:0 1px 22px rgba(12,14,44,.5)}
+.amanecer .lugar{top:18px;margin:0;color:#fff}
+.amanecer h1{top:46px;right:20px;margin:0;color:#fff;font-size:calc(min(12.4vw,58px)*var(--esc))}
+.de-dia .lugar,.de-dia h1{color:var(--ink);text-shadow:0 1px 22px rgba(255,255,255,.35)}
+.amanecer .acciones{order:2;margin:20px 20px 0;gap:10px;flex-wrap:nowrap}
+.amanecer .acciones .btn{white-space:nowrap;padding-inline:clamp(8px,4vw,26px);font-size:clamp(14px,4.1vw,16.5px)}
+.amanecer .acciones .btn-wa{flex:1 1 auto}
+.amanecer .btn-linea{color:inherit;border-color:rgba(255,255,255,.5)}
+.amanecer .bajada{order:3;margin:18px 20px 0;max-width:none;color:inherit;opacity:.88;text-wrap:pretty}
+.sol{order:1;width:auto;margin:0;padding:16px 20px 0}
+.sol[hidden]{display:none}
+.sol label{display:grid;gap:2px;font:600 15px/1.35 var(--ft)}
+.sol b{color:var(--acc)}
+.sol input{-webkit-appearance:none;appearance:none;display:block;width:100%;height:44px;margin:4px 0 0;background:none;cursor:grab}
+.sol input:active{cursor:grabbing}
+.sol input::-webkit-slider-runnable-track{height:12px;border-radius:9px;background:linear-gradient(90deg,#2A2F6B 0,#5B4E93 15%,#F08A5B 33%,#FFD39A 50%,#9CC8F2 74%,#6FA9EA);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.sol input::-moz-range-track{height:12px;border-radius:9px;background:linear-gradient(90deg,#2A2F6B 0,#5B4E93 15%,#F08A5B 33%,#FFD39A 50%,#9CC8F2 74%,#6FA9EA);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.sol input::-webkit-slider-thumb{-webkit-appearance:none;width:38px;height:38px;margin-top:-13px;border:0;border-radius:50%;background:radial-gradient(circle,#FFFBEA 0,#FFE08A 46%,#FFB257 100%);box-shadow:0 0 0 5px rgba(255,190,110,.26),0 0 26px 4px rgba(255,170,90,.55);transition:background .4s,box-shadow .4s}
+.sol input::-moz-range-thumb{width:38px;height:38px;border:0;border-radius:50%;background:radial-gradient(circle,#FFFBEA 0,#FFE08A 46%,#FFB257 100%);box-shadow:0 0 0 5px rgba(255,190,110,.26),0 0 26px 4px rgba(255,170,90,.55)}
+.de-noche .sol input::-webkit-slider-thumb{background:#ECEFFF;box-shadow:inset -10px -5px 0 0 #A9B2DE,0 0 0 5px rgba(180,190,255,.16),0 0 22px 2px rgba(170,180,255,.35)}
+.de-noche .sol input::-moz-range-thumb{background:#ECEFFF;box-shadow:inset -10px -5px 0 0 #A9B2DE,0 0 0 5px rgba(180,190,255,.16)}
+.sol input:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:12px}
+.amanecer .tapa:focus-visible,.amanecer .btn:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (min-width:600px){.amanecer .acciones .btn-wa{flex:none}}
+@media (min-width:1000px){
+  .amanecer{display:block;padding:0;overflow:hidden;isolation:isolate}
+  .escena{position:absolute;inset:0;z-index:-1;height:auto}
+  .escena img{object-position:100% 60%}
+  .amanecer>.envase:not(.sol){display:flex;flex-direction:column;justify-content:center;min-height:min(84svh,800px);padding:56px 0 120px;pointer-events:none}
+  .amanecer .envase>*{position:static;pointer-events:auto;max-width:480px}
+  .amanecer h1{font-size:calc(clamp(56px,5.6vw,84px)*var(--esc));margin:16px 0 20px}
+  .amanecer .bajada{order:0;margin:0 0 30px;max-width:min(440px,33vw);opacity:.92}
+  .amanecer .acciones{order:0;margin:0;gap:12px}
+  .de-dia .lugar,.de-dia h1{color:#fff;text-shadow:0 1px 22px rgba(12,14,44,.5)}
+  .sol{position:absolute;right:max(24px,calc(50vw - 600px));bottom:26px;width:min(430px,38vw);padding:14px 20px 6px;border-radius:var(--rfoto);background:rgba(16,18,46,.66);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+}
+@media (min-width:1000px) and (max-width:1280px){.sol{bottom:16px;padding:10px 18px 2px}.amanecer>.envase:not(.sol){padding-bottom:150px}}
+{% elif n.heroe == 'alfombra' %}
+/* Alfombra: un rollo que se desenrolla hasta los metros que pide el cliente (alfombra.js); el piso de la escena es el fondo de la página */
+:root{ {% for k, v in n.escena.colores[n.escena.abre[0]].css.items() %}{{ k }}:{{ v }};{% endfor %} }
+.tono,.largo input,.lista-pasos.tendida,.cierre.de-alfombra{--tela:url({{ n.escena.tela }}) 0 0/132px}
+.alfombra{position:relative;isolation:isolate;overflow:hidden;padding:18px 0 32px}
+.escena{position:absolute;inset:0;z-index:-1;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+.tirando .escena{cursor:grabbing}
+.escena img,.escena canvas{position:absolute;inset:0;width:100%;height:100%;max-width:none;pointer-events:none}
+.escena img{object-fit:cover;object-position:50% 0}
+.escena canvas{opacity:0;transition:opacity .45s}
+.viva .escena canvas{opacity:1}
+.tirar{position:absolute;left:0;top:0;display:flex;align-items:center;gap:7px;margin:-34px 0 0 -84px;padding:7px 13px;border-radius:99px;background:var(--ink);color:var(--bg);font:700 13.5px/1.2 var(--ft);white-space:nowrap;opacity:0;transition:opacity .4s;pointer-events:none}
+.tirar svg{width:20px;height:12px;flex:none}
+.mostro .tirar{opacity:1}
+.tocado .tirar{opacity:0}
+.alfombra .envase{display:flex;flex-direction:column;pointer-events:none}
+.alfombra .envase a,.alfombra .envase button,.alfombra .envase input{pointer-events:auto}
+.alfombra .lugar{margin:0}
+.alfombra h1{margin:8px 0 0;font-size:calc(min(12.2vw,56px)*var(--esc));white-space:nowrap}
+.alfombra h1 em{font-style:inherit;color:var(--acc-text);transition:color .5s;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.13em;text-decoration-color:color-mix(in srgb,currentColor 34%,transparent)}
+.hueco{height:clamp(214px,34svh,330px);margin:2px -4px 14px}
+.tonos{display:flex;justify-content:space-between;gap:4px;max-width:420px}
+.tono{position:relative;width:38px;height:38px;padding:0;border:0;border-radius:50%;background:var(--tela),var(--c);box-shadow:inset 0 0 0 1px rgba(31,23,20,.14);cursor:pointer;transition:box-shadow .2s}
+.tono::after{content:"";position:absolute;inset:-4px}
+.tono[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 5.500px var(--ink)}
+.largo{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:10px;margin:12px 0 10px}
+.largo button{width:44px;height:44px;padding:0;border:2px solid var(--ink);border-radius:50%;background:var(--bg);color:var(--ink);font:700 23px/1 var(--ft);cursor:pointer}
+.largo input{-webkit-appearance:none;appearance:none;display:block;width:100%;height:44px;margin:0;background:none;cursor:grab;touch-action:pan-y}
+.largo input:active{cursor:grabbing}
+.largo input::-webkit-slider-runnable-track{height:16px;border-radius:3px;background:linear-gradient(90deg,transparent calc(19px + var(--p,.26)*(100% - 38px)),var(--bg) 0),var(--tela),linear-gradient(90deg,var(--alf),var(--alf));box-shadow:inset 0 0 0 1px rgba(31,23,20,.18);transition:background-color .4s}
+.largo input::-moz-range-track{height:16px;border-radius:3px;background:linear-gradient(90deg,transparent calc(19px + var(--p,.26)*(100% - 38px)),var(--bg) 0),var(--tela),linear-gradient(90deg,var(--alf),var(--alf));box-shadow:inset 0 0 0 1px rgba(31,23,20,.18)}
+.largo input::-webkit-slider-thumb{-webkit-appearance:none;width:38px;height:38px;margin-top:-13px;border:0;border-radius:50%;background:radial-gradient(circle,rgba(20,10,8,.86) 0 4px,transparent 5px),repeating-radial-gradient(circle,rgba(20,10,8,.42) 0 1px,transparent 2px 4px),var(--alf);box-shadow:0 0 0 2px var(--bg),0 5px 12px rgba(40,22,14,.42)}
+.largo input::-moz-range-thumb{width:38px;height:38px;border:0;border-radius:50%;background:radial-gradient(circle,rgba(20,10,8,.86) 0 4px,transparent 5px),repeating-radial-gradient(circle,rgba(20,10,8,.42) 0 1px,transparent 2px 4px),var(--alf);box-shadow:0 0 0 2px var(--bg),0 5px 12px rgba(40,22,14,.42)}
+.anchos{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
+.anchos span{margin-right:auto}
+.ancho{min-height:44px;padding:0 clamp(11px,4vw,18px);border:2px solid var(--line);border-radius:99px;background:var(--bg);color:var(--ink);font:700 15px/1 var(--ft);cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+.ancho[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.alfombra .acciones{margin-top:16px;gap:10px;flex-wrap:nowrap}
+.alfombra .acciones .btn{white-space:nowrap;padding-inline:clamp(10px,4.4vw,26px)}
+.alfombra .acciones .btn-wa{flex:1 1 auto}
+.alfombra .bajada{order:9;margin:18px 0 0;max-width:none;font-size:17.5px}
+.btn-wa,.tono,.ancho{transition:transform .15s ease,background-color .4s ease,color .4s ease,box-shadow .2s ease,border-color .2s ease}
+.tono:focus-visible,.ancho:focus-visible,.largo button:focus-visible,.largo input:focus-visible{outline:3px solid var(--acc-text);outline-offset:4px}
+.largo input:focus-visible{border-radius:8px;outline-offset:0}
+@media (min-width:600px) and (max-width:899px){.alfombra .acciones .btn-wa{flex:none}.anchos span{margin-right:8px}.hueco{height:min(44svh,460px)}}
+@media (max-height:760px) and (max-width:599px){.hueco{height:clamp(196px,31svh,240px)}.alfombra{padding-top:12px}.largo{margin:8px 0 6px}}
+@media (min-width:900px){
+  .alfombra{padding:0}
+  .alfombra .envase{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);column-gap:14px;align-content:center;min-height:clamp(560px,84svh,820px);padding:34px 0 40px}
+  .alfombra .envase>*{grid-column:1}
+  .alfombra h1{margin:14px 0 16px;font-size:calc(clamp(48px,5.3vw,76px)*var(--esc))}
+  .alfombra .bajada{order:0;margin:0 0 24px;max-width:400px;font-size:18.5px}
+  .alfombra .hueco{grid-column:2;grid-row:1/9;height:auto;margin:8px calc(-1*max(0px,50vw - 640px)) 6px -40px}
+  .tonos{max-width:390px}
+  .largo{margin:16px 0 12px;max-width:390px}
+  .anchos span{margin-right:8px}
+  .alfombra .acciones{margin-top:24px;gap:12px}
+  .alfombra .acciones .btn-wa{flex:none}
+  .tirar{margin:-42px 0 0 -92px;font-size:14.500px}
+}
+@media (min-width:900px) and (max-height:760px){.alfombra h1{font-size:calc(clamp(44px,4.6vw,60px)*var(--esc));margin:8px 0 10px}.alfombra .bajada{margin-bottom:16px;font-size:17px}.largo{margin:10px 0 8px}.alfombra .acciones{margin-top:16px}}
 {% elif n.heroe == 'molde' %}
 /* Molde: la lámina caliente baja, el vacío le da forma y el exhibidor se llena; el dibujo en 3D es de molde.js */
 .molde{position:relative;overflow:hidden;isolation:isolate;padding-bottom:30px;background:radial-gradient(70% 46% at 50% 26%,#fff,transparent),linear-gradient(#E3E7EB,#CDD4DB);color:var(--ink)}
@@ -624,6 +732,9 @@ html:not(.dia)::view-transition-old(root){z-index:1;animation:luz .6s ease-in re
 {% endif %}
 
 .grilla{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+{% if n.de_a_uno %}
+@media (max-width:599px){.grilla{grid-template-columns:minmax(0,1fr);gap:18px}.prod .prod-info{padding:18px 18px 20px}.prod .prod-info h3{font-size:20px}.prod .prod-info p{font-size:16px}}
+{% endif %}
 .prod{background:var(--card);border:1px solid var(--line);border-radius:calc(var(--rfoto) + 2px);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
 .prod:hover{transform:translateY(-4px);box-shadow:0 24px 40px -26px rgba(0,0,0,.4)}
 .prod-foto{position:relative;background:#fff;aspect-ratio:var(--ar);overflow:hidden}
@@ -688,6 +799,70 @@ html:not(.dia)::view-transition-old(root){z-index:1;animation:luz .6s ease-in re
   .lista-pasos.camino .titular{left:18px;top:7px;width:50px;height:56px;margin:0;font-size:26px}
 }
 {% endif %}
+{% if n.pasos_alfombra %}
+/* Pasos sobre una alfombra que se va desenrollando: a lo largo del costado en el celular, de lado a lado en la compu */
+.lista-pasos.tendida{position:relative;gap:0;padding-bottom:18px}
+.lista-pasos.tendida::before,.lista-pasos.tendida::after{content:"";position:absolute}
+.lista-pasos.tendida::before{left:0;top:0;bottom:16px;width:66px;background:linear-gradient(90deg,rgba(255,255,255,.16) 0 4px,rgba(0,0,0,.2) 4px 5px,transparent 6px calc(100% - 6px),rgba(0,0,0,.2) calc(100% - 5px) calc(100% - 4px),rgba(255,255,255,.16) 0),url({{ n.escena.tela90 }}) 0 0/132px,var(--alf);box-shadow:0 10px 22px -10px rgba(50,28,18,.45);transition:background-color .5s}
+.lista-pasos.tendida::after{left:-4px;bottom:0;width:74px;height:32px;border-radius:5px;background:linear-gradient(180deg,rgba(0,0,0,.42),rgba(255,255,255,.2) 42%,rgba(0,0,0,.04) 60%,rgba(0,0,0,.5)),url({{ n.escena.tela90 }}) 0 0/132px,var(--alf);box-shadow:0 -9px 12px -4px rgba(20,8,4,.42),0 12px 16px -8px rgba(50,28,18,.55);transition:background-color .5s}
+.lista-pasos.tendida li{position:relative;border:0;padding:20px 0 26px 92px;grid-template-columns:minmax(0,1fr);gap:0}
+.lista-pasos.tendida .titular{position:absolute;z-index:1;left:0;top:16px;width:66px;text-align:center;font-size:44px;color:var(--alf-ink);transition:color .5s}
+@media (min-width:900px){
+  .lista-pasos.tendida{grid-template-columns:repeat({{ n.pasos|length }},minmax(0,1fr));gap:0 30px;padding:0;margin-top:14px}
+  .lista-pasos.tendida::before{left:calc(50% - 50vw);right:0;top:0;bottom:auto;width:auto;height:112px;background:linear-gradient(180deg,rgba(255,255,255,.16) 0 5px,rgba(0,0,0,.2) 5px 6px,transparent 7px calc(100% - 7px),rgba(0,0,0,.2) calc(100% - 6px) calc(100% - 5px),rgba(255,255,255,.16) 0),var(--tela),var(--alf);box-shadow:0 18px 26px -18px rgba(50,28,18,.55)}
+  .lista-pasos.tendida::after{left:auto;right:-26px;top:-6px;bottom:auto;width:52px;height:124px;background:linear-gradient(90deg,rgba(0,0,0,.42),rgba(255,255,255,.2) 42%,rgba(0,0,0,.04) 60%,rgba(0,0,0,.5)),var(--tela),var(--alf);box-shadow:-14px 0 18px -4px rgba(20,8,4,.42),16px 12px 22px -8px rgba(50,28,18,.5)}
+  .lista-pasos.tendida li{padding:138px 0 0}
+  .lista-pasos.tendida .titular{left:0;top:22px;width:auto;margin:0;font-size:74px}
+}
+{% endif %}
+{% if n.pasos_sol %}
+/* Los pasos, de la noche al día: en cada uno el sol está más alto */
+.lista-pasos.soles{gap:0}
+.soles li{--a:#171C4B;--b:#51437F;position:relative;display:block;border:0;padding:12px 0 34px 88px;min-height:118px}
+.soles li:nth-child(2){--a:#51437F;--b:#F08F62}
+.soles li:nth-child(3){--a:#F08F62;--b:#FFD6A0}
+.soles li:nth-child(4){--a:#FFD6A0;--b:#A6CDF3}
+.soles li::before{content:"";position:absolute;left:0;top:0;bottom:0;width:64px;background:linear-gradient(180deg,var(--a),var(--b))}
+.soles li:first-child::before{border-radius:var(--rfoto) var(--rfoto) 0 0}
+.soles li:last-child::before{border-radius:0 0 var(--rfoto) var(--rfoto)}
+.lista-pasos.soles .titular{position:absolute;left:9px;top:12px;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;font-size:22px;color:var(--ink);background:radial-gradient(circle,#FFF1D2 0,#FFB067 100%);box-shadow:0 0 0 6px rgba(255,190,120,.24)}
+.soles li:nth-child(1) .titular{background:#EDF0FF;box-shadow:inset -9px -5px 0 0 #AEB7E2,0 0 0 6px rgba(190,200,255,.14)}
+.soles li:nth-child(3) .titular{background:radial-gradient(circle,#FFF9E2 0,#FFD37E 100%);box-shadow:0 0 0 7px rgba(255,240,200,.42)}
+.soles li:nth-child(4) .titular{background:#FFFCEB;box-shadow:0 0 0 8px rgba(255,255,255,.5),0 0 26px 8px rgba(255,250,215,.8)}
+.soles h3{padding-top:9px}
+.soles p{max-width:42ch}
+@media (min-width:900px){
+  .lista-pasos.soles{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .soles li{padding:238px 30px 0 0;min-height:0}
+  .soles li::before{right:0;bottom:auto;width:auto;height:206px;background:linear-gradient(180deg,transparent 160px,rgba(20,26,82,.30) 160px),linear-gradient(90deg,var(--a),var(--b))}
+  .soles li:first-child::before{border-radius:var(--rfoto) 0 0 var(--rfoto)}
+  .soles li:last-child::before{border-radius:0 var(--rfoto) var(--rfoto) 0}
+  .lista-pasos.soles .titular{left:34px;top:var(--y,128px);width:64px;height:64px;margin:0;font-size:28px}
+  .soles li:nth-child(1) .titular{box-shadow:inset -12px -7px 0 0 #AEB7E2,0 0 0 8px rgba(190,200,255,.14)}
+  .soles li:nth-child(2){--y:96px}.soles li:nth-child(3){--y:60px}.soles li:nth-child(4){--y:26px}
+  .soles h3{padding-top:0}
+}
+{% endif %}
+{% if n.postales %}
+/* Postales: las fotos de viaje, en una tira que se corre de costado */
+.postales{background:var(--dark);color:var(--dark-ink);padding:66px 0 62px;overflow:hidden}
+.postales .envase{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end;margin-bottom:28px}
+.postales .envase p{margin-top:12px;opacity:.86;font-size:17.5px;max-width:46ch}
+.corre{display:flex;gap:10px}
+.corre button{display:grid;place-items:center;width:52px;height:52px;border:1.5px solid rgba(255,255,255,.4);border-radius:50%;background:none;color:inherit;cursor:pointer;transition:background .15s,color .15s,opacity .2s}
+.corre button:first-child .ico{transform:rotate(180deg)}
+.corre button:hover{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.corre button:disabled{opacity:.32;pointer-events:none}
+.tira{--l:max(20px,calc(50vw - 600px));list-style:none;margin:0;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px var(--l);scroll-padding-inline:var(--l)}
+.tira::-webkit-scrollbar{display:none}
+.tira li{flex:none;scroll-snap-align:start}
+.tira figure{margin:0}
+.tira img{display:block;width:auto;height:min(98vw,400px);max-width:84vw;object-fit:cover;border-radius:var(--rfoto)}
+.tira figcaption{margin-top:14px;font-family:var(--fd);font-weight:var(--fdw);font-size:21px;line-height:1.2;letter-spacing:var(--fdt)}
+.tira:focus-visible,.corre button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (max-width:599px){.postales .envase{grid-template-columns:minmax(0,1fr)}.corre{display:none}}
+@media (min-width:900px){.postales{padding:104px 0 96px}.postales .envase{margin-bottom:42px}.tira{gap:20px}.tira img{height:min(60svh,500px);max-width:760px}.tira figcaption{font-size:25px;margin-top:18px}}
+{% endif %}
 
 .preguntas-lista{display:grid;border-top:1px solid var(--line)}
 .preg{border-bottom:1px solid var(--line)}
@@ -722,6 +897,16 @@ html:not(.dia)::view-transition-old(root){z-index:1;animation:luz .6s ease-in re
 .cierre.con-foto{color:#fff}
 .cierre.con-foto::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(12,9,7,.7)}
 .cierre p{opacity:.88;font-size:18.5px;max-width:44ch;margin:16px auto 30px}
+{% if n.cierre.alfombra %}
+.cierre.de-alfombra{background:var(--tela),var(--alf);color:var(--alf-ink);padding:104px 0 110px;transition:background-color .5s,color .5s}
+.cierre.de-alfombra::before,.cierre.de-alfombra::after{content:"";position:absolute;left:0;right:0;height:22px;background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(0,0,0,.05) 55%,rgba(0,0,0,.36)),repeating-linear-gradient(98deg,rgba(0,0,0,.2) 0 1.5px,transparent 2px 5px),var(--alf);transition:background-color .5s}
+.cierre.de-alfombra::before{top:0}
+.cierre.de-alfombra::after{bottom:0}
+.cierre.de-alfombra h2{font-size:calc(clamp(40px,9.4vw,84px)*var(--esc))}
+.cierre.de-alfombra p{opacity:1;font-weight:500}
+.cierre.de-alfombra .btn-wa{background:var(--alf-ink);color:var(--alf-inv)}
+@media (min-width:900px){.cierre.de-alfombra{padding:150px 0 158px}}
+{% endif %}
 {% if n.cierre.izq %}
 .cierre.de-costado{text-align:left;padding-bottom:300px}
 .cierre.de-costado>img{inset:auto 0 0 auto;width:168%;max-width:none;height:auto;-webkit-mask-image:linear-gradient(transparent,#000 46%);mask-image:linear-gradient(transparent,#000 46%)}
@@ -734,6 +919,11 @@ html:not(.dia)::view-transition-old(root){z-index:1;animation:luz .6s ease-in re
 .cierre.en-el-cielo::after{background:linear-gradient(180deg,rgba(18,26,34,.82) 0,rgba(18,26,34,.62) 46%,rgba(18,26,34,0) 74%)}
 .cierre.en-el-cielo>img{object-position:{{ n.cierre.arriba }}}
 @media (min-width:900px){.cierre.en-el-cielo{padding:96px 0 min(30vw,430px)}.cierre.en-el-cielo>img{object-position:50% 100%}}
+{% if n.cierre.sin_velo %}
+.cierre.en-el-cielo::after{content:none}
+.cierre.en-el-cielo{padding-bottom:min(84vw,360px)}
+@media (min-width:900px){.cierre.en-el-cielo{padding:104px 0 min(38vw,600px)}}
+{% endif %}
 {% endif %}
 .pie{padding:38px 0 116px;font-size:14.5px;color:var(--muted)}
 .pie .envase{display:grid;gap:14px}
@@ -745,7 +935,7 @@ html:not(.dia)::view-transition-old(root){z-index:1;animation:luz .6s ease-in re
 @media (max-width:899px){.solo-compu{display:none}}
 @media (min-width:900px){.solo-celu{display:none}}
 {% endif %}
-{% if n.variantes or n.heroe in ('hamaca', 'molde') %}
+{% if n.variantes or n.heroe in ('hamaca', 'molde', 'amanecer', 'alfombra') %}
 .arriba .wa-flotante{opacity:0;pointer-events:none}
 {% endif %}
 .wa-flotante .ico{width:31px;height:31px}
@@ -958,6 +1148,25 @@ decir();(function seguir(){var n=fila.shift();if(n&&!quieto)tp=setTimeout(functi
 <script>(function(V,WA,FRASE,PASE){
 {% include 'entrar.js' %}
 })({{ n.variantes | tojson }},'{{ n.wa }}',{{ n.variante_wa | tojson }},{{ n.pase | tojson }})</script>
+{% elif n.heroe == 'amanecer' %}
+{% set q = n.escena.quieta %}
+<section class="hero amanecer de-noche"><div class="escena"><picture><source media="(min-width:1000px)" srcset="{{ q[1].src }}" width="{{ q[1].w }}" height="{{ q[1].h }}"><img src="{{ q[0].src }}" width="{{ q[0].w }}" height="{{ q[0].h }}" alt="{{ n.hero_alt }}" fetchpriority="high"></picture><canvas aria-hidden="true"></canvas><button type="button" class="tapa" aria-label="{{ n.escena.abajo }}" hidden></button></div>
+<div class="envase">{{ texto_hero() }}</div>
+<div class="envase sol" hidden><label for="hora"><b>Arrastrá y se hace de día</b><span id="momento">{{ n.escena.frases[0] }}</span></label><input type="range" id="hora" min="0" max="1000" value="{{ n.escena.hora }}"></div></section>
+<script>(function(D){
+{% include 'amanecer.js' %}
+})({{ n.escena | tojson }})</script>
+{% elif n.heroe == 'alfombra' %}
+{% set q = n.escena.quieta %}{% set k0 = n.escena.colores[n.escena.abre[0]] %}
+<section class="hero alfombra"><div class="escena"><picture><source media="(min-width:900px)" srcset="{{ q[1].src }}" width="{{ q[1].w }}" height="{{ q[1].h }}"><img src="{{ q[0].src }}" width="{{ q[0].w }}" height="{{ q[0].h }}" alt="{{ n.hero_alt }}" fetchpriority="high"></picture><canvas aria-hidden="true"></canvas><span class="tirar" aria-hidden="true"><svg viewBox="0 0 20 12"><path d="M5 1 1 6l4 5M15 1l4 5-4 5M1 6h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Tirá del rollo</span></div>
+<div class="envase"><p class="lugar">{{ ico(n.lugar_ico or 'pin') }}{{ n.lugar }}</p><h1>Alfombra <em id="d-color">{{ k0.n }}</em><br>de <em id="d-largo">{{ n.escena.abre[1] }} metros</em></h1><p class="bajada">{{ n.bajada }}</p><div class="hueco"></div>
+<div class="tonos" role="group" aria-label="Color">{% for k in n.escena.colores %}<button type="button" class="tono" aria-label="{{ k.t }}" title="{{ k.t }}" aria-pressed="{{ 'true' if loop.index0 == n.escena.abre[0] else 'false' }}" style="--c:rgb({{ k.c|join(',') }})"></button>{% endfor %}</div>
+<div class="largo"><button type="button" data-mas="-0.5" aria-label="Medio metro menos">−</button><input type="range" id="metros" aria-label="Largo en metros" min="1" max="{{ n.escena.tope }}" step="0.5" value="{{ n.escena.abre[1] }}"><button type="button" data-mas="0.5" aria-label="Medio metro más">+</button></div>
+<div class="anchos" role="group" aria-label="Ancho"><span>De ancho</span>{% for a in n.escena.anchos %}<button type="button" class="ancho" aria-pressed="{{ 'true' if loop.index0 == n.escena.abre[2] else 'false' }}">{{ a|string|replace('.', ',') }} m</button>{% endfor %}</div>
+<div class="acciones">{{ boton_wa(n.boton) }}<a class="btn btn-linea" href="#productos">{{ n.boton2 or 'Ver productos' }}</a></div></div></section>
+<script>(function(D){
+{% include 'alfombra.js' %}
+})({{ n.escena | tojson }})</script>
 {% elif n.heroe == 'molde' %}
 {% set m = n.molde %}{% set m0 = m.piezas[m.abre[0]] %}
 <section class="hero molde" id="variantes"><canvas role="img" aria-label="{{ n.hero_alt }}"></canvas><i class="horno"></i><div class="envase"><p class="lugar">{{ ico(n.lugar_ico or 'pin') }}{{ n.lugar }}</p><h1>{{ n.titular }}</h1><p class="bajada">{{ n.bajada }}</p>
@@ -1039,7 +1248,16 @@ b.forEach(function(x,j){x.addEventListener('click',function(){clearInterval(t);p
 {% elif s.que == 'nosotros' %}
 <section class="seccion{{ s.alt }}" id="nosotros"><div class="envase dos"><figure class="nos-foto">{{ img(n.nosotros.f, n.nosotros.alt or '') }}</figure><div class="nos-texto"><h2>{{ n.nosotros.titulo }}</h2>{% for p in n.nosotros.texto %}<p>{{ p }}</p>{% endfor %}{% if n.nosotros.cifras %}<ul class="cifras">{% for c in n.nosotros.cifras %}<li><strong>{{ c[0] }}</strong><span>{{ c[1] }}</span></li>{% endfor %}</ul>{% endif %}</div></div></section>
 {% elif s.que == 'pasos' %}
-<section class="seccion{{ s.alt }}" id="comprar"><div class="envase"><div class="cab"><h2>{{ n.pasos_titulo }}</h2></div><ol class="lista-pasos{% if n.pasos[0]|length > 2 %} con-foto{% endif %}{% if n.camino %} camino{% endif %}">{% for p in n.pasos %}<li>{% if p[2] %}{{ img(p[2], p[3] or '', sizes='(min-width:900px) 25vw, 42vw') }}{% endif %}<span class="titular" aria-hidden="true">{{ loop.index }}</span><h3>{{ p[0] }}</h3><p>{{ p[1] }}</p></li>{% endfor %}</ol></div></section>
+<section class="seccion{{ s.alt }}" id="comprar"><div class="envase"><div class="cab"><h2>{{ n.pasos_titulo }}</h2></div><ol class="lista-pasos{% if n.pasos[0]|length > 2 %} con-foto{% endif %}{% if n.camino %} camino{% endif %}{% if n.pasos_sol %} soles{% endif %}{% if n.pasos_alfombra %} tendida{% endif %}">{% for p in n.pasos %}<li>{% if p[2] %}{{ img(p[2], p[3] or '', sizes='(min-width:900px) 25vw, 42vw') }}{% endif %}<span class="titular" aria-hidden="true">{{ loop.index }}</span><h3>{{ p[0] }}</h3><p>{{ p[1] }}</p></li>{% endfor %}</ol></div></section>
+{% elif s.que == 'postales' %}
+<section class="postales" id="postales"><div class="envase"><div><h2>{{ n.postales.titulo }}</h2>{% if n.postales.texto %}<p>{{ n.postales.texto }}</p>{% endif %}</div><div class="corre"><button type="button" aria-label="Fotos anteriores" disabled>{{ ico('flecha') }}</button><button type="button" aria-label="Más fotos">{{ ico('flecha') }}</button></div></div>
+<ul class="tira" tabindex="0" aria-label="{{ n.postales.titulo }}">{% for p in n.postales.fotos %}<li><figure>{{ img(p[0], p[2], False, '(min-width:900px) 760px, 84vw') }}<figcaption>{{ p[1] }}</figcaption></figure></li>{% endfor %}</ul></section>
+<script>(function(){var s=document.getElementById('postales'),t=s.querySelector('.tira'),b=s.querySelectorAll('.corre button');
+function mira(){b[0].disabled=t.scrollLeft<8;b[1].disabled=t.scrollLeft+t.clientWidth>t.scrollWidth-8}
+[-1,1].forEach(function(d,i){b[i].addEventListener('click',function(){t.scrollBy({left:d*t.clientWidth*.62,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})});
+t.addEventListener('scroll',mira,{passive:true});addEventListener('resize',mira);addEventListener('load',mira);
+var g=null;t.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse'&&!e.button){g={x:e.clientX,s:t.scrollLeft};e.preventDefault();t.focus({preventScroll:true})}});
+addEventListener('pointermove',function(e){if(g){t.style.scrollSnapType='none';t.scrollLeft=g.s-(e.clientX-g.x)}});addEventListener('pointerup',function(){if(g){g=null;t.style.scrollSnapType=''}})})()</script>
 {% elif s.que == 'preguntas' %}
 <section class="seccion preguntas{{ s.alt }}" id="preguntas"><div class="envase"><div class="cab"><h2>Preguntas frecuentes</h2>{% if n.preguntas_texto %}<p>{{ n.preguntas_texto }}</p>{% endif %}</div><div class="preguntas-lista">{% for q in n.preguntas %}<details class="preg"{% if loop.first %} open{% endif %}><summary>{{ q[0] }}</summary>{% for p in q[1:] %}<p>{{ p }}</p>{% endfor %}</details>{% endfor %}</div></div></section>
 {% elif s.que == 'opiniones' %}
@@ -1048,7 +1266,7 @@ b.forEach(function(x,j){x.addEventListener('click',function(){clearInterval(t);p
 <section class="seccion donde{{ s.alt }}" id="donde"><div class="envase"><div><h2>{{ n.donde.titulo }}</h2><p class="donde-dir">{{ n.donde.dir }}</p><ul class="lista-info">{% for i in n.donde.info %}<li>{{ ico(i[0]) }}<div><strong>{{ i[1] }}</strong><span>{{ i[2] }}</span></div></li>{% endfor %}</ul>{% if n.donde.mapa_url %}<a class="btn btn-linea" href="{{ n.donde.mapa_url }}" target="_blank" rel="noopener">{{ ico('pin') }}Cómo llegar</a>{% endif %}{% if redes %}<div class="redes">{% for r in redes %}<a class="red" href="{{ r[1] }}" target="_blank" rel="noopener">{{ ico(r[0]) }}{{ r[2] }}</a>{% endfor %}</div>{% endif %}</div>{% if n.donde.mapa_src %}<div class="mapa"><iframe title="Mapa de {{ n.nombre }}" src="{{ n.donde.mapa_src }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>{% elif n.donde.f %}<figure class="nos-foto">{{ img(n.donde.f, n.donde.alt or '') }}</figure>{% endif %}</div></section>
 {% endif %}
 {% endfor %}
-<section class="cierre{{ ' con-foto' if n.cierre.f }}{{ ' de-costado' if n.cierre.izq }}{{ ' en-el-cielo' if n.cierre.arriba }}">{% if n.cierre.f %}{{ img(n.cierre.f, '', False, '100vw') }}{% endif %}<div class="envase"><h2>{{ n.cierre.titulo }}</h2><p>{{ n.cierre.texto }}</p>{{ boton_wa(n.cierre.boton or 'Escribir por WhatsApp', 'btn-grande') }}</div></section>
+<section class="cierre{{ ' con-foto' if n.cierre.f }}{{ ' de-costado' if n.cierre.izq }}{{ ' en-el-cielo' if n.cierre.arriba }}{{ ' de-alfombra' if n.cierre.alfombra }}">{% if n.cierre.f %}{{ img(n.cierre.f, '', False, '100vw') }}{% endif %}<div class="envase"><h2>{{ n.cierre.titulo }}</h2><p>{{ n.cierre.texto }}</p>{{ boton_wa(n.cierre.boton or 'Escribir por WhatsApp', 'btn-grande') }}</div></section>
 </main>
 
 <footer class="pie">

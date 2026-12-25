@@ -1,0 +1,361 @@
+{
+ "slug": "boyindustries",
+ "nombre": "Boyindustries",
+ "marca": "Boyindustries",
+ "rubro": "Campers a medida para camionetas",
+ "zona": "Berazategui, Buenos Aires",
+ "wa": "5491176812317",
+ "fuente": "https://boyindustries.wixsite.com/website",
+ "leido": "2026-12-25",
+ "tema": "amanecer",
+ "titulo": "Boyindustries · Campers a medida para tu camioneta",
+ "descripcion": "Campers pop up y de techo rígido, hechos a medida en Argentina. Más de 20 años fabricando campers y vehículos recreativos.",
+ "heroe": "amanecer",
+ "hero_alt": "Camioneta con un camper de techo levantado y las ventanas prendidas, frente al mar, con dos reposeras en la arena",
+ "lugar": "Berazategui, Buenos Aires",
+ "titular": "Mañana amanecés acá",
+ "bajada": "Hacemos campers a medida para tu camioneta, desde hace más de 20 años.",
+ "boton": "Quiero mi camper",
+ "boton2": "Ver modelos",
+ "escena": {
+  "g": [
+   "recursos/boy-escena-g.webp",
+   "recursos/boy-masc-g.webp",
+   0,
+   1,
+   2444,
+   1276
+  ],
+  "c": [
+   "recursos/boy-escena-c.webp",
+   "recursos/boy-masc-c.webp",
+   800,
+   0.7,
+   1151,
+   893
+  ],
+  "hora": 170,
+  "fin": 0.27,
+  "frases": [
+   "De noche: techo arriba y la luz prendida",
+   "Amanece con el mar en la ventana",
+   "Unos mates y a mirar el agua",
+   "De día: bajás el techo y seguís viaje"
+  ],
+  "arriba": "Levantar el techo del camper",
+  "abajo": "Bajar el techo del camper",
+  "quieta": [
+   {
+    "f": "recursos/boy-celu.webp",
+    "w": 860,
+    "h": 1024
+   },
+   {
+    "f": "recursos/boy-compu.webp",
+    "w": 1600,
+    "h": 800
+   }
+  ],
+  "tarjeta": "recursos/boy-tarjeta.webp"
+ },
+ "wa_texto": "Hola Boyindustries! Vi la página y quiero un camper para mi camioneta.",
+ "modo": "consulta",
+ "unidad": [
+  "modelo",
+  "modelos"
+ ],
+ "pide": "¿Qué camioneta tenés y cuántos viajan?",
+ "ejemplo": "Ej.: Ranger doble cabina, somos 2",
+ "orden": [
+  "datos",
+  "productos",
+  "banda0",
+  "banda1",
+  "postales",
+  "pasos",
+  "nosotros",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "postales",
+  "pasos",
+  "donde"
+ ],
+ "menu_textos": {
+  "productos": "Modelos",
+  "pasos": "Cómo se hace",
+  "donde": "Contacto"
+ },
+ "datos": [
+  [
+   "regla",
+   "A medida",
+   "No hacemos productos en serie"
+  ],
+  [
+   "fabrica",
+   "Hechos en Argentina",
+   "Diseñados y fabricados acá"
+  ],
+  [
+   "escudo",
+   "Firmes y livianos",
+   "Madera, PRFV y materiales aislantes"
+  ],
+  [
+   "check",
+   "Soporte post venta",
+   "Seguimos después de la entrega"
+  ]
+ ],
+ "productos_titulo": "Elegí tu camper",
+ "productos_texto": "Son cuatro modelos y todos se terminan a tu gusto: la distribución, el equipamiento y los detalles se definen con vos.",
+ "cols": 2,
+ "de_a_uno": 1,
+ "ar": "4/3",
+ "px": 1200,
+ "calidad": 76,
+ "bandas": [
+  {
+   "f": "recursos/boy-taller.webp",
+   "alt": "Camper pop up con el techo levantado, la puerta abierta y la ventana de costado levantada, apoyado sobre sus patas",
+   "clara": 1,
+   "titulo": "Pop up: el techo sube cuando llegás",
+   "texto": "En la ruta va bajo, con el peso cerca del piso. Al parar lo levantás y adentro ganás altura.",
+   "lista": [
+    "Compacto y ultraliviano",
+    "Para cabina simple o doble cabina",
+    "Modelos 300 y 360"
+   ],
+   "boton": "Quiero un pop up",
+   "wa_texto": "Hola Boyindustries! Vi la página y me interesa un camper pop up para mi camioneta."
+  },
+  {
+   "f": {
+    "f": "recursos/boy-estancia.webp",
+    "pos": "74% 50%"
+   },
+   "alt": "Camper de techo rígido sobre una camioneta gris, con la puerta abierta y el escalón puesto",
+   "clara": 1,
+   "der": 1,
+   "titulo": "Techo rígido: llegás y ya está",
+   "texto": "No hay nada que levantar. La estructura es firme y duradera, y está hecha para el que viaja seguido.",
+   "lista": [
+    "Para viajes largos y uso intensivo",
+    "Construcción ultraliviana",
+    "Modelo 300"
+   ],
+   "boton": "Quiero techo rígido",
+   "wa_texto": "Hola Boyindustries! Vi la página y me interesa un camper de techo rígido para mi camioneta."
+  }
+ ],
+ "postales": {
+  "titulo": "¿Dónde querés despertarte?",
+  "texto": "Campers Boyindustries, lejos de casa.",
+  "fotos": [
+   [
+    "recursos/boy-salar.webp",
+    "En medio del salar",
+    "Camioneta con camper sobre un salar blanco, con el cielo azul lleno de nubes finas"
+   ],
+   [
+    "recursos/boy-lago.webp",
+    "Al lado del lago",
+    "Camper con el techo levantado, estacionado en el pasto junto a un lago"
+   ],
+   [
+    "recursos/boy-pat2.webp",
+    "Abajo del acantilado",
+    "Camioneta con camper en una playa de piedras, al pie de un acantilado"
+   ],
+   [
+    "recursos/boy-simple.webp",
+    "Entre las montañas",
+    "Camioneta con camper en un camino de montaña, con picos de piedra al fondo"
+   ],
+   [
+    "recursos/boy-sierra.webp",
+    "Al pie de las sierras",
+    "Camioneta con camper en el pasto, con las sierras iluminadas por el sol"
+   ],
+   [
+    "recursos/boy-vias.webp",
+    "Al costado de las vías",
+    "Camioneta con camper frente a un salar, con las vías del tren adelante"
+   ],
+   [
+    "recursos/boy-ripio2.webp",
+    "Por caminos de ripio",
+    "Camper visto de atrás en un camino de ripio entre cerros"
+   ],
+   [
+    "recursos/boy-pat1.webp",
+    "Frente al mar",
+    "Camioneta con camper en una playa de piedras, con el mar atrás"
+   ]
+  ]
+ },
+ "pasos_titulo": "De la idea a la ruta",
+ "pasos_sol": 1,
+ "pasos": [
+  [
+   "Nos contás tu viaje",
+   "Qué camioneta tenés, cuántos viajan y por dónde te gusta andar."
+  ],
+  [
+   "Lo definimos juntos",
+   "La distribución, el equipamiento y cada detalle de terminación."
+  ],
+  [
+   "Lo fabricamos",
+   "Con madera, PRFV y materiales aislantes. Te acompañamos durante toda la obra."
+  ],
+  [
+   "Salís a la ruta",
+   "Con soporte técnico y atención post venta."
+  ]
+ ],
+ "nosotros": {
+  "f": {
+   "f": "recursos/boy-noche.webp",
+   "pos": "14% 50%"
+  },
+  "alt": "Dos campers con el techo levantado en el taller, al atardecer",
+  "titulo": "Convertimos camionetas en casas que viajan",
+  "texto": [
+   "Diseñamos y fabricamos cada camper en Argentina, pensando en que dure, en que sea cómodo y en la aventura fuera del asfalto. Combinamos madera con PRFV y materiales aislantes: quedan firmes y livianos.",
+   "No vendemos productos en serie. Cada uno se adapta a lo que necesitás, a tu vehículo y a tu forma de viajar."
+  ],
+  "cifras": [
+   [
+    "+20",
+    "años fabricando campers y vehículos recreativos"
+   ],
+   [
+    "4",
+    "modelos para terminar a tu gusto"
+   ]
+  ]
+ },
+ "preguntas": [
+  [
+   "¿Sirve para mi camioneta?",
+   "Hacemos campers para camionetas de cabina simple y de doble cabina. Contanos cuál tenés y te decimos qué modelo le va."
+  ],
+  [
+   "¿Pop up o techo rígido?",
+   "El pop up viaja con el techo bajo y se levanta al llegar: suma espacio y mantiene bajo el centro de gravedad. El rígido no se levanta: es más simple y da más sensación de protección, ideal si viajás seguido."
+  ],
+  [
+   "¿Puedo elegir cómo es por dentro?",
+   "Sí. La distribución, el equipamiento y las terminaciones se definen con vos antes de empezar."
+  ],
+  [
+   "¿De qué están hechos?",
+   "De madera combinada con PRFV, que es plástico reforzado con fibra de vidrio, y materiales aislantes."
+  ],
+  [
+   "¿Se puede ir por ripio o montaña?",
+   "Sí. Están pensados para rutas exigentes, caminos de montaña y travesías largas."
+  ],
+  [
+   "¿Cuánto sale?",
+   "Depende del modelo, de cuántos viajan y del equipamiento. Escribinos y te pasamos el presupuesto."
+  ],
+  [
+   "¿Y si después necesito algo?",
+   "Tenés atención personalizada, soporte técnico y post venta."
+  ]
+ ],
+ "donde": {
+  "titulo": "Hablemos de tu viaje",
+  "dir": "Estamos en Berazategui, provincia de Buenos Aires.",
+  "f": {
+   "f": "recursos/boy-puerta.webp",
+   "pos": "50% 60%"
+  },
+  "alt": "Camper con la puerta abierta y el escalón apoyado en el piso",
+  "info": [
+   [
+    "wa",
+    "11 7681-2317",
+    "Por WhatsApp"
+   ],
+   [
+    "mail",
+    "boyindustries.popup@gmail.com",
+    "También por mail"
+   ]
+  ]
+ },
+ "redes": {
+  "ig": "camper_boyindustries"
+ },
+ "cierre": {
+  "f": "recursos/boy-cierre.webp",
+  "arriba": "80% 100%",
+  "sin_velo": 1,
+  "titulo": "¿Qué camioneta tenés?",
+  "texto": "Contanos eso y cuántos viajan, y te decimos qué camper le va.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Campers pop up y de techo rígido, hechos a medida. Berazategui, Buenos Aires.",
+ "productos": [
+  {
+   "n": "Camper Pop Up 300",
+   "c": "Pop up",
+   "d": "Compacto y ultraliviano, para escaparse de a dos",
+   "x": "Para viajar liviano. El techo se levanta cuando parás y baja para la ruta. Definimos con vos la distribución interior, el equipamiento y cada detalle de terminación. Incluye atención personalizada, post venta y soporte técnico.",
+   "f": [
+    {
+     "f": "recursos/boy-lago.webp",
+     "foco": 34
+    },
+    "recursos/boy-sierra.webp",
+    "recursos/boy-taller.webp",
+    "recursos/boy-bidones.webp"
+   ]
+  },
+  {
+   "n": "Camper 300 de techo rígido",
+   "c": "Techo rígido",
+   "d": "Firme y simple, para viajar seguido",
+   "x": "Estructura firme y duradera, con construcción ultraliviana. Da más sensación de protección y no hay nada que levantar al llegar. Pensado para viajes largos, escapadas frecuentes y uso intensivo. Te acompañamos durante toda la fabricación.",
+   "f": [
+    "recursos/boy-pat2.webp",
+    "recursos/boy-estancia.webp",
+    "recursos/boy-pat1.webp",
+    "recursos/boy-puerta.webp",
+    "recursos/boy-cocina.webp",
+    "recursos/boy-cama.webp"
+   ]
+  },
+  {
+   "n": "Camper Pop Up 360 para doble cabina",
+   "c": "Pop up",
+   "d": "Para viajar en familia o con amigos",
+   "x": "El más cómodo para compartir la aventura, con estructura ultraliviana y techo que se levanta. Lo armamos según cuántos viajan, el tipo de viaje y el equipamiento que quieras.",
+   "f": [
+    "recursos/boy-salar.webp",
+    "recursos/boy-vias.webp",
+    "recursos/boy-atras.webp"
+   ]
+  },
+  {
+   "n": "Camper Pop Up 360 para cabina simple",
+   "c": "Pop up",
+   "d": "Más lugar adentro, con el peso bien abajo",
+   "x": "El techo pop up suma espacio interior y mantiene el peso contenido y el centro de gravedad bajo. Se personaliza por completo, y después de la entrega seguís teniendo atención y soporte.",
+   "f": [
+    {
+     "f": "recursos/boy-simple.webp",
+     "foco": 66
+    },
+    "recursos/boy-ripio2.webp",
+    "recursos/boy-ripio.webp"
+   ]
+  }
+ ]
+}
