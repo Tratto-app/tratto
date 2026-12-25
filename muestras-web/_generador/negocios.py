@@ -42,7 +42,10 @@ fotos fijas de celular y compu, y «tarjeta»; «pasos_alfombra» y «cierre.alf
 el logo que se sube, sale impreso en fotos de bolsas sin fondo, con tumarca.js; tampoco lleva «hero», lleva «escena»: «titulo» los dos renglones, «bolsas»
 con n, pide, f [AVIF grande, AVIF chico, WebP], ar, lugar [x, y, ancho, alto en %, giro], letra [familia, grosor, mayúsculas, separación, renglón, tope] y «negra»,
 «tintas» con n, c, claro (sobre las negras), g (los tres colores de atrás) y campo, «blanca» cuál es la blanca, «abre» [bolsa, tinta], «cuerpo» de la letra al
-abrir, «pase» y «wa» con {bolsa} {marca} {tinta}; «cierre.tumarca» son las dos bolsas del final). Las fotos de pliegues, respaldo, armar y hamaca se
+abrir, «pase» y «wa» con {bolsa} {marca} {tinta}; «cierre.tumarca» son las dos bolsas del final). Y patio (se marca con cinta cuánto
+lugar hay y la pileta más grande que entra se arma a escala en 3D y se llena, con patio.js; tampoco lleva «hero», lleva «escena»: «modelos» con n, l, a, h en
+metros, lt litros, p parantes, c los del medio del lado corto, d si es de doble estructura y f su foto, «abre» y «tope» [largo, ancho], «pase» la muestra sola,
+«piso» el color de la página en números, «wa» con {patio} {modelo} {medidas}, «quieta» y «tarjeta»). Las fotos de pliegues, respaldo, armar y hamaca se
 preparan con recortar.py. Otras llaves: «camino» (los pasos sobre una ruta),
 «cierre.arriba» (la foto del final se ve entera abajo del texto; el valor es su object-position en el celular; con «sin_velo», sin oscurecerla),
 «postales» (una tira oscura de fotos que se corre: título, texto y fotos [foto, frase, alt]), «pasos_sol» (los pasos van de la noche al día), «de_a_uno» (un producto por renglón
@@ -452,6 +455,8 @@ def generar(slug, raiz, env):
             escena['sin'] = [fotos.copiar(f) for f in escena['sin']]
         for b in escena.get('bolsas', []):  # «tumarca»: cada bolsa sin fondo, en AVIF grande y chico, y en WebP para quien no lee AVIF
             b['f'] = [fotos.copiar(f) for f in b['f']]
+        for m in escena.get('modelos', []):  # «patio»: la foto de cada pileta, para quien no puede ver la escena en 3D
+            m['f'] = fotos.guardar(m['f'], 800, calidad=80)['src']
         for f in escena.get('quieta', []):
             f['src'] = fotos.copiar(f.pop('f'))
     uno, varios = n.get('unidad', ['producto', 'productos'])
@@ -525,6 +530,7 @@ def main():
         raiz = Path(args[i + 1])
         del args[i:i + 2]
     env = Environment(loader=FileSystemLoader(str(AQUI)), autoescape=True, trim_blocks=True, lstrip_blocks=True)
+    env.filters['titulo'] = lambda t: re.sub(r'\b([A-Za-z]{1,4})-(?=[A-Za-z]*\d)', '\\1\u2011', t)  # un código como «LM-4» no se parte en dos renglones
     for slug in args or slugs():
         generar(slug, raiz, env)
 

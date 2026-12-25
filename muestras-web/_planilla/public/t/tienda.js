@@ -1,7 +1,7 @@
 // Lo que hace viva a cada página: muestra lo que el negocio cargó en su planilla
 // y arma el pedido para mandarlo por WhatsApp. Sin este archivo, la página igual funciona:
 // quedan los productos con los que se hizo y el botón de WhatsApp de cada uno.
-import { cartel, conCartel, escapar, fechaCorta, miles, normalizar, palabras, pesos, srcFoto, textoTalles } from './comun.js';
+import { cartel, conCartel, escapar, fechaCorta, miles, normalizar, palabras, pesos, srcFoto, textoTalles, titulo } from './comun.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -51,7 +51,7 @@ function tarjeta(p, i) {
   const talles = textoTalles(p.talles.filter(t => !t.no), tienda.medida);
   const accion = p.agotado ? 'Preguntar cuándo entra' : p.precio == null && p.mayor == null ? TXT.sinPrecio : 'Elegir y pedir';
   return `<article class="prod${p.agotado ? ' agotado' : ''}">${foto(p, i)}<div class="prod-info">
-    <h3><a class="prod-abrir" href="#p-${escapar(p.id)}" data-abrir="${escapar(p.id)}">${escapar(p.nombre)}</a></h3>
+    <h3><a class="prod-abrir" href="#p-${escapar(p.id)}" data-abrir="${escapar(p.id)}">${titulo(p.nombre)}</a></h3>
     ${p.detalle ? `<p>${escapar(p.detalle)}</p>` : ''}${talles && !p.agotado ? `<p>${escapar(talles)}</p>` : ''}${precio(p)}
     <span class="prod-link" aria-hidden="true">${accion}<svg class="ico"><use href="#i-flecha"/></svg></span></div></article>`;
 }
@@ -183,7 +183,7 @@ function abrirFicha(id, desdeLink = false) {
     return `<div class="t-foto">${conCartel(f, p, img, true)}</div>`;
   }).join('')}</div>${fotos.length > 1 ? `<div class="t-puntos">${fotos.map((_, i) => `<button type="button" data-foto="${i}" aria-label="Ver la foto ${i + 1}"${i ? '' : ' aria-current="true"'}></button>`).join('')}</div>` : ''}</div>
       <div class="t-datos">
-        <h2 id="t-nombre">${escapar(p.nombre)}</h2>${p.detalle ? `<p class="t-detalle">${escapar(p.detalle)}</p>` : ''}
+        <h2 id="t-nombre">${titulo(p.nombre)}</h2>${p.detalle ? `<p class="t-detalle">${escapar(p.detalle)}</p>` : ''}
         ${p.precio != null ? `<p class="t-precio"><strong>${pesos(p.precio)}</strong>${p.antes ? `<s>${pesos(p.antes)}</s>` : ''}${p.hasta ? `<small>Hasta el ${fechaCorta(p.hasta)}</small>` : ''}</p>` : p.mayor == null ? '<p class="t-consulta">Te pasamos el precio por WhatsApp.</p>' : ''}
         ${p.mayor != null ? `<p class="t-mayor">Por mayor <strong>${pesos(p.mayor)}</strong> cada uno${a.mayorDesde ? `, desde ${a.mayorDesde} unidades${a.mayorComo === 'modelo' ? ' del mismo modelo' : ' surtidas'}` : ''}</p>` : ''}
         ${p.agotado ? '<p class="t-agotado">Por ahora no queda. Escribinos y te decimos cuándo entra.</p>' : `
@@ -253,7 +253,7 @@ function abrirPedido() {
     $('#t-lineas', d).innerHTML = k.lineas.map((x, i) => {
       const f = x.p && x.p.fotos[0];
       return `<div class="t-linea${x.falta ? ' falta' : ''}"><span class="t-mini${f && !f.etq ? ' cubre' : ''}">${f ? conCartel(f, x.p, `<img src="${escapar(srcFoto(f))}" alt="" width="${f.w || 420}" height="${f.h || 360}">`) : ''}</span>
-        <div><strong>${escapar(x.p ? x.p.nombre : 'Producto')}</strong><small>${escapar(conTalle(x.l, x.p))}</small>${x.falta ? '<small class="t-mal">Ya no está disponible</small>' : `<small>${x.precio == null ? 'Precio a consultar' : `${pesos(x.precio)} cada uno${x.mayor ? ' (por mayor)' : ''}`}</small>`}</div>
+        <div><strong>${titulo(x.p ? x.p.nombre : 'Producto')}</strong><small>${escapar(conTalle(x.l, x.p))}</small>${x.falta ? '<small class="t-mal">Ya no está disponible</small>' : `<small>${x.precio == null ? 'Precio a consultar' : `${pesos(x.precio)} cada uno${x.mayor ? ' (por mayor)' : ''}`}</small>`}</div>
         ${x.falta ? `<button type="button" class="t-enlace" data-sacar="${i}">Quitar</button>` : `<div class="t-der"><b>${x.precio == null ? '' : pesos(x.precio * x.n)}</b>${paso(x.n, tope(x.p, x.p.talles.length ? x.l.t : ''), i, x.p.nombre)}</div>`}</div>`;
     }).join('');
     $('.t-total', d).innerHTML = `${k.faltaMinimo ? `<p class="t-falta-mayor">La compra mínima es de ${pesos(cat.ajustes.minimo)}. Te faltan ${pesos(k.faltaMinimo)}.</p>` : ''}${k.faltanParaMayor ? `<p class="t-falta-mayor">Sumá ${cuantas(k.faltanParaMayor)} más y pagás precio por mayor.</p>` : ''}<p><span>${cuantas(k.unidades)}</span><strong>${k.conPrecio ? pesos(k.plata) : 'Precio a consultar'}</strong></p>${k.conPrecio && k.sinPrecio ? '<small>Falta sumar lo que está a consultar.</small>' : ''}`;

@@ -115,6 +115,7 @@ un proyecto de Vercel con raíz `muestras-web/<proyecto>` y se publica en
 | boyindustries | Boyindustries (Berazategui, campers a medida para camionetas) | https://boyindustries.vercel.app |
 | mickyco-alfombras | Micky & Co (provincia de Buenos Aires, alfombras a medida, carpetas y felpudos) | https://mickyco-alfombras.vercel.app |
 | seis-de-abril-pvc | 6 de Abril (Pablo Podestá, envases de PVC con la marca del cliente) | https://seis-de-abril-pvc.vercel.app |
+| piletas-la-mejor | Piletas La Mejor (Ciudadela Sur, piletas de lona: marcás tu patio y ves cuál entra; confirmar con ellos el largo de la LM-1, los litros de la LM-4X2A y los de la redonda, que en su catálogo no coinciden) | https://piletas-la-mejor.vercel.app |
 
 Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cinta
 "Página de muestra" con vencimiento el 16/12/2026 y `noindex` para que Google no

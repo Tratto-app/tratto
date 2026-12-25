@@ -1,0 +1,802 @@
+{
+ "slug": "piletas-la-mejor",
+ "nombre": "La Mejor",
+ "marca": "La Mejor",
+ "marca_igual": 1,
+ "rubro": "Fábrica de piletas de lona",
+ "zona": "Ciudadela Sur",
+ "wa": "5491130464921",
+ "wa_fmt": "11 3046-4921",
+ "fuente": "https://piletaslamejor.wixsite.com/piletas",
+ "leido": "2026-12-25",
+ "tema": "pileta",
+ "titulo": "Piletas La Mejor | Fábrica de piletas de lona en Ciudadela Sur",
+ "descripcion": "Piletas de lona de 300 a 14.000 litros, directo de fábrica en Ciudadela Sur. Marcá cuánto lugar tenés y mirá cuál entra. Garantía escrita de 6 años.",
+ "logo": {
+  "f": "recursos/mej-logo.png",
+  "alto": 56
+ },
+ "icono": "logo",
+ "heroe": "patio",
+ "hero_alt": "Pileta de lona armada dentro del lugar marcado con cinta en un patio",
+ "lugar": "Fábrica de piletas en Ciudadela Sur",
+ "lugar_ico": "fabrica",
+ "titular": "¿Cuánto lugar tenés?",
+ "bajada": "Estirá la cinta hasta donde llega tu patio y mirá qué pileta entra, dibujada a escala con las medidas del catálogo.",
+ "boton": "Pedir precio",
+ "boton2": "Ver modelos",
+ "escena": {
+  "modelos": [
+   {
+    "n": "LM-1BB",
+    "l": 1,
+    "a": 1,
+    "h": 0.4,
+    "lt": 300,
+    "p": 4,
+    "c": 0,
+    "d": 0,
+    "f": "recursos/mej-lm-1bb.webp"
+   },
+   {
+    "n": "LM-1",
+    "l": 1.5,
+    "a": 1,
+    "h": 0.4,
+    "lt": 650,
+    "p": 4,
+    "c": 0,
+    "d": 0,
+    "f": "recursos/mej-lm-1.webp"
+   },
+   {
+    "n": "LM-1A",
+    "l": 2,
+    "a": 0.85,
+    "h": 0.7,
+    "lt": 950,
+    "p": 6,
+    "c": 0,
+    "d": 0,
+    "f": "recursos/mej-lm-1a.webp"
+   },
+   {
+    "n": "LM-2",
+    "l": 2,
+    "a": 1.5,
+    "h": 0.5,
+    "lt": 1500,
+    "p": 6,
+    "c": 0,
+    "d": 0,
+    "f": "recursos/mej-lm-2.webp"
+   },
+   {
+    "n": "LM-2A",
+    "l": 2,
+    "a": 1.6,
+    "h": 0.7,
+    "lt": 2200,
+    "p": 8,
+    "c": 1,
+    "d": 0,
+    "f": "recursos/mej-lm-2a.webp"
+   },
+   {
+    "n": "LM-3",
+    "l": 2.6,
+    "a": 1.6,
+    "h": 0.7,
+    "lt": 2600,
+    "p": 10,
+    "c": 1,
+    "d": 0,
+    "f": "recursos/mej-lm-3.webp"
+   },
+   {
+    "n": "LM-3A",
+    "l": 3.1,
+    "a": 1.6,
+    "h": 0.7,
+    "lt": 3000,
+    "p": 12,
+    "c": 1,
+    "d": 0,
+    "f": "recursos/mej-lm-3a.webp"
+   },
+   {
+    "n": "LM-4",
+    "l": 3.1,
+    "a": 2,
+    "h": 0.7,
+    "lt": 4000,
+    "p": 12,
+    "c": 1,
+    "d": 0,
+    "f": "recursos/mej-lm-4.webp"
+   },
+   {
+    "n": "LM-4A",
+    "l": 2.8,
+    "a": 2,
+    "h": 0.85,
+    "lt": 4000,
+    "p": 14,
+    "c": 1,
+    "d": 1,
+    "f": "recursos/mej-lm-4a.webp"
+   },
+   {
+    "n": "LM-5",
+    "l": 3.5,
+    "a": 2.3,
+    "h": 0.85,
+    "lt": 5000,
+    "p": 16,
+    "c": 1,
+    "d": 1,
+    "f": "recursos/mej-lm-5.webp"
+   },
+   {
+    "n": "LM-4X2A",
+    "l": 4.2,
+    "a": 2.3,
+    "h": 0.85,
+    "lt": 6800,
+    "p": 18,
+    "c": 1,
+    "d": 1,
+    "f": "recursos/mej-lm-4x2a.webp"
+   },
+   {
+    "n": "LM-6",
+    "l": 4.2,
+    "a": 2.75,
+    "h": 0.85,
+    "lt": 8500,
+    "p": 20,
+    "c": 2,
+    "d": 1,
+    "f": "recursos/mej-lm-6.webp"
+   },
+   {
+    "n": "LM-7",
+    "l": 5,
+    "a": 3.5,
+    "h": 0.85,
+    "lt": 12000,
+    "p": 24,
+    "c": 3,
+    "d": 1,
+    "f": "recursos/mej-lm-7.webp"
+   },
+   {
+    "n": "LM-5X1",
+    "l": 3.65,
+    "a": 2.45,
+    "h": 1,
+    "lt": 6000,
+    "p": 16,
+    "c": 1,
+    "d": 1,
+    "f": "recursos/mej-lm-5x1.webp"
+   },
+   {
+    "n": "LM-4X2AX1",
+    "l": 4.35,
+    "a": 2.45,
+    "h": 1,
+    "lt": 8000,
+    "p": 18,
+    "c": 1,
+    "d": 1,
+    "f": "recursos/mej-lm-4x2ax1.webp"
+   },
+   {
+    "n": "LM-6X1",
+    "l": 4.35,
+    "a": 2.9,
+    "h": 1,
+    "lt": 9000,
+    "p": 20,
+    "c": 2,
+    "d": 1,
+    "f": "recursos/mej-lm-6x1.webp"
+   },
+   {
+    "n": "LM-6AX1",
+    "l": 5.2,
+    "a": 2.9,
+    "h": 1,
+    "lt": 10000,
+    "p": 22,
+    "c": 2,
+    "d": 1,
+    "f": "recursos/mej-lm-6ax1.webp"
+   },
+   {
+    "n": "LM-7X1",
+    "l": 5.2,
+    "a": 3.65,
+    "h": 1,
+    "lt": 14000,
+    "p": 24,
+    "c": 3,
+    "d": 1,
+    "f": "recursos/mej-lm-7x1.webp"
+   }
+  ],
+  "abre": [
+   4.6,
+   3.2
+  ],
+  "tope": [
+   6.5,
+   5
+  ],
+  "pase": [
+   [
+    1400,
+    2.2,
+    1.8
+   ],
+   [
+    1700,
+    3.3,
+    2.2
+   ],
+   [
+    1700,
+    4.6,
+    3.2
+   ]
+  ],
+  "piso": [
+   236,
+   239,
+   236
+  ],
+  "quieta": [
+   {
+    "f": "recursos/mej-quieta-c.webp",
+    "w": 936,
+    "h": 727
+   },
+   {
+    "f": "recursos/mej-quieta-g.webp",
+    "w": 1400,
+    "h": 1050
+   }
+  ],
+  "tarjeta": "recursos/mej-tarjeta.webp",
+  "wa": "Hola! Vi la página. Tengo un lugar de {patio} y me interesa la pileta {modelo} ({medidas}). ¿Qué precio tiene?"
+ },
+ "modo": "consulta",
+ "medida": 1,
+ "pide": "¿Algo para aclarar?",
+ "ejemplo": "Ej.: el patio es de 5 x 4 m",
+ "opcion": "Lona",
+ "unidad": [
+  "producto",
+  "productos"
+ ],
+ "datos": [
+  [
+   "escudo",
+   "6 años de garantía",
+   "Escrita, en todas las piletas"
+  ],
+  [
+   "fabrica",
+   "Directo de fábrica",
+   "Venta al público en Ciudadela Sur"
+  ],
+  [
+   "tarjeta",
+   "3 pagos sin interés",
+   "Con tarjeta bancaria"
+  ],
+  [
+   "etiqueta",
+   "Descuento en efectivo",
+   "Comprando en el local"
+  ]
+ ],
+ "productos_titulo": "Elegí tu medida",
+ "productos_texto": "De 300 a 14.000 litros. Las medidas son las que ocupa la pileta armada, aproximadas.",
+ "ar": "4/3",
+ "px": 800,
+ "calidad": 80,
+ "cols": 4,
+ "bandas": [
+  {
+   "f": "recursos/mej-banda-7x1.webp",
+   "alt": "Pileta LM-7X1 con doble estructura",
+   "titulo": "De 85 cm para arriba, doble estructura",
+   "texto": "Las piletas más altas llevan dos parantes en cada esquina y otra estructura en la base. Reparte mejor el peso del agua y la pileta queda más firme.",
+   "lista": [
+    "Cintas pasantes de seguridad",
+    "Tornillos de fijación incluidos",
+    "Bases de caucho Super Grip en las de 1 metro"
+   ],
+   "boton": "Consultar por una",
+   "wa_texto": "Hola! Quería consultar por una pileta con doble estructura."
+  },
+  {
+   "f": "recursos/mej-banda-tapada.webp",
+   "alt": "Pileta de lona con su cubrepileta puesto",
+   "der": 1,
+   "clara": 1,
+   "titulo": "También a medida",
+   "texto": "Si necesitás otro tamaño, la fabricamos. Hacemos piletas para la casa, para industria, para cría de peces, para eventos deportivos y para publicidad, cine o TV.",
+   "boton": "Pedir una a medida",
+   "wa_texto": "Hola! Necesito una pileta de lona a medida. Les cuento: "
+  }
+ ],
+ "pasos_titulo": "Antes de armarla",
+ "pasos": [
+  [
+   "Elegí un piso firme y nivelado",
+   "Sacá todo lo que pueda dañar la lona y poné abajo la base protectora. En un piso con desnivel no se puede armar."
+  ],
+  [
+   "Armala",
+   "La mayoría no lleva herramientas. Para las de doble estructura alcanza con un destornillador común."
+  ],
+  [
+   "Llenala hasta 10 cm del borde",
+   "Mirá el llenado de principio a fin, para que no rebalse."
+  ]
+ ],
+ "nosotros": {
+  "f": "recursos/mej-1974.webp",
+  "alt": "Foto familiar de 1974, cuando empezaron con la fabricación de piletas de lona",
+  "titulo": "Tres generaciones de piletas",
+  "texto": [
+   "La foto es de 1974, cuando la familia empezó a fabricar piletas de lona. En 2010 armamos nuestra propia empresa: La Mejor.",
+   "Pasamos de 4 modelos a más de 25. También vendemos repuestos por unidad, cortamos caños a medida y reparamos piletas de otras marcas con soldadura por radiofrecuencia."
+  ],
+  "cifras": [
+   [
+    "1974",
+    "el comienzo"
+   ],
+   [
+    "2010",
+    "La Mejor"
+   ],
+   [
+    "+25",
+    "modelos"
+   ]
+  ]
+ },
+ "preguntas": [
+  [
+   "¿De qué están hechas?",
+   "De lona camionera: una trama de hilos de nylon cubierta por dos capas de PVC. Esa trama es la que evita que la lona se raje, se estire o ceda con la presión del agua."
+  ],
+  [
+   "¿Se puede armar sobre pasto?",
+   "Lo recomendable es un piso firme. Si el pasto es la única opción, hay que nivelar bien el terreno y poner una baldosa debajo de cada pata, al ras del piso."
+  ],
+  [
+   "¿Y en una terraza?",
+   "Hay que saber cuánto peso soporta la terraza y compararlo con el de la pileta llena. Cada 1.000 litros de agua pesan unos 1.000 kilos."
+  ],
+  [
+   "¿Le hace mal el sol?",
+   "El sol gasta todo lo que está a la intemperie. Las lonas llevan inhibidores UV, que retrasan ese desgaste."
+  ],
+  [
+   "¿Hay repuestos?",
+   "Sí. Hay stock de esquineros, tees, regatones, bases, tapones, mangueras y caños, y son compatibles con la mayoría de las marcas."
+  ],
+  [
+   "¿Cómo la guardo cuando termina el verano?",
+   "Lavá la lona de los dos lados con un cepillo blando y jabón neutro, secala bien al sol y guardala en su bolsa, en un lugar seco. No uses lavandina."
+  ],
+  [
+   "¿Qué cuidados hay que tener con los chicos?",
+   "Nunca los dejes solos cerca de la pileta, aunque tenga poca agua o sea por un rato. Nadie se tira de cabeza ni se sienta en los bordes."
+  ]
+ ],
+ "donde": {
+  "titulo": "Pasá por la fábrica",
+  "dir": "Luchter 497, Ciudadela Sur",
+  "info": [
+   [
+    "reloj",
+    "Lunes a viernes de 9:30 a 18",
+    "Abierto todo el año"
+   ],
+   [
+    "tel",
+    "011 4657-4035",
+    "Teléfono del local"
+   ],
+   [
+    "mail",
+    "piletaslamejor@gmail.com",
+    "Mail"
+   ]
+  ],
+  "mapa": "Luchter 497, Ciudadela, Buenos Aires"
+ },
+ "redes": {
+  "ig": "piletaslamejor",
+  "fb": "Piletas-de-lona-La-Mejor-418254121696824"
+ },
+ "cierre": {
+  "titulo": "Medí el patio y escribinos",
+  "texto": "Con el largo y el ancho te decimos qué pileta te conviene.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Fábrica de piletas de lona. Luchter 497, Ciudadela Sur.",
+ "orden": [
+  "datos",
+  "productos",
+  "banda0",
+  "pasos",
+  "banda1",
+  "nosotros",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "nosotros",
+  "preguntas",
+  "donde"
+ ],
+ "menu_textos": {
+  "productos": "Piletas"
+ },
+ "productos": [
+  {
+   "n": "Pileta LM-1BB, 300 litros",
+   "c": "Clásicas",
+   "d": "1,00 × 1,00 × 0,40 m, 4 parantes",
+   "x": "Medidas: 1,00 × 1,00 × 0,40 m. Capacidad: 300 litros, aproximados. 4 parantes rectos. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-1bb.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-1, 650 litros",
+   "c": "Clásicas",
+   "d": "1,50 × 1,00 × 0,40 m, 4 parantes",
+   "x": "Medidas: 1,50 × 1,00 × 0,40 m. Capacidad: 650 litros, aproximados. 4 parantes rectos. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-1.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-1A, 950 litros",
+   "c": "Clásicas",
+   "d": "2,00 × 0,85 × 0,70 m, 6 parantes",
+   "x": "Medidas: 2,00 × 0,85 × 0,70 m. Capacidad: 950 litros, aproximados. 6 parantes rectos. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-1a.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-2, 1.500 litros",
+   "c": "Clásicas",
+   "d": "2,00 × 1,50 × 0,50 m, 6 parantes",
+   "x": "Medidas: 2,00 × 1,50 × 0,50 m. Capacidad: 1.500 litros, aproximados. 6 parantes rectos. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-2.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-2A, 2.200 litros",
+   "c": "Clásicas",
+   "d": "2,00 × 1,60 × 0,70 m, 8 parantes",
+   "x": "Medidas: 2,00 × 1,60 × 0,70 m. Capacidad: 2.200 litros, aproximados. 8 parantes rectos. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-2a.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-3, 2.600 litros",
+   "c": "Clásicas",
+   "d": "2,60 × 1,60 × 0,70 m, 10 parantes",
+   "x": "Medidas: 2,60 × 1,60 × 0,70 m. Capacidad: 2.600 litros, aproximados. 10 parantes rectos. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-3.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-3A, 3.000 litros",
+   "c": "Clásicas",
+   "d": "3,10 × 1,60 × 0,70 m, 12 parantes",
+   "x": "Medidas: 3,10 × 1,60 × 0,70 m. Capacidad: 3.000 litros, aproximados. 12 parantes rectos. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-3a.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-4, 4.000 litros",
+   "c": "Clásicas",
+   "d": "3,10 × 2,00 × 0,70 m, 12 parantes",
+   "x": "Medidas: 3,10 × 2,00 × 0,70 m. Capacidad: 4.000 litros, aproximados. 12 parantes rectos. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-4.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-4A, 4.000 litros",
+   "c": "Doble estructura",
+   "d": "2,80 × 2,00 × 0,85 m, 14 parantes",
+   "x": "Medidas: 2,80 × 2,00 × 0,85 m. Capacidad: 4.000 litros, aproximados. 14 parantes, con doble estructura en la base y esquineros de doble parante. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-4a.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-5, 5.000 litros",
+   "c": "Doble estructura",
+   "d": "3,50 × 2,30 × 0,85 m, 16 parantes",
+   "x": "Medidas: 3,50 × 2,30 × 0,85 m. Capacidad: 5.000 litros, aproximados. 16 parantes, con doble estructura en la base y esquineros de doble parante. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-5.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-4X2A, 6.800 litros",
+   "c": "Doble estructura",
+   "d": "4,20 × 2,30 × 0,85 m, 18 parantes",
+   "x": "Medidas: 4,20 × 2,30 × 0,85 m. Capacidad: 6.800 litros, aproximados. 18 parantes, con doble estructura en la base y esquineros de doble parante. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-4x2a.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-6, 8.500 litros",
+   "c": "Doble estructura",
+   "d": "4,20 × 2,75 × 0,85 m, 20 parantes",
+   "x": "Medidas: 4,20 × 2,75 × 0,85 m. Capacidad: 8.500 litros, aproximados. 20 parantes, con doble estructura en la base y esquineros de doble parante. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-6.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-7, 12.000 litros",
+   "c": "Doble estructura",
+   "d": "5,00 × 3,50 × 0,85 m, 24 parantes",
+   "x": "Medidas: 5,00 × 3,50 × 0,85 m. Capacidad: 12.000 litros, aproximados. 24 parantes, con doble estructura en la base y esquineros de doble parante. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-7.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-5X1, 6.000 litros",
+   "c": "De 1 metro de alto",
+   "d": "3,65 × 2,45 × 1,00 m, 16 parantes",
+   "x": "Medidas: 3,65 × 2,45 × 1,00 m. Capacidad: 6.000 litros, aproximados. 16 parantes, con doble estructura en la base y esquineros de doble parante. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-5x1.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-4X2AX1, 8.000 litros",
+   "c": "De 1 metro de alto",
+   "d": "4,35 × 2,45 × 1,00 m, 18 parantes",
+   "x": "Medidas: 4,35 × 2,45 × 1,00 m. Capacidad: 8.000 litros, aproximados. 18 parantes, con doble estructura en la base y esquineros de doble parante. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-4x2ax1.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-6X1, 9.000 litros",
+   "c": "De 1 metro de alto",
+   "d": "4,35 × 2,90 × 1,00 m, 20 parantes",
+   "x": "Medidas: 4,35 × 2,90 × 1,00 m. Capacidad: 9.000 litros, aproximados. 20 parantes, con doble estructura en la base y esquineros de doble parante. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-6x1.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-6AX1, 10.000 litros",
+   "c": "De 1 metro de alto",
+   "d": "5,20 × 2,90 × 1,00 m, 22 parantes",
+   "x": "Medidas: 5,20 × 2,90 × 1,00 m. Capacidad: 10.000 litros, aproximados. 22 parantes, con doble estructura en la base y esquineros de doble parante. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-6ax1.webp"
+   ]
+  },
+  {
+   "n": "Pileta LM-7X1, 14.000 litros",
+   "c": "De 1 metro de alto",
+   "d": "5,20 × 3,65 × 1,00 m, 24 parantes",
+   "x": "Medidas: 5,20 × 3,65 × 1,00 m. Capacidad: 14.000 litros, aproximados. 24 parantes, con doble estructura en la base y esquineros de doble parante. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-7x1.webp"
+   ]
+  },
+  {
+   "n": "Pileta redonda LM-R1",
+   "c": "Redonda",
+   "d": "2,50 m de diámetro × 0,70 m, 10 parantes",
+   "x": "Medidas: 2,50 m de diámetro × 0,70 m de alto. 10 parantes rectos. Lona vinílica camionera pesada, bicolor o lisa, con una trama interna de hilos de nylon. Caños galvanizados. Esquineros y accesorios de PVC. Uniones soldadas por radiofrecuencia y costuras con hilo de nylon. Desagote para manguera, compatible con los equipos de filtrado. Se desarma y se transporta. Garantía escrita de 6 años.",
+   "col": [
+    "Bicolor",
+    "Lisa"
+   ],
+   "f": [
+    "recursos/mej-lm-r1.webp"
+   ]
+  },
+  {
+   "n": "Cubrepileta",
+   "c": "Filtros y accesorios",
+   "d": "En 3 calidades, para todas las medidas",
+   "x": "Común: polietileno elastizado. Estándar: polietileno de alta densidad de 100 micrones, con filtro UV y elástico perimetral reforzado. Especial: rafia laminada de 200 g, con filtro UV y 12 ganchos de fijación.",
+   "col": [
+    "Común",
+    "Estándar",
+    "Especial"
+   ],
+   "f": [
+    "recursos/mej-cubre.webp"
+   ]
+  },
+  {
+   "n": "Base protectora",
+   "c": "Filtros y accesorios",
+   "d": "Espuma de polietileno, 1 m de ancho",
+   "x": "Va debajo de la pileta y cuida la lona de raspaduras y pinchaduras. Espuma de polietileno con filtro UV, de 1 metro de ancho.",
+   "t": [
+    "5 mm",
+    "10 mm"
+   ],
+   "f": [
+    "recursos/mej-base.webp"
+   ]
+  },
+  {
+   "n": "Escalera para pileta de 1 metro",
+   "c": "Filtros y accesorios",
+   "d": "Caño epoxi y escalones de PVC, hasta 110 kg",
+   "x": "Estructura de caño epoxi con escalones de PVC. Soporta hasta 110 kg. Para piletas de 1 metro de alto.",
+   "t": [
+    "4 escalones",
+    "6 escalones"
+   ],
+   "f": [
+    "recursos/mej-escalera.webp"
+   ]
+  },
+  {
+   "n": "Filtro F10 con barrefondo",
+   "c": "Filtros y accesorios",
+   "d": "Bomba de 1/2 HP, 2.000 litros por hora",
+   "x": "Para piletas de lona de hasta 10.000 litros. Trae bomba, canasto plástico, filtro de tela, manguera de descarga, manguera de succión, soporte de manguera, barral y cepillo limpiafondo. Industria argentina. Garantía de 1 año.",
+   "f": [
+    "recursos/mej-f10.webp"
+   ]
+  },
+  {
+   "n": "Filtro F15 con barrefondo",
+   "c": "Filtros y accesorios",
+   "d": "Bomba de 1/2 HP, 3.000 litros por hora",
+   "x": "Para piletas de lona de hasta 10.000 litros. Trae bomba, canasto plástico, filtro de tela, manguera de succión, manguera de descarga, soporte de manguera, barral y cepillo limpiafondo. Industria argentina. Garantía de 1 año.",
+   "f": [
+    "recursos/mej-f15.webp"
+   ]
+  },
+  {
+   "n": "Sacahojas",
+   "c": "Filtros y accesorios",
+   "d": "De plástico, con red plana",
+   "x": "De plástico, con mango de 19 mm de diámetro, para sacar hojas e impurezas del agua.",
+   "t": [
+    "Mango de 0,75 m",
+    "Mango de 1,40 m"
+   ],
+   "f": [
+    "recursos/mej-sacahojas.webp"
+   ]
+  },
+  {
+   "n": "Boya patito",
+   "c": "Filtros y accesorios",
+   "d": "Para pastillas de 50 gramos",
+   "x": "Boya de plástico para el mantenimiento del agua, para pastillas de 50 gramos.",
+   "f": [
+    "recursos/mej-patito.webp"
+   ]
+  },
+  {
+   "n": "Boya hongo chica",
+   "c": "Filtros y accesorios",
+   "d": "Para pastillas de 50 gramos",
+   "x": "Boya de plástico para el mantenimiento del agua, para pastillas de 50 gramos. También hay modelo satélite, chica y grande.",
+   "f": [
+    "recursos/mej-hongo.webp"
+   ]
+  },
+  {
+   "n": "Kit de parches",
+   "c": "Filtros y accesorios",
+   "d": "Universal, para piletas de lona",
+   "x": "Kit chico para reparar piletas de lona.",
+   "f": [
+    "recursos/mej-parches.webp"
+   ]
+  }
+ ]
+}

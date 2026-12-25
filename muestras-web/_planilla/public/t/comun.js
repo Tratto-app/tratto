@@ -13,6 +13,8 @@ export const pesos = n => '$' + miles(n);
 export const fechaCorta = f => (f ? `${Number(f.slice(8, 10))}/${Number(f.slice(5, 7))}` : '');
 export const normalizar = t => String(t ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 export const escapar = t => String(t ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// un código como «LM-4» no se parte en dos renglones
+export const titulo = t => escapar(t).replace(/\b([A-Za-z]{1,4})-(?=[A-Za-z]*\d)/g, '$1\u2011');
 
 /* ---------- Precio ---------- */
 export function ofertaVigente(p, fecha = hoy()) {
