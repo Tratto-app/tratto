@@ -1,0 +1,565 @@
+{
+ "slug": "seis-de-abril-pvc",
+ "nombre": "6 de Abril",
+ "marca": "6 de Abril",
+ "marca_igual": 1,
+ "rubro": "Envases de PVC con tu marca",
+ "zona": "Pablo Podestá, Tres de Febrero",
+ "wa": "5491165765727",
+ "fuente": "https://seisdeabril0.wixsite.com/start-from-scratch-n",
+ "leido": "2026-12-25",
+ "tema": "acetato",
+ "titulo": "6 de Abril · Sobres y bolsas de PVC con tu marca",
+ "descripcion": "Fabricamos envases de PVC soldados con radiofrecuencia: neceseres, sobres, fundas y bolsas con tu marca impresa. Pablo Podestá, Buenos Aires.",
+ "heroe": "tumarca",
+ "hero_alt": "Neceser de PVC transparente con cierre y las palabras «Tu marca» impresas en negro",
+ "lugar": "Fábrica en Pablo Podestá, Buenos Aires",
+ "lugar_ico": "fabrica",
+ "titular": "Envases de PVC con tu marca",
+ "bajada": "Fabricamos sobres, neceseres y bolsas de PVC, soldados con radiofrecuencia. Elegí el modelo y te pasamos el precio.",
+ "boton": "Pedir precio",
+ "boton2": "Ver modelos",
+ "escena": {
+  "titulo": [
+   "Envases de PVC",
+   "con"
+  ],
+  "bolsas": [
+   {
+    "n": "Neceser con cierre y base",
+    "pide": "el neceser con cierre y base",
+    "f": [
+     "recursos/abr-neceser.avif",
+     "recursos/abr-neceser-m.avif",
+     "recursos/abr-neceser.webp"
+    ],
+    "ar": 1.2294,
+    "lugar": [
+     49.5,
+     57,
+     60,
+     36,
+     0
+    ],
+    "letra": [
+     "'Alfa Slab One'",
+     400,
+     1,
+     0.01,
+     1.0,
+     22
+    ]
+   },
+   {
+    "n": "Bolsa con manija y broche",
+    "pide": "la bolsa con manija y broche",
+    "f": [
+     "recursos/abr-manija.avif",
+     "recursos/abr-manija-m.avif",
+     "recursos/abr-manija.webp"
+    ],
+    "ar": 0.6701,
+    "lugar": [
+     50,
+     71,
+     66,
+     30,
+     -0.6
+    ],
+    "letra": [
+     "'Pacifico'",
+     400,
+     0,
+     0,
+     1.3,
+     34
+    ]
+   },
+   {
+    "n": "Sobre con cierre",
+    "pide": "el sobre con cierre",
+    "f": [
+     "recursos/abr-sobre.avif",
+     "recursos/abr-sobre-m.avif",
+     "recursos/abr-sobre.webp"
+    ],
+    "ar": 1.2993,
+    "lugar": [
+     50,
+     58,
+     78,
+     42,
+     0
+    ],
+    "letra": [
+     "'Josefin Sans'",
+     600,
+     1,
+     0.06,
+     1.1,
+     21
+    ]
+   },
+   {
+    "n": "Bolsa negra con cierre",
+    "pide": "la bolsa negra con cierre",
+    "f": [
+     "recursos/abr-negra.avif",
+     "recursos/abr-negra-m.avif",
+     "recursos/abr-negra.webp"
+    ],
+    "ar": 0.6692,
+    "lugar": [
+     50,
+     49,
+     76,
+     36,
+     0
+    ],
+    "letra": [
+     "'Racing Sans One'",
+     400,
+     1,
+     0.01,
+     1.02,
+     34
+    ],
+    "negra": 1
+   },
+   {
+    "n": "Funda con solapa",
+    "pide": "la funda con solapa",
+    "f": [
+     "recursos/abr-solapa.avif",
+     "recursos/abr-solapa-m.avif",
+     "recursos/abr-solapa.webp"
+    ],
+    "ar": 0.8061,
+    "lugar": [
+     50.5,
+     67.5,
+     74,
+     36,
+     -3
+    ],
+    "letra": [
+     "'Kaushan Script'",
+     400,
+     0,
+     0,
+     1.22,
+     32
+    ]
+   },
+   {
+    "n": "Sobre con solapa y cordón",
+    "pide": "el sobre con solapa y cordón",
+    "f": [
+     "recursos/abr-cordon.avif",
+     "recursos/abr-cordon-m.avif",
+     "recursos/abr-cordon.webp"
+    ],
+    "ar": 1.381,
+    "lugar": [
+     50,
+     72,
+     66,
+     34,
+     0
+    ],
+    "letra": [
+     "'Antonio'",
+     700,
+     1,
+     0.03,
+     1.16,
+     21
+    ]
+   }
+  ],
+  "tintas": [
+   {
+    "n": "Negro",
+    "c": "#14161B",
+    "claro": 0,
+    "g": [
+     "#FFD23F",
+     "#FF6480",
+     "#35C3F3"
+    ]
+   },
+   {
+    "n": "Blanco",
+    "c": "#FFFFFF",
+    "claro": "#FFFFFF",
+    "campo": "#111317",
+    "g": [
+     "#4F7BFF",
+     "#FF4470",
+     "#12A89C"
+    ]
+   },
+   {
+    "n": "Azul",
+    "c": "#1A34D6",
+    "claro": "#7F97FF",
+    "g": [
+     "#FFDD63",
+     "#FFB5A0",
+     "#A9EFD2"
+    ]
+   },
+   {
+    "n": "Rosa",
+    "c": "#E0126A",
+    "claro": "#FF5AA2",
+    "g": [
+     "#FFE27A",
+     "#FFC4D8",
+     "#A8E4FF"
+    ]
+   },
+   {
+    "n": "Verde",
+    "c": "#0B7A4B",
+    "claro": "#46D696",
+    "g": [
+     "#FFDF6B",
+     "#FFC1CE",
+     "#B9E9FF"
+    ]
+   }
+  ],
+  "blanca": 1,
+  "abre": [
+   0,
+   0
+  ],
+  "cuerpo": 10.6,
+  "pase": [
+   [
+    3000,
+    1,
+    3
+   ],
+   [
+    2800,
+    3,
+    1
+   ],
+   [
+    2800,
+    4,
+    2
+   ],
+   [
+    3000,
+    0,
+    0
+   ]
+  ],
+  "wa": "Hola 6 de Abril! Vi la página y quiero consultar por {bolsa}, {marca} en {tinta}."
+ },
+ "wa_texto": "Hola 6 de Abril! Vi la página y quiero hacer una consulta.",
+ "modo": "consulta",
+ "medida": 1,
+ "opcion": "Impresión",
+ "unidad": [
+  "modelo",
+  "modelos"
+ ],
+ "pide": "¿Qué medida y qué cantidad?",
+ "ejemplo": "Ej.: 25 x 18 cm, 300 unidades",
+ "orden": [
+  "datos",
+  "productos",
+  "postales",
+  "banda0",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "postales",
+  "pasos",
+  "donde"
+ ],
+ "menu_textos": {
+  "productos": "Modelos",
+  "postales": "Terminaciones",
+  "pasos": "Cómo se pide",
+  "donde": "Contacto"
+ },
+ "datos": [
+  [
+   "fabrica",
+   "Somos fábrica",
+   "Envases de PVC"
+  ],
+  [
+   "escudo",
+   "Soldado con radiofrecuencia",
+   "Sin hilo ni pegamento"
+  ],
+  [
+   "etiqueta",
+   "Diseños exclusivos",
+   "Con tu marca impresa"
+  ],
+  [
+   "wa",
+   "Atención personalizada",
+   "Te asesoramos en cada pedido"
+  ]
+ ],
+ "productos_titulo": "Elegí tu envase",
+ "productos_texto": "Tocá un modelo, contanos la medida y la cantidad, y mandanos el pedido de precio por WhatsApp.",
+ "cols": 4,
+ "ar": "1/1",
+ "px": 900,
+ "calidad": 80,
+ "postales": {
+  "titulo": "De cerca",
+  "texto": "Así son los cierres, las manijas y las soldaduras.",
+  "fotos": [
+   [
+    "recursos/abr-d-cierre.webp",
+    "Cierre deslizante",
+    "Esquina de un neceser transparente con su cierre deslizante"
+   ],
+   [
+    "recursos/abr-d-manija.webp",
+    "Manija y broche",
+    "Manija transparente soldada a la bolsa y un broche a presión"
+   ],
+   [
+    "recursos/abr-d-solapa.webp",
+    "Solapa redondeada",
+    "Solapa curva de una funda transparente"
+   ],
+   [
+    "recursos/abr-d-cordon.webp",
+    "Cordón y solapa",
+    "Punta de un cordón negro anudado al sobre transparente"
+   ],
+   [
+    "recursos/abr-d-base.webp",
+    "Base que lo deja parado",
+    "Esquina de abajo de un neceser con base"
+   ],
+   [
+    "recursos/abr-d-negra.webp",
+    "También en negro",
+    "Cierre de una bolsa de PVC negra y brillante"
+   ]
+  ]
+ },
+ "bandas": [
+  {
+   "f": {
+    "f": "recursos/abr-soldado.webp"
+   },
+   "alt": "Funda transparente con una prenda de encaje adentro; se ve la solapa y la soldadura del costado",
+   "titulo": "Soldado, no cosido",
+   "texto": "La radiofrecuencia calienta el PVC por dentro y une las dos láminas en una sola. No lleva hilo ni pegamento.",
+   "lista": [
+    "La unión queda prolija y transparente",
+    "El producto se ve entero antes de abrirlo",
+    "Hacemos cada pedido a tu medida"
+   ],
+   "boton": "Contanos qué va adentro",
+   "wa_texto": "Hola 6 de Abril! Vi la página y quiero un envase para "
+  }
+ ],
+ "pasos_titulo": "Cómo se pide",
+ "pasos": [
+  [
+   "Elegí el modelo",
+   "Escribí tu marca arriba y probalo en cada bolsa. Sirve para darte una idea."
+  ],
+  [
+   "Pasanos medida y cantidad",
+   "Si no sabés la medida, contanos qué va adentro y te ayudamos."
+  ],
+  [
+   "Mandanos tu logo",
+   "Por WhatsApp. Te respondemos con el precio, sin compromiso."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Los hacen con mi marca?",
+   "Sí. Cada diseño es exclusivo: mandanos tu logo por WhatsApp y decinos de qué color lo querés."
+  ],
+  [
+   "¿Qué medidas hacen?",
+   "Nos adaptamos a lo que necesites. Pasanos la medida o contanos qué producto va adentro."
+  ],
+  [
+   "¿Cuál es la cantidad mínima?",
+   "Escribinos con el modelo que te gustó y te lo confirmamos junto con el precio."
+  ],
+  [
+   "¿Qué quiere decir «soldado con radiofrecuencia»?",
+   "Que las láminas de PVC se unen con calor generado en el propio material, a presión. Quedan pegadas entre sí, sin costuras ni adhesivos."
+  ],
+  [
+   "¿Dónde están?",
+   "En Pablo Podestá, partido de Tres de Febrero, provincia de Buenos Aires. Escribinos antes de venir."
+  ]
+ ],
+ "donde": {
+  "titulo": "Hablemos de tu envase",
+  "dir": "Pablo Podestá, Tres de Febrero, provincia de Buenos Aires.",
+  "f": "recursos/abr-grupo.webp",
+  "alt": "Tres envases de PVC transparente sobre fondos de color",
+  "info": [
+   [
+    "wa",
+    "11 6576-5727",
+    "WhatsApp y teléfono"
+   ],
+   [
+    "mail",
+    "seisdeabril@outlook.com",
+    "También por mail"
+   ]
+  ]
+ },
+ "redes": {
+  "ig": "6deabril_bolsasdepvc"
+ },
+ "cierre": {
+  "tumarca": [
+   1,
+   5
+  ],
+  "titulo": "Hagamos el envase de",
+  "texto": "Mandanos tu logo, la medida y la cantidad. Te contestamos con el precio, sin compromiso.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Fábrica de envases de PVC soldados con radiofrecuencia. Pablo Podestá, provincia de Buenos Aires.",
+ "productos": [
+  {
+   "n": "Neceser con cierre y base",
+   "c": "Con cierre",
+   "d": "Cristal, queda parado",
+   "x": "Envase de PVC cristal con cierre deslizante y una base que lo deja parado. Va soldado con radiofrecuencia y con tu marca impresa. Contanos la medida y la cantidad y te pasamos el precio.",
+   "f": [
+    "recursos/abr-p-neceser.webp"
+   ],
+   "col": [
+    "Negra",
+    "Blanca",
+    "De color",
+    "Sin impresión"
+   ]
+  },
+  {
+   "n": "Bolsa con manija y broche",
+   "c": "Con manija o cordón",
+   "d": "Cristal, manijas soldadas",
+   "x": "Bolsa de PVC cristal con manija del mismo material y broche a presión. Con tu marca o tu dibujo impreso en el frente. Contanos la medida y la cantidad y te pasamos el precio.",
+   "f": [
+    "recursos/abr-p-manija.webp"
+   ],
+   "col": [
+    "Negra",
+    "Blanca",
+    "De color",
+    "Sin impresión"
+   ]
+  },
+  {
+   "n": "Sobre con cierre",
+   "c": "Con cierre",
+   "d": "Cristal, con cierre deslizante",
+   "x": "Sobre plano de PVC cristal con cierre deslizante de punta a punta. Con tu marca impresa. Contanos la medida y la cantidad y te pasamos el precio.",
+   "f": [
+    "recursos/abr-p-sobre.webp"
+   ],
+   "col": [
+    "Negra",
+    "Blanca",
+    "De color",
+    "Sin impresión"
+   ]
+  },
+  {
+   "n": "Bolsa negra con cierre",
+   "c": "Con cierre",
+   "d": "Negra, con impresión clara",
+   "x": "Bolsa de PVC negro con cierre deslizante arriba. La impresión clara resalta sobre el negro. Contanos la medida y la cantidad y te pasamos el precio.",
+   "f": [
+    "recursos/abr-p-negra.webp"
+   ],
+   "col": [
+    "Negra",
+    "Blanca",
+    "De color",
+    "Sin impresión"
+   ]
+  },
+  {
+   "n": "Funda con solapa",
+   "c": "Con solapa",
+   "d": "Cristal, solapa redondeada",
+   "x": "Funda de PVC cristal con solapa redondeada. Se puede imprimir en el frente y también en la solapa. Contanos la medida y la cantidad y te pasamos el precio.",
+   "f": [
+    "recursos/abr-p-solapa.webp"
+   ],
+   "col": [
+    "Negra",
+    "Blanca",
+    "De color",
+    "Sin impresión"
+   ]
+  },
+  {
+   "n": "Sobre con solapa y cordón",
+   "c": "Con solapa",
+   "d": "Cristal, con cordón negro",
+   "x": "Sobre de PVC cristal con solapa curva y un cordón para llevarlo o colgarlo. Con tu marca impresa. Contanos la medida y la cantidad y te pasamos el precio.",
+   "f": [
+    "recursos/abr-p-cordon.webp"
+   ],
+   "col": [
+    "Negra",
+    "Blanca",
+    "De color",
+    "Sin impresión"
+   ]
+  },
+  {
+   "n": "Funda con dorso negro y cordón",
+   "c": "Con manija o cordón",
+   "d": "Negra de un lado, cristal del otro",
+   "x": "De un lado es de PVC negro, para tu marca o las instrucciones de uso. Del otro es cristal y el producto se ve. Tiene la boca redondeada y se cierra con un cordón. Contanos la medida y la cantidad y te pasamos el precio.",
+   "f": [
+    "recursos/abr-p-negra-cordon.webp"
+   ],
+   "col": [
+    "Negra",
+    "Blanca",
+    "De color",
+    "Sin impresión"
+   ]
+  },
+  {
+   "n": "Funda para prendas",
+   "c": "Con solapa",
+   "d": "La prenda se ve entera",
+   "x": "Funda de PVC cristal con solapa para presentar ropa interior, mallas y prendas chicas: se ve la tela sin sacarla. Con tu marca impresa. Contanos la medida y la cantidad y te pasamos el precio.",
+   "f": [
+    "recursos/abr-p-prenda.webp"
+   ],
+   "col": [
+    "Negra",
+    "Blanca",
+    "De color",
+    "Sin impresión"
+   ]
+  }
+ ]
+}

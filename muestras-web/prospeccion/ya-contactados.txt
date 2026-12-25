@@ -588,3 +588,4 @@ web: Lucmar Plast (fábrica de termoformados, exhibidores y blísters, Ing. Sant
 web: Merolli Carrozados (fábrica de motorhomes, casas rodantes y campers, Crespo 3155, Rosario; @merollicarrozados en IG; una tienda de Empretienda con ese nombre figura desactivada; muestra https://merolli-carrozados.vercel.app) · 5493412553553
 web: Boyindustries (campers pop up y de techo rígido a medida para camionetas, Berazategui; @camper_boyindustries en IG; publica en Mercado Libre; muestra https://boyindustries.vercel.app) · 5491176812317
 web: Micky & Co (alfombras a medida, carpetas y felpudos, por mayor y menor, provincia de Buenos Aires; @mickycobeck en IG; dos Tiendanube, una suspendida y otra vacía; muestra https://mickyco-alfombras.vercel.app) · 5491140627941
+web: 6 de Abril (fábrica de sobres, neceseres y bolsas de PVC con la marca del cliente, Pablo Podestá, Tres de Febrero; @6deabril_bolsasdepvc en IG; muestra https://seis-de-abril-pvc.vercel.app) · 5491165765727

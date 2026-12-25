@@ -1,0 +1,210 @@
+[
+ {
+  "id": "neceser-con-cierre-y-base",
+  "nombre": "Neceser con cierre y base",
+  "detalle": "Cristal, queda parado",
+  "descripcion": "Envase de PVC cristal con cierre deslizante y una base que lo deja parado. Va soldado con radiofrecuencia y con tu marca impresa. Contanos la medida y la cantidad y te pasamos el precio.",
+  "categoria": "Con cierre",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negra",
+   "Blanca",
+   "De color",
+   "Sin impresión"
+  ],
+  "fotos": [
+   {
+    "src": "img/a766a0cc15.webp",
+    "w": 900,
+    "h": 900,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bolsa-con-manija-y-broche",
+  "nombre": "Bolsa con manija y broche",
+  "detalle": "Cristal, manijas soldadas",
+  "descripcion": "Bolsa de PVC cristal con manija del mismo material y broche a presión. Con tu marca o tu dibujo impreso en el frente. Contanos la medida y la cantidad y te pasamos el precio.",
+  "categoria": "Con manija o cordón",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negra",
+   "Blanca",
+   "De color",
+   "Sin impresión"
+  ],
+  "fotos": [
+   {
+    "src": "img/b5e388c748.webp",
+    "w": 900,
+    "h": 900,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sobre-con-cierre",
+  "nombre": "Sobre con cierre",
+  "detalle": "Cristal, con cierre deslizante",
+  "descripcion": "Sobre plano de PVC cristal con cierre deslizante de punta a punta. Con tu marca impresa. Contanos la medida y la cantidad y te pasamos el precio.",
+  "categoria": "Con cierre",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negra",
+   "Blanca",
+   "De color",
+   "Sin impresión"
+  ],
+  "fotos": [
+   {
+    "src": "img/c9b68b4961.webp",
+    "w": 900,
+    "h": 900,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bolsa-negra-con-cierre",
+  "nombre": "Bolsa negra con cierre",
+  "detalle": "Negra, con impresión clara",
+  "descripcion": "Bolsa de PVC negro con cierre deslizante arriba. La impresión clara resalta sobre el negro. Contanos la medida y la cantidad y te pasamos el precio.",
+  "categoria": "Con cierre",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negra",
+   "Blanca",
+   "De color",
+   "Sin impresión"
+  ],
+  "fotos": [
+   {
+    "src": "img/47914acf38.webp",
+    "w": 900,
+    "h": 900,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "funda-con-solapa",
+  "nombre": "Funda con solapa",
+  "detalle": "Cristal, solapa redondeada",
+  "descripcion": "Funda de PVC cristal con solapa redondeada. Se puede imprimir en el frente y también en la solapa. Contanos la medida y la cantidad y te pasamos el precio.",
+  "categoria": "Con solapa",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negra",
+   "Blanca",
+   "De color",
+   "Sin impresión"
+  ],
+  "fotos": [
+   {
+    "src": "img/807ede17b2.webp",
+    "w": 900,
+    "h": 900,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sobre-con-solapa-y-cordon",
+  "nombre": "Sobre con solapa y cordón",
+  "detalle": "Cristal, con cordón negro",
+  "descripcion": "Sobre de PVC cristal con solapa curva y un cordón para llevarlo o colgarlo. Con tu marca impresa. Contanos la medida y la cantidad y te pasamos el precio.",
+  "categoria": "Con solapa",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negra",
+   "Blanca",
+   "De color",
+   "Sin impresión"
+  ],
+  "fotos": [
+   {
+    "src": "img/b48a867417.webp",
+    "w": 900,
+    "h": 900,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "funda-con-dorso-negro-y-cordon",
+  "nombre": "Funda con dorso negro y cordón",
+  "detalle": "Negra de un lado, cristal del otro",
+  "descripcion": "De un lado es de PVC negro, para tu marca o las instrucciones de uso. Del otro es cristal y el producto se ve. Tiene la boca redondeada y se cierra con un cordón. Contanos la medida y la cantidad y te pasamos el precio.",
+  "categoria": "Con manija o cordón",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negra",
+   "Blanca",
+   "De color",
+   "Sin impresión"
+  ],
+  "fotos": [
+   {
+    "src": "img/794af43644.webp",
+    "w": 900,
+    "h": 900,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "funda-para-prendas",
+  "nombre": "Funda para prendas",
+  "detalle": "La prenda se ve entera",
+  "descripcion": "Funda de PVC cristal con solapa para presentar ropa interior, mallas y prendas chicas: se ve la tela sin sacarla. Con tu marca impresa. Contanos la medida y la cantidad y te pasamos el precio.",
+  "categoria": "Con solapa",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negra",
+   "Blanca",
+   "De color",
+   "Sin impresión"
+  ],
+  "fotos": [
+   {
+    "src": "img/655d1a9398.webp",
+    "w": 870,
+    "h": 870,
+    "cubre": 1
+   }
+  ]
+ }
+]

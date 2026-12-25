@@ -38,7 +38,11 @@ la muestra, «frases» [noche, amanece, mañana, día], «arriba» y «abajo» l
 WhatsApp). Y alfombra (un rollo en 3D que se desenrolla hasta los metros pedidos, con alfombra.js: se elige color, largo y ancho, y la página entera toma
 ese color; tampoco lleva «hero», lleva «escena»: «tejido» y «ramas» son sus texturas, «tela» y «tela90» el tejido para los botones, los pasos y el cierre, «fondo» el
 color de la página en números, «colores» [n, t, c, css], «anchos», «abre» [color, largo, ancho], «tope» en metros, «wa» con {color} {largo} {ancho}, «quieta» y «sin» las
-fotos fijas de celular y compu, y «tarjeta»; «pasos_alfombra» y «cierre.alfombra» siguen la idea abajo). Las fotos de pliegues, respaldo, armar y hamaca se
+fotos fijas de celular y compu, y «tarjeta»; «pasos_alfombra» y «cierre.alfombra» siguen la idea abajo). Y tumarca (el título es un campo: lo que se escribe, o
+el logo que se sube, sale impreso en fotos de bolsas sin fondo, con tumarca.js; tampoco lleva «hero», lleva «escena»: «titulo» los dos renglones, «bolsas»
+con n, pide, f [AVIF grande, AVIF chico, WebP], ar, lugar [x, y, ancho, alto en %, giro], letra [familia, grosor, mayúsculas, separación, renglón, tope] y «negra»,
+«tintas» con n, c, claro (sobre las negras), g (los tres colores de atrás) y campo, «blanca» cuál es la blanca, «abre» [bolsa, tinta], «cuerpo» de la letra al
+abrir, «pase» y «wa» con {bolsa} {marca} {tinta}; «cierre.tumarca» son las dos bolsas del final). Las fotos de pliegues, respaldo, armar y hamaca se
 preparan con recortar.py. Otras llaves: «camino» (los pasos sobre una ruta),
 «cierre.arriba» (la foto del final se ve entera abajo del texto; el valor es su object-position en el celular; con «sin_velo», sin oscurecerla),
 «postales» (una tira oscura de fotos que se corre: título, texto y fotos [foto, frase, alt]), «pasos_sol» (los pasos van de la noche al día), «de_a_uno» (un producto por renglón
@@ -446,7 +450,9 @@ def generar(slug, raiz, env):
                 escena[k] = fotos.copiar(escena[k])
         if 'sin' in escena:
             escena['sin'] = [fotos.copiar(f) for f in escena['sin']]
-        for f in escena['quieta']:
+        for b in escena.get('bolsas', []):  # «tumarca»: cada bolsa sin fondo, en AVIF grande y chico, y en WebP para quien no lee AVIF
+            b['f'] = [fotos.copiar(f) for f in b['f']]
+        for f in escena.get('quieta', []):
             f['src'] = fotos.copiar(f.pop('f'))
     uno, varios = n.get('unidad', ['producto', 'productos'])
     cats = []

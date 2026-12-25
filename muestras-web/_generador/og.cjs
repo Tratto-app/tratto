@@ -94,6 +94,21 @@ h1{font:${t.fdw} 62px/1.02 ${t.fd};letter-spacing:${t.fdt};margin:auto 0 18px;te
 <div class="x">${logo ? `<img src="${url(logo)}">` : `<b style="font-size:34px">${esc(n.nombre)}</b>`}<h1>${esc(n.titular)}</h1><p>${esc(n.rubro)}</p><div class="b">${esc(n.boton)} por WhatsApp</div></div></body></html>`;
 }
 
+// «tumarca»: la primera bolsa con «Tu marca» impresa, sobre las tres formas de color, y el título como en la portada
+function htmlOGTumarca(n, t) {
+  const e = n.escena, b = e.bolsas[e.abre[0]], c = e.tintas[e.abre[1]], L = b.letra, W = 640, H = W / b.ar;
+  return `<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?${t.fuentes}&display=block"><style>
+*{box-sizing:border-box;margin:0}body{width:1200px;height:630px;overflow:hidden;position:relative;background:${t.bg};font-family:${t.ft};color:${t.ink}}
+.g{position:absolute;inset:0;isolation:isolate}.g i{position:absolute;mix-blend-mode:multiply}
+.x{position:absolute;left:58px;top:50px;bottom:50px;display:flex;flex-direction:column;align-items:flex-start}.x>b{font:${t.fdw} 38px/1 ${t.fd};letter-spacing:-.03em}
+h1{font:${t.fdw} 92px/1.04 ${t.fd};letter-spacing:${t.fdt};margin:auto 0 24px;white-space:nowrap}h1 em{font-style:normal;color:${t.acc_text};display:inline-block;line-height:.98;border-bottom:7px solid ${t.ink};padding:0 .3em .04em 0}p{font-size:27px;line-height:1.34;margin-bottom:auto;max-width:390px;font-weight:500}
+.b{background:${t.acc};color:${t.acc_ink};font-weight:700;font-size:25px;padding:18px 32px;border-radius:${t.rbtn}}
+.f{position:absolute;left:534px;top:58px;width:${W}px;height:${H}px;transform:rotate(-2deg)}.f img{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 20px 18px rgba(17,19,23,.3))}
+.t{position:absolute;left:${b.lugar[0]}%;top:${b.lugar[1]}%;transform:translate(-50%,-50%);text-align:center;opacity:.92;color:${c.c};font:${L[1]} ${W * .158}px/${L[4]} ${L[0]};letter-spacing:${L[3]}em}</style></head><body>
+<div class="g" style="background:${t.bg}"><i style="left:370px;top:-70px;width:640px;height:640px;border-radius:50%;background:${c.g[0]}"></i><i style="left:880px;top:-60px;width:440px;height:680px;border-radius:34px;background:${c.g[1]};transform:rotate(13deg)"></i><i style="left:470px;top:432px;width:900px;height:240px;border-radius:120px;background:${c.g[2]};transform:rotate(-9deg)"></i></div>
+<div class="x"><b>${esc(n.nombre)}</b><h1>${esc(e.titulo[0])}<br>${esc(e.titulo[1])} <em>tu marca</em></h1><p>${esc(n.rubro_og || n.zona)}</p><div class="b">${esc(n.boton)}</div></div>
+<div class="f"><div class="t">${L[2] ? 'TU<br>MARCA' : 'Tu marca'}</div><img src="file://${path.join(__dirname, b.f[2])}"></div></body></html>`;
+}
 // «alfombra»: la escena ya dibujada (el piso es el fondo de la página) y el título a la izquierda, subrayado como en la portada
 function htmlOGAlfombra(n, t) {
   const k = n.escena.colores[n.escena.abre[0]];
@@ -124,6 +139,7 @@ function htmlOGNegocio(n, t) {
   if (n.heroe === 'entrar') return htmlOGEntrar(n, t, base, html);
   if (n.heroe === 'amanecer') return htmlOGAmanecer(n, t);
   if (n.heroe === 'alfombra') return htmlOGAlfombra(n, t);
+  if (n.heroe === 'tumarca') return htmlOGTumarca(n, t);
   const entera = ['corredizo', 'elegir', 'respaldo'].includes(n.heroe); // un mueble recortado: se ve completo
   const fondo = n.heroe === 'elegir' ? n.variantes[0].fondo : n.heroe === 'respaldo' ? n.variantes[0].pared : t.bg2;
   const mascaras = [...html.match(/<section class="hero [\s\S]*?<\/section>/)[0].matchAll(/url\((img\/[^)]+)\)/g)].map((m) => `data:image/webp;base64,${fs.readFileSync(path.join(base, m[1])).toString('base64')}`);  // las máscaras no cargan desde file://
