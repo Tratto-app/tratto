@@ -13,6 +13,10 @@ function cuenta() {
   tirar.hidden = m.k === 'superpuestas'; tirar.setAttribute('aria-valuenow', Math.round(T.sa * 100)); tirar.setAttribute('aria-valuetext', T.sa > .5 ? 'Afuera' : 'Guardada');
   if (raiz.classList.contains('sin3d')) { var i = hueco.querySelector('img'), s = hueco.querySelector('source'); if (s) s.remove(); i.src = m.f; i.alt = m.alt; }
 }
+document.addEventListener('catalogo', function (v) { // si el negocio cambia un precio en su planilla, la portada también
+  function dice(u) { var p = v.detail.filter(function (x) { return x.id === u; })[0]; return p && (p.precio ? (p.desde ? 'desde ' : '') + '$' + Number(p.precio).toLocaleString('es-AR') : 'precio a consultar'); }
+  D.modelos.forEach(function (m) { m.p = dice(m.u) || m.p; }); var c = dice(D.mas_u); if (c) id('mas').textContent = D.mas.replace(/(desde )?\$[\d.]+ cada uno/, c + (/\$/.test(c) ? ' cada uno' : '')); cuenta();
+});
 function mano() { if (!toco) { toco = true; raiz.classList.add('tocado'); raiz.querySelector('.elige').setAttribute('aria-live', 'polite'); } }
 function modelo(i) { if (i === T.m && T.t >= 1) return; T.de = T.m; T.m = i; T.t = 0; T.sa = 1; radios[i].checked = true; cuenta(); anda(); }
 radios.forEach(function (r, i) { r.addEventListener('change', function () { mano(); modelo(i); }); });

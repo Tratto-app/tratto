@@ -287,6 +287,7 @@ async function mostrar(nuevo) {
   if (huella(nuevo) === mostrado) return;
   cat = nuevo; mostrado = huella(nuevo);
   await estilos; pintar(); pintarBarra();
+  document.dispatchEvent(new CustomEvent('catalogo', { detail: cat.productos })); // para las portadas que muestran un precio
 }
 async function traer() {
   try {

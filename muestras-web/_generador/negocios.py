@@ -467,6 +467,7 @@ def generar(slug, raiz, env):
             b['f'] = [fotos.copiar(f) for f in b['f']]
         for m in escena.get('modelos', []):  # «patio»: la foto de cada pileta, para quien no puede ver la escena en 3D
             m['f'] = fotos.guardar(m['f'], 800, calidad=80)['src']
+            assert 'u' not in m or any(p['id'] == m['u'] for p in productos), f"{slug}: la portada nombra un producto que no está: {m['u']}"
         for f in escena.get('quieta', []):
             f['src'] = fotos.copiar(f.pop('f'))
     uno, varios = n.get('unidad', ['producto', 'productos'])

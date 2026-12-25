@@ -32,7 +32,8 @@
     "t": "Abajo hay otra cama.",
     "p": "desde $109.000",
     "f": "recursos/lar-carrito.webp",
-    "alt": "Cama de pino con el carrito afuera"
+    "alt": "Cama de pino con el carrito afuera",
+    "u": "cama-con-carrito"
    },
    {
     "k": "superpuestas",
@@ -41,7 +42,8 @@
     "t": "Arriba hay otra cama.",
     "p": "$95.000",
     "f": "recursos/lar-superpuestas.webp",
-    "alt": "Camas superpuestas de pino con escalera"
+    "alt": "Camas superpuestas de pino con escalera",
+    "u": "camas-superpuestas"
    },
    {
     "k": "nido",
@@ -50,7 +52,8 @@
     "t": "Abajo hay otras dos.",
     "p": "desde $116.000",
     "f": "recursos/lar-nido.webp",
-    "alt": "Cama nido de pino con otras dos camas afuera"
+    "alt": "Cama nido de pino con otras dos camas afuera",
+    "u": "cama-nido-doble"
    }
   ],
   "piso": [
@@ -73,7 +76,8 @@
   "tarjeta": "recursos/lar-tarjeta.webp",
   "mas": "Colchón de 1 plaza, desde $43.900 cada uno.",
   "colchon": ", con colchones",
-  "wa": "Hola! Vi la página y quiero consultar por: {modelo}, {precio}{colchon}."
+  "wa": "Hola! Vi la página y quiero consultar por: {modelo}, {precio}{colchon}.",
+  "mas_u": "colchon-de-1-plaza"
  },
  "modo": "consulta",
  "medida": 1,
