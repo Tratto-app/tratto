@@ -1,0 +1,1004 @@
+[
+ {
+  "id": "motorhome-sobre-furgon",
+  "nombre": "Motorhome sobre furgón",
+  "detalle": "Convertimos todo tipo de furgones",
+  "descripcion": "Traés el furgón y lo convertimos en motorhome. El interior se diseña con vos: no hay dos iguales. El de las fotos lleva living, cocina con anafe y bacha, y toldo.",
+  "categoria": "Motorhomes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4075c8d67a.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   },
+   {
+    "src": "img/0f25a907f5.webp",
+    "w": 1000,
+    "h": 666,
+    "cubre": 1
+   },
+   {
+    "src": "img/e8a277f412.webp",
+    "w": 1000,
+    "h": 666,
+    "cubre": 1
+   },
+   {
+    "src": "img/27e38f2f36.webp",
+    "w": 1000,
+    "h": 664,
+    "cubre": 1
+   },
+   {
+    "src": "img/c1559f66b5.webp",
+    "w": 788,
+    "h": 1400,
+    "cubre": 1
+   },
+   {
+    "src": "img/240b4aff28.webp",
+    "w": 933,
+    "h": 1400,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "casa-rodante-escapada-equipada",
+  "nombre": "Casa rodante Escapada equipada",
+  "detalle": "Cocina atrás y cama adentro, para 2 personas",
+  "descripcion": "Portón trasero levadizo con llave, mesada con bacha, bomba y tanque de agua limpia. Dos puertas con ventanillas y cortinas, colchón de alta densidad, alacena y plafones LED. Ruedas de aleación rodado 16, porta equipaje, rueda de auxilio y patas estabilizadoras.",
+  "categoria": "Casas rodantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/dd4ef2f917.webp",
+    "w": 1000,
+    "h": 647,
+    "cubre": 1
+   },
+   {
+    "src": "img/94222a3f61.webp",
+    "w": 1000,
+    "h": 667,
+    "cubre": 1
+   },
+   {
+    "src": "img/db437890d8.webp",
+    "w": 1000,
+    "h": 667,
+    "cubre": 1
+   },
+   {
+    "src": "img/9940782293.webp",
+    "w": 1000,
+    "h": 667,
+    "cubre": 1
+   },
+   {
+    "src": "img/12c507d3d5.webp",
+    "w": 933,
+    "h": 1400,
+    "cubre": 1
+   },
+   {
+    "src": "img/cd99516bbd.webp",
+    "w": 1000,
+    "h": 650,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "camper-tatu",
+  "nombre": "Camper Tatú",
+  "detalle": "Desmontable, para camiones chicos",
+  "descripcion": "Para camiones como Foton, DFSK, JAC, KYC o Hyundai. Mide 3,28 x 1,95 m por dentro y pesa 900 kg en seco. Trae cocina con anafe y bacha, baño con ducha e inodoro químico, calefón, mesa rebatible y tanque de 120 litros de agua limpia. El interior se configura con vos.",
+  "categoria": "Campers",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f8bb8bbf03.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   },
+   {
+    "src": "img/0eaf51853b.webp",
+    "w": 1000,
+    "h": 666,
+    "cubre": 1
+   },
+   {
+    "src": "img/a7eef82d95.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   },
+   {
+    "src": "img/206536da5b.webp",
+    "w": 1000,
+    "h": 666,
+    "cubre": 1
+   },
+   {
+    "src": "img/c8bb8d30e1.webp",
+    "w": 933,
+    "h": 1400,
+    "cubre": 1
+   },
+   {
+    "src": "img/4affcac15e.webp",
+    "w": 1000,
+    "h": 1333,
+    "cubre": 1
+   },
+   {
+    "src": "img/cd5a196ac6.webp",
+    "w": 1000,
+    "h": 775,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "motorhome-pangea-sobre-chasis",
+  "nombre": "Motorhome Pangea sobre chasis",
+  "detalle": "Se adapta a todo tipo de chasis",
+  "descripcion": "Es nuestro modelo de carrocería completa, con cama sobre la cabina. Se adapta a todas las necesidades. En las fotos, sobre una Sprinter 416.",
+  "categoria": "Motorhomes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f93d588545.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   },
+   {
+    "src": "img/982fca3353.webp",
+    "w": 1000,
+    "h": 435,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "camper-de-fibra-para-4x4",
+  "nombre": "Camper de fibra para 4x4",
+  "detalle": "Desmontable, para todas las 4x4",
+  "descripcion": "Carrocería de plástico reforzado con fibra de vidrio. Adentro lleva cama, cocina, mesa y baño completo con ducha, vanitory e inodoro químico.",
+  "categoria": "Campers",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Cabina simple",
+   "Doble cabina"
+  ],
+  "fotos": [
+   {
+    "src": "img/df9b1e4554.webp",
+    "w": 1000,
+    "h": 562,
+    "cubre": 1
+   },
+   {
+    "src": "img/94c9d66a9f.webp",
+    "w": 1000,
+    "h": 564,
+    "cubre": 1
+   },
+   {
+    "src": "img/058841ee70.webp",
+    "w": 787,
+    "h": 1400,
+    "cubre": 1
+   },
+   {
+    "src": "img/3aa9e48922.webp",
+    "w": 789,
+    "h": 1400,
+    "cubre": 1
+   },
+   {
+    "src": "img/b0de90f952.webp",
+    "w": 1000,
+    "h": 670,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "interior-en-madera-clara",
+  "nombre": "Interior en madera clara",
+  "detalle": "Living, cocina, dormitorio y baño",
+  "descripcion": "Un ejemplo de cómo puede quedar el tuyo: mesa con butacas enfrentadas, cocina con bacha tapada, dormitorio separado y baño con ducha.",
+  "categoria": "Motorhomes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/3d48b5bfe5.webp",
+    "w": 1000,
+    "h": 667,
+    "cubre": 1
+   },
+   {
+    "src": "img/a0e0ca8902.webp",
+    "w": 933,
+    "h": 1400,
+    "cubre": 1
+   },
+   {
+    "src": "img/8aa2f51ee0.webp",
+    "w": 1000,
+    "h": 667,
+    "cubre": 1
+   },
+   {
+    "src": "img/b484fe9e11.webp",
+    "w": 933,
+    "h": 1400,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "motorhome-pangea-sobre-sprinter-usad",
+  "nombre": "Motorhome Pangea sobre Sprinter, usado",
+  "detalle": "Disponible para ver en la fábrica",
+  "descripcion": "Dormitorio separado con cama matrimonial, otra cama matrimonial sobre la cabina, mesa para 4 personas y baño con ducha aparte. Tiene aire acondicionado, toldo, heladera, termotanque, calefactor, anafe de 2 hornallas, porta moto, cámara de retroceso e inverter. Garantizamos la carrocería: la fabricamos nosotros.",
+  "categoria": "Motorhomes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/b61a4362f3.webp",
+    "w": 1000,
+    "h": 604,
+    "cubre": 1
+   },
+   {
+    "src": "img/a33141a9dd.webp",
+    "w": 1000,
+    "h": 573,
+    "cubre": 1
+   },
+   {
+    "src": "img/96a9a9296c.webp",
+    "w": 1000,
+    "h": 540,
+    "cubre": 1
+   },
+   {
+    "src": "img/4169c0d8d8.webp",
+    "w": 1000,
+    "h": 573,
+    "cubre": 1
+   },
+   {
+    "src": "img/697aca22de.webp",
+    "w": 1000,
+    "h": 663,
+    "cubre": 1
+   },
+   {
+    "src": "img/9d3d166c40.webp",
+    "w": 1000,
+    "h": 429,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "motorhome-sobre-omnibus-o-minibus",
+  "nombre": "Motorhome sobre ómnibus o minibús",
+  "detalle": "Mucho espacio para viajar en familia",
+  "descripcion": "Hacemos de tu idea un hogar, aprovechando el lugar que dan estos vehículos. En la segunda foto, uno en plena obra.",
+  "categoria": "Motorhomes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/066d6dd228.webp",
+    "w": 1000,
+    "h": 664,
+    "cubre": 1
+   },
+   {
+    "src": "img/67e4eab81d.webp",
+    "w": 1000,
+    "h": 746,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "casa-rodante-ogai-350",
+  "nombre": "Casa rodante Ogaí 350",
+  "detalle": "Para 2 personas, con baño",
+  "descripcion": "Con muebles de guardado, cocina y baño.",
+  "categoria": "Casas rodantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/280c8da2d2.webp",
+    "w": 1000,
+    "h": 671,
+    "cubre": 1
+   },
+   {
+    "src": "img/1b4deed205.webp",
+    "w": 1000,
+    "h": 671,
+    "cubre": 1
+   },
+   {
+    "src": "img/7476c49d99.webp",
+    "w": 940,
+    "h": 1400,
+    "cubre": 1
+   },
+   {
+    "src": "img/2e94436e48.webp",
+    "w": 940,
+    "h": 1400,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "rampa-elevasillas",
+  "nombre": "Rampa elevasillas",
+  "detalle": "Levanta hasta 250 kg",
+  "descripcion": "Pensada para un uso continuo, tanto particular como de traslado de pasajeros. Es sencilla y práctica de usar.",
+  "categoria": "Elevasillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/707c4f9cd1.webp",
+    "w": 960,
+    "h": 677,
+    "cubre": 1
+   },
+   {
+    "src": "img/6377ffbd29.webp",
+    "w": 1000,
+    "h": 562,
+    "cubre": 1
+   },
+   {
+    "src": "img/efd27b6669.webp",
+    "w": 1000,
+    "h": 706,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "casa-rodante-escapada",
+  "nombre": "Casa rodante Escapada",
+  "detalle": "600 kg, para llevar con un vehículo chico",
+  "descripcion": "Mide 4 m de largo total, 2,15 m de ancho y 1,75 m de alto, y la cama es de 1,95 x 1,60 m. Paredes sándwich con aislación, piso fenólico con vinílico, puerta lateral y portón levadizo atrás. También hay una versión Maxi, con muebles y baño.",
+  "categoria": "Casas rodantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/c21f8ca8e4.webp",
+    "w": 1000,
+    "h": 634,
+    "cubre": 1
+   },
+   {
+    "src": "img/0def8d338d.webp",
+    "w": 1000,
+    "h": 626,
+    "cubre": 1
+   },
+   {
+    "src": "img/9660c5442a.webp",
+    "w": 1000,
+    "h": 664,
+    "cubre": 1
+   },
+   {
+    "src": "img/7773638e04.webp",
+    "w": 1000,
+    "h": 556,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "interior-en-madera-y-gris",
+  "nombre": "Interior en madera y gris",
+  "detalle": "Mesa al lado de la ventana y cocina",
+  "descripcion": "Otro ejemplo para que te inspires: asientos tapizados, mesa de madera, heladera, anafe y cortinas.",
+  "categoria": "Motorhomes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f48f502e0a.webp",
+    "w": 1000,
+    "h": 667,
+    "cubre": 1
+   },
+   {
+    "src": "img/57ceab41a7.webp",
+    "w": 1000,
+    "h": 667,
+    "cubre": 1
+   },
+   {
+    "src": "img/5893b9f40e.webp",
+    "w": 1000,
+    "h": 667,
+    "cubre": 1
+   },
+   {
+    "src": "img/ffc6081d44.webp",
+    "w": 788,
+    "h": 1400,
+    "cubre": 1
+   },
+   {
+    "src": "img/36af0729f2.webp",
+    "w": 788,
+    "h": 1400,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "vehiculo-adaptado-para-silla-de-rued",
+  "nombre": "Vehículo adaptado para silla de ruedas",
+  "detalle": "Rampa, cinturón y fijación de la silla",
+  "descripcion": "Equipamos el vehículo completo: la rampa, el cinturón de seguridad para el pasajero y una fijación segura para la silla.",
+  "categoria": "Elevasillas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/e573aa5c64.webp",
+    "w": 1000,
+    "h": 757,
+    "cubre": 1
+   },
+   {
+    "src": "img/d08c84cad6.webp",
+    "w": 1000,
+    "h": 562,
+    "cubre": 1
+   },
+   {
+    "src": "img/3852a4563b.webp",
+    "w": 1000,
+    "h": 489,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "triciclo-con-caja",
+  "nombre": "Triciclo con caja",
+  "detalle": "Carrocería a medida sobre un triciclo",
+  "descripcion": "Una caja cerrada con guardado a los costados, sobre un triciclo de carga. Contanos qué vas a vender o transportar y la diseñamos.",
+  "categoria": "Especiales",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/acc8f06338.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "living-con-butacas-y-mesa",
+  "nombre": "Living con butacas y mesa",
+  "detalle": "Butacas enfrentadas en tu vehículo",
+  "descripcion": "Colocamos asientos, mesa, revestimiento, luces y audio. Hacemos tu vehículo a la medida de lo que necesitás.",
+  "categoria": "Equipamientos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/88f2077703.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   },
+   {
+    "src": "img/2050fb1a33.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   },
+   {
+    "src": "img/286720ba2c.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   },
+   {
+    "src": "img/0aaa6eeddb.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "camper-para-armar",
+  "nombre": "Camper para armar",
+  "detalle": "Fibra de vidrio, para 4x4",
+  "descripcion": "Con dos tanques de agua, puerta trasera, módulo de baño completo, techo frontal levadizo y carpa de frente.",
+  "categoria": "Campers",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Cabina simple",
+   "Doble cabina"
+  ],
+  "fotos": [
+   {
+    "src": "img/1630c58331.webp",
+    "w": 1000,
+    "h": 563,
+    "cubre": 1
+   },
+   {
+    "src": "img/0be9856f06.webp",
+    "w": 788,
+    "h": 1400,
+    "cubre": 1
+   },
+   {
+    "src": "img/9e1f5aae68.webp",
+    "w": 1000,
+    "h": 563,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "consultorio-movil",
+  "nombre": "Consultorio móvil",
+  "detalle": "Con camilla, escritorio y guardado",
+  "descripcion": "Tenemos amplia experiencia en desarrollos para la medicina y para servicios públicos y comerciales.",
+  "categoria": "Especiales",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/7acfd02ff0.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   },
+   {
+    "src": "img/bf9bec548c.webp",
+    "w": 1000,
+    "h": 1333,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "estanterias-metalicas-a-medida",
+  "nombre": "Estanterías metálicas a medida",
+  "detalle": "Para llevar todo ordenado",
+  "descripcion": "Las hacemos a la medida de tu vehículo, para que traslades tus productos de la mejor manera y aproveches todo el espacio.",
+  "categoria": "Equipamientos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/fc415b94d2.webp",
+    "w": 1000,
+    "h": 561,
+    "cubre": 1
+   },
+   {
+    "src": "img/ff3f94934a.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   },
+   {
+    "src": "img/63589836f6.webp",
+    "w": 937,
+    "h": 1400,
+    "cubre": 1
+   },
+   {
+    "src": "img/60259694bb.webp",
+    "w": 480,
+    "h": 640,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "casilla-anahi-usada",
+  "nombre": "Casilla Anahí, usada",
+  "detalle": "De arrastre, para 4 personas",
+  "descripcion": "Exterior de aluminio, rodado 13, baño con inodoro químico, calefón a gas e instalación eléctrica nueva. Mide 3,20 m.",
+  "categoria": "Casas rodantes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/6f0e8a0119.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   },
+   {
+    "src": "img/ff5fca4679.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   },
+   {
+    "src": "img/864544424d.webp",
+    "w": 1000,
+    "h": 1333,
+    "cubre": 1
+   },
+   {
+    "src": "img/36080c7d4b.webp",
+    "w": 1000,
+    "h": 1333,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "camion-para-bicicletas",
+  "nombre": "Camión para bicicletas",
+  "detalle": "Plataforma con soportes y rampa",
+  "descripcion": "Con un lugar para cada bicicleta y una rampa para subirlas.",
+  "categoria": "Especiales",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/c70278a99f.webp",
+    "w": 1000,
+    "h": 664,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "porta-bicis-con-paragolpes",
+  "nombre": "Porta bicis con paragolpes",
+  "detalle": "Con luces LED. Se toma del enganche",
+  "descripcion": "Se toma del enganche para tráiler y repite las luces de atrás. En preventa: se entrega 15 días después del pago.",
+  "categoria": "Equipamientos",
+  "precio": 978975,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/7356ccbfc9.webp",
+    "w": 1000,
+    "h": 562,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "stand-movil",
+  "nombre": "Stand móvil",
+  "detalle": "Plataforma, escalera y toldo",
+  "descripcion": "El vehículo llega, se abre y queda armado para atender al público.",
+  "categoria": "Especiales",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/47faff9389.webp",
+    "w": 960,
+    "h": 638,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "revestimiento-y-piso-de-madera",
+  "nombre": "Revestimiento y piso de madera",
+  "detalle": "Para uso intensivo",
+  "descripcion": "Protegemos tu vehículo con distintos tipos de revestimiento, para que dure más y se vea mejor mientras trabaja.",
+  "categoria": "Equipamientos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/51df637bde.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   },
+   {
+    "src": "img/48b7de5397.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   },
+   {
+    "src": "img/91297c6b7d.webp",
+    "w": 1000,
+    "h": 1333,
+    "cubre": 1
+   },
+   {
+    "src": "img/a49885c317.webp",
+    "w": 1000,
+    "h": 1333,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "trailer-para-bicicletas",
+  "nombre": "Tráiler para bicicletas",
+  "detalle": "Hecho a medida",
+  "descripcion": "Contanos qué querés llevar y con qué vehículo, y lo diseñamos.",
+  "categoria": "Especiales",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/8208bb9b04.webp",
+    "w": 1000,
+    "h": 562,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "asientos-y-butacas",
+  "nombre": "Asientos y butacas",
+  "detalle": "Colocación en tu vehículo",
+  "descripcion": "Hacemos tu vehículo a la medida de lo que necesitás. También colocamos ventanillas, piso y revestimiento.",
+  "categoria": "Equipamientos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/a144675175.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   },
+   {
+    "src": "img/493f93f1e9.webp",
+    "w": 1000,
+    "h": 1333,
+    "cubre": 1
+   },
+   {
+    "src": "img/bd24e6a610.webp",
+    "w": 1000,
+    "h": 1333,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "trailer-a-medida",
+  "nombre": "Tráiler a medida",
+  "detalle": "Para llevar lo que necesites",
+  "descripcion": "Contanos qué querés cargar, cuánto pesa y con qué vehículo lo llevás.",
+  "categoria": "Especiales",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/a9bd05d543.webp",
+    "w": 1000,
+    "h": 669,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "portaequipaje",
+  "nombre": "Portaequipaje",
+  "detalle": "También porta escaleras y porta ruedas",
+  "descripcion": "Hacemos y colocamos accesorios a medida para trabajos especiales: porta tutto, porta escaleras, estribos, rampas, toldos, porta ruedas y porta bicicletas.",
+  "categoria": "Equipamientos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/989bebbb2d.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "camion-de-bomberos",
+  "nombre": "Camión de bomberos",
+  "detalle": "Carrocería especial",
+  "descripcion": "Desde pequeñas carrocerías hasta grandes proyectos. Planteanos tu idea.",
+  "categoria": "Especiales",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/1555e1da84.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bacha-con-tapa-de-vidrio",
+  "nombre": "Bacha con tapa de vidrio",
+  "detalle": "Acero inoxidable, 350 x 320 x 150 mm",
+  "descripcion": "De acero inoxidable, con cestillo de desagüe y tapa de vidrio.",
+  "categoria": "Equipamientos",
+  "precio": 350000,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/70d650881c.webp",
+    "w": 1000,
+    "h": 750,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "toldo",
+  "nombre": "Toldo",
+  "detalle": "Colocación en tu motorhome o furgón",
+  "descripcion": "También colocamos estribos, porta tutto, rampas y otros accesorios a medida.",
+  "categoria": "Equipamientos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/1c7c70d743.webp",
+    "w": 1000,
+    "h": 664,
+    "cubre": 1
+   }
+  ]
+ }
+]

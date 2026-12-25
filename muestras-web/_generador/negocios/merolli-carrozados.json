@@ -1,0 +1,1217 @@
+{
+ "slug": "merolli-carrozados",
+ "nombre": "Merolli Carrozados",
+ "marca": "Merolli Carrozados",
+ "marca_igual": 1,
+ "rubro": "Fábrica de motorhomes, casas rodantes y campers",
+ "zona": "Rosario, Santa Fe",
+ "wa": "5493412553553",
+ "wa_fmt": "341 255-3553",
+ "fuente": "https://merollicarrozadosok.wixsite.com/home",
+ "leido": "2026-12-25",
+ "tema": "ruta",
+ "titulo": "Merolli Carrozados · Motorhomes, casas rodantes y campers en Rosario",
+ "descripcion": "Fábrica familiar de Rosario con más de 25 años en carrocerías. Motorhomes, casas rodantes, campers, rampas elevasillas y desarrollos a medida.",
+ "logo": {
+  "f": "7548b0_753b825d1b20437480494f19dc75a1d7~mv2.png",
+  "tinte": "#1B2126",
+  "alto": 40
+ },
+ "heroe": "entrar",
+ "hero_alt": "Motorhome blanco sobre furgón, estacionado en un muelle de adoquines junto al río",
+ "lugar": "Crespo 3155, Rosario",
+ "titular": "Asomate a tu próximo motorhome",
+ "bajada": "Somos una fábrica familiar de Rosario con más de 25 años en carrocerías. Hacemos motorhomes, casas rodantes y campers a medida.",
+ "boton": "Pedir presupuesto",
+ "boton2": "Ver modelos",
+ "variante_titulo": "Elegí el vehículo",
+ "variante_wa": "Hola Merolli! Quiero presupuesto para {}.",
+ "variantes": [
+  {
+   "n": "Motorhome sobre furgón",
+   "corto": "Furgón",
+   "senal": "furgon",
+   "pide": "un motorhome sobre furgón",
+   "toca": "Tocá la ventana y entrá",
+   "f": "recursos/mer-furgon.webp",
+   "caja": [
+    49.12,
+    17.87,
+    95.96,
+    79.41
+   ],
+   "vidrio": [
+    [
+     77.06,
+     32.83
+    ],
+    [
+     77.08,
+     32.15
+    ],
+    [
+     77.2,
+     31.68
+    ],
+    [
+     77.41,
+     31.41
+    ],
+    [
+     77.71,
+     31.36
+    ],
+    [
+     82.28,
+     32.01
+    ],
+    [
+     82.59,
+     32.15
+    ],
+    [
+     82.82,
+     32.48
+    ],
+    [
+     82.97,
+     32.99
+    ],
+    [
+     83.03,
+     33.68
+    ],
+    [
+     83.29,
+     41.16
+    ],
+    [
+     83.27,
+     41.85
+    ],
+    [
+     83.15,
+     42.34
+    ],
+    [
+     82.94,
+     42.65
+    ],
+    [
+     82.64,
+     42.76
+    ],
+    [
+     78.07,
+     42.94
+    ],
+    [
+     77.76,
+     42.86
+    ],
+    [
+     77.53,
+     42.57
+    ],
+    [
+     77.39,
+     42.08
+    ],
+    [
+     77.32,
+     41.4
+    ]
+   ],
+   "cuartos": [
+    {
+     "n": "Living",
+     "f": "7548b0_57e3fe3705544dfb8f2b018d694db1c7~mv2.jpg"
+    },
+    {
+     "n": "Cocina",
+     "f": "7548b0_682eabbab3c6404791d5608c13b6edf9~mv2.jpg"
+    },
+    {
+     "n": "Mesa",
+     "f": "7548b0_d9ca01d888e34ac2a2be7fc0989c5ae8~mv2.jpg",
+     "mira": [
+      0,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Casa rodante Escapada",
+   "corto": "Casa rodante",
+   "senal": "escapada",
+   "pide": "una casa rodante Escapada",
+   "toca": "Tocá y levantá el portón",
+   "f": "recursos/mer-escapada.webp",
+   "caja": [
+    43.14,
+    15.0,
+    78.68,
+    72.0
+   ],
+   "vidrio": [
+    [
+     59.41,
+     21.4
+    ],
+    [
+     77.02,
+     27.8
+    ],
+    [
+     77.81,
+     40.0
+    ],
+    [
+     77.02,
+     58.2
+    ],
+    [
+     59.17,
+     54.2
+    ]
+   ],
+   "cuartos": [
+    {
+     "n": "Cocina",
+     "f": "7548b0_280ede2d8ae94dbea63e4b1804f2dec5~mv2.jpg"
+    },
+    {
+     "n": "Cama",
+     "f": "7548b0_51fd968cd90b49138860bd65bde53c2a~mv2.jpg"
+    }
+   ],
+   "porton": 1
+  },
+  {
+   "n": "Camper Tatú",
+   "corto": "Camión chico",
+   "senal": "tatu",
+   "pide": "un camper Tatú, para camión chico",
+   "toca": "Tocá la ventana y entrá",
+   "f": "recursos/mer-tatu.webp",
+   "caja": [
+    45.5,
+    31.18,
+    92.01,
+    87.16
+   ],
+   "vidrio": [
+    [
+     70.12,
+     42.83
+    ],
+    [
+     70.17,
+     42.09
+    ],
+    [
+     70.31,
+     41.56
+    ],
+    [
+     70.54,
+     41.25
+    ],
+    [
+     70.87,
+     41.14
+    ],
+    [
+     76.92,
+     41.14
+    ],
+    [
+     77.25,
+     41.25
+    ],
+    [
+     77.48,
+     41.56
+    ],
+    [
+     77.62,
+     42.09
+    ],
+    [
+     77.67,
+     42.83
+    ],
+    [
+     77.67,
+     50.14
+    ],
+    [
+     77.62,
+     50.88
+    ],
+    [
+     77.48,
+     51.41
+    ],
+    [
+     77.25,
+     51.72
+    ],
+    [
+     76.92,
+     51.83
+    ],
+    [
+     70.87,
+     51.83
+    ],
+    [
+     70.54,
+     51.72
+    ],
+    [
+     70.31,
+     51.41
+    ],
+    [
+     70.17,
+     50.88
+    ],
+    [
+     70.12,
+     50.14
+    ]
+   ],
+   "cuartos": [
+    {
+     "n": "Adentro",
+     "f": "7548b0_8500ec20100440ed9ed0195f2336f94b~mv2.jpg"
+    },
+    {
+     "n": "Cocina",
+     "f": "7548b0_bcd4b62777f943aaa4ca521a90bd952a~mv2.jpg"
+    },
+    {
+     "n": "Camas",
+     "f": "7548b0_f19fe6bc2b9a4725bf24dd052a0ff716~mv2.jpg"
+    },
+    {
+     "n": "Baño",
+     "f": "7548b0_0eea52d55172463ea40f108c98c035c6~mv2.jpg"
+    }
+   ]
+  },
+  {
+   "n": "Motorhome Pangea",
+   "corto": "Chasis",
+   "senal": "pangea",
+   "pide": "un motorhome Pangea sobre chasis",
+   "toca": "Tocá la ventana y entrá",
+   "f": "recursos/mer-pangea.webp",
+   "caja": [
+    56.49,
+    11.0,
+    95.06,
+    94.0
+   ],
+   "vidrio": [
+    [
+     61.72,
+     34.09
+    ],
+    [
+     61.73,
+     33.87
+    ],
+    [
+     61.77,
+     33.7
+    ],
+    [
+     61.84,
+     33.57
+    ],
+    [
+     61.93,
+     33.49
+    ],
+    [
+     62.85,
+     33.01
+    ],
+    [
+     62.94,
+     32.99
+    ],
+    [
+     63.01,
+     33.05
+    ],
+    [
+     63.05,
+     33.19
+    ],
+    [
+     63.06,
+     33.39
+    ],
+    [
+     63.02,
+     44.81
+    ],
+    [
+     63.01,
+     45.03
+    ],
+    [
+     62.97,
+     45.2
+    ],
+    [
+     62.9,
+     45.31
+    ],
+    [
+     62.8,
+     45.38
+    ],
+    [
+     61.9,
+     45.72
+    ],
+    [
+     61.8,
+     45.72
+    ],
+    [
+     61.73,
+     45.66
+    ],
+    [
+     61.69,
+     45.52
+    ],
+    [
+     61.68,
+     45.31
+    ]
+   ],
+   "cuartos": [
+    {
+     "n": "Living",
+     "f": {
+      "f": "7548b0_038d6bfe3f8b4ed5afed136604675b8c~mv2.jpg",
+      "r": [
+       0,
+       0,
+       100,
+       86.5
+      ]
+     }
+    },
+    {
+     "n": "Cocina",
+     "f": {
+      "f": "7548b0_e8d43a09de5f487985121b1580e5bdfe~mv2.jpg",
+      "r": [
+       0,
+       0,
+       100,
+       86.5
+      ]
+     }
+    },
+    {
+     "n": "Dormitorio",
+     "f": {
+      "f": "7548b0_20774e2f7172416ca5a3e7f2eeb3aedd~mv2.jpg",
+      "r": [
+       0,
+       0,
+       100,
+       86.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "n": "Camper para 4x4",
+   "corto": "Para 4x4",
+   "senal": "camper",
+   "pide": "un camper para 4x4",
+   "toca": "Tocá la ventana y entrá",
+   "f": "recursos/mer-camper.webp",
+   "caja": [
+    51.52,
+    5.0,
+    98.14,
+    89.0
+   ],
+   "vidrio": [
+    [
+     76.18,
+     21.46
+    ],
+    [
+     76.2,
+     21.22
+    ],
+    [
+     76.24,
+     21.06
+    ],
+    [
+     76.32,
+     20.97
+    ],
+    [
+     76.43,
+     20.96
+    ],
+    [
+     86.12,
+     23.44
+    ],
+    [
+     86.23,
+     23.5
+    ],
+    [
+     86.31,
+     23.62
+    ],
+    [
+     86.35,
+     23.81
+    ],
+    [
+     86.37,
+     24.06
+    ],
+    [
+     86.37,
+     36.84
+    ],
+    [
+     86.35,
+     37.08
+    ],
+    [
+     86.31,
+     37.25
+    ],
+    [
+     86.23,
+     37.35
+    ],
+    [
+     86.12,
+     37.38
+    ],
+    [
+     76.43,
+     36.42
+    ],
+    [
+     76.32,
+     36.38
+    ],
+    [
+     76.24,
+     36.27
+    ],
+    [
+     76.2,
+     36.09
+    ],
+    [
+     76.18,
+     35.84
+    ]
+   ],
+   "cuartos": [
+    {
+     "n": "Adentro",
+     "f": "7548b0_0713d669def5402cbce942bfd471b2d2~mv2.jpg"
+    },
+    {
+     "n": "Mesa",
+     "f": "7548b0_585d06d9be194c7c8a7b9491b9f30398~mv2.jpg"
+    },
+    {
+     "n": "Baño",
+     "f": "7548b0_6dda4f6f66a549e1b0e28ef730cdb8ac~mv2.jpg"
+    }
+   ]
+  }
+ ],
+ "pase": [
+  [
+   2400,
+   "entrar"
+  ],
+  [
+   2800,
+   1
+  ],
+  [
+   2800,
+   "salir"
+  ],
+  [
+   900,
+   {
+    "va": 1
+   }
+  ],
+  [
+   1500,
+   "entrar"
+  ],
+  [
+   2800,
+   1
+  ],
+  [
+   3000,
+   "salir"
+  ]
+ ],
+ "modo": "consulta",
+ "medida": 1,
+ "opcion": "Cabina",
+ "unidad": [
+  "modelo",
+  "modelos"
+ ],
+ "pide": "¿Qué vehículo tenés y para cuántas personas?",
+ "ejemplo": "Ej.: Sprinter 2019, para 4 personas",
+ "orden": [
+  "datos",
+  "cats",
+  "productos",
+  "banda0",
+  "pasos",
+  "banda1",
+  "nosotros",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "pasos",
+  "nosotros",
+  "donde"
+ ],
+ "menu_textos": {
+  "productos": "Modelos",
+  "pasos": "Cómo trabajamos"
+ },
+ "datos": [
+  [
+   "fabrica",
+   "Fábrica familiar",
+   "Más de 25 años en carrocerías"
+  ],
+  [
+   "regla",
+   "Cada uno a medida",
+   "No hay dos clientes iguales"
+  ],
+  [
+   "pin",
+   "Visitá la obra",
+   "Podés ver los avances"
+  ],
+  [
+   "escudo",
+   "Revisión postventa",
+   "Se acuerda en la entrega"
+  ]
+ ],
+ "cats_titulo": "¿Qué estás buscando?",
+ "cats": [
+  [
+   "Motorhomes",
+   "7548b0_e65465b6d00949009a27ba9e485b2750~mv2.jpg"
+  ],
+  [
+   "Casas rodantes",
+   "7548b0_ff632ef706e24420aa059a48b1b5950e~mv2.jpg"
+  ],
+  [
+   "Campers",
+   {
+    "f": "recursos/mer-tatu.webp",
+    "r": [
+     36,
+     8,
+     100,
+     100
+    ]
+   }
+  ],
+  [
+   "Equipamientos",
+   "7548b0_040943474bcd4db88ed51d3ce1e06136~mv2.jpg"
+  ],
+  [
+   "Elevasillas",
+   "7548b0_152152610e1f416dabbe470f0c8eac73~mv2.jpg"
+  ],
+  [
+   "Especiales",
+   "7548b0_0c940823f79f47ce8fca2589fbdfeb84~mv2.jpg"
+  ]
+ ],
+ "productos_titulo": "Lo que hacemos",
+ "productos_texto": "Elegí el que se parezca a lo que imaginás, mirá las fotos de adentro y pedinos el presupuesto.",
+ "cols": 3,
+ "ar": "4/3",
+ "px": 1000,
+ "calidad": 70,
+ "bandas": [
+  {
+   "f": "recursos/mer-plano.webp",
+   "alt": "Plano del camper Tatú visto desde arriba, con baño, cocina, mesa y cama. Mide 3,28 por 1,95 metros por dentro",
+   "clara": 1,
+   "titulo": "Todo entra en un camión chico",
+   "texto": "El Tatú es una carrocería desmontable para camiones como Foton, DFSK, JAC, KYC o Hyundai. Pesa 900 kg en seco y el interior se configura con vos.",
+   "lista": [
+    "Baño con ducha, vanitory e inodoro químico",
+    "Cocina con anafe, bacha y calefón",
+    "Tanque de 120 litros de agua limpia",
+    "Luces de 12 V y entrada de 220 V"
+   ],
+   "boton": "Preguntar por el Tatú",
+   "wa_texto": "Hola! Vi la página de Merolli Carrozados y quiero información del camper Tatú."
+  },
+  {
+   "f": "7548b0_c045d749585842cb8d4fda2a18ddfa2b~mv2.jpg",
+   "alt": "Utilitario gris con la rampa elevasillas desplegada, en la puerta de la fábrica",
+   "der": 1,
+   "titulo": "También hacemos lo que no existe",
+   "texto": "Nos impulsan los desafíos. Diseñamos vehículos adaptados, consultorios móviles, stands y carrocerías para comercios y servicios públicos.",
+   "lista": [
+    "Rampas elevasillas de hasta 250 kg",
+    "Estanterías, pisos y revestimientos",
+    "Asientos, ventanillas, luces y audio",
+    "Portaequipajes, estribos y toldos"
+   ],
+   "boton": "Contarles mi idea",
+   "wa_texto": "Hola! Vi la página de Merolli Carrozados y quiero consultar por un desarrollo a medida."
+  }
+ ],
+ "pasos_titulo": "El viaje empieza en la fábrica",
+ "camino": 1,
+ "pasos": [
+  [
+   "Nos conocemos",
+   "Nos contás qué necesitás, te sacamos las dudas y elegís los accesorios."
+  ],
+  [
+   "Diseñamos",
+   "Un equipo de profesionales te asesora con el diseño de tu proyecto."
+  ],
+  [
+   "Construimos",
+   "Con todo acordado, ponemos manos a la obra."
+  ],
+  [
+   "Venís a verlo",
+   "Durante la construcción sos bienvenido para ver los avances y acordar detalles."
+  ],
+  [
+   "Salís a la ruta",
+   "Te lo llevás listo para usar y acordamos la fecha de la revisión."
+  ]
+ ],
+ "nosotros": {
+  "f": {
+   "f": "7548b0_8b5d816a322f490887f9d9654e4574cb~mv2.jpg",
+   "r": [
+    0,
+    13,
+    100,
+    90
+   ]
+  },
+  "alt": "Motorhome Pangea frente al Monumento a la Bandera, en Rosario",
+  "titulo": "Una familia rosarina que construye sobre ruedas",
+  "texto": [
+   "Somos una empresa familiar de Rosario, con más de 25 años en el mundo de la carrocería. Hoy hacemos sobre todo motorhomes y casas rodantes, y seguimos con los desarrollos a medida.",
+   "Hacemos cada proyecto como si fuese nuestro, para que cumplas tu sueño sobre ruedas."
+  ],
+  "cifras": [
+   [
+    "+25",
+    "años en carrocerías"
+   ],
+   [
+    "90",
+    "días hábiles para una Escapada"
+   ],
+   [
+    "120",
+    "días hábiles para un Tatú"
+   ]
+  ]
+ },
+ "preguntas": [
+  [
+   "¿Cuánto tarda?",
+   "Una Escapada lleva unos 90 días hábiles, y un camper Tatú, unos 120. Por un motorhome, escribinos: depende de cada proyecto."
+  ],
+  [
+   "¿Cómo se paga?",
+   "El 60 % por adelantado y el saldo contra entrega. El presupuesto final se hace para cada cliente."
+  ],
+  [
+   "¿Puedo ir a ver cómo avanza?",
+   "Sí. Durante la construcción sos bienvenido en la fábrica, para ver los avances y acordar los detalles."
+  ],
+  [
+   "¿Qué le puedo agregar?",
+   "Energía solar, inverter, claraboyas, aire acondicionado, toldo, heladera de 12 V, cámara de retroceso, termotanque, calefactor, ducha exterior y cortinas black out, entre otros."
+  ],
+  [
+   "¿El camper se saca del vehículo?",
+   "Sí. El Tatú y el camper para 4x4 son desmontables. El Tatú trae cuatro patas estabilizadoras."
+  ],
+  [
+   "¿Cómo están hechas las casas rodantes?",
+   "La Escapada lleva estructura metálica, chapa prepintada por fuera, aislación de poliestireno expandido y melamina por dentro. El piso es fenólico de 15 mm, con vinílico."
+  ],
+  [
+   "¿Tienen usados?",
+   "Sí, elegimos los usados con mucho cuidado. Escribinos y te contamos qué hay disponible."
+  ]
+ ],
+ "donde": {
+  "titulo": "Vení a la fábrica",
+  "dir": "Crespo 3155, Rosario",
+  "info": [
+   [
+    "reloj",
+    "Lunes a viernes de 8 a 17",
+    "Los vehículos se ven en la fábrica"
+   ],
+   [
+    "tel",
+    "341 643-8703",
+    "Teléfono"
+   ],
+   [
+    "mail",
+    "merollicarrozados@gmail.com",
+    "También por mail"
+   ]
+  ],
+  "mapa": "Crespo 3155, Rosario, Santa Fe"
+ },
+ "redes": {
+  "ig": "merollicarrozados",
+  "fb": "merollicarrozadosok"
+ },
+ "cierre": {
+  "f": {
+   "f": "7548b0_67fecfd8b4584128a9990992438749e3~mv2.jpg",
+   "r": [
+    0,
+    0,
+    100,
+    84
+   ]
+  },
+  "arriba": "27% 100%",
+  "titulo": "¿A dónde es el primer viaje?",
+  "texto": "Contanos qué vehículo tenés y cuántos viajan. El presupuesto se arma con vos.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Motorhomes, casas rodantes, campers y carrocerías a medida. Fábrica en Rosario, Santa Fe.",
+ "productos": [
+  {
+   "n": "Motorhome sobre furgón",
+   "c": "Motorhomes",
+   "d": "Convertimos todo tipo de furgones",
+   "x": "Traés el furgón y lo convertimos en motorhome. El interior se diseña con vos: no hay dos iguales. El de las fotos lleva living, cocina con anafe y bacha, y toldo.",
+   "f": [
+    "7548b0_18255046603643aa9d2277957e9d10a4~mv2.jpg",
+    "7548b0_57e3fe3705544dfb8f2b018d694db1c7~mv2.jpg",
+    "7548b0_682eabbab3c6404791d5608c13b6edf9~mv2.jpg",
+    "recursos/mer-toldo.webp",
+    "7548b0_d9ca01d888e34ac2a2be7fc0989c5ae8~mv2.jpg",
+    "7548b0_6c3074ae1650461e8ed8d320521a5d7c~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Casa rodante Escapada equipada",
+   "c": "Casas rodantes",
+   "d": "Cocina atrás y cama adentro, para 2 personas",
+   "x": "Portón trasero levadizo con llave, mesada con bacha, bomba y tanque de agua limpia. Dos puertas con ventanillas y cortinas, colchón de alta densidad, alacena y plafones LED. Ruedas de aleación rodado 16, porta equipaje, rueda de auxilio y patas estabilizadoras.",
+   "f": [
+    "7548b0_223530d8b5394ee7bed83c278e2ea2e3~mv2.jpg",
+    "7548b0_280ede2d8ae94dbea63e4b1804f2dec5~mv2.jpg",
+    "7548b0_51fd968cd90b49138860bd65bde53c2a~mv2.jpg",
+    "7548b0_ff632ef706e24420aa059a48b1b5950e~mv2.jpg",
+    "7548b0_e64d7880df534bfa9bf5ff8e4f5d4f02~mv2.jpg",
+    "7548b0_573580ea9c0e41c8b26fa3b091433f16~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Camper Tatú",
+   "c": "Campers",
+   "d": "Desmontable, para camiones chicos",
+   "x": "Para camiones como Foton, DFSK, JAC, KYC o Hyundai. Mide 3,28 x 1,95 m por dentro y pesa 900 kg en seco. Trae cocina con anafe y bacha, baño con ducha e inodoro químico, calefón, mesa rebatible y tanque de 120 litros de agua limpia. El interior se configura con vos.",
+   "f": [
+    "7548b0_1e0a91b7e13348ee96a485e9547a4def~mv2.jpg",
+    "7548b0_8500ec20100440ed9ed0195f2336f94b~mv2.jpg",
+    "7548b0_f19fe6bc2b9a4725bf24dd052a0ff716~mv2.jpg",
+    "7548b0_bcd4b62777f943aaa4ca521a90bd952a~mv2.jpg",
+    "7548b0_0eea52d55172463ea40f108c98c035c6~mv2.jpg",
+    "7548b0_011ed3b15125457294bcf953792d2c94~mv2.jpg",
+    "recursos/mer-plano.webp"
+   ]
+  },
+  {
+   "n": "Motorhome Pangea sobre chasis",
+   "c": "Motorhomes",
+   "d": "Se adapta a todo tipo de chasis",
+   "x": "Es nuestro modelo de carrocería completa, con cama sobre la cabina. Se adapta a todas las necesidades. En las fotos, sobre una Sprinter 416.",
+   "f": [
+    "7548b0_2b4632dd8a1e4d4ea4367aebf3da2d66~mv2.jpg",
+    "7548b0_1827bcb1809547988751c4517dd080be~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Camper de fibra para 4x4",
+   "c": "Campers",
+   "d": "Desmontable, para todas las 4x4",
+   "x": "Carrocería de plástico reforzado con fibra de vidrio. Adentro lleva cama, cocina, mesa y baño completo con ducha, vanitory e inodoro químico.",
+   "col": [
+    "Cabina simple",
+    "Doble cabina"
+   ],
+   "f": [
+    "7548b0_4cceb310fcb04586918a18d90f0de604~mv2.jpg",
+    "7548b0_0713d669def5402cbce942bfd471b2d2~mv2.jpg",
+    "7548b0_585d06d9be194c7c8a7b9491b9f30398~mv2.jpg",
+    "7548b0_6dda4f6f66a549e1b0e28ef730cdb8ac~mv2.jpg",
+    "7548b0_19473fc8e2194eb1b30eb37a1f10e19b~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Interior en madera clara",
+   "c": "Motorhomes",
+   "d": "Living, cocina, dormitorio y baño",
+   "x": "Un ejemplo de cómo puede quedar el tuyo: mesa con butacas enfrentadas, cocina con bacha tapada, dormitorio separado y baño con ducha.",
+   "f": [
+    "7548b0_a83f91e3c7164906b6328b76a69bf262~mv2.jpg",
+    "7548b0_08358b981afc415c8230c1f478fefe4c~mv2.jpg",
+    "7548b0_7d05b1747e98485fa35080912f148206~mv2.jpg",
+    "7548b0_996341894f69440a99ea8a338d470e40~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Motorhome Pangea sobre Sprinter, usado",
+   "c": "Motorhomes",
+   "d": "Disponible para ver en la fábrica",
+   "x": "Dormitorio separado con cama matrimonial, otra cama matrimonial sobre la cabina, mesa para 4 personas y baño con ducha aparte. Tiene aire acondicionado, toldo, heladera, termotanque, calefactor, anafe de 2 hornallas, porta moto, cámara de retroceso e inverter. Garantizamos la carrocería: la fabricamos nosotros.",
+   "f": [
+    "7548b0_dde3cb6dfbd0465a8fe64e1238269dda~mv2.jpg",
+    {
+     "f": "7548b0_038d6bfe3f8b4ed5afed136604675b8c~mv2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      86.5
+     ]
+    },
+    {
+     "f": "7548b0_e8d43a09de5f487985121b1580e5bdfe~mv2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      86.5
+     ]
+    },
+    {
+     "f": "7548b0_20774e2f7172416ca5a3e7f2eeb3aedd~mv2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      86.5
+     ]
+    },
+    "7548b0_370bb3c2942442868f19bb10bfb8a4c4~mv2.jpg",
+    "7548b0_e65465b6d00949009a27ba9e485b2750~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Motorhome sobre ómnibus o minibús",
+   "c": "Motorhomes",
+   "d": "Mucho espacio para viajar en familia",
+   "x": "Hacemos de tu idea un hogar, aprovechando el lugar que dan estos vehículos. En la segunda foto, uno en plena obra.",
+   "f": [
+    "7548b0_a9e05e0024ae411e867d1e34b3649c5a~mv2.jpg",
+    "7548b0_751057e3d6804abebd5f1fe6148f1a34~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Casa rodante Ogaí 350",
+   "c": "Casas rodantes",
+   "d": "Para 2 personas, con baño",
+   "x": "Con muebles de guardado, cocina y baño.",
+   "f": [
+    "7548b0_2040cc053508492da20e2a41d6e635c1~mv2.jpg",
+    "7548b0_79fee528c20e4a1aa03cdab981c7d80e~mv2.jpg",
+    "7548b0_2ed4f28e5b3c4dc48dcc88318eac5cc0~mv2.jpg",
+    "7548b0_f08fabd3c3cc48e391817ad964fabf13~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Rampa elevasillas",
+   "c": "Elevasillas",
+   "d": "Levanta hasta 250 kg",
+   "x": "Pensada para un uso continuo, tanto particular como de traslado de pasajeros. Es sencilla y práctica de usar.",
+   "f": [
+    "7548b0_b7d080b36b8c425d818554468c651e8a~mv2.jpg",
+    "7548b0_5800be64cda546c1a0ef8537b3f41d86~mv2.jpg",
+    "7548b0_152152610e1f416dabbe470f0c8eac73~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Casa rodante Escapada",
+   "c": "Casas rodantes",
+   "d": "600 kg, para llevar con un vehículo chico",
+   "x": "Mide 4 m de largo total, 2,15 m de ancho y 1,75 m de alto, y la cama es de 1,95 x 1,60 m. Paredes sándwich con aislación, piso fenólico con vinílico, puerta lateral y portón levadizo atrás. También hay una versión Maxi, con muebles y baño.",
+   "f": [
+    "7548b0_2f9b22f7707f437e8efeb60895f8650c~mv2.jpg",
+    {
+     "f": "7548b0_64da8b0f8f0c4d688f8b1b45a13f6d43~mv2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      88
+     ]
+    },
+    "7548b0_87148a63617441e9b6b38b790d01327d~mv2.jpg",
+    {
+     "f": "7548b0_67fecfd8b4584128a9990992438749e3~mv2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      84
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Interior en madera y gris",
+   "c": "Motorhomes",
+   "d": "Mesa al lado de la ventana y cocina",
+   "x": "Otro ejemplo para que te inspires: asientos tapizados, mesa de madera, heladera, anafe y cortinas.",
+   "f": [
+    "7548b0_21e3096feab743ccb6f4cd70e8679750~mv2.jpg",
+    "7548b0_9ef6664e3c494d4fb06fd6e48d7a6586~mv2.jpg",
+    "7548b0_236d8b18cd974c2a994c808ab6e81f0c~mv2.jpg",
+    "7548b0_4977db7a4e89450b87eb99e6a6d4f155~mv2.jpg",
+    "7548b0_7e7e4b8e3bf447abb4788b94698298f7~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Vehículo adaptado para silla de ruedas",
+   "c": "Elevasillas",
+   "d": "Rampa, cinturón y fijación de la silla",
+   "x": "Equipamos el vehículo completo: la rampa, el cinturón de seguridad para el pasajero y una fijación segura para la silla.",
+   "f": [
+    "7548b0_c045d749585842cb8d4fda2a18ddfa2b~mv2.jpg",
+    "7548b0_bf352263f036454993d0338fdbe95f07~mv2.jpg",
+    "7548b0_514008ee2bab47b5931d3fdb6d1b71b5~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Triciclo con caja",
+   "c": "Especiales",
+   "d": "Carrocería a medida sobre un triciclo",
+   "x": "Una caja cerrada con guardado a los costados, sobre un triciclo de carga. Contanos qué vas a vender o transportar y la diseñamos.",
+   "f": [
+    "7548b0_0c940823f79f47ce8fca2589fbdfeb84~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Living con butacas y mesa",
+   "c": "Equipamientos",
+   "d": "Butacas enfrentadas en tu vehículo",
+   "x": "Colocamos asientos, mesa, revestimiento, luces y audio. Hacemos tu vehículo a la medida de lo que necesitás.",
+   "f": [
+    "7548b0_0b1f563db8bd4d72aa68550e7a3caf51~mv2.jpg",
+    "7548b0_6e8501f15d0c457ba50135a891e7ef79~mv2.jpg",
+    "7548b0_df720c6222624a6080df6847fc346215~mv2.jpg",
+    "7548b0_a3e01a959d21431798321dd786f7b55b~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Camper para armar",
+   "c": "Campers",
+   "d": "Fibra de vidrio, para 4x4",
+   "x": "Con dos tanques de agua, puerta trasera, módulo de baño completo, techo frontal levadizo y carpa de frente.",
+   "col": [
+    "Cabina simple",
+    "Doble cabina"
+   ],
+   "f": [
+    "7548b0_e031749551ce426caaa35b28240102a5~mv2.jpg",
+    "7548b0_80fe04cc09f64454a794bca980f7c179~mv2.jpg",
+    "7548b0_221e3d26359244baa68950aa53b73ccd~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Consultorio móvil",
+   "c": "Especiales",
+   "d": "Con camilla, escritorio y guardado",
+   "x": "Tenemos amplia experiencia en desarrollos para la medicina y para servicios públicos y comerciales.",
+   "f": [
+    "7548b0_1d8f7900e9dc41c288720f1fd0610964~mv2.jpg",
+    "7548b0_6b291befb77f4fb3b7e6b570077a1ee1~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Estanterías metálicas a medida",
+   "c": "Equipamientos",
+   "d": "Para llevar todo ordenado",
+   "x": "Las hacemos a la medida de tu vehículo, para que traslades tus productos de la mejor manera y aproveches todo el espacio.",
+   "f": [
+    "7548b0_040943474bcd4db88ed51d3ce1e06136~mv2.jpg",
+    "7548b0_4dd0d4eb0540408abad69766703b98ea~mv2.jpg",
+    "7548b0_ac22542f3af7447e93d32ff38df11cd8~mv2.jpg",
+    "7548b0_4ce0edf7e47643beb62d160317559512~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Casilla Anahí, usada",
+   "c": "Casas rodantes",
+   "d": "De arrastre, para 4 personas",
+   "x": "Exterior de aluminio, rodado 13, baño con inodoro químico, calefón a gas e instalación eléctrica nueva. Mide 3,20 m.",
+   "f": [
+    "7548b0_0b49428afbde45279906bfdfa176b70a~mv2.jpg",
+    "7548b0_62933ab952e4408aa68156358289ccf5~mv2.jpg",
+    "7548b0_04e9decdea694180901651e48015f5fa~mv2.jpg",
+    "7548b0_7b90f4b28cdf494294701a7ae2ccbeb3~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Camión para bicicletas",
+   "c": "Especiales",
+   "d": "Plataforma con soportes y rampa",
+   "x": "Con un lugar para cada bicicleta y una rampa para subirlas.",
+   "f": [
+    "7548b0_9b4534f961e047a5a2d0064264c899e0~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Porta bicis con paragolpes",
+   "c": "Equipamientos",
+   "p": 978975,
+   "d": "Con luces LED. Se toma del enganche",
+   "x": "Se toma del enganche para tráiler y repite las luces de atrás. En preventa: se entrega 15 días después del pago.",
+   "f": [
+    "7548b0_aabee6edcec14a37ae90da56bdd944e4~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Stand móvil",
+   "c": "Especiales",
+   "d": "Plataforma, escalera y toldo",
+   "x": "El vehículo llega, se abre y queda armado para atender al público.",
+   "f": [
+    "7548b0_1b8b53239a7945d1b40d88592a954b38~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Revestimiento y piso de madera",
+   "c": "Equipamientos",
+   "d": "Para uso intensivo",
+   "x": "Protegemos tu vehículo con distintos tipos de revestimiento, para que dure más y se vea mejor mientras trabaja.",
+   "f": [
+    "7548b0_45ff57b64fb0437ba20761e5f95064a4~mv2.jpg",
+    "7548b0_8050026bf65a482db662b45b07cdf6c4~mv2.jpg",
+    "7548b0_7467608d47184f5a84fb21508e959ff8~mv2.jpg",
+    "7548b0_ad7dc5e7c9ce4b23a29a8895c0b999ab~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Tráiler para bicicletas",
+   "c": "Especiales",
+   "d": "Hecho a medida",
+   "x": "Contanos qué querés llevar y con qué vehículo, y lo diseñamos.",
+   "f": [
+    "7548b0_55afc4fb273047b1aa090985174e4875~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Asientos y butacas",
+   "c": "Equipamientos",
+   "d": "Colocación en tu vehículo",
+   "x": "Hacemos tu vehículo a la medida de lo que necesitás. También colocamos ventanillas, piso y revestimiento.",
+   "f": [
+    "7548b0_30e63272753d476282294cd9148cb3a5~mv2.jpg",
+    "7548b0_852b145321644f2f9529be648c2dd9b8~mv2.jpg",
+    "7548b0_0fe42287b98f48f4a8d70b5a1a0a1dbc~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Tráiler a medida",
+   "c": "Especiales",
+   "d": "Para llevar lo que necesites",
+   "x": "Contanos qué querés cargar, cuánto pesa y con qué vehículo lo llevás.",
+   "f": [
+    "7548b0_c2cb5ecb07f04b969104b40a6847e2ae~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Portaequipaje",
+   "c": "Equipamientos",
+   "d": "También porta escaleras y porta ruedas",
+   "x": "Hacemos y colocamos accesorios a medida para trabajos especiales: porta tutto, porta escaleras, estribos, rampas, toldos, porta ruedas y porta bicicletas.",
+   "f": [
+    "7548b0_ea1127e1dc2c4bcd8e2b878cccb389c6~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Camión de bomberos",
+   "c": "Especiales",
+   "d": "Carrocería especial",
+   "x": "Desde pequeñas carrocerías hasta grandes proyectos. Planteanos tu idea.",
+   "f": [
+    "7548b0_a980f3876a4644ddb6bf3b168ad53f8c~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Bacha con tapa de vidrio",
+   "c": "Equipamientos",
+   "p": 350000,
+   "d": "Acero inoxidable, 350 x 320 x 150 mm",
+   "x": "De acero inoxidable, con cestillo de desagüe y tapa de vidrio.",
+   "f": [
+    "7548b0_8b8e7fb12fa643999c3719ec6d2bdea9~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Toldo",
+   "c": "Equipamientos",
+   "d": "Colocación en tu motorhome o furgón",
+   "x": "También colocamos estribos, porta tutto, rampas y otros accesorios a medida.",
+   "f": [
+    "recursos/mer-toldo.webp"
+   ]
+  }
+ ]
+}

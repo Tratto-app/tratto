@@ -585,3 +585,4 @@ web: Muebleds (muebles de melamina por pedido, Glew; @muebleds en IG; muestra ht
 # 25/12/2026, undécima tanda (más fábricas y mayoristas que tenían una página gratis de Wix; se entregan con su página de muestra)
 web: MBS Artesanías (fábrica de lámparas y pantallas de tela, Ezeiza 2902, Villa Pueyrredón; tiene una tienda en Tiendanube cerrada con contraseña, "la estamos renovando"; otro teléfono 1160076014; muestra https://mbs-artesanias.vercel.app) · 5491159378679
 web: Lucmar Plast (fábrica de termoformados, exhibidores y blísters, Ing. Santiago Brian 2086, Haedo; @lucmarplast en IG; el número figura como celular, sin link a WhatsApp; muestra https://lucmar-plast.vercel.app) · 5491151576377
+web: Merolli Carrozados (fábrica de motorhomes, casas rodantes y campers, Crespo 3155, Rosario; @merollicarrozados en IG; una tienda de Empretienda con ese nombre figura desactivada; muestra https://merolli-carrozados.vercel.app) · 5493412553553

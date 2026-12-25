@@ -75,11 +75,31 @@ ${p.marca[1] ? `<div class="chica">${esc(p.marca[1])}</div>` : ''}<div class="gr
 }
 
 // La tarjeta de un negocio con dirección propia: su foto de portada, su logo o su nombre, y tres productos.
+// La portada «entrar»: el vehículo a todo el ancho, con el interior asomando por la ventana
+function htmlOGEntrar(n, t, base, html) {
+  const v = JSON.parse(html.match(/\}\)\((\[\{.*?\}\]),'\d+'/s)[1])[0]; const url = (f) => `file://${base}/${f}`;
+  const A = Math.max(1200, 630 * v.f.w / v.f.h), B = A * v.f.h / v.f.w, X = 1200 - A, Y = (630 - B) / 2, P = v.vidrio.map(([x, y]) => [X + A * x / 100, Y + B * y / 100]);
+  const x = P.map((p) => p[0]), y = P.map((p) => p[1]), x0 = Math.min(...x), x1 = Math.max(...x), y0 = Math.min(...y), y1 = Math.max(...y), c = v.cuartos[0].f, w = Math.max(1200, 630 * c.w / c.h) * 1.75 * (x1 - x0) / 1200;
+  const logo = (html.match(/<img class="logo" src="([^"]+)"/) || [])[1];
+  return `<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?${t.fuentes}&display=block"><style>
+*{box-sizing:border-box;margin:0}body{width:1200px;height:630px;overflow:hidden;position:relative;font-family:${t.ft};color:${t.dark_ink};background:${t.dark}}
+.f,.v{position:absolute;inset:0}.f img{position:absolute;left:${X}px;top:${Y}px;width:${A}px}.v{clip-path:polygon(${P.map((p) => `${p[0]}px ${p[1]}px`).join(',')})}.v img{position:absolute;width:${w}px;left:${(x0 + x1 - w) / 2}px;top:${(y0 + y1 - w * c.h / c.w) / 2}px}
+.o{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,26,32,.95) 0,rgba(20,26,32,.88) 26%,rgba(20,26,32,.42) 42%,rgba(20,26,32,0) 56%)}
+.r{position:absolute;left:${x0 - 9}px;top:${y0 - 9}px;width:${x1 - x0 + 18}px;height:${y1 - y0 + 18}px;border:4px solid #fff;border-radius:13px;box-shadow:0 0 0 1px rgba(20,26,32,.35)}
+.l{position:absolute;left:${(x0 + x1) / 2}px;top:${y1 + 24}px;transform:translateX(-50%);background:#fff;color:${t.ink};font-weight:700;font-size:23px;padding:15px 20px 11px;border-radius:11px;white-space:nowrap;box-shadow:0 10px 22px -8px rgba(0,0,0,.5)}
+.x{position:absolute;left:58px;top:54px;bottom:52px;width:450px;display:flex;flex-direction:column;align-items:flex-start}.x img{height:78px;filter:brightness(0) invert(1)}
+h1{font:${t.fdw} 62px/1.02 ${t.fd};letter-spacing:${t.fdt};margin:auto 0 18px;text-wrap:balance}p{font-size:25px;line-height:1.36;opacity:.9;margin-bottom:auto;text-wrap:balance;max-width:390px}
+.b{background:${t.acc};color:${t.acc_ink};font-weight:700;font-size:25px;padding:19px 28px 14px;border-radius:${t.rbtn}}</style></head><body>
+<div class="f"><img src="${url(v.f.src)}"></div><div class="v"><img src="${url(c.src)}"></div><div class="o"></div><div class="r"></div><div class="l">${esc(v.toca)}</div>
+<div class="x">${logo ? `<img src="${url(logo)}">` : `<b style="font-size:34px">${esc(n.nombre)}</b>`}<h1>${esc(n.titular)}</h1><p>${esc(n.rubro)}</p><div class="b">${esc(n.boton)} por WhatsApp</div></div></body></html>`;
+}
+
 function htmlOGNegocio(n, t) {
   const base = path.join(RAIZ, n.slug);
   const html = fs.readFileSync(path.join(base, 'index.html'), 'utf8');
   const hero = [...html.match(/<section class="hero [\s\S]*?<\/section>/)[0].matchAll(/ src="(img\/[^"]+)"/g)].map((m) => m[1]);
   const cual = n.heroe === 'trio' || n.heroe === 'cuelga' ? 1 : 0;
+  if (n.heroe === 'entrar') return htmlOGEntrar(n, t, base, html);
   const entera = ['corredizo', 'elegir', 'respaldo'].includes(n.heroe); // un mueble recortado: se ve completo
   const fondo = n.heroe === 'elegir' ? n.variantes[0].fondo : n.heroe === 'respaldo' ? n.variantes[0].pared : t.bg2;
   const mascaras = [...html.match(/<section class="hero [\s\S]*?<\/section>/)[0].matchAll(/url\((img\/[^)]+)\)/g)].map((m) => `data:image/webp;base64,${fs.readFileSync(path.join(base, m[1])).toString('base64')}`);  // las máscaras no cargan desde file://

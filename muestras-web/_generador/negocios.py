@@ -28,8 +28,13 @@ hamaca (el título sentado en una hamaca que se empuja; «plasticos» son sus co
 muestran el mueble; cada variante lleva «pared» y «sobre») y medida (una pantalla de tela dibujada a escala por lampara.js, que se
 estira a la medida pedida, se pinta de cada tela y se prende; no lleva fotos). Una más: molde (un exhibidor en 3D que dibuja molde.js:
 la lámina caliente baja, copia el molde y se llena; se elige qué va adentro, cuántas filas y el color, y el mensaje lleva esa cuenta; «molde»
-trae «piezas», «colores», «abre», «pase» y «wa», y «hero» es la pieza sin fondo para quien no tiene WebGL). Las fotos de pliegues, respaldo, armar y hamaca se
-preparan con recortar.py. Con «luz» en partido, la página arranca de noche y se prende con una cadenita: {"x", "y"} es dónde está la lámpara en la foto y «dia» son los colores con la luz prendida.
+trae «piezas», «colores», «abre», «pase» y «wa», y «hero» es la pieza sin fondo para quien no tiene WebGL). Y entrar (vehículos que se recorren: se
+toca la ventana y la cámara pasa adentro, con entrar.js; no lleva «hero»: cada variante trae «f» (la foto de afuera), «caja» (dónde está el
+vehículo, en %), «vidrio» (los puntos de la ventana, en %), «cuartos» (las fotos de adentro), «senal» (su cartel, ver SENALES), «toca», «pide» y, si en vez
+de ventana se levanta una tapa, «porton»; «pase» es el recorrido de muestra: [milisegundos, 'entrar' | 'salir' | número de ambiente | {"va": vehículo}]). Las fotos de pliegues, respaldo, armar y hamaca se
+preparan con recortar.py. Otras llaves: «camino» (los pasos sobre una ruta),
+«cierre.arriba» (la foto del final se ve entera abajo del texto; el valor es su object-position en el celular) y «wa_fmt» (el WhatsApp escrito, para los que no son del 11).
+Con «luz» en partido, la página arranca de noche y se prende con una cadenita: {"x", "y"} es dónde está la lámpara en la foto y «dia» son los colores con la luz prendida.
 """
 import base64
 import hashlib
@@ -81,6 +86,14 @@ ICONOS = ''.join([
     '<symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.600 21v-8h2.700l.4-3.200h-3.100V7.800c0-.9.3-1.500 1.600-1.500h1.600V3.500c-.3 0-1.300-.1-2.400-.1-2.400 0-4 1.500-4 4.100v2.300H7.700V13h2.700v8Z"/></symbol>',
     *(f'<symbol id="i-{k}" {TRAZO}>{v}</symbol>' for k, v in DIBUJOS.items()),
 ])
+# Los carteles de ruta de la portada «entrar» (viewBox 0 0 64 40)
+SENALES = {
+    'furgon': 'M3 31V22.5c0-1.8.9-3.2 2.4-4L11 15.2l6.5-6C19.3 7.6 21 7 23.5 7H57c2.8 0 4.5 1.7 4.5 4.5V31h-5.7a6 6 0 0 0-11.6 0H20.8a6 6 0 0 0-11.6 0ZM14.7 17H26v-6.5h-4c-.8 0-1.4.3-2 .8ZM31 10.5V17h10.5v-6.5ZM19 32a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM54 32a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z',
+    'pangea': 'M4.5 31v-6.8c0-1.5.7-2.6 2-3.2l5-2.2 2.7-3.6H11.5C7.6 15.2 5.5 13.6 5.5 10.6 5.5 7.4 8.2 5 12.3 5H58c2.5 0 4 1.5 4 4v22h-5.7a6 6 0 0 0-11.6 0H21.8a6 6 0 0 0-11.6 0ZM15 20.8h8.5v-4.6h-5ZM28 9.5v6.5h9.5V9.5ZM42.5 9.5V22h6V9.5ZM11 8.3v3.5h6V8.3ZM20 32a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM54.5 32a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z',
+    'tatu': 'M4 30v-7.6c0-.9.3-1.7.8-2.4L8.5 15c.5-.7 1.2-1 2-1H18v16h-1.5a5 5 0 0 0-9.7 0ZM8.2 20.2H15v-3.7h-4.3ZM20 28V12.7h-7.5c-2.5 0-4-1.3-4-3.5C8.5 6.7 10.7 5 14 5h46c1.2 0 2 .8 2 2v21h-5.3a5 5 0 0 0-9.7 0ZM24 8.3v4.2h5V8.3ZM24 16.3v4.2h5v-4.2ZM35 9.8v7.4h11.5V9.8ZM15.3 31.3a3.6 3.6 0 1 1-7.2 0 3.6 3.6 0 0 1 7.2 0ZM55.4 31.3a3.6 3.6 0 1 1-7.2 0 3.6 3.6 0 0 1 7.2 0Z',
+    'camper': 'M30.5 23.5V14H16.8c-1.9 0-2.9-1-2.9-2.4C13.9 7 18.8 4 26 4h32c2.5 0 4 1.5 4 4v15.5ZM35 8.5V15h10V8.5ZM20 11.2h6.5V8c-3 0-5.3 1-6.5 3.2ZM3 31v-5.8c0-1.7 1-2.7 2.6-3L14 20.6l3.5-4.2c.4-.5.9-.7 1.5-.7h9.7v9.5H62V31h-5.2a5.5 5.5 0 0 0-10.6 0H19.8a5.5 5.5 0 0 0-10.6 0ZM17.7 20.7h7.5v-2.6h-5.4ZM18.3 32.2a3.8 3.8 0 1 1-7.6 0 3.8 3.8 0 0 1 7.6 0ZM55.3 32.2a3.8 3.8 0 1 1-7.6 0 3.8 3.8 0 0 1 7.6 0Z',
+    'escapada': 'M12 29V20.5C14 12.5 21 7.5 30.5 7.5H54c3 0 4.5 1.5 4.5 4.5v17H43.2a6 6 0 0 0-11.9 0ZM19.5 13.5V26h8.5V13.5ZM2.5 26.3H12v2.7H2.5ZM55 6.3l7.3-4.1 1.2 2.2-6.7 3.8ZM41.3 30.5a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z',
+}
 MENU = {'cats': ('categorias', 'Categorías'), 'productos': ('productos', 'Productos'), 'nosotros': ('nosotros', 'Quiénes somos'),
         'pasos': ('comprar', 'Cómo comprar'), 'preguntas': ('preguntas', 'Preguntas'), 'donde': ('donde', 'Dónde estamos')}
 
@@ -238,7 +251,7 @@ def tema_de(n):
 
 def css_vars(t):
     claves = ['bg', 'bg2', 'ink', 'muted', 'line', 'card', 'acc', 'acc_ink', 'acc_text', 'acc_soft', 'dark', 'dark_ink',
-              'fd', 'ft', 'fdw', 'fds', 'fdc', 'fdt', 'rfoto', 'rbtn'] + [k for k in ('toldo', 'madera', 'fm', 'cielo', 'cielo2', 'pasto') if k in t]
+              'fd', 'ft', 'fdw', 'fds', 'fdc', 'fdt', 'rfoto', 'rbtn'] + [k for k in ('toldo', 'madera', 'fm', 'cielo', 'cielo2', 'pasto', 'senal') if k in t]
     extra = {'fdl': t.get('fdl', '1.02'), 'fde': t.get('fde', 'normal'), 'fvs': t.get('fvs', 'normal'), 'esc': t.get('esc', '1'),
              'acc-osc': t.get('acc_osc', t['acc']), 'acc-osc-ink': t.get('acc_osc_ink', t['acc_ink'])}  # el botón sobre fondo oscuro
     return ';'.join([*(f"--{k.replace('_', '-')}:{t[k]}" for k in claves), *(f'--{k}:{v}' for k, v in extra.items())])
@@ -396,8 +409,14 @@ def generar(slug, raiz, env):
     capas = n['heroe'] in ('armar', 'hamaca')  # van una encima de otra: todas del mismo tamaño
     hero = [fotos.guardar(f, 1800 if ancha else 1200, 860 if ancha else None if capas else 700, 74) for f in n.get('hero', [])]
     for v in n.get('variantes', []):
+        if v.get('cuartos'):  # «entrar»: la foto de afuera y las de cada ambiente
+            v['f'] = fotos.guardar(v['f'], 2600, 1500, 74)
+            for c in v['cuartos']:
+                c['f'] = fotos.guardar(c['f'], 1700, 1000, 72)
         if v.get('mini'):
             v['mini'] = fotos.guardar(v['mini'], 260, calidad=80)
+    if n['heroe'] == 'entrar':
+        hero = [n['variantes'][0]['f']]
     uno, varios = n.get('unidad', ['producto', 'productos'])
     cats = []
     for (c, f), ancho in zip(n.get('cats', []), anchos(len(n.get('cats', [])))):
@@ -436,12 +455,12 @@ def generar(slug, raiz, env):
         luz_css = ';'.join(f"--{k.replace('_', '-')}:{v}" for k, v in dia.items())
     vistos = [s['que'] for s in orden]
     html = env.get_template('plantilla-negocio.html').render(
-        n=n, t=t, luz_css=luz_css, url=f'https://{slug}.vercel.app/', css_vars=css_vars(t), iconos=ICONOS, hero=hero,
+        n=n, t=t, luz_css=luz_css, SENALES=SENALES, url=f'https://{slug}.vercel.app/', css_vars=css_vars(t), iconos=ICONOS, hero=hero,
         hero_sizes='100vw' if ancha else '(min-width:900px) 50vw, 100vw', fuentes_url=f"https://fonts.googleapis.com/css2?{t['fuentes']}&display=swap",
         orden=orden, menu=[(MENU[k][0], n.get('menu_textos', {}).get(k, MENU[k][1])) for k in n.get('menu', ['productos', 'nosotros', 'pasos', 'preguntas', 'donde']) if k in vistos], cats=cats,
         tarjetas=tarjetas, cols=n.get('cols', 4), ar=n.get('ar', '1/1'), redes=redes,
         catalogo=json.dumps(catalogo, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'),
-        wa_general=wa(n['wa'], n.get('wa_texto') or f'Hola! Vi la página de {nombre} y quiero hacer una consulta.'), wa_fmt=f'{pref}{d[:4]}-{d[4:]}' if pref else f'11 {d[:4]}-{d[4:]}')
+        wa_general=wa(n['wa'], n.get('wa_texto') or f'Hola! Vi la página de {nombre} y quiero hacer una consulta.'), wa_fmt=n.get('wa_fmt') or (f'{pref}{d[:4]}-{d[4:]}' if pref else f'11 {d[:4]}-{d[4:]}'))
     indice.write_text(re.sub(r'\n\s*\n+', '\n', html).lstrip(), encoding='utf-8')
     if n.get('icono') == 'logo':
         datos = base64.b64encode((dest / n['logo']['src']).read_bytes()).decode()
