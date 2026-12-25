@@ -1,0 +1,959 @@
+{
+ "slug": "lucmar-plast",
+ "nombre": "Lucmar Plast",
+ "marca": "Lucmar Plast",
+ "marca_igual": 1,
+ "rubro": "Fábrica de termoformados plásticos",
+ "zona": "Haedo, Buenos Aires",
+ "wa": "5491151576377",
+ "fuente": "https://infolucmarplast.wixsite.com/lucmarplast",
+ "leido": "2026-12-25",
+ "tema": "termoformado",
+ "titulo": "Lucmar Plast · Exhibidores y blísters termoformados en Haedo",
+ "descripcion": "Fábrica de exhibidores, blísters y piezas termoformadas en Haedo. Matricería propia, más de 200 modelos de blíster y diseño a medida.",
+ "logo": {
+  "f": "8bebee_04c1210b5eab43e294362c351f46c49d~mv2.jpg",
+  "r": [
+   0,
+   0,
+   45.8,
+   100
+  ],
+  "redondo": 1,
+  "alto": 44,
+  "con_nombre": 1
+ },
+ "heroe": "molde",
+ "hero": [
+  {
+   "f": "recursos/luc-pieza.webp",
+   "alfa": 1
+  }
+ ],
+ "hero_alt": "Exhibidor de plástico termoformado lleno de productos, dibujado en 3D",
+ "lugar": "Fábrica en Haedo",
+ "lugar_ico": "fabrica",
+ "titular": "Traé tu producto. Le hacemos el molde.",
+ "bajada": "Armá tu exhibidor acá mismo y pedí el precio. Lo fabricamos con matricería propia, desde pocas piezas hasta grandes tiradas.",
+ "boton": "Pedir precio",
+ "boton2": "Ver modelos",
+ "molde": {
+  "abre": [
+   0,
+   0
+  ],
+  "pase": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "wa": "Hola Lucmar Plast! Quiero precio de un exhibidor para {para}: {filas} de {fila} lugares ({total} en total), en plástico {color}.",
+  "colores": [
+   [
+    "Negro",
+    "#17181B"
+   ],
+   [
+    "Blanco",
+    "#F1F0EC"
+   ],
+   [
+    "Gris",
+    "#9A9FA6"
+   ],
+   [
+    "Azul",
+    "#1C46A8"
+   ],
+   [
+    "Rojo",
+    "#C6201F"
+   ]
+  ],
+  "piezas": [
+   {
+    "t": "labial",
+    "n": "Labiales",
+    "para": "labiales",
+    "abre": [
+     4,
+     6
+    ],
+    "lim": [
+     2,
+     6,
+     3,
+     8
+    ]
+   },
+   {
+    "t": "esmalte",
+    "n": "Esmaltes",
+    "para": "esmaltes",
+    "abre": [
+     3,
+     5
+    ],
+    "lim": [
+     1,
+     5,
+     3,
+     7
+    ]
+   },
+   {
+    "t": "lapiz",
+    "n": "Lápices",
+    "para": "delineadores o lápices",
+    "abre": [
+     4,
+     8
+    ],
+    "lim": [
+     2,
+     6,
+     4,
+     10
+    ]
+   },
+   {
+    "t": "shampoo",
+    "n": "Shampoo",
+    "para": "shampoo o acondicionador",
+    "abre": [
+     2,
+     4
+    ],
+    "lim": [
+     1,
+     3,
+     2,
+     5
+    ]
+   },
+   {
+    "t": "crema",
+    "n": "Cremas",
+    "para": "cremas",
+    "abre": [
+     2,
+     4
+    ],
+    "lim": [
+     1,
+     4,
+     2,
+     5
+    ]
+   }
+  ]
+ },
+ "modo": "consulta",
+ "medida": 1,
+ "opcion": "Color",
+ "unidad": [
+  "modelo",
+  "modelos"
+ ],
+ "pide": "¿Qué va adentro y cuántos necesitás?",
+ "ejemplo": "Ej.: un producto de 5 x 12 cm, 300 unidades",
+ "orden": [
+  "datos",
+  "cats",
+  "productos",
+  "banda0",
+  "pasos",
+  "nosotros",
+  "banda1",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "pasos",
+  "nosotros",
+  "donde"
+ ],
+ "menu_textos": {
+  "productos": "Modelos",
+  "pasos": "Cómo trabajamos"
+ },
+ "datos": [
+  [
+   "fabrica",
+   "Fábrica propia",
+   "Más de 20 años en el rubro"
+  ],
+  [
+   "regla",
+   "Hecho a medida",
+   "Diseño y matricería propios"
+  ],
+  [
+   "caja",
+   "Más de 200 blísters",
+   "En modelos estándar"
+  ],
+  [
+   "camion",
+   "Envíos a todo el país",
+   "Desde Haedo"
+  ]
+ ],
+ "cats_titulo": "¿Qué querés mostrar?",
+ "cats": [
+  [
+   "Labiales",
+   "recursos/luc-16.webp"
+  ],
+  [
+   "Esmaltes",
+   "recursos/luc-76.webp"
+  ],
+  [
+   "Cosmética",
+   "recursos/luc-105.webp"
+  ],
+  [
+   "Librería",
+   "recursos/luc-96.webp"
+  ],
+  [
+   "Góndola y vidriera",
+   "recursos/luc-98.webp"
+  ],
+  [
+   "Blísters",
+   "recursos/luc-35.webp"
+  ]
+ ],
+ "productos_titulo": "Los modelos",
+ "productos_texto": "Son modelos que ya fabricamos. Elegí el que se parezca a lo que buscás y lo adaptamos a tu producto.",
+ "cols": 4,
+ "ar": "1/1",
+ "px": 900,
+ "calidad": 80,
+ "bandas": [
+  {
+   "f": "recursos/luc-tapas.webp",
+   "alt": "Blíster transparente con chinches de colores, al lado de su tapa",
+   "titulo": "El envase transparente que deja ver tu producto",
+   "texto": "Hacemos blísters con tapa y base, clam shell, burbujas para cartón, bandejas y cunas para cajas. Si ningún modelo estándar le queda justo, te hacemos uno.",
+   "lista": [
+    "Fibrones, lápices y útiles",
+    "Cables y accesorios de celular",
+    "Cosméticos y artículos de pesca",
+    "Repuestos de moto y de auto"
+   ],
+   "boton": "Pedir un blíster",
+   "wa_texto": "Hola! Vi la página de Lucmar Plast y necesito un blíster para mi producto."
+  },
+  {
+   "f": "recursos/luc-bandejas.webp",
+   "alt": "Bandejas con divisiones, blancas y rojas, sobre un fondo azul",
+   "der": 1,
+   "clara": 1,
+   "titulo": "También piezas para la industria",
+   "texto": "Trabajamos para fabricantes de equipos médicos y de maquinaria, y para industrias gráficas. Formamos piezas de hasta 2,10 x 1,90 metros.",
+   "lista": [
+    "Bandejas con divisiones y carcasas",
+    "Cartelería, letras y logos corpóreos",
+    "Carteles luminosos (backlight)",
+    "Piezas para motos y autos"
+   ],
+   "boton": "Consultar por una pieza",
+   "wa_texto": "Hola! Vi la página de Lucmar Plast y quiero consultar por una pieza a medida."
+  }
+ ],
+ "pasos_titulo": "De tu idea al mostrador",
+ "pasos": [
+  [
+   "Nos traés el producto",
+   "Una muestra, un plano o la idea. Con eso hacemos el diseño.",
+   "recursos/luc-paso-1.webp",
+   "Dibujo del plano de un exhibidor con sus medidas"
+  ],
+  [
+   "Hacemos la matriz",
+   "Económica, en MDF o resina epoxi, o de aluminio fundido o mecanizado por CNC.",
+   "recursos/luc-paso-2.webp",
+   "Dibujo de una matriz de aluminio con 24 huecos"
+  ],
+  [
+   "Formamos la lámina",
+   "La calentamos entre 120 y 180 °C y el vacío la pega al molde.",
+   "recursos/luc-paso-3.webp",
+   "Dibujo de una lámina de plástico caliente tomando la forma del molde"
+  ],
+  [
+   "Cortamos y le ponemos tu marca",
+   "Troquelado, serigrafía, ploteo o sublimación. Sale embalado, listo para usar.",
+   "recursos/luc-paso-4.webp",
+   "Dibujo del exhibidor negro terminado, lleno de labiales"
+  ]
+ ],
+ "nosotros": {
+  "f": "recursos/luc-nosotros.webp",
+  "alt": "Exhibidor negro escalonado con la tarjeta de Lucmar Plast al frente",
+  "titulo": "Todo se hace en el mismo lugar",
+  "texto": [
+   "Somos una fábrica de termoformados y matricería de Haedo. Hacemos la lámina, el molde, la pieza y la impresión sin intermediarios.",
+   "También tenemos carpintería y herrería propias, para los exhibidores que llevan madera o hierro."
+  ],
+  "cifras": [
+   [
+    "+20",
+    "años en el rubro"
+   ],
+   [
+    "+200",
+    "modelos de blíster"
+   ],
+   [
+    "0,2 a 6",
+    "milímetros de espesor"
+   ]
+  ]
+ },
+ "preguntas": [
+  [
+   "¿Hacen cantidades chicas?",
+   "Sí. El termoformado sirve para pocas piezas y también para producciones grandes, y la matriz cuesta mucho menos que la de inyección."
+  ],
+  [
+   "¿Qué les mando para pedir precio?",
+   "Una foto del producto, sus medidas y cuántas piezas querés. Si tenés un plano, mandalo también."
+  ],
+  [
+   "¿Con qué materiales trabajan?",
+   "Poliestireno de alto impacto, polipropileno, PET, ABS, PVC, PVC espumado, policarbonato y acrílico, entre otros. Van de 0,2 mm, para envases descartables, a 6 mm, para carcasas de máquinas y cartelería."
+  ],
+  [
+   "¿Le pueden poner mi marca?",
+   "Sí, con serigrafía, ploteo o sublimación. También hacemos pintura, cromado e hidrografía 3D."
+  ],
+  [
+   "¿Cómo se venden los blísters?",
+   "Los modelos Art. 1010, Art. 1030 y la burbuja para blíster vienen en paquetes de 100, con tapa y base. Por los demás, consultanos."
+  ],
+  [
+   "¿Hacen envíos?",
+   "Sí, a todo el país."
+  ],
+  [
+   "¿Qué hacen con el plástico que sobra?",
+   "Lo reciclamos y lo volvemos a usar siempre que se puede."
+  ]
+ ],
+ "donde": {
+  "titulo": "Vení a la fábrica",
+  "dir": "Ing. Santiago Brian 2086, Haedo",
+  "info": [
+   [
+    "reloj",
+    "Lunes a viernes de 8 a 17",
+    "Sábados de 9 a 13"
+   ],
+   [
+    "tienda",
+    "Oficinas y showroom",
+    "En la misma fábrica"
+   ],
+   [
+    "mail",
+    "infolucmarplast@gmail.com",
+    "También por mail"
+   ]
+  ],
+  "mapa": "Ing. Santiago Brian 2086, Haedo, Buenos Aires"
+ },
+ "redes": {
+  "ig": "lucmarplast",
+  "fb": "lucmarplast"
+ },
+ "cierre": {
+  "f": "recursos/luc-cierre.webp",
+  "izq": 1,
+  "titulo": "¿Qué querés poner en el mostrador?",
+  "texto": "Mandanos una foto de tu producto y te decimos cómo lo haríamos.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Exhibidores, blísters y piezas termoformadas. Fábrica en Haedo, Buenos Aires.",
+ "productos": [
+  {
+   "n": "Exhibidor para labiales N.º 12",
+   "c": "Labiales",
+   "d": "De dos niveles, con lugares redondos",
+   "x": "Angosto y largo, para que entre en cualquier mostrador. En la foto, blanco. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-83.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para labiales N.º 18",
+   "c": "Labiales",
+   "d": "Escalonado, con lugar para tu tarjeta",
+   "x": "Escalones de un lado y pendiente del otro, con seis lugares ovalados al frente. En la foto, negro. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-104.webp",
+    "recursos/luc-103.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para labiales N.º 11",
+   "c": "Labiales",
+   "d": "9 lugares redondos y 6 cuadrados",
+   "x": "Forma curva, con una tarima de tres lugares arriba. En la foto, gris. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-16.webp"
+   ]
+  },
+  {
+   "n": "Blíster con tapa y base",
+   "c": "Blísters",
+   "d": "Con agujero para colgar",
+   "x": "En la foto, con chinches de colores. Tenemos más de 200 modelos estándar y también lo hacemos a la medida de tu producto.",
+   "f": [
+    "recursos/luc-35.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para delineadores N.º 6",
+   "c": "Cosmética",
+   "d": "Inclinado, con frente para el cartel",
+   "x": "Los lugares van en pendiente, así se ven todos desde adelante. El frente es liso, para tu marca. En la foto, negro. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-105.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para esmaltes N.º 8",
+   "c": "Esmaltes",
+   "d": "Tres pisos y seis casilleros",
+   "x": "Angosto y escalonado, con frente liso para el cartel. En la foto, blanco. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-76.webp"
+   ]
+  },
+  {
+   "n": "Blíster chico para colgar",
+   "c": "Blísters",
+   "d": "Con lugar para el cartón de tu marca",
+   "x": "En la foto, con púas de guitarra. Tenemos más de 200 modelos estándar y también lo hacemos a la medida de tu producto.",
+   "f": [
+    "recursos/luc-28.webp"
+   ]
+  },
+  {
+   "n": "Glorificador con panel",
+   "c": "Góndola y vidriera",
+   "d": "Base con lugar para una botella",
+   "x": "El envase va calzado adelante y el panel de atrás lleva tu gráfica. En la foto, rojo y negro. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-98.webp"
+   ]
+  },
+  {
+   "n": "Base para exhibidor de cartón N.º 27",
+   "c": "Góndola y vidriera",
+   "d": "Rectangular, de borde alto",
+   "x": "Para apoyar un exhibidor de cartón. En la foto, negra. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-94.webp"
+   ]
+  },
+  {
+   "n": "Blíster largo con percha",
+   "c": "Blísters",
+   "d": "Angosto y profundo",
+   "x": "Para productos altos y finos. Tenemos más de 200 modelos estándar y también lo hacemos a la medida de tu producto.",
+   "f": [
+    "recursos/luc-48.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para útiles escolares N.º 23",
+   "c": "Librería",
+   "d": "Con respaldo troquelado",
+   "x": "Lápices, fibras y lapiceras en una sola base, con el respaldo cortado con forma. En la foto, negro. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-95.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para cosméticos y cremas N.º 2",
+   "c": "Cosmética",
+   "d": "12 lugares ovalados y 4 arriba",
+   "x": "Dos filas de seis lugares ovalados y una tarima con cuatro más. En la foto, blanco. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-71.webp"
+   ]
+  },
+  {
+   "n": "Burbuja para blíster",
+   "c": "Blísters",
+   "d": "6,5 x 14,5 cm y 3 cm de alto por dentro",
+   "x": "PVC cristal de 250 micrones, con tapa y base. Viene en paquete de 100 unidades.",
+   "f": [
+    "recursos/luc-49.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para labiales N.º 1",
+   "c": "Labiales",
+   "d": "Con respaldo para tu gráfica",
+   "x": "Base con huecos redondos en fila y lugares más chicos a los costados. El respaldo queda libre para la gráfica de tu marca. En la foto, negro. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-73.webp"
+   ]
+  },
+  {
+   "n": "Bandeja con divisiones",
+   "c": "Góndola y vidriera",
+   "d": "Con el dibujo que necesites",
+   "x": "Para mostrador, para ordenar o para llevar adentro de una caja. En la foto, blancas y rojas. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    {
+     "f": "recursos/luc-bandejas.webp",
+     "r": [
+      22,
+      0,
+      100,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Exhibidor para esmaltes N.º 20",
+   "c": "Esmaltes",
+   "d": "Inclinado, con filas de lugares",
+   "x": "Filas de lugares seguidos, con frente liso para el cartel. En la foto, negro. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-82.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para cremas y aromatizantes N.º 16",
+   "c": "Cosmética",
+   "d": "En media luna, con 5 lugares",
+   "x": "Para cremas, desodorantes de ambiente y vaporizadores. En la foto, negro. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-84.webp"
+   ]
+  },
+  {
+   "n": "Plancha de burbujas",
+   "c": "Blísters",
+   "d": "Muchas burbujas en una lámina",
+   "x": "Todas iguales, formadas en una sola lámina de plástico cristal.",
+   "f": [
+    "recursos/luc-56.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para útiles escolares N.º 4",
+   "c": "Librería",
+   "d": "Dos filas de huecos y canales acostados",
+   "x": "Los lápices van parados arriba y acostados en los canales. En la foto, negro. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-96.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para shampoo y acondicionador N.º 19",
+   "c": "Cosmética",
+   "d": "De dos niveles, con lugares ovalados",
+   "x": "Cada envase va calzado en su lugar. En la foto, blanco con tapa negra. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-88.webp"
+   ]
+  },
+  {
+   "n": "Blíster en V con percha",
+   "c": "Blísters",
+   "d": "Dos piezas que encastran",
+   "x": "Más ancho arriba y más angosto abajo. Tenemos más de 200 modelos estándar y también lo hacemos a la medida de tu producto.",
+   "f": [
+    "recursos/luc-31.webp"
+   ]
+  },
+  {
+   "n": "Glorificador con arco",
+   "c": "Góndola y vidriera",
+   "d": "Base redonda para un producto",
+   "x": "Destaca un solo producto en la vidriera o el mostrador. En la foto, base blanca y arco azul. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-97.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para labiales N.º 14",
+   "c": "Labiales",
+   "d": "Bajo, con lugares cuadrados",
+   "x": "Una sola altura y todos los lugares iguales. En la foto, blanco. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-85.webp"
+   ]
+  },
+  {
+   "n": "Burbuja de tres lugares",
+   "c": "Blísters",
+   "d": "Una pieza con tres copas",
+   "x": "Para mostrar tres productos juntos sobre un cartón. Tenemos más de 200 modelos estándar y también lo hacemos a la medida de tu producto.",
+   "f": [
+    "recursos/luc-53.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para delineadores N.º 26",
+   "c": "Cosmética",
+   "d": "Con respaldo y dos alas",
+   "x": "Una base al medio y un ala a cada lado para sumar variedad. El respaldo queda libre para la gráfica de tu marca. En la foto, negro. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-93.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para esmaltes N.º 9",
+   "c": "Esmaltes",
+   "d": "Tres pisos y 12 casilleros",
+   "x": "Cada color va en su casillero y los de atrás quedan más altos. En la foto, blanco. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-78.webp"
+   ]
+  },
+  {
+   "n": "Bandeja de 12 cavidades",
+   "c": "Blísters",
+   "d": "Cristal, con apoyo en cruz",
+   "x": "Para llevar 12 unidades separadas, sin que se golpeen.",
+   "f": [
+    "recursos/luc-58.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para shampoo y acondicionador N.º 22",
+   "c": "Cosmética",
+   "d": "Bajo, con lugares a la medida del envase",
+   "x": "Dos grupos de lugares, uno más grande que el otro. En la foto, negro. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-90.webp"
+   ]
+  },
+  {
+   "n": "Cenefa de góndola N.º 24",
+   "c": "Góndola y vidriera",
+   "d": "De frente curvo",
+   "x": "Va en el borde del estante, con tu gráfica adelante. En la foto, azul. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-91.webp"
+   ]
+  },
+  {
+   "n": "Blíster con bisagra",
+   "c": "Blísters",
+   "d": "Tapa y base en una pieza",
+   "x": "Se cierra sobre sí mismo (clam shell) y se cuelga. Tenemos más de 200 modelos estándar y también lo hacemos a la medida de tu producto.",
+   "f": [
+    "recursos/luc-63.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para cosméticos N.º 17",
+   "c": "Cosmética",
+   "d": "Huecos de muchas formas en una pieza",
+   "x": "Cada herramienta y cada producto en su lugar. En la foto, negro. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-86.webp"
+   ]
+  },
+  {
+   "n": "Blíster para cables",
+   "c": "Blísters",
+   "d": "Con percha para colgar",
+   "x": "En la foto, con un cable enrollado. Tenemos más de 200 modelos estándar y también lo hacemos a la medida de tu producto.",
+   "f": [
+    "recursos/luc-32.webp"
+   ]
+  },
+  {
+   "n": "Blíster Art. 1030",
+   "c": "Blísters",
+   "d": "18 x 5 cm y 2,5 cm de alto por dentro",
+   "x": "PVC cristal de 250 micrones, con tapa y base. Viene en paquete de 100 unidades. En la foto, con marcadores.",
+   "f": [
+    "recursos/luc-29.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para labiales N.º 21",
+   "c": "Labiales",
+   "d": "Ocho columnas",
+   "x": "Una columna para cada color, con un lugar más grande adelante. En la foto, negro. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-106.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para esmaltes N.º 15",
+   "c": "Esmaltes",
+   "d": "De dos niveles, con respaldo",
+   "x": "Los lugares van en grupos de tres. El respaldo queda libre para la gráfica de tu marca. En la foto, blanco. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-17.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para delineadores N.º 7",
+   "c": "Cosmética",
+   "d": "8 lugares en dos filas",
+   "x": "Dos filas de cuatro lugares, con una caja atrás y base ancha. En la foto, negro. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-72.webp"
+   ]
+  },
+  {
+   "n": "Exhibidor para rubores y sombras N.º 5",
+   "c": "Cosmética",
+   "d": "Con respaldo y lugares de varias formas",
+   "x": "Lugares redondos y cuadrados en una sola pieza. El respaldo queda libre para la gráfica de tu marca. En la foto, negro. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-102.webp"
+   ]
+  },
+  {
+   "n": "Blíster Art. 1010",
+   "c": "Blísters",
+   "d": "14 x 6 cm y 3 cm de alto por dentro",
+   "x": "PVC cristal de 250 micrones, con tapa y base. Viene en paquete de 100 unidades.",
+   "f": [
+    "recursos/luc-47.webp"
+   ]
+  },
+  {
+   "n": "Organizador de góndola N.º 25",
+   "c": "Góndola y vidriera",
+   "d": "Con división y portaprecios",
+   "x": "Dos sectores separados y lugar para el precio de cada uno. En la foto, azul. Se hace en otra medida o con otra cantidad de lugares: contanos qué va adentro.",
+   "col": [
+    "Negro",
+    "Blanco",
+    "Gris",
+    "Azul",
+    "Rojo"
+   ],
+   "f": [
+    "recursos/luc-20.webp"
+   ]
+  },
+  {
+   "n": "Tapa redonda",
+   "c": "Blísters",
+   "d": "Cristal, con escalones",
+   "x": "Tapa transparente redonda. La hacemos en el diámetro que necesites.",
+   "f": [
+    "recursos/luc-54.webp"
+   ]
+  }
+ ]
+}

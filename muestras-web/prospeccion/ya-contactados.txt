@@ -584,3 +584,4 @@ web: Rincón del Juego (fábrica de juegos infantiles, Ciudadela; @rincondeljueg
 web: Muebleds (muebles de melamina por pedido, Glew; @muebleds en IG; muestra https://muebleds.vercel.app) · 5491132047534
 # 25/12/2026, undécima tanda (más fábricas y mayoristas que tenían una página gratis de Wix; se entregan con su página de muestra)
 web: MBS Artesanías (fábrica de lámparas y pantallas de tela, Ezeiza 2902, Villa Pueyrredón; tiene una tienda en Tiendanube cerrada con contraseña, "la estamos renovando"; otro teléfono 1160076014; muestra https://mbs-artesanias.vercel.app) · 5491159378679
+web: Lucmar Plast (fábrica de termoformados, exhibidores y blísters, Ing. Santiago Brian 2086, Haedo; @lucmarplast en IG; el número figura como celular, sin link a WhatsApp; muestra https://lucmar-plast.vercel.app) · 5491151576377

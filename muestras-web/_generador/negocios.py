@@ -26,7 +26,9 @@ recortada que se pinta de cada color). Otras cinco: armar (una prenda que se pin
 los colores y «abre», los dos del comienzo), looks (una foto de campaña por accesorio, con «mini» y «brillos» [x, y, tamaño]),
 hamaca (el título sentado en una hamaca que se empuja; «plasticos» son sus colores), paredes (franjas de color que se abren y
 muestran el mueble; cada variante lleva «pared» y «sobre») y medida (una pantalla de tela dibujada a escala por lampara.js, que se
-estira a la medida pedida, se pinta de cada tela y se prende; no lleva fotos). Las fotos de pliegues, respaldo, armar y hamaca se
+estira a la medida pedida, se pinta de cada tela y se prende; no lleva fotos). Una más: molde (un exhibidor en 3D que dibuja molde.js:
+la lámina caliente baja, copia el molde y se llena; se elige qué va adentro, cuántas filas y el color, y el mensaje lleva esa cuenta; «molde»
+trae «piezas», «colores», «abre», «pase» y «wa», y «hero» es la pieza sin fondo para quien no tiene WebGL). Las fotos de pliegues, respaldo, armar y hamaca se
 preparan con recortar.py. Con «luz» en partido, la página arranca de noche y se prende con una cadenita: {"x", "y"} es dónde está la lámpara en la foto y «dia» son los colores con la luz prendida.
 """
 import base64
@@ -402,6 +404,9 @@ def generar(slug, raiz, env):
         k = sum(p['categoria'] == c for p in productos)
         assert k, f'{slug}: la categoría {c} no tiene productos'
         cats.append({'n': c, 'f': fotos.guardar(f, 1000, 620, 74), 'cuantos': f'{k} {uno if k == 1 else varios}', 'ancho': ancho})
+    for p in n.get('pasos', []):
+        if len(p) > 2:
+            p[2] = fotos.guardar(p[2], 900, 480)
     if n.get('nosotros'):
         n['nosotros']['f'] = fotos.guardar(n['nosotros']['f'], 1100, 700)
     if n['cierre'].get('f'):
@@ -433,7 +438,7 @@ def generar(slug, raiz, env):
     html = env.get_template('plantilla-negocio.html').render(
         n=n, t=t, luz_css=luz_css, url=f'https://{slug}.vercel.app/', css_vars=css_vars(t), iconos=ICONOS, hero=hero,
         hero_sizes='100vw' if ancha else '(min-width:900px) 50vw, 100vw', fuentes_url=f"https://fonts.googleapis.com/css2?{t['fuentes']}&display=swap",
-        orden=orden, menu=[MENU[k] for k in n.get('menu', ['productos', 'nosotros', 'pasos', 'preguntas', 'donde']) if k in vistos], cats=cats,
+        orden=orden, menu=[(MENU[k][0], n.get('menu_textos', {}).get(k, MENU[k][1])) for k in n.get('menu', ['productos', 'nosotros', 'pasos', 'preguntas', 'donde']) if k in vistos], cats=cats,
         tarjetas=tarjetas, cols=n.get('cols', 4), ar=n.get('ar', '1/1'), redes=redes,
         catalogo=json.dumps(catalogo, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'),
         wa_general=wa(n['wa'], n.get('wa_texto') or f'Hola! Vi la página de {nombre} y quiero hacer una consulta.'), wa_fmt=f'{pref}{d[:4]}-{d[4:]}' if pref else f'11 {d[:4]}-{d[4:]}')
