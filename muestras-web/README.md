@@ -135,6 +135,10 @@ Las fábricas y los mayoristas que ya tenían una página gratis (Wix) se arman 
 `_generador/negocios.py`: un archivo por negocio en `_generador/negocios/`, con sus textos, sus
 fotos, sus precios y sus condiciones de venta, tal como los publica. Vencen el 15/01/2027.
 
+## Empezadas, sin terminar
+
+The Ramp Project (rampas de skate, Mar del Plata): qué hay y qué falta, en `_generador/pendientes/the-ramp-project.md`. No está publicada.
+
 ## La planilla de cada negocio (24/12/2026)
 
 Las 78 de Punta Mogote, las seis perfumerías y las de `_generador/negocios/` tienen su planilla en `/gestion`: el negocio
