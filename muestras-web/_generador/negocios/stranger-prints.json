@@ -1,0 +1,696 @@
+{
+ "slug": "stranger-prints",
+ "nombre": "Stranger Prints Cartelería",
+ "marca": "Stranger Prints",
+ "marca_igual": 1,
+ "rubro": "Cartelería y publicidad",
+ "zona": "CABA y Gran Buenos Aires",
+ "wa": "5491165751930",
+ "wa_fmt": "11 6575-1930",
+ "fuente": "https://strangerprints.wixsite.com/carteleria",
+ "leido": "2026-12-25",
+ "tema": "cartel",
+ "titulo": "Stranger Prints Cartelería | Carteles y letras corpóreas en CABA y GBA",
+ "descripcion": "Escribí el nombre de tu local y miralo prendido. Letras corpóreas, neón, medallones, marquesinas y ploteo en CABA y GBA. Presupuesto sin cargo por WhatsApp.",
+ "icono": "recursos/str-icono.svg",
+ "heroe": "cartel",
+ "hero_alt": "Cartel de letras corpóreas prendidas en una pared de ladrillo que dice «Que te vean desde la esquina»",
+ "lugar": "Cartelería en CABA y GBA",
+ "titular": "Que te vean desde la esquina",
+ "bajada": "Diseñamos, fabricamos y colocamos carteles. El presupuesto y el asesoramiento son sin cargo.",
+ "boton": "Pedir presupuesto",
+ "boton2": "Ver carteles",
+ "modo": "consulta",
+ "medida": 1,
+ "unidad": [
+  "cartel",
+  "carteles"
+ ],
+ "escena": {
+  "renglones": [
+   "Que te vean",
+   "desde la",
+   "esquina"
+  ],
+  "dice": "Que te vean desde la esquina",
+  "cortes": [
+   [
+    "Que te vean",
+    "desde la",
+    "esquina"
+   ],
+   [
+    "Que te vean",
+    "desde la esquina"
+   ]
+  ],
+  "corto": "Tu local",
+  "abre": [
+   0,
+   0
+  ],
+  "final": [
+   1,
+   2,
+   1
+  ],
+  "quieta": [
+   {
+    "f": "recursos/str-quieta-c.webp",
+    "w": 780,
+    "h": 1335
+   },
+   {
+    "f": "recursos/str-quieta-g.webp",
+    "w": 1584,
+    "h": 823
+   }
+  ],
+  "tarjeta": "recursos/str-tarjeta.jpg",
+  "tipos": [
+   {
+    "k": "corporeo",
+    "n": "Corpóreo",
+    "p": "letras corpóreas",
+    "i": 1,
+    "h": [
+     0.05,
+     0.3
+    ],
+    "f": [
+     {
+      "f": "League Spartan",
+      "w": 700,
+      "a": 0.92,
+      "e": 0.012,
+      "x": 0.62
+     },
+     {
+      "f": "Pacifico",
+      "w": 400,
+      "a": 1.28,
+      "e": 0,
+      "x": 0.62
+     },
+     {
+      "f": "Rokkitt",
+      "w": 800,
+      "a": 0.84,
+      "e": 0.012,
+      "x": 0.66
+     }
+    ]
+   },
+   {
+    "k": "neon",
+    "n": "Neón",
+    "p": "cartel de neón",
+    "i": 1.25,
+    "h": [
+     0.075,
+     0.075
+    ],
+    "f": [
+     {
+      "f": "Tilt Neon",
+      "w": 400,
+      "a": 1.0,
+      "e": 0.02,
+      "x": 0.62,
+      "t": 0.036
+     },
+     {
+      "f": "Damion",
+      "w": 400,
+      "a": 0.98,
+      "e": 0,
+      "x": 0.66,
+      "t": 0.036
+     },
+     {
+      "f": "League Spartan",
+      "w": 700,
+      "a": 0.96,
+      "e": 0.05,
+      "x": 0.62,
+      "t": 0.017,
+      "o": 0.017
+     }
+    ]
+   },
+   {
+    "k": "medallon",
+    "n": "Medallón",
+    "p": "medallón",
+    "i": 0.8,
+    "h": [
+     0.05,
+     0.3
+    ],
+    "f": [
+     {
+      "f": "League Spartan",
+      "w": 700,
+      "a": 0.92,
+      "e": 0,
+      "x": 0.5
+     },
+     {
+      "f": "Pacifico",
+      "w": 400,
+      "a": 1.28,
+      "e": 0,
+      "x": 0.5
+     },
+     {
+      "f": "Rokkitt",
+      "w": 800,
+      "a": 0.84,
+      "e": 0,
+      "x": 0.5
+     }
+    ]
+   }
+  ],
+  "luces": [
+   {
+    "n": "Blanco cálido",
+    "p": "luz blanca cálida",
+    "c": [
+     255,
+     205,
+     148
+    ],
+    "w": "#ffd9a6",
+    "s": "#ffca86"
+   },
+   {
+    "n": "Blanco frío",
+    "p": "luz blanca fría",
+    "c": [
+     228,
+     240,
+     255
+    ],
+    "w": "#eaf2ff",
+    "s": "#f2f7ff"
+   },
+   {
+    "n": "Rojo",
+    "p": "luz roja",
+    "c": [
+     255,
+     48,
+     36
+    ],
+    "w": "#ff7a6b",
+    "s": "#ff3a2f"
+   },
+   {
+    "n": "Verde",
+    "p": "luz verde",
+    "c": [
+     52,
+     255,
+     128
+    ],
+    "w": "#5fe696",
+    "s": "#25dc78"
+   },
+   {
+    "n": "Azul",
+    "p": "luz azul",
+    "c": [
+     52,
+     116,
+     255
+    ],
+    "w": "#8fb0ff",
+    "s": "#3d78ff"
+   },
+   {
+    "n": "RGB",
+    "p": "luz RGB",
+    "c": [
+     255,
+     255,
+     255
+    ],
+    "w": "#ffd9a6",
+    "rgb": 1
+   }
+  ],
+  "wa": [
+   "Hola! Vi la página y quiero un presupuesto para un cartel que diga «{texto}»: {tipo}, {luz}.",
+   "Hola! Vi la página y quiero un presupuesto para un cartel: {tipo}, {luz}."
+  ]
+ },
+ "datos": [
+  [
+   "mail",
+   "Presupuesto sin cargo",
+   "También el asesoramiento"
+  ],
+  [
+   "fabrica",
+   "792 trabajos realizados",
+   "Desde 2016"
+  ],
+  [
+   "escudo",
+   "Personal asegurado",
+   "Con referencias de clientes"
+  ],
+  [
+   "camion",
+   "Todo CABA y GBA",
+   "Y envíos a todo el país"
+  ]
+ ],
+ "cats_titulo": "¿Qué cartel necesitás?",
+ "cats": [
+  [
+   "Con luz",
+   "1b6dd3_7c61cedca61b4e12be4a1bcb2339725b~mv2.jpeg"
+  ],
+  [
+   "Corpóreos",
+   "1b6dd3_8d570722a5274ad1a9c4d3ad1bfb415a~mv2.jpeg"
+  ],
+  [
+   "Frentes",
+   "1b6dd3_55ef2332846d40f1b4dd47ece047811a~mv2.jpg"
+  ],
+  [
+   "Ploteo y más",
+   "1b6dd3_314c737a67154c7a9e2e77d402740892~mv2.jpg"
+  ]
+ ],
+ "productos_titulo": "Carteles hechos por nosotros",
+ "productos_texto": "Las fotos son de trabajos nuestros. Elegí el que se parece a lo que buscás y mandanos la consulta.",
+ "cols": 4,
+ "ar": "4/3",
+ "bandas": [
+  {
+   "f": "1b6dd3_02fb9e75def742948d65d37827a13863~mv2.jpeg",
+   "alt": "Letras corpóreas de prueba con luz violeta, celeste, verde y naranja",
+   "titulo": "El mismo cartel, del color que quieras.",
+   "texto": "Los corpóreos con iluminación RGB cambian de color. En la foto, las mismas letras apagadas y prendidas.",
+   "boton": "Consultar por RGB",
+   "wa_texto": "Hola! Quiero consultar por un cartel con luz RGB."
+  }
+ ],
+ "nosotros": {
+  "f": "1b6dd3_8cdf106b16444d638a78f04b20177715~mv2.jpg",
+  "alt": "Máquina de corte haciendo letras para un cartel",
+  "titulo": "Las letras salen de nuestro taller",
+  "texto": [
+   "Somos una empresa argentina dedicada a la cartelería comercial y a la imagen gráfica.",
+   "Diseñamos y fabricamos carteles en todos los materiales, formatos y tamaños, y los colocamos."
+  ],
+  "cifras": [
+   [
+    "2016",
+    "inicio de actividades"
+   ],
+   [
+    "792",
+    "trabajos realizados"
+   ]
+  ]
+ },
+ "pasos_titulo": "Cómo pedir tu cartel",
+ "pasos": [
+  [
+   "Contanos qué dice y dónde va",
+   "Mandanos el nombre o el logo, una foto del frente y la medida aproximada."
+  ],
+  [
+   "Te pasamos el presupuesto",
+   "Es sin cargo, igual que el asesoramiento para elegir el material y la luz."
+  ],
+  [
+   "Lo fabricamos y lo colocamos",
+   "Trabajamos en todo CABA y GBA. A otras provincias lo enviamos."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿El presupuesto se cobra?",
+   "No. El presupuesto y el asesoramiento son sin cargo."
+  ],
+  [
+   "¿En qué materiales hacen corpóreos?",
+   "En polyfan, MDF, chapa, acrílico y acero. También con frente metalex y con luz."
+  ],
+  [
+   "¿Hacen carteles fuera de Buenos Aires?",
+   "Sí, hacemos envíos a todo el país. En CABA y GBA también los colocamos."
+  ],
+  [
+   "Ya tengo un cartel. ¿Cambian la lona?",
+   "Sí, cambiamos lonas back y front."
+  ],
+  [
+   "¿Quienes colocan tienen seguro?",
+   "Sí, el personal está asegurado."
+  ],
+  [
+   "¿Qué más hacen?",
+   "Grabado y corte láser, impresión 3D, gigantografías, banners, bicicleteros, estructuras y stands para exposiciones."
+  ]
+ ],
+ "donde": {
+  "titulo": "Dónde trabajamos",
+  "dir": "En todo CABA y Gran Buenos Aires",
+  "info": [
+   [
+    "camion",
+    "Envíos",
+    "A todo el país"
+   ],
+   [
+    "wa",
+    "WhatsApp",
+    "11 6575-1930"
+   ],
+   [
+    "mail",
+    "Mail",
+    "contacto.strangerprints@gmail.com"
+   ]
+  ],
+  "f": {
+   "f": "1b6dd3_553322f476a842e487eb3e2a91b0666b~mv2.jpg",
+   "r": [
+    0,
+    8,
+    100,
+    88
+   ]
+  },
+  "alt": "Frente de una esquina con letras corpóreas sobre la entrada"
+ },
+ "redes": {
+  "ig": "stranger_prints_carteleria",
+  "fb": "strangerprints",
+  "tiktok": "stranger.prints.c"
+ },
+ "cierre": {
+  "cartel": 1,
+  "titulo": "Falta el tuyo.",
+  "texto": "Pasanos el nombre, una foto del frente y la medida. El presupuesto es sin cargo.",
+  "boton": "Pedir presupuesto"
+ },
+ "pie": "Cartelería en CABA y Gran Buenos Aires",
+ "orden": [
+  "datos",
+  "cats",
+  "productos",
+  "banda0",
+  "pasos",
+  "nosotros",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu_textos": {
+  "productos": "Carteles",
+  "pasos": "Cómo pedir",
+  "preguntas": "Preguntas",
+  "donde": "Contacto"
+ },
+ "pide": "¿Qué dice y qué medida tiene?",
+ "ejemplo": "Ej.: Panadería Rosa, 3 metros de ancho",
+ "productos": [
+  {
+   "n": "Corpóreo de chapa y acrílico con luz",
+   "c": "Con luz",
+   "d": "Letras o logo con el frente iluminado",
+   "x": "Letras con volumen, de chapa, con el frente de acrílico iluminado. Mandanos el nombre o el logo y la medida del frente.",
+   "f": [
+    {
+     "f": "1b6dd3_eb172d967aeb4ae4b9e1120c4ce8e3c4~mv2.jpg",
+     "foco": 14
+    },
+    "1b6dd3_9929137737c14d53b0d72c91e7f9144d~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Corpóreo de polyfan y acrílico con luz",
+   "c": "Con luz",
+   "d": "Letras o logo con volumen",
+   "x": "Mandanos el nombre o el logo y la medida del frente.",
+   "f": [
+    "1b6dd3_3cabd1d1c044449dbe74449a430feee9~mv2.jpg",
+    "1b6dd3_bccaa7d339ed46eeb86ce36c0b11a48a~mv2.jpeg",
+    "1b6dd3_dc1cf466f90a47b5a26ab8784874c2c0~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Cartel de neón",
+   "c": "Con luz",
+   "d": "Para la pared de adentro o el frente",
+   "x": "Un nombre, una frase o un dibujo en neón. Mandanos la idea y la medida.",
+   "f": [
+    "1b6dd3_5897f348476d4897b6ba7ed0a4512995~mv2.jpg",
+    "1b6dd3_b03e5eb354cf498a82b64c996fe3b3dd~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Medallón con luz",
+   "c": "Con luz",
+   "d": "Redondo, para el frente o el interior",
+   "x": "Mandanos el logo y qué diámetro necesitás.",
+   "f": [
+    {
+     "f": "1b6dd3_7c61cedca61b4e12be4a1bcb2339725b~mv2.jpeg",
+     "foco": 26
+    },
+    "1b6dd3_d04486368aad4723b6af785e11385872~mv2.png",
+    "1b6dd3_5fd70b178363416398be42f546e68493~mv2.jpg",
+    "1b6dd3_bf1b20f692264abf96458b05d9beea2f~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Corpóreo con luz RGB",
+   "c": "Con luz",
+   "d": "Las letras cambian de color",
+   "x": "Letras o logo con iluminación RGB. Mandanos el nombre y la medida.",
+   "f": [
+    "1b6dd3_02fb9e75def742948d65d37827a13863~mv2.jpeg",
+    "1b6dd3_6e5ee9b15c95409c905909290bd03c4e~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Cartel luminoso",
+   "c": "Con luz",
+   "d": "Letrero con luz para el frente",
+   "x": "Mandanos una foto del frente y qué tiene que decir.",
+   "f": [
+    "1b6dd3_2d57a5296eb849c38d38c04d6b21ee7b~mv2.jpg",
+    "1b6dd3_a43c72e1807741169ca09896ec8dd30d~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Cartel de acrílico con luz",
+   "c": "Con luz",
+   "d": "Caja de luz con tu marca",
+   "x": "Para colgar, para el mostrador o para el frente. Mandanos el logo y la medida.",
+   "f": [
+    "1b6dd3_98ccfe0c587e40f390cddd4b549be47f~mv2.jpg",
+    "1b6dd3_bb35d9c3866d45f08cf1fa53d1b0ca0f~mv2.jpg",
+    "1b6dd3_a4cab725372e41f98dafcaaedfc28fbc~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Cartel saliente",
+   "c": "Con luz",
+   "d": "Lo ve el que viene caminando",
+   "x": "Sale de la pared, redondo o rectangular. Mandanos el logo y la medida.",
+   "f": [
+    "1b6dd3_15a6fd11b7e54b18bff2a1c6ee3bad00~mv2.jpg",
+    "1b6dd3_9f44429c4cf644d2bf9cc8e9cbdb39a9~mv2.jpg",
+    "1b6dd3_77c662043faa4d9c9555ade019507270~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Corpóreo de polyfan",
+   "c": "Corpóreos",
+   "d": "Letras o logo con volumen",
+   "x": "Mandanos el nombre o el logo y la medida de la pared.",
+   "f": [
+    "1b6dd3_5c3b1822262246fe80a6947cb4aa8b33~mv2.jpg",
+    "1b6dd3_4737c42123a8432f8d32e1277ead590e~mv2.jpeg",
+    "1b6dd3_7e6c26c7f1ca4269a2c2a8ed0c7b4c9c~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Corpóreo de polyfan y PVC",
+   "c": "Corpóreos",
+   "d": "Letras o logo con volumen",
+   "x": "Mandanos el nombre o el logo y la medida de la pared.",
+   "f": [
+    "1b6dd3_8f247b82e19a44a18973b9fcb9dec208~mv2.jpg",
+    "1b6dd3_ef0e67f4ed9b45abb726a2005bfae6f6~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Corpóreo de polyfan y metalex",
+   "c": "Corpóreos",
+   "d": "Con frente metalizado",
+   "x": "Letras o logo con frente metalex. Mandanos el nombre y la medida de la pared.",
+   "f": [
+    "1b6dd3_3818939e5bab45119b79a48ba5362f7f~mv2.jpeg",
+    "1b6dd3_5c5db52a23d74ab8b488eca71bee3878~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Corpóreo de MDF",
+   "c": "Corpóreos",
+   "d": "Letras o logo para interior",
+   "x": "Mandanos el nombre o el logo y la medida de la pared.",
+   "f": [
+    "1b6dd3_11eb0e2c29dd4d44b2c527d794318af0~mv2.jpg",
+    "1b6dd3_8d570722a5274ad1a9c4d3ad1bfb415a~mv2.jpeg",
+    "1b6dd3_8b1609d46f184adc8bf095ff42ba9c2f~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Cartel de acero",
+   "c": "Corpóreos",
+   "d": "Para la entrada o la recepción",
+   "x": "Mandanos el nombre o el logo y la medida.",
+   "f": [
+    "1b6dd3_7847a80751e2476c971bab67082e7f9f~mv2.jpg",
+    "1b6dd3_8125bdde0f234a44820f6710789eb1a6~mv2.jpg",
+    "1b6dd3_6a694cab3b04430e8b71cd2df5de3067~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Cartel de chapa",
+   "c": "Frentes",
+   "d": "Para todo el ancho del local",
+   "x": "Mandanos una foto del frente y el ancho del local.",
+   "f": [
+    "1b6dd3_12aa4934ddcb409899e7160134b467ef~mv2.jpg",
+    "1b6dd3_55ef2332846d40f1b4dd47ece047811a~mv2.jpg",
+    "1b6dd3_f18feb2059a94c80b23f43ff0c177e79~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Frente en alucobond",
+   "c": "Frentes",
+   "d": "Cenefas y frentes completos",
+   "x": "Mandanos una foto del frente y el ancho del local.",
+   "f": [
+    "1b6dd3_3fd4e05c06024bf8a119d6f33afcead7~mv2.jpg",
+    "1b6dd3_107082b2a7684372b14a9a7588ac0b06~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Marquesina",
+   "c": "Frentes",
+   "d": "Marquesinas y cenefas",
+   "x": "Mandanos una foto del frente y el ancho del local.",
+   "f": [
+    "1b6dd3_50b159e4a6c24658a087778e7c010e0f~mv2.jpg",
+    {
+     "f": "1b6dd3_6487fbf5f62c43cea06d93d8a7f2f3da~mv2.jpeg",
+     "r": [
+      46,
+      0,
+      100,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Cartel de lona",
+   "c": "Frentes",
+   "d": "También cambiamos la lona",
+   "x": "Cartel nuevo o cambio de lona, back y front. Mandanos una foto y la medida.",
+   "f": [
+    "1b6dd3_b898417ce7b04771bfe2512ea3544842~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Tótem publicitario",
+   "c": "Frentes",
+   "d": "Para la vereda o la entrada",
+   "x": "Mandanos el logo y la altura que necesitás.",
+   "f": [
+    "1b6dd3_3e40d0bea0b244d68c23bd87605ad994~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Cartel de PVC",
+   "c": "Frentes",
+   "d": "Con vinilo impreso montado",
+   "x": "Para precios, menús o promociones. Mandanos el diseño o contanos qué tiene que decir.",
+   "f": [
+    "1b6dd3_6d5bc18fa087427ba1e05e5491f6f702~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Ploteo comercial",
+   "c": "Ploteo y más",
+   "d": "Vidrieras, paredes y mostradores",
+   "x": "Vinilo impreso, microperforado, esmerilado, troquelado, traslúcido, de corte, polarizado, espejado y antivandálico.",
+   "f": [
+    {
+     "f": "1b6dd3_d379c48b607f4ecdb55a08f519b8431d~mv2.jpg",
+     "foco": 3
+    },
+    "1b6dd3_1f3e55814bbe4a01a50a442e5af2b860~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Ploteo vehicular",
+   "c": "Ploteo y más",
+   "d": "Autos, utilitarios y tráileres",
+   "x": "Decinos qué vehículo es y qué tiene que decir.",
+   "f": [
+    "1b6dd3_314c737a67154c7a9e2e77d402740892~mv2.jpg",
+    "1b6dd3_e1ba99b580104f388d07e14d3cb46e7c~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Señalética",
+   "c": "Ploteo y más",
+   "d": "Probadores, baños, consultorios",
+   "x": "Decinos qué carteles necesitás y cuántos.",
+   "f": [
+    "1b6dd3_167f869f0c8e47c491775690b3e9fc79~mv2.jpg",
+    "1b6dd3_63013fd6eda04a1e91b75483b4b0425d~mv2.jpeg",
+    "1b6dd3_6a87b891272a489084a887fa8b0157aa~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Jardín vertical",
+   "c": "Ploteo y más",
+   "d": "Con tu logo o solo",
+   "x": "Mandanos la medida de la pared.",
+   "f": [
+    "1b6dd3_633a000581a6417e867f17e00e0093fc~mv2.jpg",
+    "1b6dd3_f7200184f343403dbabf15df5fe69b75~mv2.jpg",
+    "1b6dd3_17f09636242f4a49b582baa80325362b~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Stand para exposiciones",
+   "c": "Ploteo y más",
+   "d": "Armado y ploteo",
+   "x": "Decinos en qué exposición es y la medida del stand.",
+   "f": [
+    "1b6dd3_f968466956c5448db6929cc7afd39274~mv2.jpg"
+   ]
+  }
+ ]
+}

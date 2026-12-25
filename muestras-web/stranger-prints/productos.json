@@ -1,0 +1,710 @@
+[
+ {
+  "id": "corporeo-de-chapa-y-acrilico-con-luz",
+  "nombre": "Corpóreo de chapa y acrílico con luz",
+  "detalle": "Letras o logo con el frente iluminado",
+  "descripcion": "Letras con volumen, de chapa, con el frente de acrílico iluminado. Mandanos el nombre o el logo y la medida del frente.",
+  "categoria": "Con luz",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/11681533a8.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/889d733565.webp",
+    "w": 700,
+    "h": 617,
+    "cubre": 1
+   },
+   {
+    "src": "img/ccebcdb2b5.webp",
+    "w": 700,
+    "h": 537,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "corporeo-de-polyfan-y-acrilico-con-l",
+  "nombre": "Corpóreo de polyfan y acrílico con luz",
+  "detalle": "Letras o logo con volumen",
+  "descripcion": "Mandanos el nombre o el logo y la medida del frente.",
+  "categoria": "Con luz",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/bff82c8c40.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/35b8248c5c.webp",
+    "w": 700,
+    "h": 393,
+    "cubre": 1
+   },
+   {
+    "src": "img/45e0aedca3.webp",
+    "w": 700,
+    "h": 394,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cartel-de-neon",
+  "nombre": "Cartel de neón",
+  "detalle": "Para la pared de adentro o el frente",
+  "descripcion": "Un nombre, una frase o un dibujo en neón. Mandanos la idea y la medida.",
+  "categoria": "Con luz",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/5411eb8e72.webp",
+    "w": 700,
+    "h": 534,
+    "cubre": 1
+   },
+   {
+    "src": "img/db79124ff1.webp",
+    "w": 630,
+    "h": 656,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "medallon-con-luz",
+  "nombre": "Medallón con luz",
+  "detalle": "Redondo, para el frente o el interior",
+  "descripcion": "Mandanos el logo y qué diámetro necesitás.",
+  "categoria": "Con luz",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/0e9b78ad30.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/6e650b2cd9.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/fc456c85d2.webp",
+    "w": 700,
+    "h": 315,
+    "cubre": 1
+   },
+   {
+    "src": "img/753dcb4215.webp",
+    "w": 700,
+    "h": 394,
+    "cubre": 1
+   },
+   {
+    "src": "img/dc1008e16c.webp",
+    "w": 700,
+    "h": 587,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "corporeo-con-luz-rgb",
+  "nombre": "Corpóreo con luz RGB",
+  "detalle": "Las letras cambian de color",
+  "descripcion": "Letras o logo con iluminación RGB. Mandanos el nombre y la medida.",
+  "categoria": "Con luz",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/875c6ea2c1.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/a00cfa85df.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cartel-luminoso",
+  "nombre": "Cartel luminoso",
+  "detalle": "Letrero con luz para el frente",
+  "descripcion": "Mandanos una foto del frente y qué tiene que decir.",
+  "categoria": "Con luz",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/bd24c84a20.webp",
+    "w": 580,
+    "h": 364,
+    "cubre": 1
+   },
+   {
+    "src": "img/16aa04be10.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cartel-de-acrilico-con-luz",
+  "nombre": "Cartel de acrílico con luz",
+  "detalle": "Caja de luz con tu marca",
+  "descripcion": "Para colgar, para el mostrador o para el frente. Mandanos el logo y la medida.",
+  "categoria": "Con luz",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/9657d330d6.webp",
+    "w": 667,
+    "h": 500,
+    "cubre": 1
+   },
+   {
+    "src": "img/73e1a49d1b.webp",
+    "w": 700,
+    "h": 406,
+    "cubre": 1
+   },
+   {
+    "src": "img/c770c25a16.webp",
+    "w": 700,
+    "h": 411,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cartel-saliente",
+  "nombre": "Cartel saliente",
+  "detalle": "Lo ve el que viene caminando",
+  "descripcion": "Sale de la pared, redondo o rectangular. Mandanos el logo y la medida.",
+  "categoria": "Con luz",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/9471e22993.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/7680f23c1c.webp",
+    "w": 700,
+    "h": 618,
+    "cubre": 1
+   },
+   {
+    "src": "img/843735d8bb.webp",
+    "w": 700,
+    "h": 374,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "corporeo-de-polyfan",
+  "nombre": "Corpóreo de polyfan",
+  "detalle": "Letras o logo con volumen",
+  "descripcion": "Mandanos el nombre o el logo y la medida de la pared.",
+  "categoria": "Corpóreos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/cae102f008.webp",
+    "w": 700,
+    "h": 488,
+    "cubre": 1
+   },
+   {
+    "src": "img/0b156dbdaf.webp",
+    "w": 700,
+    "h": 393,
+    "cubre": 1
+   },
+   {
+    "src": "img/8d06e96046.webp",
+    "w": 700,
+    "h": 393,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "corporeo-de-polyfan-y-pvc",
+  "nombre": "Corpóreo de polyfan y PVC",
+  "detalle": "Letras o logo con volumen",
+  "descripcion": "Mandanos el nombre o el logo y la medida de la pared.",
+  "categoria": "Corpóreos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/8f83fb0771.webp",
+    "w": 700,
+    "h": 502,
+    "cubre": 1
+   },
+   {
+    "src": "img/8bdd0c2cad.webp",
+    "w": 700,
+    "h": 393,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "corporeo-de-polyfan-y-metalex",
+  "nombre": "Corpóreo de polyfan y metalex",
+  "detalle": "Con frente metalizado",
+  "descripcion": "Letras o logo con frente metalex. Mandanos el nombre y la medida de la pared.",
+  "categoria": "Corpóreos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/7b01cca64b.webp",
+    "w": 700,
+    "h": 315,
+    "cubre": 1
+   },
+   {
+    "src": "img/4d015fdd30.webp",
+    "w": 700,
+    "h": 394,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "corporeo-de-mdf",
+  "nombre": "Corpóreo de MDF",
+  "detalle": "Letras o logo para interior",
+  "descripcion": "Mandanos el nombre o el logo y la medida de la pared.",
+  "categoria": "Corpóreos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/6feefc05a8.webp",
+    "w": 700,
+    "h": 478,
+    "cubre": 1
+   },
+   {
+    "src": "img/a809e430f2.webp",
+    "w": 700,
+    "h": 837,
+    "cubre": 1
+   },
+   {
+    "src": "img/769f76bbb0.webp",
+    "w": 700,
+    "h": 393,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cartel-de-acero",
+  "nombre": "Cartel de acero",
+  "detalle": "Para la entrada o la recepción",
+  "descripcion": "Mandanos el nombre o el logo y la medida.",
+  "categoria": "Corpóreos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/c58dcf55e6.webp",
+    "w": 700,
+    "h": 443,
+    "cubre": 1
+   },
+   {
+    "src": "img/30b7495cdb.webp",
+    "w": 633,
+    "h": 545,
+    "cubre": 1
+   },
+   {
+    "src": "img/ff9c6b7840.webp",
+    "w": 700,
+    "h": 315,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cartel-de-chapa",
+  "nombre": "Cartel de chapa",
+  "detalle": "Para todo el ancho del local",
+  "descripcion": "Mandanos una foto del frente y el ancho del local.",
+  "categoria": "Frentes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/07a19086f8.webp",
+    "w": 700,
+    "h": 403,
+    "cubre": 1
+   },
+   {
+    "src": "img/8b2960801f.webp",
+    "w": 700,
+    "h": 512,
+    "cubre": 1
+   },
+   {
+    "src": "img/aca3ce66ef.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "frente-en-alucobond",
+  "nombre": "Frente en alucobond",
+  "detalle": "Cenefas y frentes completos",
+  "descripcion": "Mandanos una foto del frente y el ancho del local.",
+  "categoria": "Frentes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/04756a861e.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/cbb3f741ac.webp",
+    "w": 700,
+    "h": 394,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "marquesina",
+  "nombre": "Marquesina",
+  "detalle": "Marquesinas y cenefas",
+  "descripcion": "Mandanos una foto del frente y el ancho del local.",
+  "categoria": "Frentes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/0db94805df.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/80a7f5b5e9.webp",
+    "w": 691,
+    "h": 720,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cartel-de-lona",
+  "nombre": "Cartel de lona",
+  "detalle": "También cambiamos la lona",
+  "descripcion": "Cartel nuevo o cambio de lona, back y front. Mandanos una foto y la medida.",
+  "categoria": "Frentes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/094615977d.webp",
+    "w": 700,
+    "h": 315,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "totem-publicitario",
+  "nombre": "Tótem publicitario",
+  "detalle": "Para la vereda o la entrada",
+  "descripcion": "Mandanos el logo y la altura que necesitás.",
+  "categoria": "Frentes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/8bd86bc03f.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cartel-de-pvc",
+  "nombre": "Cartel de PVC",
+  "detalle": "Con vinilo impreso montado",
+  "descripcion": "Para precios, menús o promociones. Mandanos el diseño o contanos qué tiene que decir.",
+  "categoria": "Frentes",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2d4be2ce98.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "ploteo-comercial",
+  "nombre": "Ploteo comercial",
+  "detalle": "Vidrieras, paredes y mostradores",
+  "descripcion": "Vinilo impreso, microperforado, esmerilado, troquelado, traslúcido, de corte, polarizado, espejado y antivandálico.",
+  "categoria": "Ploteo y más",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/71745699b3.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/2ef6d17a06.webp",
+    "w": 550,
+    "h": 980,
+    "cubre": 1
+   },
+   {
+    "src": "img/b1d3035597.webp",
+    "w": 626,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "ploteo-vehicular",
+  "nombre": "Ploteo vehicular",
+  "detalle": "Autos, utilitarios y tráileres",
+  "descripcion": "Decinos qué vehículo es y qué tiene que decir.",
+  "categoria": "Ploteo y más",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d09630a8df.webp",
+    "w": 700,
+    "h": 393,
+    "cubre": 1
+   },
+   {
+    "src": "img/5605ede44d.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "senaletica",
+  "nombre": "Señalética",
+  "detalle": "Probadores, baños, consultorios",
+  "descripcion": "Decinos qué carteles necesitás y cuántos.",
+  "categoria": "Ploteo y más",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d9266a1981.webp",
+    "w": 696,
+    "h": 503,
+    "cubre": 1
+   },
+   {
+    "src": "img/2d0c1a79c2.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/f28c7549c9.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "jardin-vertical",
+  "nombre": "Jardín vertical",
+  "detalle": "Con tu logo o solo",
+  "descripcion": "Mandanos la medida de la pared.",
+  "categoria": "Ploteo y más",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/0ff489442b.webp",
+    "w": 700,
+    "h": 355,
+    "cubre": 1
+   },
+   {
+    "src": "img/23e575a359.webp",
+    "w": 700,
+    "h": 394,
+    "cubre": 1
+   },
+   {
+    "src": "img/1f264040c3.webp",
+    "w": 700,
+    "h": 315,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "stand-para-exposiciones",
+  "nombre": "Stand para exposiciones",
+  "detalle": "Armado y ploteo",
+  "descripcion": "Decinos en qué exposición es y la medida del stand.",
+  "categoria": "Ploteo y más",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/60ab0f42c9.webp",
+    "w": 673,
+    "h": 505,
+    "cubre": 1
+   }
+  ]
+ }
+]

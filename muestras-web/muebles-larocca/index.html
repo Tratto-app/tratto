@@ -96,7 +96,7 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(-
 .mosaico-fotos div:first-child img:first-child,.mosaico-fotos div:last-child img:last-child{aspect-ratio:4/5}
 /* Cama: la cama de pino armada tabla por tabla en 3D; se tira del carrito y sale la otra (cama.js). La pared de la escena es el color de la portada */
 .barra,.cama{--bg:var(--pared);--ink:var(--sobre);--muted:var(--sobre-2);--acc-text:var(--sobre-2);--acc:var(--pino);--acc-ink:var(--dark);--line:transparent}
-.barra{background:var(--pared);-webkit-backdrop-filter:none;backdrop-filter:none}
+.barra{background:color-mix(in srgb,var(--pared) 99.4%,transparent);-webkit-backdrop-filter:none;backdrop-filter:none}
 .cama{position:relative;isolation:isolate;overflow:hidden;padding:8px 0 28px;background:var(--pared);color:var(--sobre)}
 .pie{background:var(--pared);--ink:var(--sobre);--muted:var(--sobre-2)}
 .escena{position:absolute;inset:0;z-index:-1}

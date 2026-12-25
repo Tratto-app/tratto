@@ -117,6 +117,7 @@ un proyecto de Vercel con raíz `muestras-web/<proyecto>` y se publica en
 | seis-de-abril-pvc | 6 de Abril (Pablo Podestá, envases de PVC con la marca del cliente) | https://seis-de-abril-pvc.vercel.app |
 | piletas-la-mejor | Piletas La Mejor (Ciudadela Sur, piletas de lona: marcás tu patio y ves cuál entra; confirmar con ellos el largo de la LM-1, los litros de la LM-4X2A y los de la redonda, que en su catálogo no coinciden) | https://piletas-la-mejor.vercel.app |
 | muebles-larocca | Muebles Larocca (Monte Castro, muebles de pino y colchones: tirás del carrito y sale la otra cama; confirmar con ellos los precios de los colchones, que en sus dos páginas no coinciden, cuántos modelos de almohadas tienen y que las fotos de colchones son de referencia) | https://muebles-larocca.vercel.app |
+| stranger-prints | Stranger Prints Cartelería (carteles y letras corpóreas, CABA y GBA: escribís el nombre de tu local y lo ves prendido en la pared, en corpóreo, neón o medallón; en su página no figura dirección y su logo no se usó porque imita el de una serie) | https://stranger-prints.vercel.app |
 
 Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cinta
 "Página de muestra" con vencimiento el 16/12/2026 y `noindex` para que Google no

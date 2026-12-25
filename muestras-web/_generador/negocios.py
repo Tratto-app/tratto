@@ -48,7 +48,12 @@ metros, lt litros, p parantes, c los del medio del lado corto, d si es de doble 
 «piso» el color de la página en números, «wa» con {patio} {modelo} {medidas}, «quieta» y «tarjeta»). Y cama (camas de pino armadas tabla por tabla en
 3D, con cama.js: se tira del carrito y sale la otra, y al cambiar de modelo las tablas se reacomodan; tampoco lleva «hero», lleva «escena»: «modelos» con k ('carrito',
 'superpuestas' o 'nido'), n, c (nombre corto), t (el título), p (el precio escrito), f y alt, «piso», «mas» y «colchon» lo que dice y lo que suma al mensaje la llave de
-los colchones, «wa» con {modelo} {precio} {colchon}, «quieta» y «tarjeta»; el tema lleva «pared», «sobre», «sobre_2» y «pino»; «icono» puede ser un .svg de recursos/). Las fotos de pliegues, respaldo, armar y hamaca se
+los colchones, «wa» con {modelo} {precio} {colchon}, «quieta» y «tarjeta»; el tema lleva «pared», «sobre», «sobre_2» y «pino»; «icono» puede ser un .svg de recursos/). Y cartel (el título es un cartel
+prendido en una pared de ladrillo, con cartel.js: se escribe un nombre y se elige corpóreo, neón o medallón, la letra, la luz y de noche o de día;
+tampoco lleva «hero», lleva «escena»: «renglones» del título, «dice», «cortes» (cómo se puede partir), «corto» lo que dice el cartel del final si no
+escribieron nada, «abre» [tipo, luz], «final» [tipo, luz, letra], «tipos» con k, n, p, i (cuánto alumbra), h (de qué a qué distancia de la pared, en
+alturas de letra) y f sus tres letras, «luces» con n, p, c, w y s, «wa» con {texto} {tipo} {luz}, «quieta» y «tarjeta»; el tema lleva además «luz» y
+«dia», y con «cierre.cartel» el mismo cartel se prende en el cierre). Las fotos de pliegues, respaldo, armar y hamaca se
 preparan con recortar.py. Otras llaves: «camino» (los pasos sobre una ruta),
 «cierre.arriba» (la foto del final se ve entera abajo del texto; el valor es su object-position en el celular; con «sin_velo», sin oscurecerla),
 «postales» (una tira oscura de fotos que se corre: título, texto y fotos [foto, frase, alt]), «pasos_sol» (los pasos van de la noche al día), «de_a_uno» (un producto por renglón
@@ -279,7 +284,7 @@ def tema_de(n):
 
 def css_vars(t):
     claves = ['bg', 'bg2', 'ink', 'muted', 'line', 'card', 'acc', 'acc_ink', 'acc_text', 'acc_soft', 'dark', 'dark_ink',
-              'fd', 'ft', 'fdw', 'fds', 'fdc', 'fdt', 'rfoto', 'rbtn'] + [k for k in ('toldo', 'madera', 'fm', 'cielo', 'cielo2', 'pasto', 'senal', 'pared', 'sobre', 'sobre_2', 'pino') if k in t]
+              'fd', 'ft', 'fdw', 'fds', 'fdc', 'fdt', 'rfoto', 'rbtn'] + [k for k in ('toldo', 'madera', 'fm', 'cielo', 'cielo2', 'pasto', 'senal', 'pared', 'sobre', 'sobre_2', 'pino', 'luz', 'dia') if k in t]
     extra = {'fdl': t.get('fdl', '1.02'), 'fde': t.get('fde', 'normal'), 'fvs': t.get('fvs', 'normal'), 'esc': t.get('esc', '1'),
              'acc-osc': t.get('acc_osc', t['acc']), 'acc-osc-ink': t.get('acc_osc_ink', t['acc_ink'])}  # el botón sobre fondo oscuro
     return ';'.join([*(f"--{k.replace('_', '-')}:{t[k]}" for k in claves), *(f'--{k}:{v}' for k, v in extra.items())])

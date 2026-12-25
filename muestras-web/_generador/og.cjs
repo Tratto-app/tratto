@@ -139,6 +139,15 @@ h1{font:${t.fdw} 86px/1.01 ${t.fd};letter-spacing:${t.fdt};margin:auto 0 20px}p{
 .b{background:${t.pino};color:${t.dark};font-weight:700;font-size:27px;padding:18px 32px;border-radius:${t.rbtn}}</style></head><body>
 <img class="f" src="file://${path.join(__dirname, n.escena.tarjeta)}"><div class="x"><img src="file://${path.join(__dirname, n.logo.f)}"><h1>${esc(m.t).replace(/ /, '<br>').replace(/ (?=\S+$)/, '<br>')}</h1><p>${esc(n.rubro)}</p><div class="b">${esc(n.boton2 || n.boton)}</div></div></body></html>`;
 }
+// «cartel»: el cartel prendido, ya dibujado, y abajo el campo para escribir el nombre
+function htmlOGCartel(n, t) {
+  return `<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?${t.fuentes}&display=block"><style>
+*{box-sizing:border-box;margin:0}body{width:1200px;height:630px;overflow:hidden;position:relative;background:${t.pared};font-family:${t.ft};color:${t.sobre}}
+.f{position:absolute;inset:0;width:1200px;height:630px;object-fit:cover}.x{position:absolute;left:60px;right:60px;bottom:58px;display:flex;align-items:flex-end;justify-content:space-between}
+b{display:block;font:${t.fdw} 46px/1 ${t.fd};letter-spacing:-.02em}p{font-size:27px;line-height:1.2;margin-top:12px;font-weight:500;color:${t.sobre_2}}
+.c{width:520px;height:92px;border-radius:18px;background:#fff;color:${t.ink};font-weight:600;font-size:29px;display:flex;align-items:center;padding:0 14px 0 26px;box-shadow:0 20px 44px -18px rgba(4,8,28,.9)}.c i{width:3px;height:40px;background:${t.acc};margin-left:6px}.c em{margin-left:auto;font:700 32px/1 'League Spartan',${t.fd};background:#e8ecf8;border-radius:12px;padding:20px 17px 14px}</style></head><body>
+<img class="f" src="file://${path.join(__dirname, n.escena.tarjeta)}"><div class="x"><div><b>${esc(n.marca || n.nombre)}</b><p>${esc(n.lugar)}</p></div><div class="c">Escribí el nombre de tu local<i></i><em>Aa</em></div></div></body></html>`;
+}
 // «amanecer»: la escena al amanecer, ya dibujada, con el título sobre el cielo oscuro de la izquierda
 function htmlOGAmanecer(n, t) {
   return `<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?${t.fuentes}&display=block"><style>
@@ -161,6 +170,7 @@ function htmlOGNegocio(n, t) {
   if (n.heroe === 'patio') return htmlOGPatio(n, t);
   if (n.heroe === 'tumarca') return htmlOGTumarca(n, t);
   if (n.heroe === 'cama') return htmlOGCama(n, t);
+  if (n.heroe === 'cartel') return htmlOGCartel(n, t);
   const entera = ['corredizo', 'elegir', 'respaldo'].includes(n.heroe); // un mueble recortado: se ve completo
   const fondo = n.heroe === 'elegir' ? n.variantes[0].fondo : n.heroe === 'respaldo' ? n.variantes[0].pared : t.bg2;
   const mascaras = [...html.match(/<section class="hero [\s\S]*?<\/section>/)[0].matchAll(/url\((img\/[^)]+)\)/g)].map((m) => `data:image/webp;base64,${fs.readFileSync(path.join(base, m[1])).toString('base64')}`);  // las máscaras no cargan desde file://
