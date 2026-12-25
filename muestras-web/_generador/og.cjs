@@ -94,6 +94,17 @@ h1{font:${t.fdw} 62px/1.02 ${t.fd};letter-spacing:${t.fdt};margin:auto 0 18px;te
 <div class="x">${logo ? `<img src="${url(logo)}">` : `<b style="font-size:34px">${esc(n.nombre)}</b>`}<h1>${esc(n.titular)}</h1><p>${esc(n.rubro)}</p><div class="b">${esc(n.boton)} por WhatsApp</div></div></body></html>`;
 }
 
+// «alfombra»: la escena ya dibujada (el piso es el fondo de la página) y el título a la izquierda, subrayado como en la portada
+function htmlOGAlfombra(n, t) {
+  const k = n.escena.colores[n.escena.abre[0]];
+  return `<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?${t.fuentes}&display=block"><style>
+*{box-sizing:border-box;margin:0}body{width:1200px;height:630px;overflow:hidden;position:relative;background:${t.bg};font-family:${t.ft};color:${t.ink}}
+.f{position:absolute;inset:0;width:1200px;height:630px}
+.x{position:absolute;left:60px;top:52px;bottom:54px;width:620px;display:flex;flex-direction:column;align-items:flex-start}.x>b{font:${t.fdw} 40px/1 ${t.fd};letter-spacing:-.02em}
+h1{font:${t.fdw} 86px/1.03 ${t.fd};letter-spacing:${t.fdt};margin:auto 0 18px;white-space:nowrap}h1 em{font-style:normal;color:${k.css['--acc-text']};text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.12em;text-decoration-color:color-mix(in srgb,currentColor 34%,transparent)}p{font-size:27px;line-height:1.36;margin-bottom:auto;max-width:400px;font-weight:500;color:${t.muted}}
+.b{background:${k.css['--acc']};color:${k.css['--acc-ink']};font-weight:700;font-size:26px;padding:18px 32px;border-radius:${t.rbtn}}</style></head><body>
+<img class="f" src="file://${path.join(__dirname, n.escena.tarjeta)}"><div class="x"><b>${esc(n.nombre)}</b><h1>Alfombra <em>${esc(k.n)}</em><br>de <em>${n.escena.abre[1]} metros</em></h1><p>${esc(n.rubro)}</p><div class="b">${esc(n.boton)}</div></div></body></html>`;
+}
 // «amanecer»: la escena al amanecer, ya dibujada, con el título sobre el cielo oscuro de la izquierda
 function htmlOGAmanecer(n, t) {
   return `<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?${t.fuentes}&display=block"><style>
@@ -112,6 +123,7 @@ function htmlOGNegocio(n, t) {
   const cual = n.heroe === 'trio' || n.heroe === 'cuelga' ? 1 : 0;
   if (n.heroe === 'entrar') return htmlOGEntrar(n, t, base, html);
   if (n.heroe === 'amanecer') return htmlOGAmanecer(n, t);
+  if (n.heroe === 'alfombra') return htmlOGAlfombra(n, t);
   const entera = ['corredizo', 'elegir', 'respaldo'].includes(n.heroe); // un mueble recortado: se ve completo
   const fondo = n.heroe === 'elegir' ? n.variantes[0].fondo : n.heroe === 'respaldo' ? n.variantes[0].pared : t.bg2;
   const mascaras = [...html.match(/<section class="hero [\s\S]*?<\/section>/)[0].matchAll(/url\((img\/[^)]+)\)/g)].map((m) => `data:image/webp;base64,${fs.readFileSync(path.join(base, m[1])).toString('base64')}`);  // las máscaras no cargan desde file://

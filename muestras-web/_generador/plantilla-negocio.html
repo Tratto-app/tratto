@@ -558,7 +558,8 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(-
 {% elif n.heroe == 'alfombra' %}
 /* Alfombra: un rollo que se desenrolla hasta los metros que pide el cliente (alfombra.js); el piso de la escena es el fondo de la página */
 :root{ {% for k, v in n.escena.colores[n.escena.abre[0]].css.items() %}{{ k }}:{{ v }};{% endfor %} }
-.tono,.largo input,.lista-pasos.tendida,.cierre.de-alfombra{--tela:url({{ n.escena.tela }}) 0 0/132px}
+.lista-pasos.tendida,.cierre.de-alfombra{--tela:url({{ n.escena.tela }}) 0 0/132px}
+.tono,.largo input{--tela:url({{ n.escena.tela }}) 0 0/64px}
 .alfombra{position:relative;isolation:isolate;overflow:hidden;padding:18px 0 32px}
 .escena{position:absolute;inset:0;z-index:-1;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
 .tirando .escena{cursor:grabbing}
@@ -600,6 +601,7 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(-
 .tono:focus-visible,.ancho:focus-visible,.largo button:focus-visible,.largo input:focus-visible{outline:3px solid var(--acc-text);outline-offset:4px}
 .largo input:focus-visible{border-radius:8px;outline-offset:0}
 @media (min-width:600px) and (max-width:899px){.alfombra .acciones .btn-wa{flex:none}.anchos span{margin-right:8px}.hueco{height:min(44svh,460px)}}
+@media (max-width:349px){.alfombra .acciones .btn{padding-inline:9px;font-size:15px}}
 @media (max-height:760px) and (max-width:599px){.hueco{height:clamp(196px,31svh,240px)}.alfombra{padding-top:12px}.largo{margin:8px 0 6px}}
 @media (min-width:900px){
   .alfombra{padding:0}
@@ -810,7 +812,7 @@ html:not(.dia)::view-transition-old(root){z-index:1;animation:luz .6s ease-in re
 @media (min-width:900px){
   .lista-pasos.tendida{grid-template-columns:repeat({{ n.pasos|length }},minmax(0,1fr));gap:0 30px;padding:0;margin-top:14px}
   .lista-pasos.tendida::before{left:calc(50% - 50vw);right:0;top:0;bottom:auto;width:auto;height:112px;background:linear-gradient(180deg,rgba(255,255,255,.16) 0 5px,rgba(0,0,0,.2) 5px 6px,transparent 7px calc(100% - 7px),rgba(0,0,0,.2) calc(100% - 6px) calc(100% - 5px),rgba(255,255,255,.16) 0),var(--tela),var(--alf);box-shadow:0 18px 26px -18px rgba(50,28,18,.55)}
-  .lista-pasos.tendida::after{left:auto;right:-26px;top:-6px;bottom:auto;width:52px;height:124px;background:linear-gradient(90deg,rgba(0,0,0,.42),rgba(255,255,255,.2) 42%,rgba(0,0,0,.04) 60%,rgba(0,0,0,.5)),var(--tela),var(--alf);box-shadow:-14px 0 18px -4px rgba(20,8,4,.42),16px 12px 22px -8px rgba(50,28,18,.5)}
+  .lista-pasos.tendida::after{left:auto;right:min(0px,max(-26px,620px - 50vw));top:-6px;bottom:auto;width:52px;height:124px;background:linear-gradient(90deg,rgba(0,0,0,.42),rgba(255,255,255,.2) 42%,rgba(0,0,0,.04) 60%,rgba(0,0,0,.5)),var(--tela),var(--alf);box-shadow:-14px 0 18px -4px rgba(20,8,4,.42),16px 12px 22px -8px rgba(50,28,18,.5)}
   .lista-pasos.tendida li{padding:138px 0 0}
   .lista-pasos.tendida .titular{left:0;top:22px;width:auto;margin:0;font-size:74px}
 }
@@ -903,7 +905,7 @@ html:not(.dia)::view-transition-old(root){z-index:1;animation:luz .6s ease-in re
 .cierre.de-alfombra::before{top:0}
 .cierre.de-alfombra::after{bottom:0}
 .cierre.de-alfombra h2{font-size:calc(clamp(40px,9.4vw,84px)*var(--esc))}
-.cierre.de-alfombra p{opacity:1;font-weight:500}
+.cierre.de-alfombra p{opacity:1;font-weight:500;text-wrap:balance}
 .cierre.de-alfombra .btn-wa{background:var(--alf-ink);color:var(--alf-inv)}
 @media (min-width:900px){.cierre.de-alfombra{padding:150px 0 158px}}
 {% endif %}

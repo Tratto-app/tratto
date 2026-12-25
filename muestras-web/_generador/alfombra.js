@@ -58,16 +58,16 @@ var FS = ['precision highp float;',
 '  float l=max(dot(n,S),0.)/S.y;float sa=ramas(A)*rollo(A);float fz=pow(1.+dot(n,d),3.);vec3 q=k*luz(l*sa,tapa(A)*(.94+.06*n.y))*(1.+fz*.45);q*=1.-.34*smoothstep(.0045+fp*.4,.0,abs(bo));c=mix(c,q,cob);}',
 // ---- rollo
 ' vec2 o=vec2(O.x-M.x,O.y/ky-M.z),v=vec2(d.x,d.y/ky);float a=dot(v,v),b=dot(o,v),di=b*b-a*(dot(o,o)-M.z*M.z);float mn=length(o-v*(b/a)),pw=fx*1.1;',
-' if(mn<M.z+pw){float h=sqrt(max(di,0.)),t1=(-b-h)/a,z1=O.z+t1*d.z;float la=-sign(d.z);float dentro=M.y*.5-abs(z1);',
-'  if(dentro>0.){vec2 q=o+v*t1;vec3 n=normalize(vec3(q.x,q.y/ky,0.));vec3 p=O+d*t1;float fi=atan(q.x,-q.y);fi+=fi<0.?2.*PI:0.;float bo=co_-dentro,inc;vec3 k=alfo(vec2(M.x+fi*M.z,z1),bo,inc);n=normalize(n+vec3(0.,0.,inc*.45));',
+' if(mn<M.z+pw){float h=sqrt(max(di,0.)),t1=(-b-h)/a,z1=O.z+t1*d.z;float la=-sign(d.z);float dentro=M.y*.5-abs(z1),lejos=step(z1*la,0.);',
+'  if(dentro>-fx*lejos){vec2 q=o+v*t1;vec3 n=normalize(vec3(q.x,q.y/ky,0.));vec3 p=O+d*t1;float fi=atan(q.x,-q.y);fi+=fi<0.?2.*PI:0.;float bo=co_-dentro,inc;vec3 k=alfo(vec2(M.x+fi*M.z,z1),bo,inc);n=normalize(n+vec3(0.,0.,inc*.45));',
 '   float l=max(dot(n,S),0.)*1.12,cie=.5+.5*n.y;vec3 re=mix(B*.62,C*1.05,smoothstep(.15,-.35,n.x))*(1.-cie)*(.35+.65*smoothstep(-M.z,M.z*.2,q.y));float fz=pow(clamp(1.+dot(n,d),0.,1.),3.);',
-'   vec3 s=k*(vec3(.56,.52,.46)*l*ramas(p)+vec3(.46,.50,.56)*(.30+.70*cie)+re*.55)*(1.+fz*.55);s*=.45+.55*smoothstep(-M.z,-M.z*.55,q.y);c=mix(c,s,smoothstep(M.z+pw*.5,M.z-pw*.5,mn));}',
+'   vec3 s=k*(vec3(.56,.52,.46)*l*ramas(p)+vec3(.46,.50,.56)*(.30+.70*cie)+re*.55)*(1.+fz*.55);s*=.45+.55*smoothstep(-M.z,-M.z*.55,q.y);c=mix(c,s,smoothstep(M.z+pw*.5,M.z-pw*.5,mn)*mix(1.,smoothstep(-fx,fx,dentro),lejos));}',
 // punta del rollo: las vueltas de la alfombra
 '  else{float tc=(la*M.y*.5-O.z)/d.z;vec2 q=o+v*tc;float rr=length(q);if(rr<M.z+pw&&tc>0.){vec3 p=O+d*tc;float fi=atan(q.x,-q.y);fi+=fi<0.?2.*PI:0.;float m=(M.z-rr)/ca-fi/(2.*PI);float fm=fract(m),ho=smoothstep(cx,cx-.012,rr);',
 '    float pf=fx*1.6/ca,su=smoothstep(.0,.30+pf*.3,fm)*smoothstep(1.,.74-pf*.3,fm);su=mix(su,.62,smoothstep(.35,1.1,pf));float hl=.86+.22*sin(fi*rr*900.)*smoothstep(1.,.3,fx*900.);',
 '    vec3 n=normalize(vec3(q/max(rr,.001)*(fm<.5?.5:-.35)*(1.-ho),1.4)).xyz;n=vec3(n.x,n.y,n.z*la);float l=max(dot(n,S),0.)*1.1,cie=.5+.5*n.y;',
 '    vec3 s=C*(.16+1.10*su)*hl*(vec3(.56,.52,.46)*l*ramas(p)+vec3(.46,.50,.56)*(.62+.5*cie)*(.62+.38*smoothstep(-M.z,M.z*.4,q.y))+B*.26*smoothstep(M.z,-M.z,q.y));',
-'    vec3 hu=C*(.05+.20*smoothstep(.2,-1.,q.y/max(cx,.01))+.10*smoothstep(.75,1.,rr/cx));s=mix(s,hu,ho);c=mix(c,s,smoothstep(M.z+pw*.5,M.z-pw*.5,rr));}}}',
+'    vec3 hu=C*(.05+.20*smoothstep(.2,-1.,q.y/max(cx,.01))+.10*smoothstep(.75,1.,rr/cx));s=mix(s,hu,ho);c=mix(c,s,tc<-b/a?1.:smoothstep(M.z+pw*.5,M.z-pw*.5,rr));}}}',
 ' c=pow(clamp(c,0.,1.),vec3(1./2.2));c+=(az(px+fract(t))-.5)*.008;gl_FragColor=vec4(c,1.);}'].join('\n');
 function compila(tipo, txt) { var x = g.createShader(tipo); g.shaderSource(x, txt); g.compileShader(x); if (!g.getShaderParameter(x, g.COMPILE_STATUS)) throw new Error(g.getShaderInfoLog(x)); return x; }
 var pr = g.createProgram(), U = {};
@@ -118,7 +118,7 @@ function dibuja() {
   var c = encuadra(l, w), k = c.O[1]; cam = c;
   g.uniform3f(U.Q, centro[0] * dpr, centro[1] * dpr, foco * dpr); g.uniform3fv(U.O, c.O); g.uniform3fv(U.X, dir.X); g.uniform3fv(U.Y, dir.Y); g.uniform3fv(U.Z, dir.Z); g.uniform3fv(U.C, tinta); g.uniform3fv(U.B, piso0);
   g.uniform4f(U.M, l, w, c.r, l <= 6.6 ? 1 : l <= 11 ? 2 : 5); g.uniform2f(U.V, k * (compu ? .080 : .10), .66); g.uniform1f(U.t, quieto ? 1 : seg); g.uniform1f(U.cx, .075); g.uniform1f(U.hf, Math.min(1, Math.max(0, foco * dpr / Math.hypot(c.O[0] - l / 2, c.O[1], c.O[2]) / 420 - .35))); g.drawArrays(g.TRIANGLES, 0, 3);
-  var t = ve(c.O, [l, 2 * c.r, 0]); tirar.style.transform = 'translate(' + Math.min(t[0], W - 92) + 'px,' + (t[1] - 14) + 'px)';
+  var t = ve(c.O, [l, 2 * c.r, 0]), u = ve(c.O, [l, 2 * c.r, -w / 2]); tirar.style.transform = 'translate(' + Math.min(t[0], W - 92) + 'px,' + (Math.min(t[1], u[1]) - 6) + 'px)';
 }
 // ---------- Movimiento ----------
 var ultimo = 0, antes = 0, corre = 0, seVe = true, listo = false, guarda = false, tiro = null;

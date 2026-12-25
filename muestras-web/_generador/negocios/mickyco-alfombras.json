@@ -1,0 +1,710 @@
+{
+ "slug": "mickyco-alfombras",
+ "nombre": "Micky & Co",
+ "marca": "Micky & Co",
+ "rubro": "Alfombras a medida, carpetas y felpudos",
+ "zona": "Provincia de Buenos Aires",
+ "wa": "5491140627941",
+ "fuente": "https://mickyco1.wixsite.com/beck",
+ "leido": "2026-12-25",
+ "tema": "alfombra",
+ "titulo": "Micky & Co · Alfombras a medida, carpetas y felpudos",
+ "descripcion": "Empresa familiar desde 1970: caminos para eventos, alfombras redondas, carpetas, costados de cama y felpudos. Por mayor y por menor.",
+ "heroe": "alfombra",
+ "hero_alt": "Alfombra roja desenrollada hasta los seis metros, con los números de los metros marcados en el piso",
+ "lugar": "Empresa familiar desde 1970",
+ "lugar_ico": "fabrica",
+ "titular": "Alfombras a tu medida",
+ "bajada": "Decinos el color, el largo y el ancho. La cortamos, la terminamos y queda lista para poner.",
+ "boton": "Pedir precio",
+ "boton2": "Ver productos",
+ "escena": {
+  "tejido": "recursos/alfombra-tejido.webp",
+  "ramas": "recursos/alfombra-ramas.webp",
+  "tela": "recursos/alfombra-tela.webp",
+  "tela90": "recursos/alfombra-tela90.webp",
+  "fondo": [
+   246,
+   241,
+   234
+  ],
+  "colores": [
+   {
+    "n": "roja",
+    "t": "Rojo",
+    "c": [
+     200,
+     24,
+     26
+    ],
+    "css": {
+     "--acc": "#C4161C",
+     "--acc-ink": "#FFFFFF",
+     "--acc-text": "#B01218",
+     "--acc-soft": "#F7DAD2",
+     "--alf": "#C4161C",
+     "--alf-ink": "#FFF7F0",
+     "--alf-inv": "#B01218"
+    }
+   },
+   {
+    "n": "violeta",
+    "t": "Violeta",
+    "c": [
+     84,
+     38,
+     168
+    ],
+    "css": {
+     "--acc": "#54289E",
+     "--acc-ink": "#FFFFFF",
+     "--acc-text": "#54289E",
+     "--acc-soft": "#E6DBF3",
+     "--alf": "#54289E",
+     "--alf-ink": "#FFF7F0",
+     "--alf-inv": "#54289E"
+    }
+   },
+   {
+    "n": "azul",
+    "t": "Azul",
+    "c": [
+     22,
+     44,
+     118
+    ],
+    "css": {
+     "--acc": "#1B3580",
+     "--acc-ink": "#FFFFFF",
+     "--acc-text": "#1B3580",
+     "--acc-soft": "#D8E0F2",
+     "--alf": "#1B3580",
+     "--alf-ink": "#FFF7F0",
+     "--alf-inv": "#1B3580"
+    }
+   },
+   {
+    "n": "verde",
+    "t": "Verde",
+    "c": [
+     22,
+     96,
+     52
+    ],
+    "css": {
+     "--acc": "#165C34",
+     "--acc-ink": "#FFFFFF",
+     "--acc-text": "#165C34",
+     "--acc-soft": "#D6E8D9",
+     "--alf": "#165C34",
+     "--alf-ink": "#FFF7F0",
+     "--alf-inv": "#165C34"
+    }
+   },
+   {
+    "n": "beige",
+    "t": "Beige",
+    "c": [
+     202,
+     186,
+     160
+    ],
+    "css": {
+     "--acc": "#D2C1A3",
+     "--acc-ink": "#1F1714",
+     "--acc-text": "#76592C",
+     "--acc-soft": "#EFE3CD",
+     "--alf": "#D2C1A3",
+     "--alf-ink": "#1F1714",
+     "--alf-inv": "#F6F1EA"
+    }
+   },
+   {
+    "n": "gris",
+    "t": "Gris",
+    "c": [
+     118,
+     124,
+     132
+    ],
+    "css": {
+     "--acc": "#5C636C",
+     "--acc-ink": "#FFFFFF",
+     "--acc-text": "#4C535C",
+     "--acc-soft": "#DFE2E5",
+     "--alf": "#5C636C",
+     "--alf-ink": "#FFF7F0",
+     "--alf-inv": "#4C535C"
+    }
+   },
+   {
+    "n": "negra",
+    "t": "Negro",
+    "c": [
+     30,
+     32,
+     38
+    ],
+    "css": {
+     "--acc": "#1F1F24",
+     "--acc-ink": "#FFFFFF",
+     "--acc-text": "#1F1F24",
+     "--acc-soft": "#E2DED8",
+     "--alf": "#1F1F24",
+     "--alf-ink": "#FFF7F0",
+     "--alf-inv": "#1F1F24"
+    }
+   }
+  ],
+  "anchos": [
+   1,
+   1.5,
+   2
+  ],
+  "abre": [
+   0,
+   6,
+   1
+  ],
+  "tope": 20,
+  "wa": "Hola Micky & Co! Vi la página y quiero precio de una alfombra {color} de {largo} de largo por {ancho} de ancho.",
+  "quieta": [
+   {
+    "f": "recursos/mk-portada-c.webp",
+    "w": 860,
+    "h": 1676
+   },
+   {
+    "f": "recursos/mk-portada-g.webp",
+    "w": 1600,
+    "h": 757
+   }
+  ],
+  "sin": [
+   "recursos/mk-portada6-c.webp",
+   "recursos/mk-portada6-g.webp"
+  ],
+  "tarjeta": "recursos/mk-tarjeta.webp"
+ },
+ "wa_texto": "Hola Micky & Co! Vi la página y quiero hacer una consulta.",
+ "modo": "consulta",
+ "medida": 1,
+ "opcion": "Color",
+ "unidad": [
+  "producto",
+  "productos"
+ ],
+ "pide": "¿Qué medida necesitás?",
+ "ejemplo": "Ej.: 6 m x 1,50 m",
+ "orden": [
+  "datos",
+  "cats",
+  "productos",
+  "banda0",
+  "pasos",
+  "banda1",
+  "nosotros",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu_textos": {
+  "productos": "Productos",
+  "pasos": "Cómo se pide",
+  "preguntas": "Preguntas",
+  "donde": "Contacto"
+ },
+ "datos": [
+  [
+   "fabrica",
+   "Desde 1970",
+   "Una empresa familiar"
+  ],
+  [
+   "regla",
+   "A tu medida",
+   "Cortada y terminada"
+  ],
+  [
+   "etiqueta",
+   "Por mayor y por menor",
+   "Para tu casa o tu negocio"
+  ],
+  [
+   "check",
+   "Fabricación responsable",
+   "Hecha de manera ética"
+  ]
+ ],
+ "cats_titulo": "¿Qué estás buscando?",
+ "cats": [
+  [
+   "A medida",
+   {
+    "f": "recursos/mk-camino.webp",
+    "pos": "80% 50%"
+   }
+  ],
+  [
+   "Living y dormitorio",
+   "recursos/mk-cama.webp"
+  ],
+  [
+   "Felpudos",
+   "recursos/mk-f-paris.webp"
+  ],
+  [
+   "Para la casa",
+   {
+    "f": "recursos/mk-pava.webp",
+    "r": [
+     2,
+     4,
+     66,
+     100
+    ]
+   }
+  ]
+ ],
+ "productos_titulo": "Todo lo que hacemos",
+ "productos_texto": "Elegí lo que te gusta, ponele la medida o el color y mandanos la lista por WhatsApp.",
+ "cols": 4,
+ "ar": "4/3",
+ "px": 900,
+ "calidad": 78,
+ "bandas": [
+  {
+   "f": "recursos/mk-banda.webp",
+   "alt": "Alfombra roja con una tira de luces LED encendida a cada lado",
+   "titulo": "La alfombra roja de tu evento",
+   "texto": "Para casamientos, pasarelas, exposiciones y todo tipo de eventos. Va en un solo paño y se instala sobre cualquier superficie.",
+   "lista": [
+    "De 1 a 2 m de ancho, al largo que necesites",
+    "Con o sin terminación en los bordes",
+    "Con cintas para que quede firme",
+    "También con luces LED a control remoto"
+   ],
+   "boton": "Consultar por mi evento",
+   "wa_texto": "Hola Micky & Co! Vi la página y quiero una alfombra para un evento."
+  },
+  {
+   "f": "recursos/mk-pila.webp",
+   "alt": "Dos pilas altas de felpudos de todos los colores",
+   "clara": 1,
+   "der": 1,
+   "titulo": "¿Tenés un negocio?",
+   "texto": "Vendemos por mayor y por menor. Armá tu pedido con felpudos, posapavas, gorros, bolsas y fundas.",
+   "lista": [
+    "Felpudos en 35 x 55 y en 40 x 60",
+    "Dibujos y colores surtidos",
+    "Fabricación responsable"
+   ],
+   "boton": "Pedir la lista por mayor",
+   "wa_texto": "Hola Micky & Co! Vi la página y tengo un negocio y quiero los precios por mayor."
+  }
+ ],
+ "pasos_titulo": "Así de fácil",
+ "pasos_alfombra": 1,
+ "pasos": [
+  [
+   "Medí",
+   "El largo y el ancho del lugar. Si es para un evento, contanos el recorrido."
+  ],
+  [
+   "Elegí",
+   "El tejido, el color y si la querés con el borde terminado."
+  ],
+  [
+   "Mandanos la lista",
+   "Por WhatsApp, desde esta página. Te pasamos el precio."
+  ],
+  [
+   "Desenrollá",
+   "Viene cortada a tu medida y con cintas doble faz para fijarla."
+  ]
+ ],
+ "nosotros": {
+  "f": "recursos/mk-metro.webp",
+  "alt": "Muestras de alfombra bouclé de varios colores abiertas en abanico",
+  "titulo": "Si se puede hacer con alfombra, lo hacemos",
+  "texto": [
+   "Somos una empresa familiar dedicada a la decoración. Desde 1970 cortamos, terminamos y armamos alfombras.",
+   "Hacemos caminos para eventos, carpetas para el living, costados de cama, felpudos y hasta posapavas."
+  ],
+  "cifras": [
+   [
+    "1970",
+    "el año en que empezamos"
+   ],
+   [
+    "4 m",
+    "de ancho en un solo paño"
+   ]
+  ]
+ },
+ "preguntas": [
+  [
+   "¿Hacen la alfombra a la medida que necesito?",
+   "Sí. Los caminos se hacen de 1 a 2 m de ancho y al largo que pidas, y también podemos hacer la carpeta que necesites."
+  ],
+  [
+   "¿Cómo se calcula el precio de un camino?",
+   "Por metro cuadrado. El corte y la terminación se presupuestan aparte. Mandanos las medidas y te damos el total."
+  ],
+  [
+   "¿Cómo se fijan al piso?",
+   "Con cintas doble faz. Se instalan sobre cualquier superficie."
+  ],
+  [
+   "¿Se pueden lavar?",
+   "Los felpudos y la carpeta de 2 x 2 son lavables. Los felpudos económicos van directo al lavarropas."
+  ],
+  [
+   "¿Venden por mayor?",
+   "Sí, por mayor y por menor. Contanos qué te interesa y cuántas unidades."
+  ],
+  [
+   "¿Tienen todos los colores en stock?",
+   "Va cambiando. Decinos qué color querés y te confirmamos si está."
+  ],
+  [
+   "¿Puedo devolver un producto?",
+   "Los felpudos económicos, los posapavas, los gorros y las bolsas no tienen devolución. Ante cualquier duda, preguntanos antes de comprar."
+  ]
+ ],
+ "donde": {
+  "titulo": "Hablemos",
+  "dir": "Estamos en la provincia de Buenos Aires.",
+  "f": "recursos/mk-salon.webp",
+  "alt": "Alfombra redonda sobre un piso de madera, frente a dos sillones antiguos",
+  "info": [
+   [
+    "wa",
+    "11 4062-7941",
+    "Por WhatsApp"
+   ],
+   [
+    "tel",
+    "0220 494-8471",
+    "Teléfono y fax"
+   ],
+   [
+    "mail",
+    "mickyco1@yahoo.com.ar",
+    "También por mail"
+   ]
+  ]
+ },
+ "redes": {
+  "ig": "mickycobeck",
+  "fb": "mickyco.decoracion"
+ },
+ "cierre": {
+  "alfombra": 1,
+  "titulo": "¿Cuántos metros necesitás?",
+  "texto": "Mandanos las medidas y el color. Te contestamos con el precio.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Alfombras a medida, carpetas, costados de cama y felpudos. Desde 1970, en la provincia de Buenos Aires.",
+ "productos": [
+  {
+   "n": "Camino de alfombra para eventos",
+   "c": "A medida",
+   "d": "De 1 a 2 m de ancho, en un solo paño",
+   "x": "Alfombra sintética liviana para pasarelas, eventos y casamientos. Va cortada al largo que pidas, terminada, y se fija con cinta doble faz sobre cualquier piso. El precio es por metro cuadrado; el corte y la terminación se presupuestan aparte.",
+   "f": [
+    "recursos/mk-camino.webp",
+    "recursos/mk-camino-2.webp",
+    "recursos/mk-camino-3.webp"
+   ]
+  },
+  {
+   "n": "Alfombra sintética por metro",
+   "c": "A medida",
+   "d": "Rollos de 2 y de 4 m de ancho",
+   "x": "La cortamos a la medida de tu ambiente. En las fotos ves algunos de los tejidos y colores: preguntanos cuáles hay hoy.",
+   "t": [
+    "2 m de ancho",
+    "4 m de ancho"
+   ],
+   "f": [
+    "recursos/mk-metro.webp",
+    "recursos/mk-metro-2.webp",
+    "recursos/mk-metro-3.webp"
+   ]
+  },
+  {
+   "n": "Felpudo París",
+   "c": "Felpudos",
+   "d": "Pelo cortado, 35 x 55 cm",
+   "x": "Felpudo de pelo cortado para alto tránsito, de 35 x 55 cm, terminado y lavable. El grabado es el que ves en la foto.",
+   "f": [
+    "recursos/mk-f-paris.webp"
+   ]
+  },
+  {
+   "n": "Alfombra redonda",
+   "c": "A medida",
+   "d": "De 1 a 2 m de diámetro, con terminación",
+   "x": "Alfombra sintética redonda con el borde terminado. Se hace en varias medidas y en varios colores.",
+   "f": [
+    "recursos/mk-redonda-3.webp",
+    "recursos/mk-redonda.webp",
+    "recursos/mk-redonda-2.webp"
+   ]
+  },
+  {
+   "n": "Posapava",
+   "c": "Para la casa",
+   "d": "Fabricación exclusiva, con grabados",
+   "x": "Protege la mesa del calor de la pava. Es de material sintético, con el borde terminado, y se hace con diferentes dibujos y colores. Venta por mayor y por menor. No tiene devolución.",
+   "f": [
+    "recursos/mk-pava.webp",
+    "recursos/mk-pava-2.webp",
+    "recursos/mk-pava-3.webp",
+    "recursos/mk-pava-4.webp"
+   ]
+  },
+  {
+   "n": "Alfombra roja con luces LED",
+   "c": "A medida",
+   "d": "Con control remoto, en un solo paño",
+   "x": "La alfombra roja de siempre, terminada y con cintas de LED en los dos bordes que se manejan con control remoto. Decinos el largo y el ancho y te pasamos el precio.",
+   "f": [
+    "recursos/mk-led.webp",
+    "recursos/mk-led-2.webp"
+   ]
+  },
+  {
+   "n": "Felpudo económico",
+   "c": "Felpudos",
+   "d": "Sin base, va al lavarropas",
+   "x": "Felpudo de alfombra sintética, sin base y terminado. Es 100% sintético y se lava en el lavarropas. Viene en varios colores.",
+   "t": [
+    "35 x 55 cm",
+    "40 x 60 cm"
+   ],
+   "f": [
+    "recursos/mk-economico.webp",
+    "recursos/mk-economico-3.webp",
+    "recursos/mk-economico-4.webp",
+    "recursos/mk-economico-5.webp",
+    "recursos/mk-economico-2.webp"
+   ]
+  },
+  {
+   "n": "Carpeta de 2 x 2",
+   "c": "Living y dormitorio",
+   "d": "Terminada, con cintas para fijarla",
+   "x": "Alfombra sintética de 2 x 2 m, terminada, sin base y lavable. Trae cintas doble faz para que quede quieta.",
+   "col": [
+    "Negro",
+    "Gris",
+    "Gris claro",
+    "Azul",
+    "Rojo",
+    "Bordó"
+   ],
+   "f": [
+    "recursos/mk-dosxdos.webp",
+    "recursos/mk-dosxdos-2.webp"
+   ]
+  },
+  {
+   "n": "Carpeta con flecos",
+   "c": "Living y dormitorio",
+   "d": "1,50 x 2 m, para el living",
+   "x": "Carpeta de alfombra sintética, terminada y con flecos. Consultanos qué colores hay en stock.",
+   "col": [
+    "Rojo",
+    "Negro",
+    "Violeta",
+    "Beige",
+    "Verde",
+    "Azul",
+    "Gris claro",
+    "Gris oscuro"
+   ],
+   "f": [
+    "recursos/mk-flecos.webp",
+    "recursos/mk-flecos-2.webp"
+   ]
+  },
+  {
+   "n": "Felpudo Corazones",
+   "c": "Felpudos",
+   "d": "Pelo cortado, 35 x 55 cm",
+   "x": "Felpudo de pelo cortado para alto tránsito, de 35 x 55 cm, terminado y lavable. El grabado es el que ves en la foto.",
+   "f": [
+    "recursos/mk-f-corazones.webp"
+   ]
+  },
+  {
+   "n": "Costado de cama con flecos",
+   "c": "Living y dormitorio",
+   "d": "Pelo cortado o bouclé, con base doble",
+   "x": "Costados de cama reforzados, de base doble, con terminación y flecos. Se hacen en pelo cortado o en bouclé: preguntanos los colores que hay en stock.",
+   "col": [
+    "Pelo cortado",
+    "Bouclé"
+   ],
+   "f": [
+    "recursos/mk-cama.webp",
+    "recursos/mk-cama-3.webp",
+    "recursos/mk-cama-2.webp",
+    "recursos/mk-cama-4.webp",
+    "recursos/mk-cama-5.webp"
+   ]
+  },
+  {
+   "n": "Camino de mesa",
+   "c": "A medida",
+   "d": "50 cm de ancho, terminado en punta",
+   "x": "Camino de alfombra sintética de 50 cm de ancho, con las puntas terminadas y cintas para que no se mueva. El precio es por metro lineal: decinos el largo de tu mesa.",
+   "f": [
+    "recursos/mk-mesa.webp",
+    "recursos/mk-mesa-2.webp",
+    "recursos/mk-mesa-3.webp"
+   ]
+  },
+  {
+   "n": "Felpudo de bouclé",
+   "c": "Felpudos",
+   "d": "Para alto tránsito, lavable",
+   "x": "Alfombra bouclé de alto tránsito con el borde terminado. Se lava.",
+   "t": [
+    "35 x 55 cm",
+    "40 x 60 cm"
+   ],
+   "f": [
+    "recursos/mk-boucle.webp",
+    "recursos/mk-boucle-2.webp",
+    "recursos/mk-boucle-3.webp"
+   ]
+  },
+  {
+   "n": "Zócalo de alfombra",
+   "c": "A medida",
+   "d": "10 cm de ancho por 2 m de largo",
+   "x": "Tiras de alfombra sintética ya terminadas, para usar de zócalo. Son fáciles de instalar: se pegan con adhesivo de doble contacto.",
+   "f": [
+    "recursos/mk-zocalo.webp",
+    "recursos/mk-zocalo-2.webp"
+   ]
+  },
+  {
+   "n": "Felpudo Mi casa",
+   "c": "Felpudos",
+   "d": "Pelo cortado, 35 x 55 cm",
+   "x": "Felpudo de pelo cortado para alto tránsito, de 35 x 55 cm, terminado y lavable. El grabado es el que ves en la foto.",
+   "f": [
+    "recursos/mk-f-micasa.webp"
+   ]
+  },
+  {
+   "n": "Costado de cama liviano",
+   "c": "Living y dormitorio",
+   "d": "Alfombra fina con cinta doble faz",
+   "x": "Costado de cama de alfombra sintética fina, terminado. Trae cintas doble faz para fijarlo al piso.",
+   "f": [
+    "recursos/mk-liviano.webp",
+    "recursos/mk-liviano-2.webp",
+    "recursos/mk-liviano-3.webp"
+   ]
+  },
+  {
+   "n": "Gorro para la ducha",
+   "c": "Para la casa",
+   "d": "Con elástico, en varios motivos",
+   "x": "Gorro impermeable de tela sintética, con elástico que se adapta a la cabeza. Viene en varios motivos. Venta por mayor y por menor. No tiene devolución.",
+   "f": [
+    "recursos/mk-gorro.webp",
+    "recursos/mk-gorro-2.webp"
+   ]
+  },
+  {
+   "n": "Felpudo Benvenuti a casa",
+   "c": "Felpudos",
+   "d": "Pelo cortado, 35 x 55 cm",
+   "x": "Felpudo de pelo cortado para alto tránsito, de 35 x 55 cm, terminado y lavable. El grabado es el que ves en la foto.",
+   "f": [
+    "recursos/mk-f-benvenuti.webp"
+   ]
+  },
+  {
+   "n": "Alfombra bajo escritorio",
+   "c": "Living y dormitorio",
+   "d": "1,15 x 0,95 m, para la silla con ruedas",
+   "x": "Alfombra sintética fina, liviana y fácil de mantener, con el borde terminado. Trae cintas doble faz para fijarla al piso. Consultanos los colores.",
+   "f": [
+    "recursos/mk-escritorio.webp",
+    "recursos/mk-escritorio-2.webp",
+    "recursos/mk-escritorio-3.webp"
+   ]
+  },
+  {
+   "n": "Funda para tabla de planchar",
+   "c": "Para la casa",
+   "d": "Resiste el calor, con elástico y cintas",
+   "x": "Funda de tela que resiste la temperatura. Se ajusta con elástico y con cintas para atar. Viene en varios motivos o en color natural. Venta por mayor y por menor.",
+   "f": [
+    "recursos/mk-plancha.webp",
+    "recursos/mk-plancha-2.webp",
+    "recursos/mk-plancha-3.webp"
+   ]
+  },
+  {
+   "n": "Felpudo Números",
+   "c": "Felpudos",
+   "d": "Pelo cortado, 35 x 55 cm",
+   "x": "Felpudo de pelo cortado para alto tránsito, de 35 x 55 cm, terminado y lavable. El grabado es el que ves en la foto.",
+   "f": [
+    "recursos/mk-f-numeros.webp"
+   ]
+  },
+  {
+   "n": "Bolsa para lavar ropa interior",
+   "c": "Para la casa",
+   "d": "30 x 40 cm, con cierre",
+   "x": "Bolsa sintética liviana para lavar las prendas chicas: las cuida a ellas y a tu lavarropas. Venta por mayor y por menor. No tiene devolución.",
+   "f": [
+    "recursos/mk-bolsa.webp",
+    "recursos/mk-bolsa-2.webp"
+   ]
+  },
+  {
+   "n": "Felpudo Mapa del mundo",
+   "c": "Felpudos",
+   "d": "Pelo cortado, 35 x 55 cm",
+   "x": "Felpudo de pelo cortado para alto tránsito, de 35 x 55 cm, terminado y lavable. El grabado es el que ves en la foto.",
+   "f": [
+    "recursos/mk-f-mapa.webp"
+   ]
+  },
+  {
+   "n": "Cortina roller",
+   "c": "Para la casa",
+   "d": "Blackout o screen, a pedido",
+   "x": "Cortinas roller en medidas estándar, en blanco o en natural. El blackout y el screen se venden por separado, y hay soportes dobles para usar los dos juntos. Son a pedido: consultanos el stock.",
+   "t": [
+    "0,90 x 2,20 m",
+    "1,20 x 2,20 m",
+    "1,50 x 2,20 m",
+    "1,60 x 2,20 m",
+    "2,10 x 2,20 m"
+   ],
+   "col": [
+    "Blackout",
+    "Screen"
+   ],
+   "f": [
+    "recursos/mk-cortina.webp"
+   ]
+  }
+ ]
+}

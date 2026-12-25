@@ -35,7 +35,10 @@ de ventana se levanta una tapa, «porton»; «pase» es el recorrido de muestra:
 día entero, con amanecer.js: se arrastra el sol, cambian el cielo, la luz y el mar, y el techo del camper sube y se prende; tampoco lleva «hero», lleva
 «escena»: «g» y «c» son la foto y su máscara para compu y celular con [hoja, máscara, x0, escala, ancho, alto], «hora» con cuál arranca, «fin» en cuál termina
 la muestra, «frases» [noche, amanece, mañana, día], «arriba» y «abajo» lo que hace el botón del techo, «quieta» la foto para quien no tiene WebGL y «tarjeta» la de
-WhatsApp). Las fotos de pliegues, respaldo, armar y hamaca se
+WhatsApp). Y alfombra (un rollo en 3D que se desenrolla hasta los metros pedidos, con alfombra.js: se elige color, largo y ancho, y la página entera toma
+ese color; tampoco lleva «hero», lleva «escena»: «tejido» y «ramas» son sus texturas, «tela» y «tela90» el tejido para los botones, los pasos y el cierre, «fondo» el
+color de la página en números, «colores» [n, t, c, css], «anchos», «abre» [color, largo, ancho], «tope» en metros, «wa» con {color} {largo} {ancho}, «quieta» y «sin» las
+fotos fijas de celular y compu, y «tarjeta»; «pasos_alfombra» y «cierre.alfombra» siguen la idea abajo). Las fotos de pliegues, respaldo, armar y hamaca se
 preparan con recortar.py. Otras llaves: «camino» (los pasos sobre una ruta),
 «cierre.arriba» (la foto del final se ve entera abajo del texto; el valor es su object-position en el celular; con «sin_velo», sin oscurecerla),
 «postales» (una tira oscura de fotos que se corre: título, texto y fotos [foto, frase, alt]), «pasos_sol» (los pasos van de la noche al día), «de_a_uno» (un producto por renglón

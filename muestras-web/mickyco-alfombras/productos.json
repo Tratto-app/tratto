@@ -1,0 +1,774 @@
+[
+ {
+  "id": "camino-de-alfombra-para-eventos",
+  "nombre": "Camino de alfombra para eventos",
+  "detalle": "De 1 a 2 m de ancho, en un solo paño",
+  "descripcion": "Alfombra sintética liviana para pasarelas, eventos y casamientos. Va cortada al largo que pidas, terminada, y se fija con cinta doble faz sobre cualquier piso. El precio es por metro cuadrado; el corte y la terminación se presupuestan aparte.",
+  "categoria": "A medida",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/b5ffda78bb.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/0b39f231f6.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/c6ee8d87a0.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "alfombra-sintetica-por-metro",
+  "nombre": "Alfombra sintética por metro",
+  "detalle": "Rollos de 2 y de 4 m de ancho",
+  "descripcion": "La cortamos a la medida de tu ambiente. En las fotos ves algunos de los tejidos y colores: preguntanos cuáles hay hoy.",
+  "categoria": "A medida",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "2 m de ancho",
+    "s": null
+   },
+   {
+    "t": "4 m de ancho",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/396c20a5aa.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/c9a117b507.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/02b186610a.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "felpudo-paris",
+  "nombre": "Felpudo París",
+  "detalle": "Pelo cortado, 35 x 55 cm",
+  "descripcion": "Felpudo de pelo cortado para alto tránsito, de 35 x 55 cm, terminado y lavable. El grabado es el que ves en la foto.",
+  "categoria": "Felpudos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/29c09ecd22.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "alfombra-redonda",
+  "nombre": "Alfombra redonda",
+  "detalle": "De 1 a 2 m de diámetro, con terminación",
+  "descripcion": "Alfombra sintética redonda con el borde terminado. Se hace en varias medidas y en varios colores.",
+  "categoria": "A medida",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/e338a915c2.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/99fdcbfbaf.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/03ba630b41.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "posapava",
+  "nombre": "Posapava",
+  "detalle": "Fabricación exclusiva, con grabados",
+  "descripcion": "Protege la mesa del calor de la pava. Es de material sintético, con el borde terminado, y se hace con diferentes dibujos y colores. Venta por mayor y por menor. No tiene devolución.",
+  "categoria": "Para la casa",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/11cc082872.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/9b70497ef2.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/082c391dfd.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/b0f7557890.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "alfombra-roja-con-luces-led",
+  "nombre": "Alfombra roja con luces LED",
+  "detalle": "Con control remoto, en un solo paño",
+  "descripcion": "La alfombra roja de siempre, terminada y con cintas de LED en los dos bordes que se manejan con control remoto. Decinos el largo y el ancho y te pasamos el precio.",
+  "categoria": "A medida",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/1a76c0ef39.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/6066c0e67b.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "felpudo-economico",
+  "nombre": "Felpudo económico",
+  "detalle": "Sin base, va al lavarropas",
+  "descripcion": "Felpudo de alfombra sintética, sin base y terminado. Es 100% sintético y se lava en el lavarropas. Viene en varios colores.",
+  "categoria": "Felpudos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "35 x 55 cm",
+    "s": null
+   },
+   {
+    "t": "40 x 60 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/9e7838a923.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/9a3c0913a6.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/1b5347c0f9.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/7b712a0865.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/3a0520dd40.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "carpeta-de-2-x-2",
+  "nombre": "Carpeta de 2 x 2",
+  "detalle": "Terminada, con cintas para fijarla",
+  "descripcion": "Alfombra sintética de 2 x 2 m, terminada, sin base y lavable. Trae cintas doble faz para que quede quieta.",
+  "categoria": "Living y dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Negro",
+   "Gris",
+   "Gris claro",
+   "Azul",
+   "Rojo",
+   "Bordó"
+  ],
+  "fotos": [
+   {
+    "src": "img/48d9650616.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/834a4cfa4b.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "carpeta-con-flecos",
+  "nombre": "Carpeta con flecos",
+  "detalle": "1,50 x 2 m, para el living",
+  "descripcion": "Carpeta de alfombra sintética, terminada y con flecos. Consultanos qué colores hay en stock.",
+  "categoria": "Living y dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Rojo",
+   "Negro",
+   "Violeta",
+   "Beige",
+   "Verde",
+   "Azul",
+   "Gris claro",
+   "Gris oscuro"
+  ],
+  "fotos": [
+   {
+    "src": "img/74bbb31be7.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/9709949731.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "felpudo-corazones",
+  "nombre": "Felpudo Corazones",
+  "detalle": "Pelo cortado, 35 x 55 cm",
+  "descripcion": "Felpudo de pelo cortado para alto tránsito, de 35 x 55 cm, terminado y lavable. El grabado es el que ves en la foto.",
+  "categoria": "Felpudos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ecd24d7198.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "costado-de-cama-con-flecos",
+  "nombre": "Costado de cama con flecos",
+  "detalle": "Pelo cortado o bouclé, con base doble",
+  "descripcion": "Costados de cama reforzados, de base doble, con terminación y flecos. Se hacen en pelo cortado o en bouclé: preguntanos los colores que hay en stock.",
+  "categoria": "Living y dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Pelo cortado",
+   "Bouclé"
+  ],
+  "fotos": [
+   {
+    "src": "img/bd6a470778.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/83b5711612.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/73f91f6140.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/50f57255c5.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/c3548ad810.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "camino-de-mesa",
+  "nombre": "Camino de mesa",
+  "detalle": "50 cm de ancho, terminado en punta",
+  "descripcion": "Camino de alfombra sintética de 50 cm de ancho, con las puntas terminadas y cintas para que no se mueva. El precio es por metro lineal: decinos el largo de tu mesa.",
+  "categoria": "A medida",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/87385c229d.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/f1c5772e7b.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/6332562216.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "felpudo-de-boucle",
+  "nombre": "Felpudo de bouclé",
+  "detalle": "Para alto tránsito, lavable",
+  "descripcion": "Alfombra bouclé de alto tránsito con el borde terminado. Se lava.",
+  "categoria": "Felpudos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "35 x 55 cm",
+    "s": null
+   },
+   {
+    "t": "40 x 60 cm",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/40bc7d0256.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/28a7b0feb5.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/d788fe40a7.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "zocalo-de-alfombra",
+  "nombre": "Zócalo de alfombra",
+  "detalle": "10 cm de ancho por 2 m de largo",
+  "descripcion": "Tiras de alfombra sintética ya terminadas, para usar de zócalo. Son fáciles de instalar: se pegan con adhesivo de doble contacto.",
+  "categoria": "A medida",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2d071ab068.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/bf26bafd22.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "felpudo-mi-casa",
+  "nombre": "Felpudo Mi casa",
+  "detalle": "Pelo cortado, 35 x 55 cm",
+  "descripcion": "Felpudo de pelo cortado para alto tránsito, de 35 x 55 cm, terminado y lavable. El grabado es el que ves en la foto.",
+  "categoria": "Felpudos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/37f18c9bdf.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "costado-de-cama-liviano",
+  "nombre": "Costado de cama liviano",
+  "detalle": "Alfombra fina con cinta doble faz",
+  "descripcion": "Costado de cama de alfombra sintética fina, terminado. Trae cintas doble faz para fijarlo al piso.",
+  "categoria": "Living y dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/6bf00e2061.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/d528521f4c.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/cf0fe4d244.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "gorro-para-la-ducha",
+  "nombre": "Gorro para la ducha",
+  "detalle": "Con elástico, en varios motivos",
+  "descripcion": "Gorro impermeable de tela sintética, con elástico que se adapta a la cabeza. Viene en varios motivos. Venta por mayor y por menor. No tiene devolución.",
+  "categoria": "Para la casa",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/1cbc67a976.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/71c2853a7b.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "felpudo-benvenuti-a-casa",
+  "nombre": "Felpudo Benvenuti a casa",
+  "detalle": "Pelo cortado, 35 x 55 cm",
+  "descripcion": "Felpudo de pelo cortado para alto tránsito, de 35 x 55 cm, terminado y lavable. El grabado es el que ves en la foto.",
+  "categoria": "Felpudos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/79747cb777.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "alfombra-bajo-escritorio",
+  "nombre": "Alfombra bajo escritorio",
+  "detalle": "1,15 x 0,95 m, para la silla con ruedas",
+  "descripcion": "Alfombra sintética fina, liviana y fácil de mantener, con el borde terminado. Trae cintas doble faz para fijarla al piso. Consultanos los colores.",
+  "categoria": "Living y dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/0dc77fb283.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/89c9808bb9.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/ef6bfafae8.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "funda-para-tabla-de-planchar",
+  "nombre": "Funda para tabla de planchar",
+  "detalle": "Resiste el calor, con elástico y cintas",
+  "descripcion": "Funda de tela que resiste la temperatura. Se ajusta con elástico y con cintas para atar. Viene en varios motivos o en color natural. Venta por mayor y por menor.",
+  "categoria": "Para la casa",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f78433791d.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/b7438607c6.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/f933bd5783.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "felpudo-numeros",
+  "nombre": "Felpudo Números",
+  "detalle": "Pelo cortado, 35 x 55 cm",
+  "descripcion": "Felpudo de pelo cortado para alto tránsito, de 35 x 55 cm, terminado y lavable. El grabado es el que ves en la foto.",
+  "categoria": "Felpudos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/75a517b499.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bolsa-para-lavar-ropa-interior",
+  "nombre": "Bolsa para lavar ropa interior",
+  "detalle": "30 x 40 cm, con cierre",
+  "descripcion": "Bolsa sintética liviana para lavar las prendas chicas: las cuida a ellas y a tu lavarropas. Venta por mayor y por menor. No tiene devolución.",
+  "categoria": "Para la casa",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f1626e71e2.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   },
+   {
+    "src": "img/70005b7c0b.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "felpudo-mapa-del-mundo",
+  "nombre": "Felpudo Mapa del mundo",
+  "detalle": "Pelo cortado, 35 x 55 cm",
+  "descripcion": "Felpudo de pelo cortado para alto tránsito, de 35 x 55 cm, terminado y lavable. El grabado es el que ves en la foto.",
+  "categoria": "Felpudos",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/68add27b03.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cortina-roller",
+  "nombre": "Cortina roller",
+  "detalle": "Blackout o screen, a pedido",
+  "descripcion": "Cortinas roller en medidas estándar, en blanco o en natural. El blackout y el screen se venden por separado, y hay soportes dobles para usar los dos juntos. Son a pedido: consultanos el stock.",
+  "categoria": "Para la casa",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "0,90 x 2,20 m",
+    "s": null
+   },
+   {
+    "t": "1,20 x 2,20 m",
+    "s": null
+   },
+   {
+    "t": "1,50 x 2,20 m",
+    "s": null
+   },
+   {
+    "t": "1,60 x 2,20 m",
+    "s": null
+   },
+   {
+    "t": "2,10 x 2,20 m",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blackout",
+   "Screen"
+  ],
+  "fotos": [
+   {
+    "src": "img/8cafe9d511.webp",
+    "w": 900,
+    "h": 675,
+    "cubre": 1
+   }
+  ]
+ }
+]
