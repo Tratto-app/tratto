@@ -155,6 +155,7 @@ export function paraTienda(p, fecha = hoy()) {
     fotos: p.fotos, talles: p.talles.map(t => (t.s === 0 ? { t: t.t, no: 1 } : t.s != null && t.s <= 3 ? { t: t.t, q: t.s } : { t: t.t })),
   };
   if (enOferta) { s.antes = p.precio; if (p.ofertaHasta) s.hasta = p.ofertaHasta; }
+  if (p.desde && p.precio != null) s.desde = 1;
   if (p.precioMayor != null) s.mayor = p.precioMayor;
   if (p.descripcion) s.descripcion = p.descripcion;
   if (p.categoria) s.categoria = p.categoria;

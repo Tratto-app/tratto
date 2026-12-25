@@ -590,3 +590,4 @@ web: Boyindustries (campers pop up y de techo rígido a medida para camionetas, 
 web: Micky & Co (alfombras a medida, carpetas y felpudos, por mayor y menor, provincia de Buenos Aires; @mickycobeck en IG; dos Tiendanube, una suspendida y otra vacía; muestra https://mickyco-alfombras.vercel.app) · 5491140627941
 web: 6 de Abril (fábrica de sobres, neceseres y bolsas de PVC con la marca del cliente, Pablo Podestá, Tres de Febrero; @6deabril_bolsasdepvc en IG; muestra https://seis-de-abril-pvc.vercel.app) · 5491165765727
 web: Piletas La Mejor (fábrica de piletas de lona, Ciudadela Sur; @piletaslamejor en IG; muestra https://piletas-la-mejor.vercel.app) · 5491130464921
+web: Muebles Larocca (muebles de pino y colchones, Monte Castro, CABA; @muebleslarocca en IG; muestra https://muebles-larocca.vercel.app) · 5491122969193

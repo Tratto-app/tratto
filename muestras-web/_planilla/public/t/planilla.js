@@ -185,7 +185,7 @@ function visibles() {
 function fila(p) {
   const foto = p.fotos[0]; const oferta = ofertaVigente(p); const [clase, stock] = estadoStock(p); const nombre = escapar(p.nombre);
   const datos = [p.detalle, textoTalles(p.talles, e.negocio.medida)].filter(Boolean).join(' · ');
-  const precio = p.precio == null ? 'Poner precio' : oferta ? `${pesos(p.oferta)}<s>${pesos(p.precio)}</s>` : pesos(p.precio);
+  const precio = p.precio == null ? 'Poner precio' : (p.desde ? 'desde ' : '') + (oferta ? `${pesos(p.oferta)}<s>${pesos(p.precio)}</s>` : pesos(p.precio));
   const imagen = foto ? conCartel(foto, paraTienda(p), `<img src="${escapar(srcFoto(foto))}" alt="" width="${foto.w || 420}" height="${foto.h || 360}" loading="lazy" decoding="async">`) : 'Sin foto';
   return `<li class="fila${p.activo ? '' : ' oculta'}" data-id="${escapar(p.id)}">
     ${e.clave ? `<button type="button" class="fila-foto${foto && !foto.etq ? ' cubre' : ''}" data-que="editar" aria-hidden="true" tabindex="-1">${imagen}</button>` : `<div class="fila-foto${foto && !foto.etq ? ' cubre' : ''}">${imagen}</div>`}
@@ -241,6 +241,8 @@ function camposOferta(p) {
     <label class="campo">Hasta<input type="date" name="ofertaHasta" value="${p.ofertaHasta || ''}"></label></div>
     <p class="ayuda">Las fechas son opcionales. Sin fechas, la oferta sigue hasta que borres el precio.</p></div></details>`;
 }
+// «desde $…» solo aparece en los negocios que venden por medida (muebles, piletas, cortinas): ahí el precio cambia con el tamaño
+const campoDesde = p => (e.negocio.medida || p.desde ? `<label class="llave"><input type="checkbox" role="switch" name="desde"${p.desde ? ' checked' : ''}>Es un precio «desde»</label>` : '');
 function ayudaMayor() {
   const a = e.ajustes;
   return a.mayorDesde ? `Desde ${a.mayorDesde} unidades${a.mayorComo === 'modelo' ? ' del mismo modelo' : ', surtido'}. Se cambia en «Más opciones».`
@@ -250,6 +252,7 @@ function leerPrecios(hoja) {
   const r = {};
   for (const k of ['precio', 'precioMayor', 'oferta']) r[k] = leerNumero($(`[name=${k}]`, hoja).value) || null;
   for (const k of ['ofertaDesde', 'ofertaHasta']) r[k] = (r.oferta != null && $(`[name=${k}]`, hoja).value) || null;
+  const llave = $('[name=desde]', hoja); if (llave) r.desde = llave.checked ? 1 : 0;
   return r;
 }
 function hojaPrecio(p) {
@@ -257,6 +260,7 @@ function hojaPrecio(p) {
     titulo: p.nombre,
     cuerpo: `<label class="campo grande">Precio ${plata('precio', p.precio, 'autofocus')}</label>
       <p class="ayuda">Si lo dejás vacío, la página dice «Consultá el precio».</p>
+      ${campoDesde(p)}
       <label class="campo"><span>Precio por mayor <small>(opcional)</small></span>${plata('precioMayor', p.precioMayor)}</label>
       <p class="ayuda">${escapar(ayudaMayor())}</p>
       ${camposOferta(p)}<p class="error" data-error role="alert"></p>`,
@@ -379,7 +383,7 @@ function leerBorrador() {
     return b && Date.now() - b.cuando < 3 * 86400000 ? b : null;
   } catch { return null; }
 }
-const vacia = () => ({ nombre: '', detalle: '', descripcion: '', categoria: '', precio: null, precioMayor: null, oferta: null, ofertaDesde: null, ofertaHasta: null, talles: [], stock: null, colores: [], fotos: [], activo: true });
+const vacia = () => ({ nombre: '', detalle: '', descripcion: '', categoria: '', precio: null, precioMayor: null, desde: 0, oferta: null, ofertaDesde: null, ofertaHasta: null, talles: [], stock: null, colores: [], fotos: [], activo: true });
 const ATAJOS = { numeros: ['35 al 40', '35 al 41', '39 al 44'], talles: ['S al XL', '36 al 46', '1 al 5', 'Único'] };
 
 function hojaFicha(producto, borrador) {
@@ -399,6 +403,7 @@ function hojaFicha(producto, borrador) {
       <label class="campo">Nombre<input name="nombre" maxlength="${MAX.nombre}" value="${escapar(f.nombre)}" placeholder="${esCalzado ? 'Ej.: Zapatillas urbanas' : 'Ej.: Jean mom'}" autocapitalize="sentences"></label>
       <label class="campo"><span>Detalle <small>(una línea)</small></span><input name="detalle" maxlength="${MAX.detalle}" value="${escapar(f.detalle)}" placeholder="${medida ? 'Ej.: Madera de paraíso, lustre natural' : esCalzado ? 'Ej.: Negras, con cordones' : 'Ej.: Tiro alto, azul clásico'}" autocapitalize="sentences"></label>
       <div class="dos"><label class="campo">Precio ${plata('precio', f.precio)}</label><label class="campo">Por mayor ${plata('precioMayor', f.precioMayor, 'placeholder="Opcional"')}</label></div>
+      ${campoDesde(f)}
       ${camposOferta(ofertaP)}
       <div class="bloque"><h3 class="titulo-campo">${pal().Varios}</h3><div class="fichas" id="talles"></div>
         <div class="sumar"><input id="talle-nuevo" maxlength="80" placeholder="Ej.: ${medida ? '1,20 x 0,80; 1,40 x 0,80' : esCalzado ? '35 al 40' : 'S al XL, o 38, 40, 42'}" aria-label="Agregar ${pal().varios}" autocapitalize="${medida ? 'none' : 'characters'}" enterkeyhint="done"><button type="button" class="btn btn-linea" id="sumar-talle">Agregar</button></div>

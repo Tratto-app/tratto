@@ -233,10 +233,10 @@ const partes = {
       assert.match(m, /Quiero pedir precio de esto en La Nuova Casa:\n\n• 1 x Mesa Vintage rectangular \(1,40 x 0,80 m, Lustre negro\): consultar precio\n\n¿Me pasan precio y tiempo de entrega\?$/);
       await planilla(p, s); await p.fill('#buscar', mesa); assert.equal(await p.locator('.fila').count(), 1);
       await boton(p, 0, 'stock').click(); await p.click('[data-talle="0"]'); await foto(p, 'muebles-stock'); await guardar(p); assert.equal(await boton(p, 0, 'stock').innerText(), 'Falta la 1,20 x 0,80 m');
-      await boton(p, 0, 'precio').click(); await p.fill('[name=precio]', '350000'); await guardar(p);
+      await boton(p, 0, 'precio').click(); await p.fill('[name=precio]', '350000'); await p.click('[name=desde]'); await foto(p, 'muebles-precio'); await guardar(p); assert.equal(await boton(p, 0, 'precio').innerText(), 'desde $350.000');
       await boton(p, 0, 'editar').click(); assert.match(await texto(p, '.ficha'), /Medidas/); await p.fill('#talle-nuevo', '1,80 x 0,90 m; 2,00 x 1,00 m'); await p.click('#sumar-talle'); assert.equal(await p.locator('#talles .quitable').count(), 5); await foto(p, 'muebles-ficha'); await guardar(p);
-      await tienda(p, s); await p.fill('#t-filtros input', mesa); assert.match(await t.innerText(), /4 medidas[\s\S]*\$350\.000[\s\S]*Elegir y pedir/); await p.click('#t-barra'); await p.waitForSelector('.t-linea');
-      assert.match(decodeURIComponent(await p.getAttribute('#t-enviar', 'href')), /\(1,40 x 0,80 m, Lustre negro\): \$350\.000\n\nTotal: \$350\.000/);
+      await tienda(p, s); await p.fill('#t-filtros input', mesa); assert.match(await t.innerText(), /4 medidas[\s\S]*desde[\s\S]*\$350\.000[\s\S]*Elegir y pedir/); await p.click('#t-barra'); await p.waitForSelector('.t-linea');
+      assert.match(decodeURIComponent(await p.getAttribute('#t-enviar', 'href')), /\(1,40 x 0,80 m, Lustre negro\): desde \$350\.000\n\nTotal: desde \$350\.000/);
     });
   },
 

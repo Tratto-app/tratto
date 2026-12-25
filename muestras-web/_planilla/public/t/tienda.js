@@ -42,9 +42,10 @@ function foto(p, i) {
   if (f.etq) return `<div class="prod-foto">${conCartel(f, p, img)}</div>`;
   return `<div class="prod-foto${f.id || f.cubre ? ' cubre' : ''}">${img}${e && e[1] ? `<span class="insignia ${e[1]}">${e[0]}</span>` : ''}</div>`;
 }
+const desde = p => (p.desde ? 'desde ' : ''); // el precio más bajo: cambia según la medida o el modelo
 function precio(p) {
   if (p.precio == null && p.mayor == null) return '';
-  const partes = p.precio == null ? `<strong>${pesos(p.mayor)}</strong> <small>por mayor</small>` : `<strong>${pesos(p.precio)}</strong>${p.antes ? ` <s>${pesos(p.antes)}</s>` : ''}`;
+  const partes = p.precio == null ? `<strong>${pesos(p.mayor)}</strong> <small>por mayor</small>` : `${p.desde ? '<small>desde</small> ' : ''}<strong>${pesos(p.precio)}</strong>${p.antes ? ` <s>${pesos(p.antes)}</s>` : ''}`;
   return `<p class="prod-precio">${partes}</p>`;
 }
 function tarjeta(p, i) {
@@ -132,15 +133,15 @@ function cuenta() {
   const plata = buenas.reduce((s, x) => s + (x.precio ?? 0) * x.n, 0); const sinPrecio = buenas.some(x => x.precio == null);
   // Con algo a consultar no se sabe el total: ahí no se avisa que falta.
   const faltaMinimo = a.minimo && plata > 0 && !sinPrecio && plata < a.minimo ? a.minimo - plata : 0;
-  return { lineas, buenas, unidades: total, plata, sinPrecio, conPrecio: buenas.some(x => x.precio != null), faltanParaMayor, faltaMinimo };
+  return { lineas, buenas, unidades: total, plata, sinPrecio, conPrecio: buenas.some(x => x.precio != null), desde: buenas.some(x => x.p.desde && !x.mayor && x.precio != null), faltanParaMayor, faltaMinimo };
 }
 /* Si el producto no tiene talles, lo que viene es lo que escribió el cliente: va tal cual. */
 const conTalle = (l, p) => [l.t && (p && !p.talles.length ? l.t : /^(talle|medida)/i.test(l.t) || l.t === 'Único' ? l.t.replace('Único', 'talle único') : tienda.medida ? l.t : `talle ${l.t}`), l.c].filter(Boolean).join(', ');
 const cuantas = n => `${miles(n)} ${n === 1 ? 'unidad' : 'unidades'}`;
 function mensaje() {
   const k = cuenta();
-  const lineas = k.buenas.map(x => `• ${x.n} x ${x.p.nombre}${conTalle(x.l, x.p) ? ` (${conTalle(x.l, x.p)})` : ''}: ${x.precio == null ? 'consultar precio' : `${pesos(x.precio * x.n)}${x.mayor ? ' por mayor' : ''}`}`);
-  const total = k.conPrecio ? `\n\nTotal: ${pesos(k.plata)}${k.sinPrecio ? ' + lo que está a consultar' : ''}` : '';
+  const lineas = k.buenas.map(x => `• ${x.n} x ${x.p.nombre}${conTalle(x.l, x.p) ? ` (${conTalle(x.l, x.p)})` : ''}: ${x.precio == null ? 'consultar precio' : `${x.mayor ? '' : desde(x.p)}${pesos(x.precio * x.n)}${x.mayor ? ' por mayor' : ''}`}`);
+  const total = k.conPrecio ? `\n\nTotal: ${k.desde ? 'desde ' : ''}${pesos(k.plata)}${k.sinPrecio ? ' + lo que está a consultar' : ''}` : '';
   return `${TXT.hola}\n\n${lineas.join('\n')}${total}${nota.trim() ? `\n\n${nota.trim()}` : ''}\n\n${TXT.chau}`;
 }
 function pintarBarra() {
@@ -148,7 +149,7 @@ function pintarBarra() {
   document.body.classList.toggle('con-pedido', k.unidades > 0);
   if (!k.unidades) { if (b) b.remove(); return; }
   if (!b) { b = document.createElement('button'); b.id = 't-barra'; b.type = 'button'; b.className = 't-barra'; b.addEventListener('click', abrirPedido); document.body.append(b); }
-  b.innerHTML = `<span><strong>${TXT.ver}</strong><small>${cuantas(k.unidades)}</small></span><b>${k.conPrecio ? pesos(k.plata) + (k.sinPrecio ? ' +' : '') : 'A consultar'}</b>`;
+  b.innerHTML = `<span><strong>${TXT.ver}</strong><small>${cuantas(k.unidades)}</small></span><b>${k.conPrecio ? (k.desde ? 'desde ' : '') + pesos(k.plata) + (k.sinPrecio ? ' +' : '') : 'A consultar'}</b>`;
 }
 
 /* ---------- Ventanas ---------- */
@@ -184,7 +185,7 @@ function abrirFicha(id, desdeLink = false) {
   }).join('')}</div>${fotos.length > 1 ? `<div class="t-puntos">${fotos.map((_, i) => `<button type="button" data-foto="${i}" aria-label="Ver la foto ${i + 1}"${i ? '' : ' aria-current="true"'}></button>`).join('')}</div>` : ''}</div>
       <div class="t-datos">
         <h2 id="t-nombre">${titulo(p.nombre)}</h2>${p.detalle ? `<p class="t-detalle">${escapar(p.detalle)}</p>` : ''}
-        ${p.precio != null ? `<p class="t-precio"><strong>${pesos(p.precio)}</strong>${p.antes ? `<s>${pesos(p.antes)}</s>` : ''}${p.hasta ? `<small>Hasta el ${fechaCorta(p.hasta)}</small>` : ''}</p>` : p.mayor == null ? '<p class="t-consulta">Te pasamos el precio por WhatsApp.</p>' : ''}
+        ${p.precio != null ? `<p class="t-precio">${p.desde ? '<small>Desde</small>' : ''}<strong>${pesos(p.precio)}</strong>${p.antes ? `<s>${pesos(p.antes)}</s>` : ''}${p.hasta ? `<small>Hasta el ${fechaCorta(p.hasta)}</small>` : ''}</p>` : p.mayor == null ? '<p class="t-consulta">Te pasamos el precio por WhatsApp.</p>' : ''}
         ${p.mayor != null ? `<p class="t-mayor">Por mayor <strong>${pesos(p.mayor)}</strong> cada uno${a.mayorDesde ? `, desde ${a.mayorDesde} unidades${a.mayorComo === 'modelo' ? ' del mismo modelo' : ' surtidas'}` : ''}</p>` : ''}
         ${p.agotado ? '<p class="t-agotado">Por ahora no queda. Escribinos y te decimos cuándo entra.</p>' : `
         ${p.colores && p.colores.length > 1 ? `<fieldset class="t-colores"><legend>${escapar(opcion)}</legend>${p.colores.map((c, i) => `<label><input type="radio" name="t-color" value="${i}"><span>${escapar(c)}</span></label>`).join('')}</fieldset>` : p.colores && p.colores.length ? `<p class="t-detalle">${escapar(opcion)}: ${escapar(p.colores[0])}</p>` : ''}
@@ -217,7 +218,7 @@ function abrirFicha(id, desdeLink = false) {
       cuerpo.innerHTML = `<p class="t-titulo">Elegí ${pal.uno} y cantidad</p><div class="t-talles">${p.talles.map((t, i) => `<div class="t-renglon${t.no ? ' no' : cant.get(t.t) ? ' si' : ''}"><span>${escapar(t.t)}${t.q && !t.no ? `<small>${t.q === 1 ? 'queda 1' : `quedan ${t.q}`}</small>` : ''}</span>${t.no ? '<small>No hay</small>' : paso(cant.get(t.t) || 0, tope(p, t.t), i, `${pal.uno} ${t.t}`)}</div>`).join('')}</div>`;
     }
     const n = [...cant.values()].reduce((s, x) => s + x, 0);
-    sumar.innerHTML = `<span>${TXT.sumar}${n && p.precio != null ? `<small>${pesos(p.precio * n)}</small>` : ''}</span>`;
+    sumar.innerHTML = `<span>${TXT.sumar}${n && p.precio != null ? `<small>${desde(p)}${pesos(p.precio * n)}</small>` : ''}</span>`;
   };
   pintarCantidades();
   d.addEventListener('change', ev => { if (ev.target.name === 't-color') { color = p.colores[Number(ev.target.value)]; $('.t-error', d).textContent = ''; } });
@@ -253,10 +254,10 @@ function abrirPedido() {
     $('#t-lineas', d).innerHTML = k.lineas.map((x, i) => {
       const f = x.p && x.p.fotos[0];
       return `<div class="t-linea${x.falta ? ' falta' : ''}"><span class="t-mini${f && !f.etq ? ' cubre' : ''}">${f ? conCartel(f, x.p, `<img src="${escapar(srcFoto(f))}" alt="" width="${f.w || 420}" height="${f.h || 360}">`) : ''}</span>
-        <div><strong>${titulo(x.p ? x.p.nombre : 'Producto')}</strong><small>${escapar(conTalle(x.l, x.p))}</small>${x.falta ? '<small class="t-mal">Ya no está disponible</small>' : `<small>${x.precio == null ? 'Precio a consultar' : `${pesos(x.precio)} cada uno${x.mayor ? ' (por mayor)' : ''}`}</small>`}</div>
+        <div><strong>${titulo(x.p ? x.p.nombre : 'Producto')}</strong><small>${escapar(conTalle(x.l, x.p))}</small>${x.falta ? '<small class="t-mal">Ya no está disponible</small>' : `<small>${x.precio == null ? 'Precio a consultar' : `${x.mayor ? '' : desde(x.p)}${pesos(x.precio)} cada uno${x.mayor ? ' (por mayor)' : ''}`}</small>`}</div>
         ${x.falta ? `<button type="button" class="t-enlace" data-sacar="${i}">Quitar</button>` : `<div class="t-der"><b>${x.precio == null ? '' : pesos(x.precio * x.n)}</b>${paso(x.n, tope(x.p, x.p.talles.length ? x.l.t : ''), i, x.p.nombre)}</div>`}</div>`;
     }).join('');
-    $('.t-total', d).innerHTML = `${k.faltaMinimo ? `<p class="t-falta-mayor">La compra mínima es de ${pesos(cat.ajustes.minimo)}. Te faltan ${pesos(k.faltaMinimo)}.</p>` : ''}${k.faltanParaMayor ? `<p class="t-falta-mayor">Sumá ${cuantas(k.faltanParaMayor)} más y pagás precio por mayor.</p>` : ''}<p><span>${cuantas(k.unidades)}</span><strong>${k.conPrecio ? pesos(k.plata) : 'Precio a consultar'}</strong></p>${k.conPrecio && k.sinPrecio ? '<small>Falta sumar lo que está a consultar.</small>' : ''}`;
+    $('.t-total', d).innerHTML = `${k.faltaMinimo ? `<p class="t-falta-mayor">La compra mínima es de ${pesos(cat.ajustes.minimo)}. Te faltan ${pesos(k.faltaMinimo)}.</p>` : ''}${k.faltanParaMayor ? `<p class="t-falta-mayor">Sumá ${cuantas(k.faltanParaMayor)} más y pagás precio por mayor.</p>` : ''}<p><span>${cuantas(k.unidades)}</span><strong>${k.conPrecio ? (k.desde ? 'desde ' : '') + pesos(k.plata) : 'Precio a consultar'}</strong></p>${k.conPrecio && k.sinPrecio ? '<small>Falta sumar lo que está a consultar.</small>' : ''}`;
     const b = $('#t-enviar', d); b.href = wa(mensaje()); b.toggleAttribute('hidden', !k.unidades);
   };
   d.addEventListener('click', ev => {

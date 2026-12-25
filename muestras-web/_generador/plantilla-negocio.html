@@ -742,6 +742,85 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(-
 }
 @media (min-width:900px) and (max-height:760px){.patio h1{margin:6px 0 8px;font-size:calc(clamp(40px,4vw,54px)*var(--esc))}.patio .bajada{margin-bottom:14px;font-size:16.5px}.entra{margin-top:12px}.patio .acciones{margin-top:14px}}
 @media (min-width:900px) and (max-height:690px){.patio .envase{padding:8px 0 14px}.patio h1{font-size:calc(40px*var(--esc));white-space:nowrap}}
+{% elif n.heroe == 'cama' %}
+/* Cama: la cama de pino armada tabla por tabla en 3D; se tira del carrito y sale la otra (cama.js). La pared de la escena es el color de la portada */
+.barra,.cama{--bg:var(--pared);--ink:var(--sobre);--muted:var(--sobre-2);--acc-text:var(--sobre-2);--acc:var(--pino);--acc-ink:var(--dark);--line:transparent}
+.barra{background:var(--pared);-webkit-backdrop-filter:none;backdrop-filter:none}
+.cama{position:relative;isolation:isolate;overflow:hidden;padding:8px 0 28px;background:var(--pared);color:var(--sobre)}
+.pie{background:var(--pared);--ink:var(--sobre);--muted:var(--sobre-2)}
+.escena{position:absolute;inset:0;z-index:-1}
+.escena canvas{position:absolute;opacity:0;transition:opacity .3s}
+.viva .escena canvas{opacity:1}
+.cama .envase{position:relative;display:flex;flex-direction:column}
+.cama .envase>:not(.hueco){position:relative;z-index:1}
+.cama .lugar{margin:0}
+.cama h1{margin:6px 0 0;font-size:min(12.2vw,60px);line-height:1;max-width:7.4em;text-wrap:balance}
+.hueco{position:relative;height:clamp(224px,35svh,440px);margin:0 -20px;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab;-webkit-tap-highlight-color:transparent}
+.hueco img{position:absolute;inset:-26px 0;width:100%;height:calc(100% + 52px);max-width:none;object-fit:contain;pointer-events:none;transition:opacity .4s .25s}
+.viva .hueco img{opacity:0}
+.sin3d .hueco{cursor:auto}
+.sin3d .hueco img{inset:10px 20px;width:calc(100% - 40px);height:calc(100% - 20px);border-radius:var(--rfoto);background:#fff}
+.tirar{position:absolute;left:0;top:0;z-index:3;width:56px;height:56px;margin:-28px 0 0 -28px;padding:0;border:0;border-radius:50%;background:none;color:var(--pared);cursor:grab;touch-action:none;opacity:0;pointer-events:none;-webkit-tap-highlight-color:transparent}
+.viva .tirar{opacity:1;pointer-events:auto;transition:opacity .3s}
+.tirar[hidden]{display:none}
+.tirar::before,.tirar::after{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--sobre);box-shadow:0 8px 18px -5px rgba(40,8,4,.6);transition:transform .2s}
+.tirar::after{background:none;box-shadow:0 0 0 2px var(--sobre);opacity:0}
+.cama:not(.tocado) .tirar::after{animation:llama 1.9s ease-out infinite}
+@keyframes llama{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.7)}}
+.tirar svg{position:relative;z-index:1;display:block;width:26px;height:26px;margin:auto;transition:transform .4s}
+.tirar[aria-valuenow="100"] svg{transform:rotate(180deg)}
+.tirar:focus-visible{outline:3px solid var(--sobre);outline-offset:1px}
+.agarrada .hueco,.agarrada .tirar{cursor:grabbing}
+.agarrada .tirar::before{transform:scale(1.1)}
+.modelos{display:grid;grid-template-columns:auto auto auto;margin:0;padding:4px;border:0;border-radius:999px;background:color-mix(in srgb,var(--dark) 34%,transparent)}
+.modelos legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.modelos label{position:relative;cursor:pointer}
+.modelos input{position:absolute;inset:0;margin:0;opacity:0;cursor:pointer}
+.modelos span{display:grid;place-items:center;min-height:44px;padding:0 10px;border-radius:999px;font-weight:700;font-size:15.5px;line-height:1.1;white-space:nowrap;transition:background-color .25s,color .25s}
+.modelos input:checked+span{background:var(--sobre);color:var(--dark)}
+.modelos input:focus-visible+span{outline:3px solid var(--sobre);outline-offset:3px}
+.elige{display:grid;grid-template-columns:1fr auto;align-items:end;gap:6px 14px;margin:14px 0 0}
+.wa-flotante{transition:opacity .25s,visibility .25s}
+.sin-globo .wa-flotante{opacity:0;visibility:hidden}
+.elige p{margin:0}
+.elige #c-nombre{display:block;font-size:16px;line-height:1.3;color:var(--sobre-2)}
+.elige strong{display:block;font:var(--fdw) 31px/1.15 var(--fd);letter-spacing:var(--fdt);white-space:nowrap}
+.elige strong small{font:600 .52em/1 var(--ft);letter-spacing:0}
+.elige .llave{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:700;font-size:15.5px;white-space:nowrap;cursor:pointer}
+.llave input{appearance:none;-webkit-appearance:none;flex:none;width:48px;height:28px;margin:0;border-radius:999px;background:color-mix(in srgb,var(--dark) 42%,transparent);position:relative;cursor:pointer;transition:background-color .2s}
+.llave input::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:var(--sobre);transition:translate .2s,background-color .2s}
+.llave input:checked{background:var(--pino)}
+.llave input:checked::after{translate:20px 0;background:var(--dark)}
+.llave input:focus-visible{outline:3px solid var(--sobre);outline-offset:3px}
+.elige #c-mas{grid-column:1/-1;font-size:15.5px;line-height:1.35}
+.elige #c-mas[hidden]{display:none}
+.cama .acciones{margin-top:14px;gap:10px;flex-wrap:nowrap}
+.cama .acciones .btn{white-space:nowrap;padding-inline:clamp(12px,4.4vw,26px)}
+.cama .acciones .btn-wa{flex:1 1 auto}
+.cama .btn-linea{border-color:color-mix(in srgb,var(--sobre) 60%,transparent);color:var(--sobre)}
+.cama .bajada{order:9;margin:18px 0 0;max-width:none;font-size:16.5px;color:var(--sobre-2)}
+@media (max-width:599px) and (max-height:700px){.elige #c-nombre{display:none}.elige{margin-top:10px;align-items:center}.cama .acciones{margin-top:8px}.cama h1{margin-top:3px}}
+@media (max-width:383px){.barra .logo{height:29px!important}.elige strong{font-size:26px}.elige{column-gap:8px}.modelos span{padding:0 8px;font-size:14.5px}}
+@media (max-width:349px){.barra .logo{height:24px!important}.modelos span{padding:0 5px;font-size:13px}.elige strong{font-size:23px}.elige .llave{gap:6px;font-size:14px}.elige .llave input{scale:.86;margin:0 -4px}}
+@media (min-width:600px) and (max-width:899px){.cama .acciones .btn-wa{flex:none}.modelos{justify-self:start;width:max-content}.modelos span{padding:0 20px}.elige{max-width:520px}}
+@media (min-width:900px){
+  .cama{padding:0}
+  .cama .envase{display:grid;grid-template:1fr repeat(6,auto) 1fr/minmax(0,430px) minmax(0,1fr);min-height:clamp(520px,86svh,880px);padding:20px 0 28px}
+  .cama .envase::before{content:""}
+  .cama .envase>*{grid-column:1}
+  .cama h1{margin:14px 0 16px;font-size:clamp(62px,7vw,98px);line-height:1.02;max-width:none}
+  .cama .bajada{order:0;margin:0 0 24px;font-size:18.5px;max-width:34ch}
+  .cama .hueco{grid-column:2;grid-row:1/9;height:auto;margin:0 calc(-1*max(0px,50vw - 600px)) 0 0}
+  .cama:not(.sin3d) .hueco img{inset:-20px 0 -28px -90px;width:calc(100% + 90px);height:calc(100% + 48px)}
+  .modelos{justify-self:start}
+  .modelos span{padding:0 18px;font-size:16px}
+  .elige{margin-top:20px}
+  .elige strong{font-size:42px}
+  .cama .acciones{margin-top:22px;gap:12px}
+  .cama .acciones .btn-wa{flex:none}
+}
+@media (min-width:900px) and (max-height:760px){.cama h1{margin:8px 0 10px;font-size:clamp(54px,5.6vw,74px)}.cama .bajada{margin-bottom:16px;font-size:17px}.elige{margin-top:14px}.elige strong{font-size:36px}.cama .acciones{margin-top:16px}}
+@media (min-width:900px) and (max-height:660px){.cama .envase{padding:8px 0 14px}.cama h1{font-size:50px}.cama .bajada{margin-bottom:12px}}
 {% elif n.heroe == 'tumarca' %}
 /* Tu marca: el título es un campo y lo que se escribe sale impreso en la bolsa (tumarca.js). Orden de atrás para adelante: color, título, bolsa, controles */
 :root{ {% for g in n.escena.tintas[n.escena.abre[1]].g %}--g{{ loop.index }}:{{ g }};{% endfor %} }
@@ -898,6 +977,11 @@ html:not(.dia)::view-transition-old(root){z-index:1;animation:luz .6s ease-in re
 .cat{color:var(--ink);background:var(--bg2)}
 .cat::after{display:none}
 .cat small{color:inherit}
+{% if n.cats_claras == 2 %}
+.cat{background:var(--card);border:1px solid var(--line)}
+.cat img{object-fit:contain;object-position:center top;padding:16px 16px 92px}
+.cats-grilla .cat:first-child:nth-last-child(odd) img{padding-bottom:74px}
+{% endif %}
 {% endif %}
 
 .grilla{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -1117,7 +1201,7 @@ html:not(.dia)::view-transition-old(root){z-index:1;animation:luz .6s ease-in re
 @media (max-width:899px){.solo-compu{display:none}}
 @media (min-width:900px){.solo-celu{display:none}}
 {% endif %}
-{% if n.variantes or n.heroe in ('hamaca', 'molde', 'amanecer', 'alfombra', 'tumarca', 'patio') %}
+{% if n.variantes or n.heroe in ('hamaca', 'molde', 'amanecer', 'alfombra', 'tumarca', 'patio', 'cama') %}
 .arriba .wa-flotante{opacity:0;pointer-events:none}
 {% endif %}
 .wa-flotante .ico{width:31px;height:31px}
@@ -1170,6 +1254,9 @@ html:not(.dia)::view-transition-old(root){z-index:1;animation:luz .6s ease-in re
   .cats-grilla{grid-template-columns:repeat(12,minmax(0,1fr));gap:18px}
   .cat,.cats-grilla .cat:first-child:nth-last-child(odd){grid-column:span var(--c,3);aspect-ratio:auto;height:330px}
   .cat span{padding:20px 22px}
+{% if n.cats_claras == 2 %}
+  .cat img,.cats-grilla .cat:first-child:nth-last-child(odd) img{padding:26px 30px 88px}
+{% endif %}
   .cat strong{font-size:22px}
   .cat small{font-size:15px}
   .grilla{grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:22px}
@@ -1360,6 +1447,18 @@ decir();(function seguir(){var n=fila.shift();if(n&&!quieto)tp=setTimeout(functi
 <script>(function(D){[].slice.call(document.querySelectorAll('.patio .con-js')).forEach(function(x){x.hidden=false});
 {% include 'patio.js' %}
 })({{ n.escena | tojson }})</script>
+{% elif n.heroe == 'cama' %}
+{% set m0 = n.escena.modelos[0] %}
+<section class="hero cama"><div class="escena"><canvas role="img" aria-label="{{ n.hero_alt }}"></canvas></div>
+<div class="envase"><p class="lugar">{{ ico(n.lugar_ico or 'pin') }}{{ n.lugar }}</p><h1 id="c-titulo">{{ m0.t }}</h1><p class="bajada">{{ n.bajada }}</p>
+<div class="hueco">{% if n.escena.quieta %}{% set q = n.escena.quieta %}<picture><source media="(min-width:900px)" srcset="{{ q[1].src }}" width="{{ q[1].w }}" height="{{ q[1].h }}"><img src="{{ q[0].src }}" width="{{ q[0].w }}" height="{{ q[0].h }}" alt="" fetchpriority="high"></picture>{% endif %}<button type="button" class="tirar" role="slider" aria-label="Carrito: tirá para sacar la otra cama" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="Guardada"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 6.5l-11 11M6.5 9v8.5H15"/></svg></button></div>
+<fieldset class="modelos con-js" hidden><legend>Modelo de cama</legend>{% for m in n.escena.modelos %}<label><input type="radio" name="modelo"{% if loop.first %} checked{% endif %}><span>{{ m.c }}</span></label>{% endfor %}</fieldset>
+<div class="elige"><p><span id="c-nombre">{{ m0.n }}</span><strong id="c-precio">{{ m0.p | replace('desde ', '<small>desde</small> '|safe) }}</strong></p><label class="llave con-js" hidden><input type="checkbox" role="switch" id="c-colchon">Con colchón</label><p id="c-mas" hidden>{{ n.escena.mas }}</p></div>
+<div class="acciones">{{ boton_wa(n.boton) }}<a class="btn btn-linea" href="#productos">{{ n.boton2 or 'Ver productos' }}</a></div></div></section>
+<script>(function(D){[].slice.call(document.querySelectorAll('.cama .con-js')).forEach(function(x){x.hidden=false});
+{% include 'cama.js' %}
+})({{ n.escena | tojson }});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){document.body.classList.toggle('sin-globo',x[x.length-1].isIntersecting)}).observe(document.querySelector('.cama .btn-wa'))</script>
 {% elif n.heroe == 'tumarca' %}
 {% set e = n.escena %}{% set b0 = e.bolsas[e.abre[0]] %}{% set t0 = e.tintas[e.abre[1]] %}
 <section class="hero tumarca" id="variantes"><div class="envase"><p class="lugar">{{ ico(n.lugar_ico or 'pin') }}{{ n.lugar }}</p><h1>{{ e.titulo[0] }} <span class="con">{{ e.titulo[1] }} <label class="tu"><i aria-hidden="true"></i><input id="marca" type="text" maxlength="28" placeholder="tu marca" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" aria-label="Escribí tu marca para verla impresa"></label></span></h1>
@@ -1445,7 +1544,7 @@ b.forEach(function(x,j){x.addEventListener('click',function(){clearInterval(t);p
   <div class="cab"><h2>{{ n.productos_titulo }}</h2><p>{{ n.productos_texto }}</p></div>
   <div class="grilla{% if tarjetas|length < 3 %} pocos{% endif %}" id="grilla" style="--cols:{{ cols }};--ar:{{ ar }}">
     {% for p in tarjetas %}
-    <article class="prod"><div class="prod-foto cubre">{% if p.fotos %}<img src="{{ p.fotos[0].src }}" width="{{ p.fotos[0].w }}" height="{{ p.fotos[0].h }}" alt="{{ p.nombre }}" loading="lazy" decoding="async">{% endif %}</div><div class="prod-info"><h3>{{ p.nombre | titulo }}</h3>{% if p.detalle %}<p>{{ p.detalle }}</p>{% endif %}{% if p.precio %}<p class="prod-precio"><strong>{{ p.precio_txt }}</strong>{% if p.antes %} <s>{{ p.antes_txt }}</s>{% endif %}</p>{% endif %}<a class="prod-link" href="{{ p.wa }}" target="_blank" rel="noopener">{{ p.accion }}{{ ico('flecha') }}</a></div></article>
+    <article class="prod"><div class="prod-foto cubre">{% if p.fotos %}<img src="{{ p.fotos[0].src }}" width="{{ p.fotos[0].w }}" height="{{ p.fotos[0].h }}" alt="{{ p.nombre }}" loading="lazy" decoding="async">{% endif %}</div><div class="prod-info"><h3>{{ p.nombre | titulo }}</h3>{% if p.detalle %}<p>{{ p.detalle }}</p>{% endif %}{% if p.precio %}<p class="prod-precio">{% if p.desde %}<small>desde</small> {% endif %}<strong>{{ p.precio_txt }}</strong>{% if p.antes %} <s>{{ p.antes_txt }}</s>{% endif %}</p>{% endif %}<a class="prod-link" href="{{ p.wa }}" target="_blank" rel="noopener">{{ p.accion }}{{ ico('flecha') }}</a></div></article>
     {% endfor %}
   </div>
 </div></section>

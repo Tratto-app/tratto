@@ -77,6 +77,12 @@ await prueba('valida precios y ofertas', async () => {
     const r = await c(malo); assert.equal(r.s, 400, JSON.stringify(malo)); assert.ok(r.d.error);
   }
 });
+await prueba('el precio «desde» se prende, se ve y se apaga', async () => {
+  for (const desde of [1, 0]) {
+    const r = await gestion({ accion: 'cambiar', id: 'p1', v: lista[0].v, cambios: { desde } }); assert.equal(r.s, 200, JSON.stringify(r.d)); lista[0] = r.d.producto;
+    assert.equal((await api(`${slug}/catalogo`)).d.productos[0].desde, desde || undefined);
+  }
+});
 await prueba('la oferta vigente se ve; la vencida y la futura, no', async () => {
   let v = lista[0].v;
   const ver = async cambios => { const r = await gestion({ accion: 'cambiar', id: 'p1', v, cambios }); assert.equal(r.s, 200, JSON.stringify(r.d)); v = r.d.producto.v; lista[0] = r.d.producto; return (await api(`${slug}/catalogo`)).d.productos[0]; };

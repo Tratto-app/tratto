@@ -45,7 +45,10 @@ con n, pide, f [AVIF grande, AVIF chico, WebP], ar, lugar [x, y, ancho, alto en 
 abrir, «pase» y «wa» con {bolsa} {marca} {tinta}; «cierre.tumarca» son las dos bolsas del final). Y patio (se marca con cinta cuánto
 lugar hay y la pileta más grande que entra se arma a escala en 3D y se llena, con patio.js; tampoco lleva «hero», lleva «escena»: «modelos» con n, l, a, h en
 metros, lt litros, p parantes, c los del medio del lado corto, d si es de doble estructura y f su foto, «abre» y «tope» [largo, ancho], «pase» la muestra sola,
-«piso» el color de la página en números, «wa» con {patio} {modelo} {medidas}, «quieta» y «tarjeta»). Las fotos de pliegues, respaldo, armar y hamaca se
+«piso» el color de la página en números, «wa» con {patio} {modelo} {medidas}, «quieta» y «tarjeta»). Y cama (camas de pino armadas tabla por tabla en
+3D, con cama.js: se tira del carrito y sale la otra, y al cambiar de modelo las tablas se reacomodan; tampoco lleva «hero», lleva «escena»: «modelos» con k ('carrito',
+'superpuestas' o 'nido'), n, c (nombre corto), t (el título), p (el precio escrito), f y alt, «piso», «mas» y «colchon» lo que dice y lo que suma al mensaje la llave de
+los colchones, «wa» con {modelo} {precio} {colchon}, «quieta» y «tarjeta»; el tema lleva «pared», «sobre», «sobre_2» y «pino»; «icono» puede ser un .svg de recursos/). Las fotos de pliegues, respaldo, armar y hamaca se
 preparan con recortar.py. Otras llaves: «camino» (los pasos sobre una ruta),
 «cierre.arriba» (la foto del final se ve entera abajo del texto; el valor es su object-position en el celular; con «sin_velo», sin oscurecerla),
 «postales» (una tira oscura de fotos que se corre: título, texto y fotos [foto, frase, alt]), «pasos_sol» (los pasos van de la noche al día), «de_a_uno» (un producto por renglón
@@ -276,7 +279,7 @@ def tema_de(n):
 
 def css_vars(t):
     claves = ['bg', 'bg2', 'ink', 'muted', 'line', 'card', 'acc', 'acc_ink', 'acc_text', 'acc_soft', 'dark', 'dark_ink',
-              'fd', 'ft', 'fdw', 'fds', 'fdc', 'fdt', 'rfoto', 'rbtn'] + [k for k in ('toldo', 'madera', 'fm', 'cielo', 'cielo2', 'pasto', 'senal') if k in t]
+              'fd', 'ft', 'fdw', 'fds', 'fdc', 'fdt', 'rfoto', 'rbtn'] + [k for k in ('toldo', 'madera', 'fm', 'cielo', 'cielo2', 'pasto', 'senal', 'pared', 'sobre', 'sobre_2', 'pino') if k in t]
     extra = {'fdl': t.get('fdl', '1.02'), 'fde': t.get('fde', 'normal'), 'fvs': t.get('fvs', 'normal'), 'esc': t.get('esc', '1'),
              'acc-osc': t.get('acc_osc', t['acc']), 'acc-osc-ink': t.get('acc_osc_ink', t['acc_ink'])}  # el botón sobre fondo oscuro
     return ';'.join([*(f"--{k.replace('_', '-')}:{t[k]}" for k in claves), *(f'--{k}:{v}' for k, v in extra.items())])
@@ -307,7 +310,7 @@ def productos_de(n, fotos):
             'id': codigo(p.get('id') or p['n'], usados), 'nombre': p['n'].strip(), 'detalle': p.get('d', '').strip(), 'descripcion': p.get('x', '').strip(),
             'categoria': p.get('c', ''), 'precio': p.get('p'), 'precioMayor': p.get('m'), 'oferta': p.get('o'),
             'talles': [{'t': t[0], 's': t[1]} if isinstance(t, list) else {'t': t, 's': None} for t in p.get('t', [])],
-            'stock': p.get('s') if not p.get('t') else None, 'colores': p.get('col', []), 'fotos': lista[:8]})
+            'stock': p.get('s') if not p.get('t') else None, 'colores': p.get('col', []), 'fotos': lista[:8], **({'desde': 1} if p.get('desde') else {})})
     return salida
 
 
@@ -318,6 +321,8 @@ def para_tienda(p):
          'talles': [{'t': t['t'], 'no': 1} if t['s'] == 0 else {'t': t['t'], 'q': t['s']} if t['s'] is not None and t['s'] <= 3 else {'t': t['t']} for t in p['talles']]}
     if en_oferta:
         s['antes'] = p['precio']
+    if p.get('desde') and p['precio'] is not None:
+        s['desde'] = 1
     if p['precioMayor'] is not None:
         s['mayor'] = p['precioMayor']
     for k in ('descripcion', 'categoria', 'colores'):
@@ -510,6 +515,8 @@ def generar(slug, raiz, env):
         datos = base64.b64encode((dest / n['logo']['src']).read_bytes()).decode()
         (dest / 'img/icono.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">'
                                             f'<image href="data:image/webp;base64,{datos}" width="64" height="64"/></svg>\n', encoding='utf-8')
+    elif n.get('icono', '').endswith('.svg'):
+        (dest / 'img/icono.svg').write_bytes((AQUI / n['icono']).read_bytes())
     else:
         (dest / 'img/icono.svg').write_text(icono_svg({'marca': [n['marca']]}, t), encoding='utf-8')
     (dest / 'productos.json').write_text(json.dumps(productos, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')

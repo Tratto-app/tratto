@@ -1,0 +1,37 @@
+{
+  "cleanUrls": true,
+  "headers": [
+    {
+      "source": "/img/(.*)\\.webp",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/gestion",
+      "destination": "https://planilla-tiendas.muestras-web-ar.workers.dev/gestion"
+    },
+    {
+      "source": "/t/:archivo*",
+      "destination": "https://planilla-tiendas.muestras-web-ar.workers.dev/t/:archivo*"
+    },
+    {
+      "source": "/api/:ruta*",
+      "destination": "https://planilla-tiendas.muestras-web-ar.workers.dev/api/muebles-larocca/:ruta*"
+    }
+  ]
+}

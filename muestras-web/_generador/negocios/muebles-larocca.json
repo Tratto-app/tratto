@@ -1,0 +1,501 @@
+{
+ "slug": "muebles-larocca",
+ "nombre": "Muebles Larocca",
+ "marca": "Larocca",
+ "rubro": "Muebles de pino y colchones",
+ "zona": "Monte Castro, CABA",
+ "wa": "5491122969193",
+ "wa_fmt": "11 2296-9193",
+ "fuente": "https://muebleslarocca.wixsite.com/catalogo",
+ "leido": "2026-12-25",
+ "tema": "pino",
+ "titulo": "Muebles Larocca | Muebles de pino y colchones en Monte Castro",
+ "descripcion": "Camas, roperos, mesas y sillas de pino, colchones y sommiers en Monte Castro, con los precios de diciembre. Desde 1976.",
+ "logo": {
+  "f": "recursos/lar-logo.png",
+  "alto": 36
+ },
+ "icono": "recursos/lar-icono.svg",
+ "heroe": "cama",
+ "hero_alt": "Cama de pino con un carrito que sale de abajo con otra cama",
+ "lugar": "Muebles de pino en Monte Castro",
+ "lugar_ico": "pin",
+ "bajada": "Camas, roperos, mesas y sillas de pino. También colchones y sommiers. Todo con los precios de diciembre.",
+ "boton": "Consultar",
+ "boton2": "Ver los precios",
+ "escena": {
+  "modelos": [
+   {
+    "k": "carrito",
+    "n": "Cama con carrito",
+    "c": "Con carrito",
+    "t": "Abajo hay otra cama.",
+    "p": "desde $109.000",
+    "f": "recursos/lar-carrito.webp",
+    "alt": "Cama de pino con el carrito afuera"
+   },
+   {
+    "k": "superpuestas",
+    "n": "Camas superpuestas",
+    "c": "Superpuestas",
+    "t": "Arriba hay otra cama.",
+    "p": "$95.000",
+    "f": "recursos/lar-superpuestas.webp",
+    "alt": "Camas superpuestas de pino con escalera"
+   },
+   {
+    "k": "nido",
+    "n": "Cama nido doble",
+    "c": "Nido doble",
+    "t": "Abajo hay otras dos.",
+    "p": "desde $116.000",
+    "f": "recursos/lar-nido.webp",
+    "alt": "Cama nido de pino con otras dos camas afuera"
+   }
+  ],
+  "piso": [
+   166,
+   61,
+   42
+  ],
+  "quieta": [
+   {
+    "f": "recursos/lar-quieta-c.webp",
+    "w": 780,
+    "h": 695
+   },
+   {
+    "f": "recursos/lar-quieta-g.webp",
+    "w": 1078,
+    "h": 851
+   }
+  ],
+  "tarjeta": "recursos/lar-tarjeta.webp",
+  "mas": "Colchón de 1 plaza, desde $43.900 cada uno.",
+  "colchon": ", con colchones",
+  "wa": "Hola! Vi la página y quiero consultar por: {modelo}, {precio}{colchon}."
+ },
+ "modo": "consulta",
+ "medida": 1,
+ "pide": "¿Qué medida o modelo?",
+ "ejemplo": "Ej.: de 1,20 x 0,70",
+ "unidad": [
+  "producto",
+  "productos"
+ ],
+ "ajustes": {
+  "aviso": "Precios de diciembre de 2026."
+ },
+ "datos": [
+  [
+   "escudo",
+   "Desde 1976",
+   "Muebles de pino y colchones"
+  ],
+  [
+   "regla",
+   "Medidas especiales",
+   "Decinos cuál necesitás"
+  ],
+  [
+   "etiqueta",
+   "Precios a la vista",
+   "Los de diciembre de 2026"
+  ],
+  [
+   "reloj",
+   "Abierto los sábados",
+   "De 9 a 13:15 y de 16 a 18:30"
+  ]
+ ],
+ "cats_titulo": "¿Qué estás buscando?",
+ "cats_claras": 2,
+ "cats": [
+  [
+   "Camas",
+   "recursos/lar-cat-camas.webp"
+  ],
+  [
+   "Comedor y living",
+   "recursos/lar-cat-comedor.webp"
+  ],
+  [
+   "Dormitorio",
+   "recursos/lar-cat-dormitorio.webp"
+  ],
+  [
+   "Cocina",
+   "recursos/lar-cat-cocina.webp"
+  ],
+  [
+   "Colchones y sommiers",
+   "recursos/lar-cat-colchones.webp"
+  ]
+ ],
+ "productos_titulo": "Los precios de diciembre",
+ "productos_texto": "Donde dice «desde», el precio cambia según la medida y el modelo.",
+ "ar": "1/1",
+ "px": 800,
+ "calidad": 80,
+ "cols": 4,
+ "bandas": [
+  {
+   "f": "recursos/lar-banda-mesa.webp",
+   "alt": "Mesa de pino",
+   "titulo": "¿Tiene que entrar justo?",
+   "texto": "Trabajamos medidas especiales. Mandanos el largo, el ancho y el alto del lugar y te decimos si se puede y cuánto sale.",
+   "boton": "Pedir una medida",
+   "wa_texto": "Hola! Necesito una medida especial. Les cuento: "
+  },
+  {
+   "f": "recursos/lar-banda-sommier.webp",
+   "alt": "Sommier con colchón",
+   "der": 1,
+   "clara": 1,
+   "titulo": "¿Qué colchón te conviene?",
+   "texto": "Para más de 70 kilos por lado, el de espuma de alta densidad. Para los chicos, el eco. Y si no sabés, contanos quién lo va a usar.",
+   "lista": [
+    "20 modelos de 1 plaza y 20 de 2 plazas",
+    "Almohadas desde $4.900: inteligentes, viscoelásticas y de vellón",
+    "Colchones para cuna y practicuna"
+   ],
+   "boton": "Preguntar por un colchón",
+   "wa_texto": "Hola! Quiero que me ayuden a elegir un colchón. "
+  }
+ ],
+ "pasos_titulo": "Cómo pedir",
+ "pasos": [
+  [
+   "Elegí en la página",
+   "Tocá cada mueble, poné la cantidad y anotá la medida que necesitás."
+  ],
+  [
+   "Mandá el pedido por WhatsApp",
+   "El mensaje sale escrito con todo lo que elegiste. Te contestamos con el precio final."
+  ],
+  [
+   "Pasá por el local",
+   "Estamos en el pasaje Nemesio Trejo 5225, de lunes a sábado."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Los precios están al día?",
+   "Son los de diciembre de 2026. Donde dice «desde» es el modelo más económico: según la medida y el modelo puede cambiar."
+  ],
+  [
+   "¿Las camas vienen con colchón?",
+   "Tienen precios separados. El colchón de 1 plaza sale desde $43.900 y el de 2 plazas desde $165.000."
+  ],
+  [
+   "¿Tienen colchones de plaza y media?",
+   "Sí. Escribinos y te pasamos el precio."
+  ],
+  [
+   "¿Hacen medidas especiales?",
+   "Sí. Mandanos las medidas por WhatsApp y te decimos el precio."
+  ],
+  [
+   "¿Qué días abren?",
+   "De lunes a viernes de 8:30 a 18:45 y los sábados de 9 a 13:15 y de 16 a 18:30. Los domingos está cerrado."
+  ]
+ ],
+ "donde": {
+  "titulo": "Vení a verlos",
+  "dir": "Pje. Nemesio Trejo 5225, Monte Castro",
+  "info": [
+   [
+    "pin",
+    "A la altura de Lope de Vega 1550",
+    "Cerca de Floresta, Devoto, Villa Luro y Versalles"
+   ],
+   [
+    "reloj",
+    "Lunes a viernes de 8:30 a 18:45",
+    "Sábados de 9 a 13:15 y de 16 a 18:30"
+   ],
+   [
+    "tel",
+    "4566-3473",
+    "Teléfono del local"
+   ]
+  ],
+  "mapa": "Pasaje Nemesio Trejo 5225, Monte Castro, Buenos Aires"
+ },
+ "redes": {
+  "ig": "muebleslarocca",
+  "fb": "muebleslarocca"
+ },
+ "cierre": {
+  "titulo": "¿Qué mueble te falta?",
+  "texto": "Escribinos y te pasamos precio y medidas.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Muebles de pino y colchones. Pje. Nemesio Trejo 5225, Monte Castro.",
+ "orden": [
+  "datos",
+  "cats",
+  "productos",
+  "banda0",
+  "banda1",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "menu_textos": {
+  "productos": "Precios",
+  "pasos": "Cómo pedir"
+ },
+ "productos": [
+  {
+   "n": "Cama con carrito",
+   "c": "Camas",
+   "d": "De pino, con otra cama abajo",
+   "x": "Cama de pino con un carrito que sale de abajo y suma otra cama. Los colchones van aparte.",
+   "f": [
+    "recursos/lar-carrito.webp"
+   ],
+   "p": 109000,
+   "desde": 1
+  },
+  {
+   "n": "Diván cama con carrito",
+   "c": "Camas",
+   "d": "Baranda atrás y a los costados",
+   "x": "Diván de pino con baranda atrás y a los costados, y un carrito con otra cama abajo. Los colchones van aparte.",
+   "f": [
+    "recursos/lar-divan.webp"
+   ],
+   "p": 135000,
+   "desde": 1
+  },
+  {
+   "n": "Cama nido doble",
+   "c": "Camas",
+   "d": "Tres camas en el lugar de una",
+   "x": "Diván de pino con otra cama con patas y un carrito que salen de abajo. Los colchones van aparte.",
+   "f": [
+    "recursos/lar-nido.webp"
+   ],
+   "p": 116000,
+   "desde": 1
+  },
+  {
+   "n": "Camas superpuestas",
+   "c": "Camas",
+   "d": "De pino, con escalera",
+   "x": "Dos camas de pino, una arriba de la otra, con escalera. Los colchones van aparte.",
+   "f": [
+    "recursos/lar-superpuestas.webp"
+   ],
+   "p": 95000
+  },
+  {
+   "n": "Cama de 1 plaza",
+   "c": "Camas",
+   "d": "De pino, con cabecera y piecera",
+   "x": "El colchón va aparte.",
+   "f": [
+    "recursos/lar-cama1.webp"
+   ],
+   "p": 43900,
+   "desde": 1
+  },
+  {
+   "n": "Cama de 2 plazas",
+   "c": "Camas",
+   "d": "De pino, con cabecera y piecera",
+   "x": "El colchón va aparte.",
+   "f": [
+    "recursos/lar-cama2.webp"
+   ],
+   "p": 72500
+  },
+  {
+   "n": "Ropero",
+   "c": "Dormitorio",
+   "d": "De pino, consultá las medidas",
+   "x": "El de la foto tiene dos puertas, dos puertas más arriba y tres cajones. También hay roperos eco a $125.000. Escribinos y te pasamos las medidas.",
+   "f": [
+    "recursos/lar-ropero.webp"
+   ],
+   "p": 143000,
+   "desde": 1
+  },
+  {
+   "n": "Chifonier",
+   "c": "Dormitorio",
+   "d": "De pino, el de la foto con 5 cajones",
+   "f": [
+    "recursos/lar-chifonier.webp"
+   ],
+   "p": 38900,
+   "desde": 1
+  },
+  {
+   "n": "Mesa de luz",
+   "c": "Dormitorio",
+   "d": "De pino, con cajón y puerta",
+   "f": [
+    "recursos/lar-mesaluz.webp"
+   ],
+   "p": 28500,
+   "desde": 1
+  },
+  {
+   "n": "Biblioteca",
+   "c": "Comedor y living",
+   "d": "De pino, con estantes",
+   "f": [
+    "recursos/lar-biblioteca.webp"
+   ],
+   "p": 48900
+  },
+  {
+   "n": "Mesa",
+   "c": "Comedor y living",
+   "d": "De pino, consultá las medidas",
+   "f": [
+    "recursos/lar-mesa.webp"
+   ],
+   "p": 65000,
+   "desde": 1
+  },
+  {
+   "n": "Silla",
+   "c": "Comedor y living",
+   "d": "De pino, 4 modelos",
+   "x": "La foto muestra los cuatro modelos. Decinos cuál te gusta. Por pedido también hay sillas eco a $17.900.",
+   "f": [
+    "recursos/lar-sillas.webp"
+   ],
+   "p": 19900,
+   "desde": 1
+  },
+  {
+   "n": "Juego de comedor",
+   "c": "Comedor y living",
+   "d": "Mesa y sillas de pino",
+   "x": "Decinos cuántas sillas necesitás y te pasamos el precio.",
+   "f": [
+    "recursos/lar-comedor.webp"
+   ]
+  },
+  {
+   "n": "Futón",
+   "c": "Comedor y living",
+   "d": "De pino",
+   "x": "Decinos qué medida buscás y te pasamos el precio.",
+   "f": [
+    "recursos/lar-futon.webp"
+   ]
+  },
+  {
+   "n": "Alacena",
+   "c": "Cocina",
+   "d": "De pino, consultá las medidas",
+   "x": "Decinos cuánto mide la pared y te pasamos el precio.",
+   "f": [
+    "recursos/lar-alacena.webp"
+   ]
+  },
+  {
+   "n": "Bajomesada",
+   "c": "Cocina",
+   "d": "De pino, con cajones y puertas",
+   "x": "Decinos cuánto mide el lugar y te pasamos el precio.",
+   "f": [
+    "recursos/lar-bajomesada.webp"
+   ]
+  },
+  {
+   "n": "Colchón de 1 plaza",
+   "c": "Colchones y sommiers",
+   "d": "20 modelos, en espuma y en resortes",
+   "x": "El de $43.900 es el eco, recomendado para chicos. La foto es de referencia: los modelos cambian.",
+   "f": [
+    "recursos/lar-colchon1.webp"
+   ],
+   "p": 43900,
+   "desde": 1
+  },
+  {
+   "n": "Colchón de 1 plaza, espuma de 18 cm",
+   "c": "Colchones y sommiers",
+   "d": "Espuma de buena densidad",
+   "x": "Espuma de buena densidad, 18 cm de alto. El de 2 plazas, consultanos. La foto es de referencia: los modelos cambian.",
+   "f": [
+    "recursos/lar-colchon18.webp"
+   ],
+   "p": 99000
+  },
+  {
+   "n": "Colchón de 2 plazas",
+   "c": "Colchones y sommiers",
+   "d": "20 modelos, en espuma y en resortes",
+   "x": "La foto es de referencia: los modelos cambian.",
+   "f": [
+    "recursos/lar-colchon2.webp"
+   ],
+   "p": 165000,
+   "desde": 1
+  },
+  {
+   "n": "Colchón de 2 plazas, alta densidad",
+   "c": "Colchones y sommiers",
+   "d": "Para más de 70 kg por lado",
+   "x": "Espuma de alta densidad, para más de 70 kg por lado. La foto es de referencia: los modelos cambian.",
+   "f": [
+    "recursos/lar-alta.webp"
+   ],
+   "p": 219000,
+   "desde": 1
+  },
+  {
+   "n": "Sommier de 1 plaza",
+   "c": "Colchones y sommiers",
+   "d": "En espuma y en resortes",
+   "x": "La foto es de referencia: los modelos cambian.",
+   "f": [
+    "recursos/lar-sommier1.webp"
+   ],
+   "p": 169000,
+   "desde": 1
+  },
+  {
+   "n": "Sommier de 2 plazas",
+   "c": "Colchones y sommiers",
+   "d": "En espuma y en resortes",
+   "x": "La foto es de referencia: los modelos cambian.",
+   "f": [
+    "recursos/lar-sommier2.webp"
+   ],
+   "p": 269000,
+   "desde": 1
+  },
+  {
+   "n": "Colchón de plaza y media",
+   "c": "Colchones y sommiers",
+   "d": "En espuma y en resortes",
+   "x": "Decinos cuál buscás y te pasamos el precio. La foto es de referencia: los modelos cambian.",
+   "f": [
+    "recursos/lar-plaza-media.webp"
+   ]
+  },
+  {
+   "n": "Colchones para cuna",
+   "c": "Colchones y sommiers",
+   "d": "También para practicuna",
+   "x": "Decinos qué medida tiene la cuna y te pasamos el precio. La foto es de referencia: los modelos cambian.",
+   "f": [
+    "recursos/lar-cuna.webp"
+   ]
+  }
+ ]
+}

@@ -33,7 +33,7 @@ const lista = (v, campo) => {
   return v;
 };
 
-const PRECIOS = ['precio', 'precioMayor', 'oferta', 'ofertaDesde', 'ofertaHasta'];
+const PRECIOS = ['precio', 'desde', 'precioMayor', 'oferta', 'ofertaDesde', 'ofertaHasta'];
 const STOCK = ['stock', 'talles'];
 
 export function limpiarPrecios(e) {
@@ -50,6 +50,7 @@ export function limpiarPrecios(e) {
     throw new ErrorPlanilla(400, 'El precio por mayor no puede ser más alto que el precio por unidad.', 'precioMayor');
   }
   if (r.oferta == null) { r.ofertaDesde = null; r.ofertaHasta = null; }
+  r.desde = e.desde && r.precio != null ? 1 : 0; // «desde $…»: el precio cambia según la medida o el modelo
   if (r.ofertaDesde && r.ofertaHasta && r.ofertaDesde > r.ofertaHasta) {
     throw new ErrorPlanilla(400, 'En la oferta, la fecha «Hasta» tiene que ser igual o posterior a «Desde».', 'ofertaHasta');
   }
