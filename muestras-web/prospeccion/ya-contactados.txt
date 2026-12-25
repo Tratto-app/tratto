@@ -577,3 +577,8 @@ web: Carpintería Monteverde (puertas y muebles, Av. Monteverde 7573, Burzaco; m
 web: Textil Yacuiba (telas por rollo cerrado, Bacacay 3350, Flores; muestra https://textil-yacuiba.vercel.app) · 5491122814428
 web: Mixtura Hierro y Madera (fábrica de muebles, Av. Intendente Arnoldi 193, San Fernando; @mixtura_hierroymadera en IG; muestra https://mixtura-hierro-y-madera.vercel.app) · 5491125775205
 web: Creaciones Bay (camas de hierro, Buenos Aires 1395, local 17, Tigre; @creacionesbay en IG; tuvo tienda en Empretienda y en Tiendanube, las dos desactivadas; su tarjeta dice 1134462481 y la página 1134462181; muestra https://creaciones-bay.vercel.app) · 5491134462181
+# 25/12/2026, décima tanda (más fábricas y mayoristas que tenían una página gratis de Wix; se entregan con su página de muestra)
+web: Ápex Ambos (ambos médicos a medida, sin dirección a la vista; muestra https://apex-ambos.vercel.app) · 5491166864842
+web: il Nero Accesorios (bijouterie por mayor, Buenos Aires, sin dirección a la vista; tuvo tienda en Tiendanube, suspendida; muestra https://il-nero-accesorios.vercel.app) · 5491126657762
+web: Rincón del Juego (fábrica de juegos infantiles, Ciudadela; @rincondeljuego en IG; tuvo tiendas en Tiendanube, suspendidas; muestra https://rincon-del-juego.vercel.app) · 5491127559710
+web: Muebleds (muebles de melamina por pedido, Glew; @muebleds en IG; muestra https://muebleds.vercel.app) · 5491132047534

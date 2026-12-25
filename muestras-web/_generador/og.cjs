@@ -82,10 +82,15 @@ function htmlOGNegocio(n, t) {
   const cual = n.heroe === 'trio' || n.heroe === 'cuelga' ? 1 : 0;
   const entera = ['corredizo', 'elegir', 'respaldo'].includes(n.heroe); // un mueble recortado: se ve completo
   const fondo = n.heroe === 'elegir' ? n.variantes[0].fondo : n.heroe === 'respaldo' ? n.variantes[0].pared : t.bg2;
-  const telas = n.heroe === 'pliegues' ? hero.map((f, i) => `<i style="flex:${i === (n.abre || 0) ? 4 : 1};background-image:url('file://${base}/${f}')"></i>`).join('') : '';
+  const mascaras = [...html.match(/<section class="hero [\s\S]*?<\/section>/)[0].matchAll(/url\((img\/[^)]+)\)/g)].map((m) => `data:image/webp;base64,${fs.readFileSync(path.join(base, m[1])).toString('base64')}`);  // las máscaras no cargan desde file://
+  const capa = (f, extra = '') => `<img src="file://${base}/${f}" style="position:absolute;inset:0;width:100%;height:100%;${extra}">`;
+  const forma = (u) => `-webkit-mask:url('${u}') center/100% 100% no-repeat`;
+  const escena = n.heroe === 'armar' ? `<div style="position:absolute;inset:0;background:color-mix(in srgb,${n.variantes[n.abre[0]].color} 24%,#fff)"></div><div style="position:absolute;left:-26px;top:96px;width:552px;height:435px;filter:drop-shadow(0 14px 12px rgba(50,20,36,.26))"><div style="position:absolute;inset:0;background:${n.variantes[n.abre[0]].color};${forma(mascaras[0])}"><div style="position:absolute;inset:0;background:${n.variantes[n.abre[1]].color || '#fff'};${forma(mascaras[1])}"></div>${n.variantes[n.abre[1]].color ? '' : capa(hero[0])}${capa(hero[1], 'mix-blend-mode:hard-light')}${capa(hero[2])}</div></div>`
+    : n.heroe === 'hamaca' ? `<div style="position:absolute;inset:0;background:linear-gradient(${t.cielo},${t.cielo2} 80%)"></div><div style="position:absolute;left:-20%;right:-20%;bottom:-120px;height:260px;border-radius:50%;background:${t.pasto}"></div><div style="position:absolute;left:0;right:0;top:44px;height:24px;background:linear-gradient(#FFE27A,#FFC61F 34%,#EFAA00 72%,#B97C00)"></div><div style="position:absolute;left:50px;top:56px;width:400px;height:430px;transform-origin:50% 0;transform:skewX(6deg)">${[6.9, 94.8].map((x) => `<div style="position:absolute;left:calc(${x}% - 6px);top:0;bottom:112px;width:12px;background:radial-gradient(circle at 30% 25%,#22252b 0 1.7px,transparent 2.2px) 0 0/12px 15px,radial-gradient(circle at 74% 72%,#22252b 0 1.7px,transparent 2.2px) 0 0/12px 15px,linear-gradient(90deg,#CDD3DA,#fff 34%,#F4F6F8 62%,#B4BCC6)"></div><div style="position:absolute;left:calc(${x}% - 14px);bottom:150px;width:28px;height:130px;border-radius:7px;background:linear-gradient(90deg,#000,#3a3d43 32%,#17181b 66%,#000)"></div>`).join('')}<div style="position:absolute;left:0;right:0;bottom:0;height:135px;filter:drop-shadow(0 12px 9px rgba(22,38,75,.28))"><div style="position:absolute;inset:0;background:${n.plasticos[0][0]};${forma(mascaras[0])}">${capa(hero[0], 'mix-blend-mode:hard-light')}</div></div></div>` : '';
+  const telas = escena || (n.heroe === 'paredes' ? hero.map((f, i) => (i === (n.abre || 0) ? `<i style="flex:7;background-size:cover;background-position:center;background-image:url('file://${base}/${f}')"></i>` : `<i style="flex:1;box-shadow:none;background-color:${n.variantes[i].pared}"></i>`)).join('') : '') || (n.heroe === 'pliegues' ? hero.map((f, i) => `<i style="flex:${i === (n.abre || 0) ? 4 : 1};background-image:url('file://${base}/${f}')"></i>`).join('') : '');
   const archivo = (f) => (typeof f === 'string' ? f : f.f);
   const prods = JSON.parse(fs.readFileSync(path.join(base, 'productos.json'), 'utf8'));
-  const chicas = prods.filter((p, i) => p.fotos.length && archivo(n.productos[i].f[0]) !== archivo(n.hero[cual])).slice(0, 4).map((p) => p.fotos[0].src);
+  const chicas = prods.filter((p, i) => p.fotos.length && archivo(n.productos[i].f[0]) !== archivo(n.hero[cual] || n.hero[0])).slice(0, 4).map((p) => p.fotos[0].src);
   const logo = (html.match(/<img class="logo" src="([^"]+)"/) || [])[1];
   const conNombre = !logo || n.logo.con_nombre;
   const conPrecio = prods.some((p) => p.precio);
@@ -95,7 +100,7 @@ function htmlOGNegocio(n, t) {
 *{box-sizing:border-box;margin:0}
 body{width:1200px;height:630px;overflow:hidden;background:${t.bg};font-family:${t.ft};color:${t.ink}}
 .og{display:grid;grid-template-columns:500px 1fr;height:630px}
-.foto{display:flex;flex-direction:column;background-blend-mode:${n.heroe === 'elegir' ? 'multiply' : 'normal'};background:${entera ? fondo : ''} url('file://${base}/${hero[cual]}') ${entera ? 'center/84% no-repeat' : ((typeof n.hero[cual] === 'object' && n.hero[cual].pos) || 'center') + '/cover'}}
+.foto{position:relative;overflow:hidden;display:flex;flex-direction:column;background-blend-mode:${n.heroe === 'elegir' ? 'multiply' : 'normal'};background:${entera ? fondo : ''} url('file://${base}/${hero[cual]}') ${entera ? 'center/84% no-repeat' : ((typeof n.hero[cual] === 'object' && n.hero[cual].pos) || 'center') + '/cover'}}
 .foto i{background-size:100% 100%;box-shadow:inset 0 9px 9px -5px rgba(0,0,0,.5)}
 .tx{padding:54px 56px 52px;display:flex;flex-direction:column;min-width:0}
 .ojal{font-weight:700;font-size:23px;color:${t.acc_text}}

@@ -246,6 +246,147 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(-
   .colcha{margin-top:-58px;padding:30px 30px 28px;border-radius:44px 44px 0 0}
   .pintura{width:52px;height:52px}
 }
+{% elif n.heroe == 'armar' %}
+/* Armar: un ambo de verdad que se pinta; la tela y los vivos se eligen por separado */
+.armar{background:color-mix(in srgb,var(--tela) 24%,#fff);padding:28px 0 0;transition:background-color .6s ease;overflow:hidden}
+.armar .envase{display:grid;gap:14px}
+.armar .bajada{color:var(--ink);opacity:.86}
+.armar-mesa{min-width:0;margin:0 -20px}
+.percha{filter:drop-shadow(0 16px 12px rgba(50,20,36,.24))}
+.prenda{position:relative;aspect-ratio:{{ hero[0].w }}/{{ hero[0].h }};background:var(--tela);-webkit-mask:var(--forma) center/100% 100% no-repeat;mask:var(--forma) center/100% 100% no-repeat;transition:background-color .5s ease}
+.prenda>*{position:absolute;inset:0;width:100%;height:100%}
+.franja{background:var(--vivo);-webkit-mask:var(--tira) center/100% 100% no-repeat;mask:var(--tira) center/100% 100% no-repeat;transition:background-color .5s ease}
+.estampa{opacity:0;transition:opacity .4s ease}
+.con-estampa .estampa{opacity:1}
+.prenda .luces{mix-blend-mode:hard-light}
+.taller{position:relative;z-index:1;margin-top:-30px;padding:16px 16px 22px;background:var(--card);border-radius:28px 28px 0 0;box-shadow:0 -14px 28px rgba(50,20,36,.1)}
+.partes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.parte{display:flex;align-items:center;gap:10px;min-width:0;min-height:62px;padding:8px 12px 8px 10px;border:2px solid var(--line);border-radius:18px;background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:border-color .2s}
+.parte i{flex:none;width:36px;height:36px;border-radius:50%;background:var(--c) center/cover;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}
+.parte small{display:block;font:500 14px/1.25 var(--ft);color:var(--muted)}
+.parte b{display:block;font:700 16.5px/1.2 var(--ft)}
+.parte[aria-pressed=true]{border-color:var(--ink)}
+.chips{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:14px 0 16px}
+.chip{position:relative;height:46px;padding:0;border:0;border-radius:13px;background:var(--c) center/cover;box-shadow:inset 0 0 0 1px rgba(0,0,0,.16);cursor:pointer;transition:transform .15s}
+.chip:hover{transform:translateY(-2px)}
+.chip[aria-pressed=true]{box-shadow:inset 0 0 0 1px rgba(0,0,0,.16),0 0 0 2.5px var(--card),0 0 0 5px var(--ink)}
+.chip-tela{grid-column:1/-1;display:grid;place-items:center;background-size:124px}
+.chip-tela span{background:var(--card);color:var(--ink);font:700 15px/1 var(--ft);padding:7px 13px;border-radius:999px}
+.taller .btn{width:100%}
+.parte:focus-visible,.chip:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
+@media (min-width:900px){
+  .armar{padding:0}
+  .armar .envase{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:44px;align-items:center}
+  .armar-texto{padding:56px 0}
+  .armar-mesa{margin:0;padding:26px 0 40px}
+  .percha{width:min(100%,650px);margin:auto}
+  .taller{margin-top:-46px;padding:18px;border-radius:26px;box-shadow:0 24px 40px -18px rgba(50,20,36,.34)}
+  .partes{grid-template-columns:1fr 1fr auto}
+  .partes .btn{width:auto}
+  .chips{grid-template-columns:repeat(9,1fr) 2.1fr;margin-bottom:0}
+  .chip{height:42px}
+  .chip-tela{grid-column:10;grid-row:1/span 2;height:auto}
+}
+{% elif n.heroe == 'looks' %}
+/* Looks: una foto de campaña por accesorio, con destellos sobre sus piedras */
+.looks{padding:0 0 46px;overflow:hidden}
+.looks .envase{display:grid;gap:14px}
+.looks-foto{position:relative;margin:0 -20px;aspect-ratio:1/1.1;overflow:hidden;background:#050505}
+.look{position:absolute;inset:0;opacity:0;transform:scale(1.05);transition:opacity .9s ease,transform 5s cubic-bezier(.12,.6,.25,1)}
+.look.viva{opacity:1;transform:none}
+.look img{width:100%;height:100%;object-fit:cover}
+.looks-foto::after{content:"";position:absolute;inset:auto 0 0;height:38%;background:linear-gradient(180deg,rgba(8,7,9,0),rgba(8,7,9,.82))}
+.look-nombre{position:absolute;z-index:1;left:20px;right:20px;bottom:18px;font:var(--fds) var(--fdw) calc(27px*var(--esc))/1.12 var(--fd);letter-spacing:var(--fdt);color:#fff}
+.brillo{position:absolute;width:var(--t);height:var(--t);margin:calc(var(--t)/-2);opacity:0;background:radial-gradient(circle,rgba(255,255,255,.62) 0,rgba(255,255,255,.16) 24%,rgba(255,255,255,0) 52%)}
+.brillo::after{content:"";position:absolute;inset:0;background:#fff;clip-path:polygon(50% 0,52.6% 47.4%,100% 50%,52.6% 52.6%,50% 100%,47.4% 52.6%,0 50%,47.4% 47.4%)}
+.viva .brillo{animation:brillo var(--v) var(--d) infinite both}
+@keyframes brillo{0%,58%,100%{opacity:0;transform:scale(.15) rotate(-24deg)}74%{opacity:1;transform:scale(1) rotate(6deg)}88%{opacity:.2;transform:scale(.5) rotate(26deg)}}
+.looks-mini{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.mini{position:relative;aspect-ratio:1;padding:0;border:0;border-radius:var(--rfoto);overflow:hidden;background:var(--bg2);cursor:pointer;outline:1px solid transparent;outline-offset:3px;transition:outline-color .3s}
+.mini img{width:100%;height:100%;object-fit:cover;opacity:.58;transition:opacity .3s,transform .5s}
+.mini:hover img{opacity:.85}
+.mini[aria-pressed=true]{outline-color:var(--acc-text)}
+.mini[aria-pressed=true] img{opacity:1;transform:scale(1.06)}
+.mini:focus-visible{outline:2px solid var(--ink)}
+.looks-texto{padding-top:20px}
+@media (min-width:900px){
+  .looks{padding:0;--alto:min(86svh,780px)}
+  .looks .envase{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:1fr auto;column-gap:66px;row-gap:0;min-height:var(--alto)}
+  .looks-foto{grid-area:1/2/3/3;height:var(--alto);aspect-ratio:1/1.1;margin:0 min(0px,calc((min(100vw - 40px,1200px) - 100vw)/2)) 0 0}
+  .look-nombre{left:32px;bottom:28px;font-size:calc(34px*var(--esc))}
+  .looks-texto{grid-area:1/1;align-self:center;padding:44px 0 26px}
+  .looks-mini{grid-area:2/1;padding-bottom:44px;gap:12px;max-width:520px}
+}
+@media (prefers-reduced-motion:reduce){
+  .look{transition:none;transform:none}
+  .viva .brillo{animation:none;opacity:.8;transform:scale(.6)}
+}
+{% elif n.heroe == 'hamaca' %}
+/* Hamaca: el título está sentado en una hamaca de verdad, que se empuja y cambia de color */
+.hamaca{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(180deg,var(--cielo) 0,var(--cielo2) 78%);padding-bottom:74px}
+.pasto{position:absolute;z-index:-1;left:-20%;right:-20%;bottom:-166px;height:250px;border-radius:50%;background:var(--pasto)}
+.juego{position:relative;width:min(100%,1080px);margin:0 auto;padding:0 12px}
+.cano{position:absolute;z-index:3;left:-20px;right:-20px;top:14px;height:20px;border-radius:10px;background:linear-gradient(180deg,#FFE27A 0,#FFC61F 34%,#EFAA00 72%,#B97C00 100%);box-shadow:0 5px 7px rgba(22,38,75,.2)}
+.pata{display:none}
+.columpio{--ancho:100%;position:relative;width:var(--ancho);margin:0 auto;padding:62px 40px 0;transform:skewX(calc(var(--a,0deg)*-1));transform-origin:50% 24px;will-change:transform}
+.soga{position:absolute;z-index:2;top:20px;bottom:calc(var(--alto)*.83);width:10px;margin-left:-5px;border-radius:5px;background:radial-gradient(circle at 30% 25%,#22252b 0 1.5px,transparent 2px) 0 0/10px 13px,radial-gradient(circle at 74% 72%,#22252b 0 1.5px,transparent 2px) 0 0/10px 13px,linear-gradient(90deg,#CDD3DA 0,#fff 34%,#F4F6F8 62%,#B4BCC6 100%);box-shadow:2px 2px 3px rgba(22,38,75,.14)}
+.soga::before{content:"";position:absolute;top:-6px;left:50%;width:18px;height:18px;margin-left:-9px;border:4px solid #8D98A6;border-radius:50%}
+.soga::after{content:"";position:absolute;left:50%;bottom:34px;width:22px;height:112px;margin-left:-11px;border-radius:6px;background:linear-gradient(90deg,#000 0,#3a3d43 32%,#17181b 66%,#000 100%)}
+.soga-a{left:6.9%}
+.soga-b{left:94.8%}
+.columpio{--alto:calc((100vw - 24px)*.31)}
+.sentado{position:relative;z-index:2;text-align:center;padding:0 0 6px}
+.sentado .lugar{justify-content:center;color:var(--ink)}
+.sentado .bajada{margin-inline:auto;color:var(--ink)}
+.sentado .acciones{justify-content:center;gap:10px}
+.sentado h1{margin:10px 0 14px}
+.asiento{position:relative;z-index:1;display:block;width:100%;height:var(--alto);margin-top:calc(var(--alto)*-.12);padding:0;border:0;background:none;cursor:grab;touch-action:pan-y;filter:drop-shadow(0 12px 9px rgba(22,38,75,.26));margin-inline:-40px;width:calc(100% + 80px)}
+.asiento:active{cursor:grabbing}
+.plastico{position:absolute;inset:0;background:var(--color);-webkit-mask:var(--forma) center/100% 100% no-repeat;mask:var(--forma) center/100% 100% no-repeat;transition:background-color .35s ease}
+.plastico img{width:100%;height:100%;mix-blend-mode:hard-light;pointer-events:none}
+.asiento b{position:absolute;left:0;right:0;bottom:13%;font:600 calc(var(--alto)*.17)/1 var(--fd);color:var(--sobre);pointer-events:none}
+.asiento:focus-visible{outline:4px dashed var(--ink);outline-offset:4px;border-radius:20px}
+@media (min-width:900px){
+  .hamaca{padding-bottom:64px}
+  .pasto{bottom:-272px;height:360px}
+  .cano{left:70px;right:70px;top:18px;height:24px;border-radius:12px}
+  .cano::before,.cano::after{content:"";position:absolute;top:-1px;width:14px;height:26px;border-radius:7px;background:linear-gradient(180deg,#fff,#C9D0D8)}
+  .cano::before{left:-6px}
+  .cano::after{right:-6px}
+  .pata{display:block;position:absolute;z-index:1;top:22px;bottom:-54px;width:24px;border-radius:12px;background:linear-gradient(90deg,#8E0F08 0,#EE2A1C 34%,#D81A0E 62%,#8E0F08 100%);transform-origin:50% 8px}
+  .pata-a{left:104px;transform:rotate(7.5deg)}
+  .pata-b{right:104px;transform:rotate(-7.5deg)}
+  .columpio{--ancho:640px;--alto:172px;padding:86px 78px 0;transform-origin:50% 30px}
+  .soga{top:26px;width:12px;margin-left:-6px}
+  .soga::after{width:28px;height:150px;margin-left:-14px;bottom:44px}
+  .asiento{margin-inline:-78px;width:calc(100% + 156px)}
+}
+{% elif n.heroe == 'paredes' %}
+/* Paredes: una muestra de pinturas; la que se toca se abre y muestra el mueble en ese ambiente */
+.paredes{padding:30px 0 0}
+@media (max-width:899px){.paredes .acciones{gap:10px;flex-wrap:nowrap}.paredes .acciones .btn{padding-inline:18px;white-space:nowrap}}
+.muros{display:flex;flex-direction:column;height:600px;margin-top:32px}
+.muro{position:relative;flex:1 1 0;min-width:0;min-height:0;padding:0;border:0;overflow:hidden;background:var(--pared);cursor:pointer;transition:flex-grow .65s cubic-bezier(.3,.75,.2,1)}
+.muro img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.07);transition:opacity .45s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.muro span{position:absolute;left:20px;top:50%;transform:translateY(-50%);font:700 16.5px/1.15 var(--ft);color:var(--sobre);text-align:left;white-space:nowrap;transition:opacity .2s}
+.muro b{position:absolute;left:16px;bottom:16px;max-width:calc(100% - 32px);padding:10px 15px;border-radius:var(--rbtn);background:var(--card);color:var(--ink);font:700 16.5px/1.2 var(--ft);opacity:0;transform:translateY(10px);transition:opacity .25s,transform .25s}
+.muro[aria-pressed=true]{flex-grow:7}
+.muro[aria-pressed=true] img,.muro[aria-pressed=true] b{opacity:1;transform:none}
+.muro[aria-pressed=true] b{transition-delay:.3s}
+.muro[aria-pressed=true] span{opacity:0}
+.muro:focus-visible{outline:4px solid var(--ink);outline-offset:-6px}
+@media (min-width:900px){
+  .paredes{padding-top:48px}
+  .paredes h1{font-size:clamp(46px,4.7vw,70px)}
+  .paredes .envase{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:70px;align-items:end}
+  .paredes .lugar,.paredes h1{grid-column:1}
+  .paredes h1{margin-bottom:0}
+  .paredes .bajada{grid-area:1/2/3/3;align-self:end;margin-bottom:96px}
+  .paredes .acciones{grid-area:1/2/3/3;align-self:end}
+  .muros{flex-direction:row;height:clamp(400px,53svh,560px);margin-top:40px}
+  .muro span{left:50%;top:auto;bottom:26px;transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;font-size:18px}
+  .muro b{left:24px;bottom:24px;font-size:18px;padding:13px 19px}
+}
 {% endif %}
 {% if n.sello %}
 .sello{display:inline-flex;gap:3px;flex:none}
@@ -381,7 +522,11 @@ html:not(.dia)::view-transition-old(root){z-index:1;animation:luz .6s ease-in re
 .pie-chico{font-size:13px}
 .wa-flotante{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(0,0,0,.45);z-index:30;transition:transform .15s}
 .wa-flotante:hover{transform:scale(1.06)}
-{% if n.variantes %}
+{% if n.heroe == 'armar' %}
+@media (max-width:899px){.solo-compu{display:none}}
+@media (min-width:900px){.solo-celu{display:none}}
+{% endif %}
+{% if n.variantes or n.heroe == 'hamaca' %}
 .arriba .wa-flotante{opacity:0;pointer-events:none}
 {% endif %}
 .wa-flotante .ico{width:31px;height:31px}
@@ -514,6 +659,39 @@ html:not(.dia)::view-transition-old(root){z-index:1;animation:luz .6s ease-in re
 <section class="hero elegir" id="variantes" style="--tono:{{ n.variantes[0].fondo }}"><div class="envase"><div class="elegir-texto">{{ texto_hero() }}</div><div class="elegir-escena"><div class="elegir-fotos">{% for f in hero %}<img class="variante{{ ' viva' if loop.first }}" src="{{ f.src }}" width="{{ f.w }}" height="{{ f.h }}" alt="{{ n.hero_alt }}, {{ n.variantes[loop.index0].n | lower }}"{% if loop.first %} fetchpriority="high"{% endif %}>{% endfor %}</div><div class="elegir-telas" role="group" aria-label="{{ n.variante_titulo }}">{% for v in n.variantes %}<button type="button" class="elegir-tela" data-v="{{ v.n }}" data-css="--tono:{{ v.fondo }}" aria-pressed="{{ 'true' if loop.first else 'false' }}"><i style="background-color:{{ v.color }}"></i>{{ v.n }}</button>{% endfor %}</div></div></div></section>
 {% elif n.heroe == 'respaldo' %}
 <section class="hero respaldo" id="variantes" style="--pared:{{ n.variantes[0].pared }};--hierro:{{ n.variantes[0].color }};--sobre:{{ n.variantes[0].sobre }}"><div class="envase">{{ texto_hero() }}<div class="cama"><div class="pieza" style="--forma:url({{ hero[0].src }})"><img src="{{ hero[0].src }}" width="{{ hero[0].w }}" height="{{ hero[0].h }}" alt="{{ n.hero_alt }}" fetchpriority="high"></div></div><div class="colcha"><p>{{ n.variante_titulo }}: <b class="v-nombre">{{ n.variantes[0].n }}</b></p><div class="pinturas" role="group" aria-label="{{ n.variante_titulo }}">{% for v in n.variantes %}<button type="button" class="pintura" data-v="{{ v.n }}" data-css="--pared:{{ v.pared }};--hierro:{{ v.color }};--sobre:{{ v.sobre }}" aria-label="{{ v.n }}" title="{{ v.n }}" aria-pressed="{{ 'true' if loop.first else 'false' }}" style="--c:{{ v.color }}"></button>{% endfor %}</div></div></div></section>
+{% elif n.heroe == 'armar' %}
+{% set c0 = n.variantes[n.abre[0]] %}
+{% set c1 = n.variantes[n.abre[1]] %}
+<section class="hero armar{{ ' con-estampa' if not c1.color }}" id="variantes" style="--tela:{{ c0.color }};--vivo:{{ c1.color or '#fff' }}"><div class="envase"><div class="armar-texto">{{ texto_hero() }}</div><div class="armar-mesa"><div class="percha"><div class="prenda" role="img" aria-label="{{ n.hero_alt }}" style="--forma:url({{ hero[0].src }});--tira:url({{ hero[1].src }})"><i class="franja"></i><img class="estampa" src="{{ hero[3].src }}" width="{{ hero[3].w }}" height="{{ hero[3].h }}" alt=""><img class="luces" src="{{ hero[2].src }}" width="{{ hero[2].w }}" height="{{ hero[2].h }}" alt="" fetchpriority="high"><img src="{{ hero[4].src }}" width="{{ hero[4].w }}" height="{{ hero[4].h }}" alt=""></div></div>
+<div class="taller"><div class="partes"><button type="button" class="parte" aria-pressed="true"><i style="--c:{{ c0.color }}"></i><span><small>Tela</small><b>{{ c0.n }}</b></span></button><button type="button" class="parte" aria-pressed="false"><i style="--c:{{ c1.color or 'url(' ~ hero[5].src ~ ')' }}"></i><span><small>Vivos</small><b>{{ c1.n }}</b></span></button><a class="btn btn-wa solo-compu" href="{{ wa_general }}" target="_blank" rel="noopener">{{ ico('wa') }}Pedir este ambo</a></div>
+<div class="chips" role="group" aria-label="{{ n.variante_titulo }}">{% for v in n.variantes %}<button type="button" class="chip{{ ' chip-tela' if not v.color }}" data-v="{{ v.n }}" data-d="{{ v.d or v.n | lower }}"{% if v.color %} data-c="{{ v.color }}"{% endif %} aria-label="{{ v.n }}" title="{{ v.n }}" aria-pressed="{{ 'true' if loop.index0 == n.abre[0] else 'false' }}" style="--c:{{ v.color or 'url(' ~ hero[5].src ~ ')' }}">{% if not v.color %}<span>{{ v.n }}</span>{% endif %}</button>{% endfor %}</div><a class="btn btn-wa solo-celu" href="{{ wa_general }}" target="_blank" rel="noopener">{{ ico('wa') }}Pedir este ambo</a></div></div></div></section>
+<script>(function(){var s=document.getElementById('variantes'),l=function(q){return [].slice.call(s.querySelectorAll(q))},p=l('.parte'),c=l('.chip'),w=l('.btn-wa'),m={{ n.variante_wa | tojson }},e={{ n.abre }},q=0,t,r=document.documentElement;
+new IntersectionObserver(function(x){r.classList.toggle('arriba',x[0].isIntersecting)},{threshold:.2}).observe(s);
+function ver(){var v=c[e[1]].dataset.c;s.style.setProperty('--tela',c[e[0]].dataset.c);s.classList.toggle('con-estampa',!v);if(v)s.style.setProperty('--vivo',v);
+p.forEach(function(x,j){x.setAttribute('aria-pressed',j===q);x.querySelector('b').textContent=c[e[j]].dataset.v;x.firstElementChild.style.cssText=c[e[j]].style.cssText});
+c.forEach(function(x,j){x.setAttribute('aria-pressed',j===e[q])})}
+function mano(){clearInterval(t);ver();w.forEach(function(x){x.href='https://wa.me/{{ n.wa }}?text='+encodeURIComponent(m.replace('{tela}',c[e[0]].dataset.d).replace('{vivos}',c[e[1]].dataset.d))})}
+p.forEach(function(x,j){x.addEventListener('click',function(){q=j;mano()})});
+c.forEach(function(x,j){x.addEventListener('click',function(){if(!x.dataset.c)q=1;e[q]=j;mano()})});
+{% if n.pase %}if(!matchMedia('(prefers-reduced-motion:reduce)').matches){var d={{ n.pase }};t=setInterval(function(){e=d.shift();ver();if(!d.length)clearInterval(t)},2000)}{% endif %}})()</script>
+{% elif n.heroe == 'looks' %}
+<section class="hero looks" id="variantes"><div class="envase"><div class="looks-foto">{% for f in hero %}<div class="variante look{{ ' viva' if loop.first }}">{{ img(f, n.hero_alt if loop.first else '', loop.first, '(min-width:900px) 700px, 100vw') }}{% for b in n.variantes[loop.index0].brillos %}<i class="brillo" style="left:{{ b[0] }}%;top:{{ b[1] }}%;--t:{{ b[2] or 34 }}px;--v:{{ [3.1, 4.3, 3.7, 5.1, 4.7][loop.index0 % 5] }}s;--d:{{ [0, 1.3, 0.6, 2.1, 1.7][loop.index0 % 5] }}s"></i>{% endfor %}</div>{% endfor %}<p class="look-nombre v-nombre">{{ n.variantes[0].n }}</p></div>
+<div class="looks-mini" role="group" aria-label="{{ n.variante_titulo }}">{% for v in n.variantes %}<button type="button" class="mini" data-v="{{ v.n }}" aria-label="{{ v.n }}" title="{{ v.n }}" aria-pressed="{{ 'true' if loop.first else 'false' }}"><img src="{{ v.mini.src }}" width="{{ v.mini.w }}" height="{{ v.mini.h }}" alt=""></button>{% endfor %}</div><div class="looks-texto">{{ texto_hero() }}</div></div></section>
+{% elif n.heroe == 'hamaca' %}
+<section class="hero hamaca" id="hamaca" style="--color:{{ n.plasticos[0][0] }};--sobre:{{ n.plasticos[0][1] }}"><div class="juego"><i class="pata pata-a"></i><i class="pata pata-b"></i><i class="cano"></i><div class="columpio" id="columpio"><i class="soga soga-a"></i><i class="soga soga-b"></i><div class="sentado">{{ texto_hero() }}</div><button type="button" class="asiento" id="empujar" aria-label="Empujar la hamaca"><span class="plastico" style="--forma:url({{ hero[0].src }})"><img src="{{ hero[1].src }}" width="{{ hero[1].w }}" height="{{ hero[1].h }}" alt="{{ n.hero_alt }}" fetchpriority="high" draggable="false"></span><b>¡Empujame!</b></button></div></div><i class="pasto"></i></section>
+<script>(function(){var s=document.getElementById('hamaca'),c=document.getElementById('columpio'),b=document.getElementById('empujar'),p={{ n.plasticos | tojson }},k=0,a=0,v=0,u=0,g=null,z=false,r=document.documentElement,quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+new IntersectionObserver(function(x){r.classList.toggle('arriba',x[0].isIntersecting)},{threshold:.35}).observe(s);
+function paso(h){var d=Math.min((h-u)/1000,.04);u=h;if(!g){v+=(-8.5*a-.62*v)*d;a+=v*d}c.style.setProperty('--a',a.toFixed(3)+'deg');if(g||Math.abs(a)>.03||Math.abs(v)>.06)requestAnimationFrame(paso);else{z=false;c.style.setProperty('--a','0deg')}}
+function mover(){if(!z&&!quieto){z=true;u=performance.now();requestAnimationFrame(paso)}}
+function pintar(){k=(k+1)%p.length;s.style.setProperty('--color',p[k][0]);s.style.setProperty('--sobre',p[k][1])}
+b.addEventListener('pointerdown',function(e){g={x:e.clientX,a:a,l:c.offsetHeight,m:0};b.setPointerCapture(e.pointerId);mover()});
+b.addEventListener('pointermove',function(e){if(!g)return;var d=e.clientX-g.x;g.m=Math.max(g.m,Math.abs(d));a=Math.max(-14,Math.min(14,g.a-Math.atan2(d,g.l)*57.3));v=0});
+b.addEventListener('pointercancel',function(){g=null});
+b.addEventListener('pointerup',function(){var t=g&&g.m<7;g=null;pintar();if(t)v+=(v<0||(v===0&&a>0)?-1:1)*17;mover()});
+b.addEventListener('click',function(e){if(e.detail)return;pintar();v+=17;mover()});
+if(!quieto)setTimeout(function(){v=9;mover()},700)})()</script>
+{% elif n.heroe == 'paredes' %}
+<section class="hero paredes" id="variantes"><div class="envase">{{ texto_hero() }}</div><div class="muros" role="group" aria-label="{{ n.variante_titulo }}">{% for f in hero %}{% set v = n.variantes[loop.index0] %}<button type="button" class="muro" data-v="{{ v.n }}" aria-label="{{ v.n }}" aria-pressed="{{ 'true' if loop.index0 == (n.abre or 0) else 'false' }}" style="--pared:{{ v.pared }};--sobre:{{ v.sobre }}">{{ img(f, '', True, '(min-width:900px) 760px, 100vw') }}<span>{{ v.corto or v.n }}</span><b>{{ v.n }}</b></button>{% endfor %}</div></section>
 {% else %}
 <section class="hero partido"><div class="envase"><div class="partido-texto">{{ texto_hero() }}</div><div class="partido-foto">{{ img(hero[0], n.hero_alt, True) }}{% if n.luz %}<button type="button" class="cadena" id="cadena" aria-pressed="false"><i></i><b></b><span>Prendé la luz</span></button>{% endif %}</div></div></section>
 {% if n.luz %}
@@ -523,7 +701,7 @@ c.addEventListener('click',function(){var r=c.parentNode.getBoundingClientRect()
 if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.startViewTransition(cambiar);else cambiar()})})()</script>
 {% endif %}
 {% endif %}
-{% if n.variantes %}
+{% if n.variantes and n.heroe != 'armar' %}
 <script>(function(){var s=document.getElementById('variantes'),b=[].slice.call(s.querySelectorAll('[data-v]')),f=[].slice.call(s.querySelectorAll('.variante')),n=s.querySelector('.v-nombre'),a=s.querySelector('.btn-wa'),m={{ n.variante_wa | tojson }},i={{ n.abre or 0 }},t;
 var r=document.documentElement;new IntersectionObserver(function(e){r.classList.toggle('arriba',e[0].isIntersecting)},{threshold:.35}).observe(s);
 function poner(k){i=k;b.forEach(function(x,j){x.setAttribute('aria-pressed',j===k)});f.forEach(function(x,j){x.classList.toggle('viva',j===k)});if(b[k].dataset.css)s.style.cssText=b[k].dataset.css;if(n)n.textContent=b[k].dataset.v}

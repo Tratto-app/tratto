@@ -1,0 +1,894 @@
+[
+ {
+  "id": "ambo-con-vivos-floreados",
+  "nombre": "Ambo con vivos floreados",
+  "detalle": "Con tela estampada en cuello, mangas y bolsillos",
+  "descripcion": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+  "categoria": "Con vivos floreados",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "38",
+    "s": null
+   },
+   {
+    "t": "40",
+    "s": null
+   },
+   {
+    "t": "42",
+    "s": null
+   },
+   {
+    "t": "44",
+    "s": null
+   },
+   {
+    "t": "46",
+    "s": null
+   },
+   {
+    "t": "48",
+    "s": null
+   },
+   {
+    "t": "50",
+    "s": null
+   },
+   {
+    "t": "52",
+    "s": null
+   },
+   {
+    "t": "54",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/7633ab56a4.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "ambo-negro-con-vivos-fucsia",
+  "nombre": "Ambo negro con vivos fucsia",
+  "detalle": "Chaqueta y pantalón",
+  "descripcion": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+  "categoria": "Con vivos de color",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "38",
+    "s": null
+   },
+   {
+    "t": "40",
+    "s": null
+   },
+   {
+    "t": "42",
+    "s": null
+   },
+   {
+    "t": "44",
+    "s": null
+   },
+   {
+    "t": "46",
+    "s": null
+   },
+   {
+    "t": "48",
+    "s": null
+   },
+   {
+    "t": "50",
+    "s": null
+   },
+   {
+    "t": "52",
+    "s": null
+   },
+   {
+    "t": "54",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/e26b30eb44.webp",
+    "w": 374,
+    "h": 352,
+    "cubre": 1
+   },
+   {
+    "src": "img/daf8f8d3b0.webp",
+    "w": 506,
+    "h": 571,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "ambo-rosa-con-vivos-negros",
+  "nombre": "Ambo rosa con vivos negros",
+  "detalle": "Chaqueta rosa y pantalón negro",
+  "descripcion": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+  "categoria": "Con vivos de color",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "38",
+    "s": null
+   },
+   {
+    "t": "40",
+    "s": null
+   },
+   {
+    "t": "42",
+    "s": null
+   },
+   {
+    "t": "44",
+    "s": null
+   },
+   {
+    "t": "46",
+    "s": null
+   },
+   {
+    "t": "48",
+    "s": null
+   },
+   {
+    "t": "50",
+    "s": null
+   },
+   {
+    "t": "52",
+    "s": null
+   },
+   {
+    "t": "54",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/72f1407940.webp",
+    "w": 700,
+    "h": 694,
+    "cubre": 1
+   },
+   {
+    "src": "img/a60f68b093.webp",
+    "w": 700,
+    "h": 487,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "ambo-rosa-con-flores",
+  "nombre": "Ambo rosa con flores",
+  "detalle": "Vivos y lazo de tela floreada",
+  "descripcion": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+  "categoria": "Con vivos floreados",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "38",
+    "s": null
+   },
+   {
+    "t": "40",
+    "s": null
+   },
+   {
+    "t": "42",
+    "s": null
+   },
+   {
+    "t": "44",
+    "s": null
+   },
+   {
+    "t": "46",
+    "s": null
+   },
+   {
+    "t": "48",
+    "s": null
+   },
+   {
+    "t": "50",
+    "s": null
+   },
+   {
+    "t": "52",
+    "s": null
+   },
+   {
+    "t": "54",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/0c49addd51.webp",
+    "w": 449,
+    "h": 487,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "ambo-violeta-con-vivos-aqua",
+  "nombre": "Ambo violeta con vivos aqua",
+  "detalle": "Chaqueta y pantalón",
+  "descripcion": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+  "categoria": "Con vivos de color",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "38",
+    "s": null
+   },
+   {
+    "t": "40",
+    "s": null
+   },
+   {
+    "t": "42",
+    "s": null
+   },
+   {
+    "t": "44",
+    "s": null
+   },
+   {
+    "t": "46",
+    "s": null
+   },
+   {
+    "t": "48",
+    "s": null
+   },
+   {
+    "t": "50",
+    "s": null
+   },
+   {
+    "t": "52",
+    "s": null
+   },
+   {
+    "t": "54",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f45b507f33.webp",
+    "w": 700,
+    "h": 580,
+    "cubre": 1
+   },
+   {
+    "src": "img/f6436b6969.webp",
+    "w": 700,
+    "h": 481,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "ambo-bordo-con-cofia",
+  "nombre": "Ambo bordó con cofia",
+  "detalle": "Vivos y cofia de la misma tela floreada",
+  "descripcion": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa. La cofia va con la misma tela de los vivos.",
+  "categoria": "Con vivos floreados",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "38",
+    "s": null
+   },
+   {
+    "t": "40",
+    "s": null
+   },
+   {
+    "t": "42",
+    "s": null
+   },
+   {
+    "t": "44",
+    "s": null
+   },
+   {
+    "t": "46",
+    "s": null
+   },
+   {
+    "t": "48",
+    "s": null
+   },
+   {
+    "t": "50",
+    "s": null
+   },
+   {
+    "t": "52",
+    "s": null
+   },
+   {
+    "t": "54",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/a5250956ed.webp",
+    "w": 700,
+    "h": 580,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "ambo-azul-con-vivos-aqua",
+  "nombre": "Ambo azul con vivos aqua",
+  "detalle": "Mangas y cuello en contraste",
+  "descripcion": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+  "categoria": "Con vivos de color",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "38",
+    "s": null
+   },
+   {
+    "t": "40",
+    "s": null
+   },
+   {
+    "t": "42",
+    "s": null
+   },
+   {
+    "t": "44",
+    "s": null
+   },
+   {
+    "t": "46",
+    "s": null
+   },
+   {
+    "t": "48",
+    "s": null
+   },
+   {
+    "t": "50",
+    "s": null
+   },
+   {
+    "t": "52",
+    "s": null
+   },
+   {
+    "t": "54",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ca6ce4c6e4.webp",
+    "w": 700,
+    "h": 690,
+    "cubre": 1
+   },
+   {
+    "src": "img/d9dba5d041.webp",
+    "w": 626,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "ambo-negro-con-vivos-celestes",
+  "nombre": "Ambo negro con vivos celestes",
+  "detalle": "Con bolsillo cruzado al tono",
+  "descripcion": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+  "categoria": "Con vivos de color",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "38",
+    "s": null
+   },
+   {
+    "t": "40",
+    "s": null
+   },
+   {
+    "t": "42",
+    "s": null
+   },
+   {
+    "t": "44",
+    "s": null
+   },
+   {
+    "t": "46",
+    "s": null
+   },
+   {
+    "t": "48",
+    "s": null
+   },
+   {
+    "t": "50",
+    "s": null
+   },
+   {
+    "t": "52",
+    "s": null
+   },
+   {
+    "t": "54",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/8bfe0b8f51.webp",
+    "w": 700,
+    "h": 667,
+    "cubre": 1
+   },
+   {
+    "src": "img/7b144ff00b.webp",
+    "w": 700,
+    "h": 493,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "ambo-lima",
+  "nombre": "Ambo lima",
+  "detalle": "Chaqueta y pantalón",
+  "descripcion": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+  "categoria": "De un solo color",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "38",
+    "s": null
+   },
+   {
+    "t": "40",
+    "s": null
+   },
+   {
+    "t": "42",
+    "s": null
+   },
+   {
+    "t": "44",
+    "s": null
+   },
+   {
+    "t": "46",
+    "s": null
+   },
+   {
+    "t": "48",
+    "s": null
+   },
+   {
+    "t": "50",
+    "s": null
+   },
+   {
+    "t": "52",
+    "s": null
+   },
+   {
+    "t": "54",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ec9735fd85.webp",
+    "w": 700,
+    "h": 704,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "ambo-blanco-con-lazo-floreado",
+  "nombre": "Ambo blanco con lazo floreado",
+  "detalle": "El lazo de atrás ajusta la chaqueta",
+  "descripcion": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+  "categoria": "Con vivos floreados",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "38",
+    "s": null
+   },
+   {
+    "t": "40",
+    "s": null
+   },
+   {
+    "t": "42",
+    "s": null
+   },
+   {
+    "t": "44",
+    "s": null
+   },
+   {
+    "t": "46",
+    "s": null
+   },
+   {
+    "t": "48",
+    "s": null
+   },
+   {
+    "t": "50",
+    "s": null
+   },
+   {
+    "t": "52",
+    "s": null
+   },
+   {
+    "t": "54",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/e14d8bfef2.webp",
+    "w": 700,
+    "h": 710,
+    "cubre": 1
+   },
+   {
+    "src": "img/50329b5c7d.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "ambo-azul-marino",
+  "nombre": "Ambo azul marino",
+  "detalle": "Liso, con bolsillos profundos",
+  "descripcion": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+  "categoria": "De un solo color",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "38",
+    "s": null
+   },
+   {
+    "t": "40",
+    "s": null
+   },
+   {
+    "t": "42",
+    "s": null
+   },
+   {
+    "t": "44",
+    "s": null
+   },
+   {
+    "t": "46",
+    "s": null
+   },
+   {
+    "t": "48",
+    "s": null
+   },
+   {
+    "t": "50",
+    "s": null
+   },
+   {
+    "t": "52",
+    "s": null
+   },
+   {
+    "t": "54",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/8a88ca8775.webp",
+    "w": 601,
+    "h": 613,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "ambos-azul-aqua-y-blanco",
+  "nombre": "Ambos azul, aqua y blanco",
+  "detalle": "Combinados con telas estampadas",
+  "descripcion": "Tres combinaciones para inspirarte: azul marino con vivos aqua, aqua con flores y blanco con flores. Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+  "categoria": "Con vivos floreados",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "38",
+    "s": null
+   },
+   {
+    "t": "40",
+    "s": null
+   },
+   {
+    "t": "42",
+    "s": null
+   },
+   {
+    "t": "44",
+    "s": null
+   },
+   {
+    "t": "46",
+    "s": null
+   },
+   {
+    "t": "48",
+    "s": null
+   },
+   {
+    "t": "50",
+    "s": null
+   },
+   {
+    "t": "52",
+    "s": null
+   },
+   {
+    "t": "54",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/146956b925.webp",
+    "w": 462,
+    "h": 468,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "pantalon-de-ambo",
+  "nombre": "Pantalón de ambo",
+  "detalle": "Elástico en la cintura y tres bolsillos",
+  "descripcion": "Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+  "categoria": "Por separado",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "38",
+    "s": null
+   },
+   {
+    "t": "40",
+    "s": null
+   },
+   {
+    "t": "42",
+    "s": null
+   },
+   {
+    "t": "44",
+    "s": null
+   },
+   {
+    "t": "46",
+    "s": null
+   },
+   {
+    "t": "48",
+    "s": null
+   },
+   {
+    "t": "50",
+    "s": null
+   },
+   {
+    "t": "52",
+    "s": null
+   },
+   {
+    "t": "54",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro",
+   "Marrón",
+   "Bordó",
+   "Rojo",
+   "Fucsia",
+   "Rosa viejo",
+   "Salmón",
+   "Rosa bebé",
+   "Naranja",
+   "Amarillo",
+   "Lima",
+   "Verde inglés",
+   "Aqua",
+   "Azul cielo",
+   "Azul",
+   "Azul marino"
+  ],
+  "fotos": [
+   {
+    "src": "img/5a3ca44096.webp",
+    "w": 700,
+    "h": 709,
+    "cubre": 1
+   },
+   {
+    "src": "img/34bcb8be76.webp",
+    "w": 561,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "chaqueta-de-ambo",
+  "nombre": "Chaqueta de ambo",
+  "detalle": "Escote en V y lazo en la espalda",
+  "descripcion": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Los vivos van lisos o floreados. Tela Arciel, 65% poliéster y 35% viscosa.",
+  "categoria": "Por separado",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [
+   {
+    "t": "38",
+    "s": null
+   },
+   {
+    "t": "40",
+    "s": null
+   },
+   {
+    "t": "42",
+    "s": null
+   },
+   {
+    "t": "44",
+    "s": null
+   },
+   {
+    "t": "46",
+    "s": null
+   },
+   {
+    "t": "48",
+    "s": null
+   },
+   {
+    "t": "50",
+    "s": null
+   },
+   {
+    "t": "52",
+    "s": null
+   },
+   {
+    "t": "54",
+    "s": null
+   }
+  ],
+  "stock": null,
+  "colores": [
+   "Blanco",
+   "Gris",
+   "Negro",
+   "Marrón",
+   "Bordó",
+   "Rojo",
+   "Fucsia",
+   "Rosa viejo",
+   "Salmón",
+   "Rosa bebé",
+   "Naranja",
+   "Amarillo",
+   "Lima",
+   "Verde inglés",
+   "Aqua",
+   "Azul cielo",
+   "Azul",
+   "Azul marino"
+  ],
+  "fotos": [
+   {
+    "src": "img/6cc7ed22a4.webp",
+    "w": 700,
+    "h": 411,
+    "cubre": 1
+   }
+  ]
+ }
+]

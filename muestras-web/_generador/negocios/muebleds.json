@@ -1,0 +1,1523 @@
+{
+ "slug": "muebleds",
+ "nombre": "Muebleds",
+ "marca": "Muebleds",
+ "rubro": "Muebles de melamina",
+ "zona": "Glew, Almirante Brown",
+ "wa": "5491132047534",
+ "fuente": "https://muebled.wixsite.com/muebleds",
+ "leido": "2026-12-24",
+ "tema": "melamina",
+ "titulo": "Muebleds · Muebles de melamina blanca en Glew",
+ "descripcion": "Taller de muebles de melamina de 18 mm para la casa, el negocio y la oficina. Repisas, bibliotecas, zapateros y muebles de cocina, por pedido.",
+ "heroe": "paredes",
+ "hero": [
+  {
+   "f": "bbd7ac_265ad4ae794e45998f85cc5e7df2b38e~mv2.jpg",
+   "pos": "center 42%"
+  },
+  {
+   "f": "bbd7ac_1077c55ca35b44ef9511ca97cdbf7032~mv2.png",
+   "pos": "center 34%"
+  },
+  {
+   "f": "bbd7ac_c68f3aea53a44712aee946a6e2ee9463~mv2.png",
+   "pos": "center 46%"
+  },
+  {
+   "f": "bbd7ac_b4dca40ddcd646149b9517ed0aa3dbfa~mv2.png",
+   "pos": "center 56%"
+  },
+  {
+   "f": "bbd7ac_f6587fe7992f4e889596ec74bbaf4d2e~mv2.png",
+   "pos": "center"
+  },
+  {
+   "f": "bbd7ac_cdf4a3b62383420ebda3301be7a7ba3d~mv2.png",
+   "r": [
+    0,
+    18.8,
+    100,
+    81.2
+   ],
+   "pos": "center 40%"
+  },
+  {
+   "f": "bbd7ac_d4470c2761634e908dd7eb5e2ce64b80~mv2.png",
+   "pos": "center 72%"
+  }
+ ],
+ "hero_alt": "Muebles blancos de Muebleds en paredes de distintos colores",
+ "variantes": [
+  {
+   "n": "Mesa de arrime",
+   "corto": "Rojo",
+   "pared": "#6E111F",
+   "sobre": "#FFFFFF"
+  },
+  {
+   "n": "Repisa de 4 cubos",
+   "corto": "Rosa",
+   "pared": "#C08EAA",
+   "sobre": "#1B1C1F"
+  },
+  {
+   "n": "Zapatero de 3 estantes",
+   "corto": "Amarillo",
+   "pared": "#DCCA87",
+   "sobre": "#1B1C1F"
+  },
+  {
+   "n": "Zapatero de 5 estantes",
+   "corto": "Azul",
+   "pared": "#708EB9",
+   "sobre": "#1B1C1F"
+  },
+  {
+   "n": "Repisas caja",
+   "corto": "Verde agua",
+   "pared": "#678F93",
+   "sobre": "#1B1C1F"
+  },
+  {
+   "n": "Repisa con dos torres",
+   "corto": "Celeste",
+   "pared": "#D2E0E5",
+   "sobre": "#1B1C1F"
+  },
+  {
+   "n": "Mesa de luz alta",
+   "corto": "Gris",
+   "pared": "#72706C",
+   "sobre": "#FFFFFF"
+  }
+ ],
+ "abre": 1,
+ "variante_titulo": "Elegí el color de la pared",
+ "variante_wa": "Hola! Vi la página de Muebleds y quiero consultar por: {}.",
+ "lugar": "Taller en Glew, zona sur",
+ "titular": "Muebles blancos para cualquier pared",
+ "bajada": "Hacemos muebles de melamina de 18 mm para la casa, el negocio y la oficina. Trabajamos por pedido y entregamos en CABA y GBA.",
+ "boton": "Consultar",
+ "boton2": "Ver los muebles",
+ "modo": "consulta",
+ "unidad": [
+  "mueble",
+  "muebles"
+ ],
+ "datos": [
+  [
+   "regla",
+   "Melamina de 18 mm",
+   "Con herrajes de primeras marcas"
+  ],
+  [
+   "fabrica",
+   "Hechos por pedido",
+   "A partir de tu compra"
+  ],
+  [
+   "camion",
+   "Entregas en CABA y GBA",
+   "El costo depende de la zona"
+  ],
+  [
+   "tarjeta",
+   "Mercado Pago",
+   "Tarjeta, débito o efectivo"
+  ]
+ ],
+ "cats_titulo": "¿Para qué ambiente?",
+ "cats": [
+  [
+   "Repisas",
+   {
+    "f": "bbd7ac_cdf4a3b62383420ebda3301be7a7ba3d~mv2.png",
+    "r": [
+     0,
+     18.8,
+     100,
+     81.2
+    ],
+    "pos": "center 40%"
+   }
+  ],
+  [
+   "Dormitorio",
+   {
+    "f": "bbd7ac_89a48c91a01f4763acc46b44422778da~mv2.png",
+    "pos": "center 60%"
+   }
+  ],
+  [
+   "Living",
+   {
+    "f": "bbd7ac_9b359147abef4887a35f7f60dc64bd27~mv2.png",
+    "pos": "center 62%"
+   }
+  ],
+  [
+   "Cocina y baño",
+   {
+    "f": "bbd7ac_1a5fee4c4af24c5b8a9e53067a511bf6~mv2.png",
+    "pos": "center 40%"
+   }
+  ],
+  [
+   "Zapateros",
+   {
+    "f": "bbd7ac_c68f3aea53a44712aee946a6e2ee9463~mv2.png",
+    "pos": "center 60%"
+   }
+  ],
+  [
+   "Trabajo",
+   {
+    "f": "bbd7ac_b83e14032cf54ee8af30faf36c106334~mv2.jpg",
+    "pos": "center 30%"
+   }
+  ]
+ ],
+ "productos_titulo": "Los muebles",
+ "productos_texto": "Sumá los que te gustan a una consulta y te pasamos el precio y el costo de la entrega.",
+ "cols": 4,
+ "ar": "1/1",
+ "bandas": [
+  {
+   "f": {
+    "f": "bbd7ac_9b359147abef4887a35f7f60dc64bd27~mv2.png",
+    "pos": "center 58%"
+   },
+   "alt": "Biblioteca blanca acostada debajo de un cuadro",
+   "titulo": "Parada o acostada, la misma biblioteca",
+   "texto": "Mide 90 × 60 × 20 cm. Acostada va debajo de un cuadro o de la tele. Parada entra en un rincón.",
+   "lista": [
+    "Cinco espacios para libros y adornos",
+    "Melamina de 18 mm"
+   ],
+   "boton": "Consultar por la biblioteca",
+   "wa_texto": "Hola! Vi la página de Muebleds y quiero consultar por la biblioteca de 90 × 60 × 20 cm."
+  },
+  {
+   "f": {
+    "f": "bbd7ac_b83e14032cf54ee8af30faf36c106334~mv2.jpg",
+    "r": [
+     0,
+     0,
+     100,
+     90
+    ],
+    "pos": "center 35%"
+   },
+   "alt": "Esmaltero blanco sobre una pared verde agua",
+   "der": 1,
+   "clara": 1,
+   "titulo": "Para tu local o tu salón",
+   "texto": "Hacemos los muebles para atender: esmalteros de pared, mesas de trabajo con ruedas, carros auxiliares y estanterías.",
+   "lista": [
+    "Esmalteros de tres tamaños",
+    "Mesas y carros con ruedas",
+    "Bibliotecas para carpetas"
+   ],
+   "boton": "Consultar para mi local",
+   "wa_texto": "Hola! Vi la página de Muebleds y quiero consultar por muebles para mi local."
+  }
+ ],
+ "nosotros": {
+  "f": {
+   "f": "bbd7ac_bdc1f8268acd4d828e153f0dc38c5bc1~mv2.png",
+   "pos": "center"
+  },
+  "alt": "Carro auxiliar blanco con ruedas, recién terminado",
+  "titulo": "Los hacemos en nuestro taller",
+  "texto": [
+   "Diseñamos, fabricamos y vendemos muebles para el hogar, los negocios y la oficina. Usamos melamina de 18 mm de espesor y herrajes de primeras marcas.",
+   "No tenemos local ni stock: cada mueble se hace a partir de tu compra. Siempre sumamos diseños nuevos al catálogo."
+  ],
+  "cifras": [
+   [
+    "18 mm",
+    "de espesor de la melamina"
+   ],
+   [
+    "75",
+    "muebles en esta página"
+   ]
+  ]
+ },
+ "pasos_titulo": "Cómo comprar",
+ "pasos": [
+  [
+   "Elegí el mueble",
+   "Sumalo a tu consulta desde esta página. Podés elegir más de uno."
+  ],
+  [
+   "Decinos tu zona",
+   "Te contestamos por WhatsApp con el precio y el costo de la entrega."
+  ],
+  [
+   "Lo hacemos y te lo llevamos",
+   "Empezamos a partir de la compra. Entregamos en CABA y GBA."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Tienen local?",
+   "No. Somos un taller que trabaja por pedido, en Glew, partido de Almirante Brown."
+  ],
+  [
+   "¿Tienen stock?",
+   "No, hacemos cada mueble a partir de la compra."
+  ],
+  [
+   "¿Cómo se paga?",
+   "Por Mercado Pago: tarjeta de crédito, débito o efectivo por Pago Fácil y Rapipago."
+  ],
+  [
+   "¿Hacen envíos?",
+   "Sí, entregamos en CABA y GBA. Decinos tu zona y te pasamos el costo. No enviamos al interior del país."
+  ],
+  [
+   "¿Con qué materiales trabajan?",
+   "Con melamina de 18 mm de espesor y herrajes de primeras marcas."
+  ]
+ ],
+ "donde": {
+  "titulo": "Escribinos",
+  "dir": "El taller está en Glew, partido de Almirante Brown, zona sur del Gran Buenos Aires.",
+  "f": {
+   "f": "bbd7ac_6b796ade9fd243698ef87f637a6b2054~mv2.png",
+   "pos": "center"
+  },
+  "alt": "Biblioteca blanca en zigzag contra una pared gris",
+  "info": [
+   [
+    "wa",
+    "11 3204-7534",
+    "WhatsApp"
+   ],
+   [
+    "mail",
+    "muebled@hotmail.com",
+    "Por mail"
+   ],
+   [
+    "camion",
+    "CABA y GBA",
+    "Zona de entregas"
+   ]
+  ]
+ },
+ "redes": {
+  "ig": "muebleds",
+  "fb": "MuebLeds-Dise%C3%B1o-841269932669342"
+ },
+ "cierre": {
+  "titulo": "¿Qué mueble te falta?",
+  "texto": "Contanos para qué ambiente es y te pasamos el precio.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Muebles de melamina · Glew, Almirante Brown",
+ "orden": [
+  "datos",
+  "cats",
+  "productos",
+  "banda0",
+  "nosotros",
+  "pasos",
+  "banda1",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "nosotros",
+  "preguntas",
+  "donde"
+ ],
+ "wa_texto": "Hola! Vi la página de Muebleds y quiero consultar por un mueble.",
+ "productos": [
+  {
+   "n": "Repisa de 4 cubos",
+   "c": "Repisas",
+   "d": "150 × 30 × 20 cm",
+   "x": "Para colgar, con cuatro espacios del mismo tamaño.",
+   "f": [
+    "bbd7ac_1077c55ca35b44ef9511ca97cdbf7032~mv2.png",
+    {
+     "f": "bbd7ac_4dffe3052117471cbb245546a79305c6~mv2.png",
+     "r": [
+      2.8,
+      24.4,
+      97.6,
+      86.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Repisa con dos torres",
+   "c": "Repisas",
+   "d": "Para colgar",
+   "x": "Tiene dos espacios altos a los costados, un estante en el medio y uno largo abajo.",
+   "f": [
+    {
+     "f": "bbd7ac_cdf4a3b62383420ebda3301be7a7ba3d~mv2.png",
+     "r": [
+      0,
+      18.8,
+      100,
+      81.2
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Repisa de 4 espacios",
+   "c": "Repisas",
+   "d": "80 × 20 × 20 cm",
+   "x": "Para colgar, con tres divisiones.",
+   "f": [
+    "bbd7ac_6b50632bed194ebf9fdc19a808840373~mv2.png",
+    {
+     "f": "bbd7ac_acffef5879be4018800f20c5a85713e7~mv2.png",
+     "r": [
+      0.0,
+      32.3,
+      100.0,
+      67.8
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Repisas caja",
+   "c": "Repisas",
+   "d": "Rectangulares, para colgar",
+   "x": "Dos repisas rectangulares para combinar en la pared.",
+   "f": [
+    "bbd7ac_f6587fe7992f4e889596ec74bbaf4d2e~mv2.png"
+   ]
+  },
+  {
+   "n": "Repisa escalonada",
+   "c": "Repisas",
+   "d": "Para colgar",
+   "x": "Un espacio alto a la izquierda y tres espacios bajos.",
+   "f": [
+    {
+     "f": "bbd7ac_063cd5a203384161ac8e5a14e2ca01fd~mv2.png",
+     "r": [
+      0,
+      14,
+      100,
+      86
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Repisa de dos niveles",
+   "c": "Repisas",
+   "d": "Para colgar",
+   "x": "Dos estantes largos con separadores corridos.",
+   "f": [
+    {
+     "f": "bbd7ac_e559ece448a949c4b403b4a40198266d~mv2.png",
+     "r": [
+      0,
+      19.2,
+      100,
+      80.5
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Repisa en L",
+   "c": "Repisas",
+   "d": "Para colgar",
+   "x": "Dos espacios bajos y uno alto a la derecha.",
+   "f": [
+    {
+     "f": "bbd7ac_f6714ba1e3df4861963832fe14512c76~mv2.png",
+     "r": [
+      0,
+      23.6,
+      100,
+      76.4
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Repisa con torres desparejas",
+   "c": "Repisas",
+   "d": "Para colgar",
+   "x": "Dos espacios altos, un estante en el medio y uno largo abajo.",
+   "f": [
+    {
+     "f": "bbd7ac_d7f43aeeffda4b668e95e72a2d35e39a~mv2.png",
+     "r": [
+      0,
+      23.6,
+      100,
+      76
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Repisas con separador",
+   "c": "Repisas",
+   "d": "Dos unidades, para colgar",
+   "x": "Dos estantes dobles, con un separador cada uno.",
+   "f": [
+    {
+     "f": "bbd7ac_585abe2104d14cd4a98794edb2fac025~mv2.png",
+     "r": [
+      0,
+      22.2,
+      100,
+      77.6
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Repisa con cubo al costado",
+   "c": "Repisas",
+   "d": "Para colgar",
+   "x": "Un espacio grande y uno chico al costado.",
+   "f": [
+    "bbd7ac_b36fd8fb16654d8da32e969c8ac0f248~mv2.png"
+   ]
+  },
+  {
+   "n": "Estantes con laterales",
+   "c": "Repisas",
+   "d": "Para libros o adornos",
+   "x": "Estantes para colgar, con un tope en cada punta.",
+   "f": [
+    {
+     "f": "bbd7ac_aa0dd5e89b20498893bce273379ee5a3~mv2.png",
+     "r": [
+      5.3,
+      18.7,
+      86.0,
+      75.7
+     ],
+     "lienzo": "1/1"
+    },
+    {
+     "f": "bbd7ac_538c8607f3f449f39258f5510c822c58~mv2.png",
+     "r": [
+      13.5,
+      11.6,
+      82.2,
+      77.5
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Repisa de 3 cubos",
+   "c": "Repisas",
+   "d": "90 × 30 × 30 cm",
+   "x": "Para colgar, con dos divisiones.",
+   "f": [
+    {
+     "f": "bbd7ac_5206a9bb30c24793830ae2399e32e096~mv2.png",
+     "r": [
+      0.4,
+      25.7,
+      100.0,
+      64.4
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Cubo para colgar",
+   "c": "Repisas",
+   "d": "30 × 30 × 20 cm",
+   "x": "Se cuelga solo o combinado con otros.",
+   "f": [
+    {
+     "f": "bbd7ac_e00e08a21dec4c9e8d1f86c16627a1b2~mv2.jpg",
+     "r": [
+      0.0,
+      0.2,
+      99.1,
+      98.4
+     ],
+     "lienzo": "1/1"
+    },
+    "bbd7ac_7b76b424e60a40ae8f354449ce0cfdb1~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Mesa de luz flotante con cajón",
+   "c": "Dormitorio",
+   "d": "Con un estante abierto",
+   "x": "Va colgada de la pared. Tiene un cajón y un espacio abierto abajo.",
+   "f": [
+    "bbd7ac_89a48c91a01f4763acc46b44422778da~mv2.png",
+    {
+     "f": "bbd7ac_17e5ad5bb6534ad585602bd4b7af13e8~mv2.png",
+     "r": [
+      0.0,
+      0.0,
+      100.0,
+      100.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Mesa de luz flotante",
+   "c": "Dormitorio",
+   "d": "40 × 40 × 30 cm",
+   "x": "Va colgada de la pared y tiene un estante.",
+   "f": [
+    "bbd7ac_a4d734cef8d94ce09bbc55142666c61d~mv2.png"
+   ]
+  },
+  {
+   "n": "Mesa de luz alta",
+   "c": "Dormitorio",
+   "d": "60 × 20 × 20 cm",
+   "x": "Angosta, para los lugares justos.",
+   "f": [
+    "bbd7ac_d4470c2761634e908dd7eb5e2ce64b80~mv2.png"
+   ]
+  },
+  {
+   "n": "Mesa de luz con estante",
+   "c": "Dormitorio",
+   "d": "40 × 40 × 30 cm",
+   "x": "Apoya en el piso y tiene un estante abierto.",
+   "f": [
+    "bbd7ac_ad34f1a3c2084f26b87d229d525d6bca~mv2.png"
+   ]
+  },
+  {
+   "n": "Mesa de luz de dos espacios",
+   "c": "Dormitorio",
+   "d": "50 × 40 × 30 cm",
+   "x": "Apoya en el piso y tiene dos espacios abiertos.",
+   "f": [
+    {
+     "f": "bbd7ac_176885030b1a429d977076be2b7be9a4~mv2.png",
+     "r": [
+      2.6,
+      0.0,
+      88.1,
+      100.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Cubos para mesa de luz",
+   "c": "Dormitorio",
+   "d": "Dos unidades, para colgar",
+   "x": "Dos cubos para usar a los costados de la cama.",
+   "f": [
+    "bbd7ac_9755af0bc3e242e5986ed695bbb947ee~mv2.png",
+    "bbd7ac_91b3d217ee004e04a4fbe0a116736788~mv2.png"
+   ]
+  },
+  {
+   "n": "Mesas de luz con cajón",
+   "c": "Dormitorio",
+   "d": "Dos unidades, para colgar",
+   "x": "Cada una tiene un cajón y un espacio abierto abajo.",
+   "f": [
+    {
+     "f": "bbd7ac_e836d6b8b8924a46883ded94d9b0bf60~mv2.png",
+     "r": [
+      0.0,
+      1.3,
+      100.0,
+      91.8
+     ],
+     "lienzo": "1/1"
+    },
+    {
+     "f": "bbd7ac_ffe64d3e1cf94103b9e58cc89565f545~mv2.png",
+     "r": [
+      0.0,
+      0.0,
+      100.0,
+      100.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Mesa de luz con cajón y puerta",
+   "c": "Dormitorio",
+   "d": "Apoya en el piso",
+   "x": "Tiene un cajón arriba y una puerta con estante abajo.",
+   "f": [
+    "bbd7ac_e35f7374be8c42c4978a70237db880e4~mv2.png",
+    "bbd7ac_1089867505ca4d1ca75610eb4678ece6~mv2.png"
+   ]
+  },
+  {
+   "n": "Mesa de luz abierta",
+   "c": "Dormitorio",
+   "d": "Con un estante",
+   "x": "Apoya en el piso y tiene un estante para revistas o libros.",
+   "f": [
+    "bbd7ac_16446a0a082747c485c7a78f670cd5d6~mv2.png"
+   ]
+  },
+  {
+   "n": "Mueble flotante para tocador",
+   "c": "Dormitorio",
+   "d": "90 × 30 × 30 cm",
+   "x": "Va colgado, con tres espacios. También sirve para una peluquería.",
+   "f": [
+    "bbd7ac_fb8da918c06a42b5ba90b03d3724bc3c~mv2.png",
+    "bbd7ac_523ac432cf61481eb6bd732d7d5768bb~mv2.png"
+   ]
+  },
+  {
+   "n": "Estante con barral",
+   "c": "Dormitorio",
+   "d": "Para colgar ropa",
+   "x": "Dos espacios arriba y un barral abajo.",
+   "f": [
+    {
+     "f": "bbd7ac_6f5f89dd882343a58180565b79097501~mv2.jpg",
+     "r": [
+      0,
+      4,
+      100,
+      100
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Rack flotante para TV",
+   "c": "Living",
+   "d": "Con estantes a los costados",
+   "x": "Va colgado. Tiene un espacio para el decodificador y dos estantes a distinta altura.",
+   "f": [
+    "bbd7ac_8d5177e49e094c08a468f66f6f447ce2~mv2.png",
+    "bbd7ac_c91e49dacb734f82b98e9914c4adee6a~mv2.png"
+   ]
+  },
+  {
+   "n": "Rack para TV",
+   "c": "Living",
+   "d": "120 × 40 × 40 cm",
+   "x": "Apoya en el piso y tiene cuatro espacios.",
+   "f": [
+    {
+     "f": "bbd7ac_5aa8b4c3745045ef86782df1a0d1fffa~mv2.png",
+     "r": [
+      0.0,
+      1.3,
+      100.0,
+      95.3
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Biblioteca para parar o acostar",
+   "c": "Living",
+   "d": "90 × 60 × 20 cm",
+   "x": "Es el mismo mueble en las dos fotos: va parado o acostado.",
+   "f": [
+    "bbd7ac_9b359147abef4887a35f7f60dc64bd27~mv2.png",
+    "bbd7ac_46d2c21533054a66a8a2ad460436826a~mv2.png"
+   ]
+  },
+  {
+   "n": "Biblioteca en zigzag",
+   "c": "Living",
+   "d": "90 × 90 × 20 cm",
+   "x": "Tres niveles corridos, con separadores.",
+   "f": [
+    "bbd7ac_6b796ade9fd243698ef87f637a6b2054~mv2.png"
+   ]
+  },
+  {
+   "n": "Biblioteca en zigzag angosta",
+   "c": "Living",
+   "d": "90 × 80 × 20 cm",
+   "x": "Tres niveles corridos, con separadores.",
+   "f": [
+    "bbd7ac_6a401c2716554324aa8dfc95f2a6df8f~mv2.png"
+   ]
+  },
+  {
+   "n": "Biblioteca escalonada",
+   "c": "Living",
+   "d": "120 × 60 × 30 cm",
+   "x": "Cuatro cubos a distinta altura.",
+   "f": [
+    "bbd7ac_b9425640c38447d4ac4889763059998a~mv2.png",
+    {
+     "f": "bbd7ac_2dee29c2fd9f47f9a77368b13d44e060~mv2.png",
+     "r": [
+      0.0,
+      11.7,
+      99.4,
+      87.8
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Biblioteca de 5 estantes",
+   "c": "Living",
+   "d": "150 × 60 × 30 cm",
+   "x": "Abierta de los dos lados.",
+   "f": [
+    "bbd7ac_c9f61d1946734f4c9d3248d3107933ef~mv2.png"
+   ]
+  },
+  {
+   "n": "Biblioteca con puertas",
+   "c": "Living",
+   "d": "180 × 60 × 30 cm",
+   "x": "Tres estantes a la vista y dos puertas abajo.",
+   "f": [
+    "bbd7ac_a867320beaf540039198422b4788edce~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Biblioteca alta",
+   "c": "Living",
+   "d": "180 × 60 × 30 cm",
+   "x": "Con cinco espacios.",
+   "f": [
+    "bbd7ac_c591ecda446a4d95b64c5e27de1f3c80~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Biblioteca para carpetas",
+   "c": "Living",
+   "d": "160 × 50 × 30 cm",
+   "x": "Cuatro espacios a la vista, con altura para biblioratos.",
+   "f": [
+    "bbd7ac_64d4c3317e1d449d8a9daa8f49b6f165~mv2.png"
+   ]
+  },
+  {
+   "n": "Estantería de 4 espacios",
+   "c": "Living",
+   "d": "80 × 60 × 20 cm",
+   "x": "Dos niveles, con separadores corridos.",
+   "f": [
+    {
+     "f": "bbd7ac_e19edb7c7e1b486782cbb6cc5ccc203e~mv2.png",
+     "r": [
+      0.0,
+      0.0,
+      100.0,
+      100.0
+     ],
+     "lienzo": "1/1"
+    },
+    {
+     "f": "bbd7ac_0b09aaeb4a3e4b569bb3e7104bf61fbf~mv2.png",
+     "r": [
+      0.0,
+      0.0,
+      100.0,
+      100.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Estantería de 6 espacios",
+   "c": "Living",
+   "d": "80 × 80 × 20 cm",
+   "x": "Tres niveles, con separadores corridos.",
+   "f": [
+    {
+     "f": "bbd7ac_e97e1216c29e466391e1429bc13ced38~mv2.png",
+     "r": [
+      0.0,
+      0.0,
+      100.0,
+      100.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Estantería con patas",
+   "c": "Living",
+   "d": "70 × 60 × 20 cm",
+   "x": "Cuatro espacios en dos niveles.",
+   "f": [
+    "bbd7ac_fd03dce94fd4487bb03498fed38367ad~mv2.png",
+    "bbd7ac_c6331fe301bb43a19cd719050371e9da~mv2.png"
+   ]
+  },
+  {
+   "n": "Estantería con patas chica",
+   "c": "Living",
+   "d": "60 × 60 × 20 cm",
+   "x": "Cuatro espacios en dos niveles.",
+   "f": [
+    {
+     "f": "bbd7ac_cef94d51207f40c5b653874b04097a41~mv2.png",
+     "r": [
+      0.0,
+      0.0,
+      100.0,
+      100.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Mueble para vinilos",
+   "c": "Living",
+   "d": "70 × 35 × 35 cm",
+   "x": "Dos espacios para discos y lugar arriba para la bandeja.",
+   "f": [
+    {
+     "f": "bbd7ac_2aeecdc13c494e2ca55f5421aec8e729~mv2.png",
+     "r": [
+      1.9,
+      7.6,
+      100.0,
+      96.2
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Mesas ratonas combinadas",
+   "c": "Living",
+   "d": "De 50 × 40 × 30 y 40 × 40 × 30 cm",
+   "x": "Dos mesas: una alta y un cubo que va debajo o al costado.",
+   "f": [
+    "bbd7ac_c0ceb4cfe83a4a5aaefc3dac56e928a5~mv2.png",
+    {
+     "f": "bbd7ac_480bd1f0c9424b07b0aa9cf03d617dca~mv2.png",
+     "r": [
+      7.2,
+      9.9,
+      100.0,
+      91.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Mesa de arrime",
+   "c": "Living",
+   "d": "Con dos estantes",
+   "x": "Se arrima al sillón o a la cama.",
+   "f": [
+    "bbd7ac_265ad4ae794e45998f85cc5e7df2b38e~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Mesa auxiliar",
+   "c": "Living",
+   "d": "50 × 50 × 30 cm",
+   "x": "Con un estante debajo de la tapa.",
+   "f": [
+    {
+     "f": "bbd7ac_b3fe1bde5e6e41c599874cf3aa371e66~mv2.png",
+     "r": [
+      0.0,
+      0.0,
+      100.0,
+      100.0
+     ],
+     "lienzo": "1/1"
+    },
+    {
+     "f": "bbd7ac_bedd43e3a1164180b0206372ec4933ab~mv2.png",
+     "r": [
+      0.0,
+      0.0,
+      100.0,
+      100.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Columna de estantes",
+   "c": "Living",
+   "d": "180 × 40 × 30 cm",
+   "x": "Cinco espacios en poco lugar.",
+   "f": [
+    "bbd7ac_51a8c45b2fe84407bc9279aa711b81bb~mv2.png"
+   ]
+  },
+  {
+   "n": "Despensero de una puerta",
+   "c": "Cocina y baño",
+   "d": "150 × 40 × 30 cm",
+   "x": "Con cuatro estantes adentro.",
+   "f": [
+    "bbd7ac_a59735e051ab4fe6988fc947499fee2c~mv2.png",
+    {
+     "f": "bbd7ac_e86aac71aa064913acd7d3a3b6487e34~mv2.png",
+     "r": [
+      12.2,
+      0.0,
+      87.5,
+      100.0
+     ],
+     "lienzo": "1/1"
+    },
+    {
+     "f": "bbd7ac_b9049da842524a7a92489ff6fe41a414~mv2.png",
+     "r": [
+      1.5,
+      0.0,
+      98.7,
+      100.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Despensero con estantes a la vista",
+   "c": "Cocina y baño",
+   "d": "150 × 40 × 30 cm",
+   "x": "Tres espacios abiertos arriba y una puerta abajo.",
+   "f": [
+    "bbd7ac_1a14dd42aba3450db55eb07669e09c21~mv2.png",
+    {
+     "f": "bbd7ac_11a651f605b845ca88651e2a53d3a073~mv2.png",
+     "r": [
+      5.2,
+      0.0,
+      95.4,
+      100.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Mueble para microondas con puertas",
+   "c": "Cocina y baño",
+   "d": "80 × 60 × 40 cm",
+   "x": "Apoya en el piso. Tiene un estante abierto y dos puertas.",
+   "f": [
+    {
+     "f": "bbd7ac_e4cb499ad35a4ce4a184ec5c19913b7a~mv2.png",
+     "r": [
+      2.5,
+      0.3,
+      96.2,
+      94.6
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Mueble colgante para microondas",
+   "c": "Cocina y baño",
+   "d": "60 × 60 × 30 cm",
+   "x": "Con un estante arriba.",
+   "f": [
+    {
+     "f": "bbd7ac_a9bb53cd139145f3805d38a833471ca9~mv2.png",
+     "r": [
+      5.6,
+      2.8,
+      95.3,
+      92.2
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Mueble para microondas y frascos",
+   "c": "Cocina y baño",
+   "d": "80 × 40 × 40 cm",
+   "x": "Con espacios angostos para frascos y especias.",
+   "f": [
+    {
+     "f": "bbd7ac_7a9da35717af4322a0ee8c5924876a0a~mv2.png",
+     "r": [
+      0.0,
+      0.0,
+      100.0,
+      100.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Alacena de dos puertas",
+   "c": "Cocina y baño",
+   "d": "80 × 40 × 30 cm",
+   "x": "Con un estante adentro.",
+   "f": [
+    {
+     "f": "bbd7ac_a11281702a1848b7902fa055b7fa2800~mv2.png",
+     "r": [
+      0.0,
+      2.3,
+      100.0,
+      100.0
+     ],
+     "lienzo": "1/1"
+    },
+    "bbd7ac_49769858cbcc422f99aece36e20b423e~mv2.png"
+   ]
+  },
+  {
+   "n": "Alacena de una puerta",
+   "c": "Cocina y baño",
+   "d": "40 × 30 × 30 cm",
+   "x": "Para los rincones angostos.",
+   "f": [
+    {
+     "f": "bbd7ac_3e163a980dfd40dcabc2aee3167cfc8c~mv2.png",
+     "r": [
+      3.7,
+      1.5,
+      96.0,
+      92.8
+     ],
+     "lienzo": "1/1"
+    },
+    {
+     "f": "bbd7ac_1d4177b5151242f1adb45b0ec86f9792~mv2.png",
+     "r": [
+      22.3,
+      0.0,
+      100.0,
+      100.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Alacena con lugar para el horno",
+   "c": "Cocina y baño",
+   "d": "90 × 60 × 30 cm",
+   "x": "Tres puertas y un espacio abierto para el horno o el microondas.",
+   "f": [
+    {
+     "f": "bbd7ac_3a7e87eb098d4769bad4daeb43e2d094~mv2.png",
+     "r": [
+      0.0,
+      0.0,
+      100.0,
+      100.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Alacena con espacio abierto",
+   "c": "Cocina y baño",
+   "d": "60 × 60 × 30 cm",
+   "x": "Dos puertas arriba y un espacio abierto abajo.",
+   "f": [
+    {
+     "f": "bbd7ac_5ccd785188ec48eba70188bf9a3ae5f8~mv2.png",
+     "r": [
+      11.3,
+      5.8,
+      82.2,
+      92.2
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Mueble colgante de 3 espacios",
+   "c": "Cocina y baño",
+   "d": "80 × 40 × 30 cm",
+   "x": "Para el rincón del café o las copas.",
+   "f": [
+    "bbd7ac_fbf6351aeaae4965b74fac287fea4b8d~mv2.png",
+    "bbd7ac_88a10696ccd44c0bbbf380d11b08fba2~mv2.png"
+   ]
+  },
+  {
+   "n": "Estantes para la cocina",
+   "c": "Cocina y baño",
+   "d": "Con soportes",
+   "x": "Para colgar sobre la mesada.",
+   "f": [
+    "bbd7ac_1a5fee4c4af24c5b8a9e53067a511bf6~mv2.png",
+    {
+     "f": "bbd7ac_0799da913ac84f7d9221db7bf0c5a826~mv2.png",
+     "r": [
+      1.4,
+      0.0,
+      100.0,
+      96.2
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Bodega para 4 botellas",
+   "c": "Cocina y baño",
+   "d": "Angosta",
+   "x": "Cuatro espacios, uno por botella.",
+   "f": [
+    {
+     "f": "bbd7ac_d0e327a3248b44cba4a6e49e20b4e2cf~mv2.png",
+     "r": [
+      10.9,
+      3.0,
+      89.3,
+      100.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Mueble para el dispenser de agua",
+   "c": "Cocina y baño",
+   "d": "80 × 40 × 40 cm",
+   "x": "El bidón de repuesto se guarda atrás de la puerta.",
+   "f": [
+    {
+     "f": "bbd7ac_9fd8a55c7d7d4189935aa0164d36bb91~mv2.png",
+     "r": [
+      3.1,
+      0.0,
+      71.0,
+      100.0
+     ],
+     "lienzo": "1/1"
+    },
+    {
+     "f": "bbd7ac_e839acd805dd4262927b640c971beaad~mv2.png",
+     "r": [
+      10.7,
+      0.0,
+      89.1,
+      100.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Estante para el baño",
+   "c": "Cocina y baño",
+   "d": "60 × 40 × 20 cm",
+   "x": "Para colgar, con tres espacios.",
+   "f": [
+    "bbd7ac_5c7747b0391a49e3a904bfdb0298d76b~mv2.png",
+    {
+     "f": "bbd7ac_b538c73ab8b74f91a3fee71cfbbf5a1c~mv2.png",
+     "r": [
+      0.0,
+      5.0,
+      98.3,
+      93.9
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Columna para el baño",
+   "c": "Cocina y baño",
+   "d": "120 × 30 × 30 cm",
+   "x": "Cuatro espacios en poco lugar.",
+   "f": [
+    {
+     "f": "bbd7ac_99de2c1eee9843e289c4e3c4f986a5dd~mv2.jpg",
+     "r": [
+      31.0,
+      0.0,
+      67.6,
+      100.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Zapatero de 5 estantes",
+   "c": "Zapateros",
+   "d": "90 × 70 × 30 cm",
+   "x": "Entran cinco filas de zapatos.",
+   "f": [
+    "bbd7ac_b4dca40ddcd646149b9517ed0aa3dbfa~mv2.png",
+    {
+     "f": "bbd7ac_83d8319e6c204a249c73918e1aea0bac~mv2.png",
+     "r": [
+      6.5,
+      5.9,
+      89.7,
+      91.3
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Zapatero de 3 estantes",
+   "c": "Zapateros",
+   "d": "70 × 70 × 30 cm",
+   "x": "Con lugar arriba para apoyar cosas.",
+   "f": [
+    "bbd7ac_c68f3aea53a44712aee946a6e2ee9463~mv2.png"
+   ]
+  },
+  {
+   "n": "Zapatero alto",
+   "c": "Zapateros",
+   "d": "80 × 60 × 30 cm",
+   "x": "Con lugar para botas o carteras.",
+   "f": [
+    {
+     "f": "bbd7ac_326d529fc63f4fd5a0aee265550f4a08~mv2.png",
+     "r": [
+      0.0,
+      0.0,
+      95.9,
+      97.4
+     ],
+     "lienzo": "1/1"
+    },
+    {
+     "f": "bbd7ac_695d3853586846f7b89470aacef2292f~mv2.png",
+     "r": [
+      2.8,
+      1.9,
+      96.3,
+      97.3
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Zapatero bajo",
+   "c": "Zapateros",
+   "d": "80 × 40 × 30 cm",
+   "x": "Entra debajo de una ventana o un perchero.",
+   "f": [
+    {
+     "f": "bbd7ac_87e76ca40cee4c39b78101b13ac12613~mv2.png",
+     "r": [
+      0.0,
+      21.7,
+      95.4,
+      77.9
+     ],
+     "lienzo": "1/1"
+    },
+    {
+     "f": "bbd7ac_e537adc4f574469d807240b9cd4f70b9~mv2.png",
+     "r": [
+      0.0,
+      22.9,
+      97.7,
+      79.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Zapatero de 2 niveles",
+   "c": "Zapateros",
+   "d": "Con apoyo arriba",
+   "x": "Dos filas adentro y una arriba.",
+   "f": [
+    {
+     "f": "bbd7ac_06a0e255ed754026adb9dafc536a504b~mv2.png",
+     "r": [
+      0.0,
+      0.0,
+      90.9,
+      91.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Estantería para la entrada",
+   "c": "Zapateros",
+   "d": "90 × 90 × 30 cm",
+   "x": "Zapatos, cajas y bolsos en el mismo mueble.",
+   "f": [
+    "bbd7ac_bf499fc134434e7bb33782467c2bd92d~mv2.png"
+   ]
+  },
+  {
+   "n": "Escritorio para PC",
+   "c": "Trabajo",
+   "d": "60 × 40 × 75 cm",
+   "x": "Con un estante debajo de la tapa.",
+   "f": [
+    {
+     "f": "bbd7ac_479643cd6fbc470485c55ee80a0e37a4~mv2.png",
+     "r": [
+      0.0,
+      0.0,
+      100.0,
+      100.0
+     ],
+     "lienzo": "1/1"
+    },
+    "bbd7ac_da4ac39341d04ac882274202cb0016e4~mv2.png"
+   ]
+  },
+  {
+   "n": "Escritorio con puerta y cajón",
+   "c": "Trabajo",
+   "d": "100 × 80 × 40 cm",
+   "x": "También se hace con un estante en lugar del cajón.",
+   "f": [
+    "bbd7ac_1a7cecb6e9854df7805910945009fb11~mv2.jpg",
+    "bbd7ac_da68d8f70bf44a14b374ce881894506c~mv2.jpg",
+    "bbd7ac_99a89326a4d648388156d9b6c83e2379~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Escritorio con torre",
+   "c": "Trabajo",
+   "d": "140 × 100 × 40 cm",
+   "x": "Con estantes arriba y una puerta abajo.",
+   "f": [
+    "bbd7ac_2c3c480815db4ac083f1aa025a576416~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Mesa de trabajo con ruedas",
+   "c": "Trabajo",
+   "d": "80 × 80 × 40 cm",
+   "x": "Para manicuría o para la oficina.",
+   "f": [
+    "bbd7ac_fa0a6485dc2940f9974dd970cda0782b~mv2.jpg",
+    "bbd7ac_125b7c2353db4206bce473f51a2396bf~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Mesa con cajón y ruedas",
+   "c": "Trabajo",
+   "d": "80 × 40 × 80 cm",
+   "x": "Con un cajón y un estante.",
+   "f": [
+    "bbd7ac_0434721f36014241a0d83409577a8f1a~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Carro auxiliar con ruedas",
+   "c": "Trabajo",
+   "d": "80 × 40 × 40 cm",
+   "x": "Con bordes arriba para que no se caiga nada.",
+   "f": [
+    "bbd7ac_bdc1f8268acd4d828e153f0dc38c5bc1~mv2.png",
+    "bbd7ac_40c6b94171314819bb69022046dad066~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Carro de 3 estantes",
+   "c": "Trabajo",
+   "d": "70 × 40 × 30 cm",
+   "x": "Con ruedas.",
+   "f": [
+    "bbd7ac_81e4a109814b4631aacf75460d65ede5~mv2.jpg",
+    {
+     "f": "bbd7ac_977e02a8625c483ea95ae758b04106f4~mv2.png",
+     "r": [
+      11.4,
+      13.4,
+      85.9,
+      86.0
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Esmaltero",
+   "c": "Trabajo",
+   "d": "60 × 40 × 10 cm",
+   "x": "Para colgar, con los esmaltes a la vista.",
+   "f": [
+    "bbd7ac_7cd5fb076e524bff88fdc8f0ffcfed8b~mv2.png",
+    "bbd7ac_b83e14032cf54ee8af30faf36c106334~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Esmaltero grande",
+   "c": "Trabajo",
+   "d": "80 × 80 × 10 cm",
+   "x": "Para colgar, con seis estantes.",
+   "f": [
+    "bbd7ac_4b94a8e40149423ab8eda618ef0457e9~mv2.png"
+   ]
+  },
+  {
+   "n": "Esmaltero chico",
+   "c": "Trabajo",
+   "d": "40 × 30 × 10 cm",
+   "x": "Para colgar, con tres estantes.",
+   "f": [
+    "bbd7ac_f54f9c9c95914e8b85814cad758e6afe~mv2.png"
+   ]
+  },
+  {
+   "n": "Soporte para impresora",
+   "c": "Trabajo",
+   "d": "50 × 30 × 25 cm",
+   "x": "Va colgado, con lugar abajo para las hojas.",
+   "f": [
+    "bbd7ac_c9d347ecf780483badf89ba032ba0b8c~mv2.png",
+    {
+     "f": "bbd7ac_6bfeb1e3f6514b608289808b15da9072~mv2.png",
+     "r": [
+      0.0,
+      0.0,
+      94.8,
+      91.7
+     ],
+     "lienzo": "1/1"
+    }
+   ]
+  }
+ ]
+}

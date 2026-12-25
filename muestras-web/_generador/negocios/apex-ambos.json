@@ -1,0 +1,769 @@
+{
+ "slug": "apex-ambos",
+ "nombre": "Ápex Ambos",
+ "marca": "Ápex Ambos",
+ "marca_igual": 1,
+ "rubro": "Ambos médicos a medida",
+ "zona": "Pedidos por WhatsApp",
+ "wa": "5491166864842",
+ "fuente": "https://apexambos.wixsite.com/my-site",
+ "leido": "2026-12-24",
+ "tema": "ambo",
+ "titulo": "Ápex Ambos · Ambos médicos personalizados a medida",
+ "descripcion": "Armá tu ambo: 18 colores de tela Arciel, vivos lisos o floreados, talles del 38 al 54. Hecho a medida en 7 días.",
+ "logo": {
+  "f": "fbec26_2be509cb8acb4578b3a9bd8212986b88~mv2.png",
+  "r": [
+   20.2,
+   18.8,
+   80,
+   78.6
+  ],
+  "redondo": 1,
+  "alto": 52,
+  "con_nombre": 1
+ },
+ "heroe": "armar",
+ "hero": [
+  {
+   "f": "recursos/apex-ambo-forma.webp",
+   "alfa": 1
+  },
+  {
+   "f": "recursos/apex-ambo-vivo.webp",
+   "alfa": 1
+  },
+  "recursos/apex-ambo-sombra.webp",
+  {
+   "f": "recursos/apex-ambo-estampa.webp",
+   "alfa": 1
+  },
+  {
+   "f": "recursos/apex-ambo-detalle.webp",
+   "alfa": 1
+  },
+  "recursos/apex-retazo.webp"
+ ],
+ "hero_alt": "Chaqueta de ambo de Ápex Ambos: se pinta de la tela y los vivos que elegís",
+ "variantes": [
+  {
+   "n": "Blanco",
+   "color": "#F4F4F4",
+   "d": "blanco (Arciel 100)"
+  },
+  {
+   "n": "Gris",
+   "color": "#63625E",
+   "d": "gris (Arciel 716)"
+  },
+  {
+   "n": "Negro",
+   "color": "#17181A",
+   "d": "negro (Arciel 900)"
+  },
+  {
+   "n": "Marrón",
+   "color": "#513021",
+   "d": "marrón (Arciel 668)"
+  },
+  {
+   "n": "Bordó",
+   "color": "#6E1A33",
+   "d": "bordó"
+  },
+  {
+   "n": "Rojo",
+   "color": "#BC202B",
+   "d": "rojo"
+  },
+  {
+   "n": "Fucsia",
+   "color": "#AC245C",
+   "d": "fucsia (Arciel 339)"
+  },
+  {
+   "n": "Rosa viejo",
+   "color": "#E4ACAC",
+   "d": "rosa viejo (Arciel 220)"
+  },
+  {
+   "n": "Salmón",
+   "color": "#F4A4A3",
+   "d": "salmón (Arciel 207)"
+  },
+  {
+   "n": "Rosa bebé",
+   "color": "#ECCCD6",
+   "d": "rosa bebé (Arciel 219)"
+  },
+  {
+   "n": "Naranja",
+   "color": "#E48C2C",
+   "d": "naranja (Arciel 170)"
+  },
+  {
+   "n": "Amarillo",
+   "color": "#F4DA50",
+   "d": "amarillo (Arciel 120)"
+  },
+  {
+   "n": "Lima",
+   "color": "#DCECBC",
+   "d": "lima (Arciel 521)"
+  },
+  {
+   "n": "Verde inglés",
+   "color": "#135D40",
+   "d": "verde inglés (Arciel 567)"
+  },
+  {
+   "n": "Aqua",
+   "color": "#84F4F5",
+   "d": "aqua (Arciel 506)"
+  },
+  {
+   "n": "Azul cielo",
+   "color": "#6A85B1",
+   "d": "azul cielo (Arciel 410)"
+  },
+  {
+   "n": "Azul",
+   "color": "#043454",
+   "d": "azul (Arciel 485)"
+  },
+  {
+   "n": "Azul marino",
+   "color": "#232445",
+   "d": "azul marino (Arciel 490)"
+  },
+  {
+   "n": "Floreado",
+   "d": "floreados"
+  }
+ ],
+ "abre": [
+  15,
+  18
+ ],
+ "pase": [
+  [
+   2,
+   6
+  ],
+  [
+   9,
+   4
+  ],
+  [
+   14,
+   17
+  ],
+  [
+   13,
+   18
+  ],
+  [
+   15,
+   18
+  ]
+ ],
+ "variante_titulo": "Colores",
+ "variante_wa": "Hola! Armé un ambo en la página de Ápex Ambos. Tela: {tela}. Vivos: {vivos}. ¿Qué precio tiene?",
+ "lugar": "Ambos médicos hechos a medida",
+ "lugar_ico": "regla",
+ "titular": "Armá tu ambo",
+ "bajada": "Elegí la tela y los vivos. Lo hacemos a tu medida, del talle 38 al 54, y lo tenés en 7 días.",
+ "boton": "Consultar por WhatsApp",
+ "boton2": "Ver ambos hechos",
+ "modo": "consulta",
+ "unidad": [
+  "modelo",
+  "modelos"
+ ],
+ "datos": [
+  [
+   "reloj",
+   "Listo en 7 días",
+   "Confección y personalización"
+  ],
+  [
+   "regla",
+   "Talles del 38 al 54",
+   "Hecho a tu medida"
+  ],
+  [
+   "etiqueta",
+   "18 colores de tela",
+   "Vivos lisos o floreados"
+  ],
+  [
+   "escudo",
+   "Tela Arciel INTA",
+   "Certificada, 65% poliéster y 35% viscosa"
+  ]
+ ],
+ "productos_titulo": "Ambos que ya hicimos",
+ "productos_texto": "Pedilo igual o cambiale los colores. Marcá tu talle y mandanos la consulta.",
+ "cols": 4,
+ "ar": "1/1",
+ "bandas": [
+  {
+   "f": {
+    "f": "fbec26_a84169a4c7d849859aeda5167c4d1f3f~mv2.jpg",
+    "pos": "center 40%"
+   },
+   "alt": "Ambo blanco de Ápex visto de atrás, con lazo floreado",
+   "titulo": "El lazo de atrás lo ajusta a vos",
+   "texto": "La chaqueta tiene escote en V y dos bolsillos laterales profundos, para guardar el celular y tus accesorios. El pantalón lleva elástico en la cintura y tres bolsillos.",
+   "lista": [
+    "Lazo en la espalda para ajustarla",
+    "Bolsillos laterales profundos",
+    "Botamanga con aberturas a los costados"
+   ],
+   "boton": "Consultar por WhatsApp",
+   "wa_texto": "Hola! Vi la página de Ápex Ambos y quiero consultar por un ambo."
+  }
+ ],
+ "nosotros": {
+  "f": {
+   "f": "fbec26_6cfccde7ba804456af929311ef888fbe~mv2.jpg",
+   "pos": "center"
+  },
+  "alt": "Ambo bordó con cofia floreada, estetoscopio y anteojos",
+  "titulo": "Dos estudiantes detrás de la marca",
+  "texto": [
+   "Somos dos emprendedores apasionados por la medicina y la moda. Como estudiantes, sabemos qué necesita un profesional: comodidad, calidad y diseño.",
+   "Por eso elegís vos los colores y las telas. Cada ambo se hace para una persona, con su talle y su combinación."
+  ],
+  "cifras": [
+   [
+    "18",
+    "colores de tela"
+   ],
+   [
+    "9",
+    "talles, del 38 al 54"
+   ],
+   [
+    "7",
+    "días de confección"
+   ]
+  ]
+ },
+ "pasos_titulo": "Cómo pedir el tuyo",
+ "pasos": [
+  [
+   "Armá la combinación",
+   "Elegí la tela y los vivos arriba, o partí de un ambo que ya hicimos."
+  ],
+  [
+   "Mandala por WhatsApp",
+   "El mensaje sale escrito con los colores. Sumale tu talle y te pasamos el precio."
+  ],
+  [
+   "Lo cosemos para vos",
+   "La confección y la personalización llevan 7 días."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Cuánto demora?",
+   "La confección y la personalización llevan 7 días."
+  ],
+  [
+   "¿Qué talles hacen?",
+   "Del 38 al 54. Si estás entre dos talles, pasanos tus medidas por WhatsApp."
+  ],
+  [
+   "¿Qué tela usan?",
+   "Arciel INTA certificada: 65% poliéster y 35% viscosa."
+  ],
+  [
+   "¿Puedo combinar colores?",
+   "Sí. Elegís la tela entre 18 colores y los vivos en otro color o floreados."
+  ],
+  [
+   "¿Hacen envíos?",
+   "Escribinos con tu localidad y te contamos cómo te lo mandamos y cuánto sale."
+  ]
+ ],
+ "donde": {
+  "titulo": "Hablemos de tu ambo",
+  "dir": "Contanos dónde trabajás o qué estudiás y te ayudamos a elegir.",
+  "f": {
+   "f": "fbec26_d89498e8e27a46bfaa1bb938e5192a75~mv2.jpg",
+   "pos": "center 26%"
+  },
+  "alt": "Ambo azul con vivos aqua y estetoscopio rojo",
+  "info": [
+   [
+    "wa",
+    "11 6686-4842",
+    "WhatsApp"
+   ],
+   [
+    "mail",
+    "apexambos@gmail.com",
+    "Por mail"
+   ]
+  ]
+ },
+ "redes": {
+  "ig": "ambos.apex"
+ },
+ "cierre": {
+  "titulo": "Tu ambo, en 7 días",
+  "texto": "Mandanos la tela, los vivos y tu talle.",
+  "boton": "Pedir mi ambo"
+ },
+ "pie": "Ambos médicos a medida · Talles del 38 al 54",
+ "orden": [
+  "datos",
+  "productos",
+  "banda0",
+  "pasos",
+  "nosotros",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "pasos",
+  "nosotros",
+  "preguntas"
+ ],
+ "wa_texto": "Hola! Vi la página de Ápex Ambos y quiero hacer una consulta.",
+ "productos": [
+  {
+   "n": "Ambo con vivos floreados",
+   "c": "Con vivos floreados",
+   "d": "Con tela estampada en cuello, mangas y bolsillos",
+   "x": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+   "t": [
+    "38",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "f": [
+    "recursos/apex-floreado.webp"
+   ]
+  },
+  {
+   "n": "Ambo negro con vivos fucsia",
+   "c": "Con vivos de color",
+   "d": "Chaqueta y pantalón",
+   "x": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+   "t": [
+    "38",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "f": [
+    {
+     "f": "fbec26_5529a1904a5f458dad2042d677f018a0~mv2.png",
+     "r": [
+      0,
+      4,
+      70,
+      100
+     ]
+    },
+    "fbec26_5dd717423255467c834d93ddeb33300d~mv2.png"
+   ]
+  },
+  {
+   "n": "Ambo rosa con vivos negros",
+   "c": "Con vivos de color",
+   "d": "Chaqueta rosa y pantalón negro",
+   "x": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+   "t": [
+    "38",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "f": [
+    {
+     "f": "fbec26_eecd5b6ef2b24b61b7c017ccca834960~mv2.jpg",
+     "r": [
+      0,
+      6,
+      66,
+      100
+     ]
+    },
+    "fbec26_eecd5b6ef2b24b61b7c017ccca834960~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Ambo rosa con flores",
+   "c": "Con vivos floreados",
+   "d": "Vivos y lazo de tela floreada",
+   "x": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+   "t": [
+    "38",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "f": [
+    {
+     "f": "fbec26_14aaa14e0908471ab76ec0afa35a9e4b~mv2.png",
+     "r": [
+      14,
+      2,
+      100,
+      92
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Ambo violeta con vivos aqua",
+   "c": "Con vivos de color",
+   "d": "Chaqueta y pantalón",
+   "x": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+   "t": [
+    "38",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "f": [
+    {
+     "f": "fbec26_53f4133fd2fa45aaa0757202c70727f9~mv2.jpg",
+     "r": [
+      0,
+      6,
+      78,
+      100
+     ]
+    },
+    "fbec26_53f4133fd2fa45aaa0757202c70727f9~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Ambo bordó con cofia",
+   "c": "Con vivos floreados",
+   "d": "Vivos y cofia de la misma tela floreada",
+   "x": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa. La cofia va con la misma tela de los vivos.",
+   "t": [
+    "38",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "f": [
+    {
+     "f": "fbec26_6cfccde7ba804456af929311ef888fbe~mv2.jpg",
+     "r": [
+      8,
+      0,
+      100,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Ambo azul con vivos aqua",
+   "c": "Con vivos de color",
+   "d": "Mangas y cuello en contraste",
+   "x": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+   "t": [
+    "38",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "f": [
+    {
+     "f": "fbec26_d89498e8e27a46bfaa1bb938e5192a75~mv2.jpg",
+     "r": [
+      0,
+      3,
+      100,
+      66
+     ]
+    },
+    "fbec26_d89498e8e27a46bfaa1bb938e5192a75~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Ambo negro con vivos celestes",
+   "c": "Con vivos de color",
+   "d": "Con bolsillo cruzado al tono",
+   "x": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+   "t": [
+    "38",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "f": [
+    {
+     "f": "fbec26_11ea9750ab2c4747bf79092c2a44cae9~mv2.jpg",
+     "r": [
+      0,
+      8,
+      68,
+      100
+     ]
+    },
+    "fbec26_11ea9750ab2c4747bf79092c2a44cae9~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Ambo lima",
+   "c": "De un solo color",
+   "d": "Chaqueta y pantalón",
+   "x": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+   "t": [
+    "38",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "f": [
+    {
+     "f": "fbec26_6f61cfda766a4ae5bfd56bc6bef74e30~mv2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      84
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Ambo blanco con lazo floreado",
+   "c": "Con vivos floreados",
+   "d": "El lazo de atrás ajusta la chaqueta",
+   "x": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+   "t": [
+    "38",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "f": [
+    {
+     "f": "fbec26_a84169a4c7d849859aeda5167c4d1f3f~mv2.jpg",
+     "r": [
+      6,
+      22,
+      98,
+      92
+     ]
+    },
+    "fbec26_a84169a4c7d849859aeda5167c4d1f3f~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Ambo azul marino",
+   "c": "De un solo color",
+   "d": "Liso, con bolsillos profundos",
+   "x": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+   "t": [
+    "38",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "f": [
+    {
+     "f": "fbec26_784c2ba4b2d34720b4375357681314c5~mv2.jpg",
+     "r": [
+      0,
+      0,
+      94,
+      74
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Ambos azul, aqua y blanco",
+   "c": "Con vivos floreados",
+   "d": "Combinados con telas estampadas",
+   "x": "Tres combinaciones para inspirarte: azul marino con vivos aqua, aqua con flores y blanco con flores. Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+   "t": [
+    "38",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "f": [
+    {
+     "f": "fbec26_dd80dfd2556b42aa9025ea705c4d1235~mv2.png",
+     "r": [
+      0,
+      2,
+      100,
+      86
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Pantalón de ambo",
+   "c": "Por separado",
+   "d": "Elástico en la cintura y tres bolsillos",
+   "x": "Pantalón con elástico en la cintura, dos bolsillos laterales profundos, uno atrás y aberturas en la botamanga. Tela Arciel, 65% poliéster y 35% viscosa.",
+   "t": [
+    "38",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "f": [
+    {
+     "f": "fbec26_7ff14d58198b484f8c0c8d26133a1c9d~mv2.jpg",
+     "r": [
+      0,
+      4,
+      100,
+      62
+     ]
+    },
+    "fbec26_7ff14d58198b484f8c0c8d26133a1c9d~mv2.jpg"
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro",
+    "Marrón",
+    "Bordó",
+    "Rojo",
+    "Fucsia",
+    "Rosa viejo",
+    "Salmón",
+    "Rosa bebé",
+    "Naranja",
+    "Amarillo",
+    "Lima",
+    "Verde inglés",
+    "Aqua",
+    "Azul cielo",
+    "Azul",
+    "Azul marino"
+   ]
+  },
+  {
+   "n": "Chaqueta de ambo",
+   "c": "Por separado",
+   "d": "Escote en V y lazo en la espalda",
+   "x": "Chaqueta con escote en V, dos bolsillos laterales profundos y lazo en la espalda para ajustarla. Los vivos van lisos o floreados. Tela Arciel, 65% poliéster y 35% viscosa.",
+   "t": [
+    "38",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "f": [
+    {
+     "f": "fbec26_c83c8077e8b64a97b4136fa6e5ce6154~mv2.jpg",
+     "r": [
+      0,
+      0,
+      78,
+      58
+     ]
+    }
+   ],
+   "col": [
+    "Blanco",
+    "Gris",
+    "Negro",
+    "Marrón",
+    "Bordó",
+    "Rojo",
+    "Fucsia",
+    "Rosa viejo",
+    "Salmón",
+    "Rosa bebé",
+    "Naranja",
+    "Amarillo",
+    "Lima",
+    "Verde inglés",
+    "Aqua",
+    "Azul cielo",
+    "Azul",
+    "Azul marino"
+   ]
+  }
+ ]
+}

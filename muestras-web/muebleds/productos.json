@@ -1,0 +1,1793 @@
+[
+ {
+  "id": "repisa-de-4-cubos",
+  "nombre": "Repisa de 4 cubos",
+  "detalle": "150 × 30 × 20 cm",
+  "descripcion": "Para colgar, con cuatro espacios del mismo tamaño.",
+  "categoria": "Repisas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/1f18b0657d.webp",
+    "w": 525,
+    "h": 539,
+    "cubre": 1
+   },
+   {
+    "src": "img/21d2da9de7.webp",
+    "w": 453,
+    "h": 453,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "repisa-con-dos-torres",
+  "nombre": "Repisa con dos torres",
+  "detalle": "Para colgar",
+  "descripcion": "Tiene dos espacios altos a los costados, un estante en el medio y uno largo abajo.",
+  "categoria": "Repisas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/87ba1a4ee2.webp",
+    "w": 700,
+    "h": 776,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "repisa-de-4-espacios",
+  "nombre": "Repisa de 4 espacios",
+  "detalle": "80 × 20 × 20 cm",
+  "descripcion": "Para colgar, con tres divisiones.",
+  "categoria": "Repisas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/450ef89031.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/c1f7371c8b.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "repisas-caja",
+  "nombre": "Repisas caja",
+  "detalle": "Rectangulares, para colgar",
+  "descripcion": "Dos repisas rectangulares para combinar en la pared.",
+  "categoria": "Repisas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/6105301e15.webp",
+    "w": 700,
+    "h": 448,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "repisa-escalonada",
+  "nombre": "Repisa escalonada",
+  "detalle": "Para colgar",
+  "descripcion": "Un espacio alto a la izquierda y tres espacios bajos.",
+  "categoria": "Repisas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f2e5d8221c.webp",
+    "w": 700,
+    "h": 896,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "repisa-de-dos-niveles",
+  "nombre": "Repisa de dos niveles",
+  "detalle": "Para colgar",
+  "descripcion": "Dos estantes largos con separadores corridos.",
+  "categoria": "Repisas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/c985505fef.webp",
+    "w": 700,
+    "h": 763,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "repisa-en-l",
+  "nombre": "Repisa en L",
+  "detalle": "Para colgar",
+  "descripcion": "Dos espacios bajos y uno alto a la derecha.",
+  "categoria": "Repisas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/df14ea63fa.webp",
+    "w": 700,
+    "h": 656,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "repisa-con-torres-desparejas",
+  "nombre": "Repisa con torres desparejas",
+  "detalle": "Para colgar",
+  "descripcion": "Dos espacios altos, un estante en el medio y uno largo abajo.",
+  "categoria": "Repisas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d3a3bbd601.webp",
+    "w": 700,
+    "h": 652,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "repisas-con-separador",
+  "nombre": "Repisas con separador",
+  "detalle": "Dos unidades, para colgar",
+  "descripcion": "Dos estantes dobles, con un separador cada uno.",
+  "categoria": "Repisas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4f5038367c.webp",
+    "w": 700,
+    "h": 690,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "repisa-con-cubo-al-costado",
+  "nombre": "Repisa con cubo al costado",
+  "detalle": "Para colgar",
+  "descripcion": "Un espacio grande y uno chico al costado.",
+  "categoria": "Repisas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/626ac79ee5.webp",
+    "w": 551,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "estantes-con-laterales",
+  "nombre": "Estantes con laterales",
+  "detalle": "Para libros o adornos",
+  "descripcion": "Estantes para colgar, con un tope en cada punta.",
+  "categoria": "Repisas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/85031e3d8a.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/5f525fda40.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "repisa-de-3-cubos",
+  "nombre": "Repisa de 3 cubos",
+  "detalle": "90 × 30 × 30 cm",
+  "descripcion": "Para colgar, con dos divisiones.",
+  "categoria": "Repisas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/7ea80653e4.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cubo-para-colgar",
+  "nombre": "Cubo para colgar",
+  "detalle": "30 × 30 × 20 cm",
+  "descripcion": "Se cuelga solo o combinado con otros.",
+  "categoria": "Repisas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/79bf2f8179.webp",
+    "w": 297,
+    "h": 297,
+    "cubre": 1
+   },
+   {
+    "src": "img/e8b70c69d2.webp",
+    "w": 700,
+    "h": 683,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-de-luz-flotante-con-cajon",
+  "nombre": "Mesa de luz flotante con cajón",
+  "detalle": "Con un estante abierto",
+  "descripcion": "Va colgada de la pared. Tiene un cajón y un espacio abierto abajo.",
+  "categoria": "Dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d61e0d5bac.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/58c5416df4.webp",
+    "w": 528,
+    "h": 528,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-de-luz-flotante",
+  "nombre": "Mesa de luz flotante",
+  "detalle": "40 × 40 × 30 cm",
+  "descripcion": "Va colgada de la pared y tiene un estante.",
+  "categoria": "Dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/8a5f8d57a4.webp",
+    "w": 580,
+    "h": 519,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-de-luz-alta",
+  "nombre": "Mesa de luz alta",
+  "detalle": "60 × 20 × 20 cm",
+  "descripcion": "Angosta, para los lugares justos.",
+  "categoria": "Dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4b932eec33.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-de-luz-con-estante",
+  "nombre": "Mesa de luz con estante",
+  "detalle": "40 × 40 × 30 cm",
+  "descripcion": "Apoya en el piso y tiene un estante abierto.",
+  "categoria": "Dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4a704f0407.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-de-luz-de-dos-espacios",
+  "nombre": "Mesa de luz de dos espacios",
+  "detalle": "50 × 40 × 30 cm",
+  "descripcion": "Apoya en el piso y tiene dos espacios abiertos.",
+  "categoria": "Dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/94de45f69e.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "cubos-para-mesa-de-luz",
+  "nombre": "Cubos para mesa de luz",
+  "detalle": "Dos unidades, para colgar",
+  "descripcion": "Dos cubos para usar a los costados de la cama.",
+  "categoria": "Dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/e0477c018a.webp",
+    "w": 700,
+    "h": 609,
+    "cubre": 1
+   },
+   {
+    "src": "img/51f2924a6b.webp",
+    "w": 489,
+    "h": 750,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesas-de-luz-con-cajon",
+  "nombre": "Mesas de luz con cajón",
+  "detalle": "Dos unidades, para colgar",
+  "descripcion": "Cada una tiene un cajón y un espacio abierto abajo.",
+  "categoria": "Dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/c375af9ed2.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/ec9060cea1.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-de-luz-con-cajon-y-puerta",
+  "nombre": "Mesa de luz con cajón y puerta",
+  "detalle": "Apoya en el piso",
+  "descripcion": "Tiene un cajón arriba y una puerta con estante abajo.",
+  "categoria": "Dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f3ef319fae.webp",
+    "w": 672,
+    "h": 750,
+    "cubre": 1
+   },
+   {
+    "src": "img/e89cabc073.webp",
+    "w": 700,
+    "h": 434,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-de-luz-abierta",
+  "nombre": "Mesa de luz abierta",
+  "detalle": "Con un estante",
+  "descripcion": "Apoya en el piso y tiene un estante para revistas o libros.",
+  "categoria": "Dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/fc831f69a6.webp",
+    "w": 500,
+    "h": 500,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mueble-flotante-para-tocador",
+  "nombre": "Mueble flotante para tocador",
+  "detalle": "90 × 30 × 30 cm",
+  "descripcion": "Va colgado, con tres espacios. También sirve para una peluquería.",
+  "categoria": "Dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/bc1da8baa2.webp",
+    "w": 700,
+    "h": 599,
+    "cubre": 1
+   },
+   {
+    "src": "img/a81f673978.webp",
+    "w": 700,
+    "h": 707,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "estante-con-barral",
+  "nombre": "Estante con barral",
+  "detalle": "Para colgar ropa",
+  "descripcion": "Dos espacios arriba y un barral abajo.",
+  "categoria": "Dormitorio",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/eea2d10698.webp",
+    "w": 674,
+    "h": 674,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "rack-flotante-para-tv",
+  "nombre": "Rack flotante para TV",
+  "detalle": "Con estantes a los costados",
+  "descripcion": "Va colgado. Tiene un espacio para el decodificador y dos estantes a distinta altura.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/024f9865af.webp",
+    "w": 500,
+    "h": 500,
+    "cubre": 1
+   },
+   {
+    "src": "img/afef201cb4.webp",
+    "w": 500,
+    "h": 375,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "rack-para-tv",
+  "nombre": "Rack para TV",
+  "detalle": "120 × 40 × 40 cm",
+  "descripcion": "Apoya en el piso y tiene cuatro espacios.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/b5d79aa1fd.webp",
+    "w": 500,
+    "h": 500,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "biblioteca-para-parar-o-acostar",
+  "nombre": "Biblioteca para parar o acostar",
+  "detalle": "90 × 60 × 20 cm",
+  "descripcion": "Es el mismo mueble en las dos fotos: va parado o acostado.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/fee86f1cce.webp",
+    "w": 700,
+    "h": 720,
+    "cubre": 1
+   },
+   {
+    "src": "img/529de3d861.webp",
+    "w": 700,
+    "h": 695,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "biblioteca-en-zigzag",
+  "nombre": "Biblioteca en zigzag",
+  "detalle": "90 × 90 × 20 cm",
+  "descripcion": "Tres niveles corridos, con separadores.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/9155516628.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "biblioteca-en-zigzag-angosta",
+  "nombre": "Biblioteca en zigzag angosta",
+  "detalle": "90 × 80 × 20 cm",
+  "descripcion": "Tres niveles corridos, con separadores.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ea57f2ab33.webp",
+    "w": 700,
+    "h": 615,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "biblioteca-escalonada",
+  "nombre": "Biblioteca escalonada",
+  "detalle": "120 × 60 × 30 cm",
+  "descripcion": "Cuatro cubos a distinta altura.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/e2137a5213.webp",
+    "w": 700,
+    "h": 496,
+    "cubre": 1
+   },
+   {
+    "src": "img/d9ebb170b9.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "biblioteca-de-5-estantes",
+  "nombre": "Biblioteca de 5 estantes",
+  "detalle": "150 × 60 × 30 cm",
+  "descripcion": "Abierta de los dos lados.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/e67865deb0.webp",
+    "w": 574,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "biblioteca-con-puertas",
+  "nombre": "Biblioteca con puertas",
+  "detalle": "180 × 60 × 30 cm",
+  "descripcion": "Tres estantes a la vista y dos puertas abajo.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ebf4a90750.webp",
+    "w": 296,
+    "h": 658,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "biblioteca-alta",
+  "nombre": "Biblioteca alta",
+  "detalle": "180 × 60 × 30 cm",
+  "descripcion": "Con cinco espacios.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f547150e87.webp",
+    "w": 580,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "biblioteca-para-carpetas",
+  "nombre": "Biblioteca para carpetas",
+  "detalle": "160 × 50 × 30 cm",
+  "descripcion": "Cuatro espacios a la vista, con altura para biblioratos.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/568a92336d.webp",
+    "w": 374,
+    "h": 500,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "estanteria-de-4-espacios",
+  "nombre": "Estantería de 4 espacios",
+  "detalle": "80 × 60 × 20 cm",
+  "descripcion": "Dos niveles, con separadores corridos.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/92951c8079.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/edfb50e9ff.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "estanteria-de-6-espacios",
+  "nombre": "Estantería de 6 espacios",
+  "detalle": "80 × 80 × 20 cm",
+  "descripcion": "Tres niveles, con separadores corridos.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/1db5202f13.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "estanteria-con-patas",
+  "nombre": "Estantería con patas",
+  "detalle": "70 × 60 × 20 cm",
+  "descripcion": "Cuatro espacios en dos niveles.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/5557a9ac0e.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   },
+   {
+    "src": "img/a6add341b0.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "estanteria-con-patas-chica",
+  "nombre": "Estantería con patas chica",
+  "detalle": "60 × 60 × 20 cm",
+  "descripcion": "Cuatro espacios en dos niveles.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/e5fca88bb2.webp",
+    "w": 652,
+    "h": 652,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mueble-para-vinilos",
+  "nombre": "Mueble para vinilos",
+  "detalle": "70 × 35 × 35 cm",
+  "descripcion": "Dos espacios para discos y lugar arriba para la bandeja.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/3beffb31d9.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesas-ratonas-combinadas",
+  "nombre": "Mesas ratonas combinadas",
+  "detalle": "De 50 × 40 × 30 y 40 × 40 × 30 cm",
+  "descripcion": "Dos mesas: una alta y un cubo que va debajo o al costado.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/c25272b907.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/1c6a02ae17.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-de-arrime",
+  "nombre": "Mesa de arrime",
+  "detalle": "Con dos estantes",
+  "descripcion": "Se arrima al sillón o a la cama.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/9704b2c6b7.webp",
+    "w": 540,
+    "h": 772,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-auxiliar",
+  "nombre": "Mesa auxiliar",
+  "detalle": "50 × 50 × 30 cm",
+  "descripcion": "Con un estante debajo de la tapa.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/0148c4f955.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/0258cb514a.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "columna-de-estantes",
+  "nombre": "Columna de estantes",
+  "detalle": "180 × 40 × 30 cm",
+  "descripcion": "Cinco espacios en poco lugar.",
+  "categoria": "Living",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/93c17641eb.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "despensero-de-una-puerta",
+  "nombre": "Despensero de una puerta",
+  "detalle": "150 × 40 × 30 cm",
+  "descripcion": "Con cuatro estantes adentro.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/51113a4d1c.webp",
+    "w": 700,
+    "h": 875,
+    "cubre": 1
+   },
+   {
+    "src": "img/4a2e7493a8.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/91196bf433.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "despensero-con-estantes-a-la-vista",
+  "nombre": "Despensero con estantes a la vista",
+  "detalle": "150 × 40 × 30 cm",
+  "descripcion": "Tres espacios abiertos arriba y una puerta abajo.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/abf93d854f.webp",
+    "w": 700,
+    "h": 875,
+    "cubre": 1
+   },
+   {
+    "src": "img/562b6ace41.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mueble-para-microondas-con-puertas",
+  "nombre": "Mueble para microondas con puertas",
+  "detalle": "80 × 60 × 40 cm",
+  "descripcion": "Apoya en el piso. Tiene un estante abierto y dos puertas.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/0b996a05be.webp",
+    "w": 498,
+    "h": 498,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mueble-colgante-para-microondas",
+  "nombre": "Mueble colgante para microondas",
+  "detalle": "60 × 60 × 30 cm",
+  "descripcion": "Con un estante arriba.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/7e4dfd11b5.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mueble-para-microondas-y-frascos",
+  "nombre": "Mueble para microondas y frascos",
+  "detalle": "80 × 40 × 40 cm",
+  "descripcion": "Con espacios angostos para frascos y especias.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/a2019249a8.webp",
+    "w": 500,
+    "h": 500,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "alacena-de-dos-puertas",
+  "nombre": "Alacena de dos puertas",
+  "detalle": "80 × 40 × 30 cm",
+  "descripcion": "Con un estante adentro.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/5846dfb42c.webp",
+    "w": 500,
+    "h": 500,
+    "cubre": 1
+   },
+   {
+    "src": "img/facfac939f.webp",
+    "w": 700,
+    "h": 668,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "alacena-de-una-puerta",
+  "nombre": "Alacena de una puerta",
+  "detalle": "40 × 30 × 30 cm",
+  "descripcion": "Para los rincones angostos.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4569760fa1.webp",
+    "w": 499,
+    "h": 499,
+    "cubre": 1
+   },
+   {
+    "src": "img/c485632036.webp",
+    "w": 453,
+    "h": 453,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "alacena-con-lugar-para-el-horno",
+  "nombre": "Alacena con lugar para el horno",
+  "detalle": "90 × 60 × 30 cm",
+  "descripcion": "Tres puertas y un espacio abierto para el horno o el microondas.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/6a48c948a8.webp",
+    "w": 500,
+    "h": 500,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "alacena-con-espacio-abierto",
+  "nombre": "Alacena con espacio abierto",
+  "detalle": "60 × 60 × 30 cm",
+  "descripcion": "Dos puertas arriba y un espacio abierto abajo.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/c5c0e7e3a8.webp",
+    "w": 389,
+    "h": 389,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mueble-colgante-de-3-espacios",
+  "nombre": "Mueble colgante de 3 espacios",
+  "detalle": "80 × 40 × 30 cm",
+  "descripcion": "Para el rincón del café o las copas.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/419ac460e7.webp",
+    "w": 640,
+    "h": 621,
+    "cubre": 1
+   },
+   {
+    "src": "img/5695de4889.webp",
+    "w": 640,
+    "h": 528,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "estantes-para-la-cocina",
+  "nombre": "Estantes para la cocina",
+  "detalle": "Con soportes",
+  "descripcion": "Para colgar sobre la mesada.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/648fdb03b4.webp",
+    "w": 700,
+    "h": 668,
+    "cubre": 1
+   },
+   {
+    "src": "img/3287518b8c.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bodega-para-4-botellas",
+  "nombre": "Bodega para 4 botellas",
+  "detalle": "Angosta",
+  "descripcion": "Cuatro espacios, uno por botella.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/23676e303f.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mueble-para-el-dispenser-de-agua",
+  "nombre": "Mueble para el dispenser de agua",
+  "detalle": "80 × 40 × 40 cm",
+  "descripcion": "El bidón de repuesto se guarda atrás de la puerta.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/7b362e9ed7.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/c286a225a4.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "estante-para-el-bano",
+  "nombre": "Estante para el baño",
+  "detalle": "60 × 40 × 20 cm",
+  "descripcion": "Para colgar, con tres espacios.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/bf1baa6508.webp",
+    "w": 700,
+    "h": 920,
+    "cubre": 1
+   },
+   {
+    "src": "img/d2e5decca0.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "columna-para-el-bano",
+  "nombre": "Columna para el baño",
+  "detalle": "120 × 30 × 30 cm",
+  "descripcion": "Cuatro espacios en poco lugar.",
+  "categoria": "Cocina y baño",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4168dbbff3.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "zapatero-de-5-estantes",
+  "nombre": "Zapatero de 5 estantes",
+  "detalle": "90 × 70 × 30 cm",
+  "descripcion": "Entran cinco filas de zapatos.",
+  "categoria": "Zapateros",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/95f1b753cb.webp",
+    "w": 700,
+    "h": 630,
+    "cubre": 1
+   },
+   {
+    "src": "img/5c4f8d3700.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "zapatero-de-3-estantes",
+  "nombre": "Zapatero de 3 estantes",
+  "detalle": "70 × 70 × 30 cm",
+  "descripcion": "Con lugar arriba para apoyar cosas.",
+  "categoria": "Zapateros",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d09d4d0ccb.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "zapatero-alto",
+  "nombre": "Zapatero alto",
+  "detalle": "80 × 60 × 30 cm",
+  "descripcion": "Con lugar para botas o carteras.",
+  "categoria": "Zapateros",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/0b61c3c638.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/27361c81b1.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "zapatero-bajo",
+  "nombre": "Zapatero bajo",
+  "detalle": "80 × 40 × 30 cm",
+  "descripcion": "Entra debajo de una ventana o un perchero.",
+  "categoria": "Zapateros",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/9ca5292d5f.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/fd0e989b1b.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "zapatero-de-2-niveles",
+  "nombre": "Zapatero de 2 niveles",
+  "detalle": "Con apoyo arriba",
+  "descripcion": "Dos filas adentro y una arriba.",
+  "categoria": "Zapateros",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/37a4a97840.webp",
+    "w": 505,
+    "h": 505,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "estanteria-para-la-entrada",
+  "nombre": "Estantería para la entrada",
+  "detalle": "90 × 90 × 30 cm",
+  "descripcion": "Zapatos, cajas y bolsos en el mismo mueble.",
+  "categoria": "Zapateros",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/14bbdb4952.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "escritorio-para-pc",
+  "nombre": "Escritorio para PC",
+  "detalle": "60 × 40 × 75 cm",
+  "descripcion": "Con un estante debajo de la tapa.",
+  "categoria": "Trabajo",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/6dc611a8e8.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/1b0db58dc2.webp",
+    "w": 552,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "escritorio-con-puerta-y-cajon",
+  "nombre": "Escritorio con puerta y cajón",
+  "detalle": "100 × 80 × 40 cm",
+  "descripcion": "También se hace con un estante en lugar del cajón.",
+  "categoria": "Trabajo",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ab4992a5d9.webp",
+    "w": 665,
+    "h": 530,
+    "cubre": 1
+   },
+   {
+    "src": "img/9b6154cf3e.webp",
+    "w": 700,
+    "h": 601,
+    "cubre": 1
+   },
+   {
+    "src": "img/2e2ae89a88.webp",
+    "w": 700,
+    "h": 535,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "escritorio-con-torre",
+  "nombre": "Escritorio con torre",
+  "detalle": "140 × 100 × 40 cm",
+  "descripcion": "Con estantes arriba y una puerta abajo.",
+  "categoria": "Trabajo",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d20a5be810.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-de-trabajo-con-ruedas",
+  "nombre": "Mesa de trabajo con ruedas",
+  "detalle": "80 × 80 × 40 cm",
+  "descripcion": "Para manicuría o para la oficina.",
+  "categoria": "Trabajo",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/91705b054b.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/71efed09ed.webp",
+    "w": 700,
+    "h": 534,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "mesa-con-cajon-y-ruedas",
+  "nombre": "Mesa con cajón y ruedas",
+  "detalle": "80 × 40 × 80 cm",
+  "descripcion": "Con un cajón y un estante.",
+  "categoria": "Trabajo",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/c546a7f986.webp",
+    "w": 700,
+    "h": 580,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "carro-auxiliar-con-ruedas",
+  "nombre": "Carro auxiliar con ruedas",
+  "detalle": "80 × 40 × 40 cm",
+  "descripcion": "Con bordes arriba para que no se caiga nada.",
+  "categoria": "Trabajo",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/7c34183434.webp",
+    "w": 665,
+    "h": 980,
+    "cubre": 1
+   },
+   {
+    "src": "img/6425b7cebc.webp",
+    "w": 262,
+    "h": 372,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "carro-de-3-estantes",
+  "nombre": "Carro de 3 estantes",
+  "detalle": "70 × 40 × 30 cm",
+  "descripcion": "Con ruedas.",
+  "categoria": "Trabajo",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/bad8863452.webp",
+    "w": 677,
+    "h": 980,
+    "cubre": 1
+   },
+   {
+    "src": "img/811c1962ac.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "esmaltero",
+  "nombre": "Esmaltero",
+  "detalle": "60 × 40 × 10 cm",
+  "descripcion": "Para colgar, con los esmaltes a la vista.",
+  "categoria": "Trabajo",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/90e73b3547.webp",
+    "w": 480,
+    "h": 360,
+    "cubre": 1
+   },
+   {
+    "src": "img/bc3ab7c1a0.webp",
+    "w": 615,
+    "h": 705,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "esmaltero-grande",
+  "nombre": "Esmaltero grande",
+  "detalle": "80 × 80 × 10 cm",
+  "descripcion": "Para colgar, con seis estantes.",
+  "categoria": "Trabajo",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/62eec229ff.webp",
+    "w": 344,
+    "h": 280,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "esmaltero-chico",
+  "nombre": "Esmaltero chico",
+  "detalle": "40 × 30 × 10 cm",
+  "descripcion": "Para colgar, con tres estantes.",
+  "categoria": "Trabajo",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d311c02316.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "soporte-para-impresora",
+  "nombre": "Soporte para impresora",
+  "detalle": "50 × 30 × 25 cm",
+  "descripcion": "Va colgado, con lugar abajo para las hojas.",
+  "categoria": "Trabajo",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/a55e55592b.webp",
+    "w": 700,
+    "h": 401,
+    "cubre": 1
+   },
+   {
+    "src": "img/4af87ad29e.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ }
+]

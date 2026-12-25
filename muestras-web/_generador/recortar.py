@@ -5,10 +5,16 @@
   hierro(foto, nombre, caja, esquinas)   saca un hierro blanco de una pared de color y lo pone derecho.
       caja es [x0, y0, x1, y1] y esquinas, los cuatro puntos que tienen que quedar en escuadra
       (arriba izquierda, arriba derecha, abajo derecha, abajo izquierda), todo en % de la foto.
+  prenda(foto, nombre, vivos, ...)   separa una prenda azul y lisa en capas para pintarla de otro color:
+      forma y vivo (lo que se pinta), sombra (pliegues y costuras, en grises), estampa (los vivos como son)
+      y detalle (etiqueta e instrumental). Los contornos van en píxeles de la foto.
+  plastico(foto, nombre, contorno)   saca una pieza de plástico rojo y la agranda con el borde bien marcado:
+      forma (lo que se pinta) y sombra (los brillos, en grises).
 """
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageFilter, ImageMath
+import numpy as np
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageMath
 
 from negocios import Fotos
 
@@ -59,6 +65,119 @@ def hierro(foto, nombre, caja, esquinas):
     RECURSOS.mkdir(exist_ok=True)
     pieza.save(RECURSOS / f'{nombre}.webp', 'WEBP', quality=86, method=6)
     return f'recursos/{nombre}.webp'
+
+
+def prenda(foto, nombre, vivos, etiquetas=(), metal=(), borrar=(), caja=None, ancho=1200):
+    im = Fotos.original(foto).convert('RGB')
+    W, H = im.size
+    a = np.asarray(im, np.float32) / 255
+    luz = a @ np.array([.2126, .7152, .0722], np.float32)
+    azul = a[..., 2] - a[..., 0]
+    forma = lambda pols, suave=.8: _mancha((W, H), pols, suave)
+    franja, letras, tapado = forma(vivos), forma(etiquetas), forma(borrar, 2)
+    # La silueta: todo lo azul oscuro, con los vivos sumados y sin agujeros (etiqueta, instrumental, reflejos).
+    tela = Image.fromarray((((luz < .47) & (azul > .035)) | (franja > .5)).astype(np.uint8) * 255)
+    tela = tela.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(5)).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.MaxFilter(3))
+    lienzo = Image.new('L', (W + 2, H + 2), 0)
+    lienzo.paste(tela, (1, 1))
+    ImageDraw.floodfill(lienzo, (0, 0), 128)
+    silueta = lienzo.crop((1, 1, W + 1, H + 1)).point(lambda v: 0 if v == 128 else 255)
+    cuerpo = np.clip((np.asarray(silueta.filter(ImageFilter.GaussianBlur(1.5)), np.float32) / 255 - .5) * 1.7 + .36, 0, 1)
+    # El metal: lo que no tiene el azul de la tela dentro de su contorno.
+    zona = forma(metal, 1.5)
+    brillo = np.clip(np.maximum((.085 - azul) / .05, (luz - .43) / .1), 0, 1) * zona
+    # Las sombras: cuánto más clara o más oscura es la tela que su tono parejo. Donde hay otra cosa encima se completa con lo de al lado.
+    limpia = (np.asarray(silueta.filter(ImageFilter.MinFilter(5)), np.float32) / 255) * (franja < .02) * (letras < .02) * (zona * (brillo > .05) < .05) * (tapado < .02)
+    media = float(np.median(luz[limpia > .5]))
+    rel = luz / media
+    suelta, peso = np.zeros_like(rel), np.zeros_like(rel)
+    for r in (6, 18, 54, 160):
+        b = _borroso(limpia, r)
+        falta = np.clip(1 - peso, 0, 1) * np.clip(b * 6, 0, 1)
+        suelta += falta * _borroso(rel * limpia, r) / np.maximum(b, 1e-4)
+        peso += falta
+    pareja = suelta / np.maximum(peso, 1e-4)
+    rel = np.where(limpia < .5, pareja, rel)
+    # Se va el granito de la cámara y quedan los pliegues y las costuras.
+    base, ancha = _borroso(rel, 2), _borroso(rel, 7)
+    fino, medio = rel - base, base - ancha
+    afinar = lambda m, piso: np.sign(m) * np.maximum(np.abs(m) - piso, 0)
+    rel = (ancha + afinar(medio, .014) + afinar(fino, .06) * 1.25) / _borroso(pareja, 90) ** .55  # y se empareja la luz de la foto
+    # En los vivos, un borde apenas marcado para que se lean como una tira cosida.
+    canto = np.clip(franja - np.asarray(Image.fromarray((franja * 255).astype(np.uint8)).filter(ImageFilter.MinFilter(5)), np.float32) / 255, 0, 1)
+    rel = np.where(franja > .3, 1 + (pareja - 1) * .8 - canto * .22, rel)
+    # Las sombras quedan en grises: 50% es «igual», más oscuro oscurece y más claro aclara (mix-blend-mode: hard-light).
+    rel = rel / 1.07  # el tono parejo queda apenas por debajo del color: así también se leen los pliegues en un ambo blanco
+    gris = np.where(rel < 1, 1 - (1 - rel) * 1.15, 1 + (rel - 1) * .7) / 2
+    contorno = np.maximum(cuerpo, franja)
+    capas = {
+        'forma': (np.ones_like(a), contorno),
+        'vivo': (np.ones_like(a), franja * (1 - letras)),
+        'sombra': (np.repeat(np.where(contorno > .02, gris, .5)[..., None], 3, 2), None),
+        'estampa': (np.clip((a - .5) * 1.1 + .6, 0, 1), franja * (1 - letras)),
+        'detalle': (a, np.maximum(letras, brillo)),
+    }
+    x0, y0, x1, y1 = caja or (0, 0, W, H)
+    RECURSOS.mkdir(exist_ok=True)
+    hechas = []
+    for que, (rgb, alf) in capas.items():
+        pila = rgb if alf is None else np.dstack([rgb, np.clip(alf, 0, 1)])
+        capa = Image.fromarray((np.clip(pila, 0, 1) * 255 + .5).astype(np.uint8)).crop((x0, y0, x1, y1))
+        capa = capa.resize((ancho, round(capa.height * ancho / capa.width)), Image.LANCZOS)
+        capa.save(RECURSOS / f'{nombre}-{que}.webp', 'WEBP', quality=82, alpha_quality=86, method=6)
+        hechas.append(f'recursos/{nombre}-{que}.webp')
+    return hechas
+
+
+def plastico(foto, nombre, contorno, ancho=1300):
+    im = Fotos.original(foto).convert('RGB')
+    xs, ys = [x for x, _ in contorno], [y for _, y in contorno]
+    x0, y0, x1, y1 = int(min(xs)) - 1, int(min(ys)) - 1, int(max(xs)) + 2, int(max(ys)) + 2
+    k = ancho / (x1 - x0)
+    alto = round((y1 - y0) * k)
+    pieza = im.resize((ancho, alto), Image.LANCZOS, (x0, y0, x1, y1)).filter(ImageFilter.GaussianBlur(k * .28))
+    a = np.asarray(pieza, np.float32) / 255
+    # En un rojo puro sólo hay rojo: lo que baja de ahí es sombra y lo que aparece de verde y azul es brillo.
+    gris = np.clip(a[..., 0] * 1.02, 0, 1) / 2 + np.clip(np.minimum(a[..., 1], a[..., 2]) * 1.05 - .08, 0, 1) / 2
+    curva = _curva([((x - x0) * k, (y - y0) * k) for x, y in contorno])
+    forma = Image.new('L', (ancho * 2, alto * 2), 0)
+    ImageDraw.Draw(forma).polygon([(x * 2, y * 2) for x, y in curva], fill=255)
+    tapa = forma.resize((ancho, alto), Image.LANCZOS)
+    blanco = Image.new('RGBA', (ancho, alto), (255, 255, 255, 0))
+    blanco.putalpha(tapa)
+    RECURSOS.mkdir(exist_ok=True)
+    blanco.save(RECURSOS / f'{nombre}-forma.webp', 'WEBP', quality=80, method=6)
+    Image.fromarray((np.repeat(gris[..., None], 3, 2) * 255 + .5).astype(np.uint8)).save(RECURSOS / f'{nombre}-sombra.webp', 'WEBP', quality=84, method=6)
+    return [f'recursos/{nombre}-forma.webp', f'recursos/{nombre}-sombra.webp']
+
+
+def _curva(puntos, pasos=8):
+    """Une los puntos con una curva suave que pasa por todos (Catmull-Rom cerrada)."""
+    n, salida = len(puntos), []
+    for i in range(n):
+        a, b, c, d = (puntos[(i + j) % n] for j in (-1, 0, 1, 2))
+        for q in range(pasos):
+            t = q / pasos
+            salida.append(tuple(.5 * (2 * b[m] + (c[m] - a[m]) * t + (2 * a[m] - 5 * b[m] + 4 * c[m] - d[m]) * t * t + (3 * b[m] - a[m] - 3 * c[m] + d[m]) * t ** 3) for m in (0, 1)))
+    return salida
+
+
+def _mancha(tamano, contornos, suave):
+    """Los contornos rellenos y con el borde suave, de 0 a 1."""
+    m = Image.new('L', (tamano[0] * 3, tamano[1] * 3), 0)
+    for c in contornos:
+        ImageDraw.Draw(m).polygon([(x * 3, y * 3) for x, y in c], fill=255)
+    return np.asarray(m.resize(tamano, Image.BOX).filter(ImageFilter.GaussianBlur(suave)), np.float32) / 255
+
+
+def _borroso(m, radio):
+    """El promedio de cada punto con los que tiene alrededor (dos pasadas, primero a lo alto y después a lo ancho)."""
+    for _ in range(4):
+        suma = np.vstack([np.zeros((1, m.shape[1])), np.cumsum(m, 0, dtype=np.float64)])
+        i = np.arange(m.shape[0])
+        desde, hasta = np.maximum(i - radio, 0), np.minimum(i + radio + 1, len(i))
+        m = ((suma[hasta] - suma[desde]) / (hasta - desde)[:, None]).T
+    return m.astype(np.float32)
 
 
 def _perspectiva(destino, origen):

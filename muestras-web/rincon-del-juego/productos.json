@@ -1,0 +1,472 @@
+[
+ {
+  "id": "portico-con-dos-hamacas-y-caballito",
+  "nombre": "Pórtico con dos hamacas y caballito",
+  "detalle": "Para jugar de 1 a 4 chicos",
+  "descripcion": "Pórtico reforzado con dos hamacas y un caballito para dos chicos. Resiste la intemperie.",
+  "categoria": "Aire libre",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/fcd3c4562c.webp",
+    "w": 643,
+    "h": 643,
+    "cubre": 1
+   },
+   {
+    "src": "img/e28d336c7b.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "tobogan-acuatico-de-4-escalones",
+  "nombre": "Tobogán acuático de 4 escalones",
+  "detalle": "Se conecta a la manguera",
+  "descripcion": "Trae un aspersor para conectar la manguera, así el agua corre por la bajada. Los escalones son de plástico de alta densidad súper reforzado y la bajada es de plástico rotomoldeado. Mide 127 cm de alto, 180 de apertura y 44 de ancho.",
+  "categoria": "Aire libre",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/c356974059.webp",
+    "w": 700,
+    "h": 684,
+    "cubre": 1
+   },
+   {
+    "src": "img/22d12aa107.webp",
+    "w": 618,
+    "h": 980,
+    "cubre": 1
+   },
+   {
+    "src": "img/97d7cc76fd.webp",
+    "w": 585,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "hamaca-de-tabla",
+  "nombre": "Hamaca de tabla",
+  "detalle": "Con sogas y ganchos para colgar",
+  "descripcion": "Tabla de plástico súper reforzada, que no cambia de color con el sol. Es apta para exterior e incluye los ganchos para colgarla. Para mayores de 3 años, hasta 40 kg. Viene en colores surtidos, según lo que haya en el momento.",
+  "categoria": "Aire libre",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/146233fbe7.webp",
+    "w": 543,
+    "h": 543,
+    "cubre": 1
+   },
+   {
+    "src": "img/973076fe22.webp",
+    "w": 553,
+    "h": 553,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "tobogan-de-5-escalones",
+  "nombre": "Tobogán de 5 escalones",
+  "detalle": "157 cm de alto",
+  "descripcion": "El más alto. Los escalones son de plástico de alta densidad súper reforzado y la bajada es de plástico rotomoldeado. Mide 157 cm de alto, 220 de apertura y 44 de ancho.",
+  "categoria": "Aire libre",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2e01306d31.webp",
+    "w": 500,
+    "h": 500,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "tobogan-de-4-escalones",
+  "nombre": "Tobogán de 4 escalones",
+  "detalle": "127 cm de alto",
+  "descripcion": "Los escalones son de plástico de alta densidad súper reforzado y la bajada es de plástico rotomoldeado. Mide 127 cm de alto, 180 de apertura y 44 de ancho.",
+  "categoria": "Aire libre",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/26756ae338.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "tobogan-de-3-escalones",
+  "nombre": "Tobogán de 3 escalones",
+  "detalle": "70 cm de alto, para los más chicos",
+  "descripcion": "Los escalones son de plástico de alta densidad súper reforzado y la bajada es de plástico rotomoldeado. Mide 70 cm de alto y 44 de ancho.",
+  "categoria": "Aire libre",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/c78a13b4d5.webp",
+    "w": 629,
+    "h": 629,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "calesita",
+  "nombre": "Calesita",
+  "detalle": "Asientos de listones de plástico",
+  "descripcion": "Calesita entera y reforzada, con asientos de listones de plástico. La pintura poliéster resiste la intemperie.",
+  "categoria": "Aire libre",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/47297730b1.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "hamaca-gemela-doble",
+  "nombre": "Hamaca gemela doble",
+  "detalle": "De 3 a 12 años, hasta 80 kg en total",
+  "descripcion": "Estructura de caño reforzado con pintura epoxi. Los escalones y los asientos son de PVC. Fabricación nacional.",
+  "categoria": "Aire libre",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ac8bd9dc95.webp",
+    "w": 500,
+    "h": 500,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "sube-y-baja-giratorio-2-en-1",
+  "nombre": "Sube y baja giratorio 2 en 1",
+  "detalle": "Calesita y sube y baja",
+  "descripcion": "Caño reforzado con pintura epoxi y base giratoria. Para chicos de hasta 7 años. Mide 63 x 170 x 30 cm y pesa 7 kg. Fabricación nacional.",
+  "categoria": "Aire libre",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/8d1b5bbfdd.webp",
+    "w": 500,
+    "h": 500,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "andarin-con-manija",
+  "nombre": "Andarín con manija",
+  "detalle": "Con barrales de seguridad",
+  "descripcion": "Tiene barrales a los costados y una manija para llevarlo. Se desarma y queda solo como pata pata.",
+  "categoria": "Andarines",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Rojo",
+   "Azul",
+   "Blanco"
+  ],
+  "fotos": [
+   {
+    "src": "img/c5b01b660d.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/cfce8f0a38.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/b080d37d58.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "andarin-con-manija-rosa",
+  "nombre": "Andarín con manija rosa",
+  "detalle": "Se usa también como pata pata",
+  "descripcion": "Tiene barrales a los costados y una manija para llevarlo. Se desarma y queda solo como pata pata.",
+  "categoria": "Andarines",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/17d3980e37.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/b9a43f9bda.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/d62f9ba432.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/69b6b1e786.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/091a33e4f1.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "auto-pata-pata-y-caminador",
+  "nombre": "Auto pata pata y caminador",
+  "detalle": "Desde los 12 meses",
+  "descripcion": "Sirve como caminador para los primeros pasos y después como pata pata. Tiene una baulera para guardar juguetes y una barra para que no se vuelque.",
+  "categoria": "Andarines",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/8ce6e8e63c.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bicicleta-de-balanceo",
+  "nombre": "Bicicleta de balanceo",
+  "detalle": "Rodado 12, con pedales y rueditas",
+  "descripcion": "Empieza como bicicleta de balanceo y después se le ponen los pedales y los estabilizadores, que se sacan fácil. Rodado 12, con asiento regulable en altura.",
+  "categoria": "Bicicletas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Celeste",
+   "Rojo"
+  ],
+  "fotos": [
+   {
+    "src": "img/b223d8ba86.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/5dd7a82a41.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/ec3b83ccbf.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/16faeba13d.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bicicleta-de-balanceo-rosa",
+  "nombre": "Bicicleta de balanceo rosa",
+  "detalle": "Rodado 12, con pedales y rueditas",
+  "descripcion": "Empieza como bicicleta de balanceo y después se le ponen los pedales y los estabilizadores, que se sacan fácil. Rodado 12, con asiento regulable en altura.",
+  "categoria": "Bicicletas",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/82a201e6ab.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/66a66b2756.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "auto-a-bateria-con-control-remoto",
+  "nombre": "Auto a batería con control remoto",
+  "detalle": "12 V, con luces y música",
+  "descripcion": "Se maneja desde adentro o con el control remoto. Tiene luces led, sonido, entrada para música y función balanceo. Aguanta hasta 30 kg. Mide 93 x 58 x 46 cm.",
+  "categoria": "A batería",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Rojo",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/3ef2069ef4.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/7bb5b25208.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/91f0d15d8f.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/f8a0a1a8da.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/e0f07a34ba.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "moto-a-bateria",
+  "nombre": "Moto a batería",
+  "detalle": "6 V, de 3 a 8 años",
+  "descripcion": "Marcha adelante y atrás, botones con sonido y luz delantera. Aguanta hasta 25 kg. Mide 88 x 42 x 53 cm.",
+  "categoria": "A batería",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Azul",
+   "Rojo",
+   "Negro"
+  ],
+  "fotos": [
+   {
+    "src": "img/45a72c6c1d.webp",
+    "w": 700,
+    "h": 698,
+    "cubre": 1
+   },
+   {
+    "src": "img/7e62ae8546.webp",
+    "w": 700,
+    "h": 698,
+    "cubre": 1
+   },
+   {
+    "src": "img/165016349b.webp",
+    "w": 700,
+    "h": 698,
+    "cubre": 1
+   }
+  ]
+ }
+]

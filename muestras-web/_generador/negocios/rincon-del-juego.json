@@ -1,0 +1,451 @@
+{
+ "slug": "rincon-del-juego",
+ "nombre": "Rincón del Juego",
+ "marca": "Rincón del Juego",
+ "marca_igual": 1,
+ "rubro": "Fabricantes de juegos infantiles para el aire libre",
+ "zona": "Ciudadela, Buenos Aires",
+ "wa": "5491127559710",
+ "fuente": "https://rincondeljuego.wixsite.com/rincondeljuego",
+ "leido": "2026-12-24",
+ "tema": "plaza",
+ "titulo": "Rincón del Juego · Toboganes, hamacas y calesitas de fábrica",
+ "descripcion": "Fabricantes de toboganes, hamacas y calesitas para el patio. Andarines, bicicletas y autos a batería. Por mayor y menor, con envíos a todo el país.",
+ "logo": {
+  "f": "7e2327_e671dc00d7df4bedad009804c6aa5931~mv2.png",
+  "r": [
+   24,
+   12.5,
+   76.5,
+   54
+  ],
+  "alto": 46,
+  "con_nombre": 1
+ },
+ "heroe": "hamaca",
+ "hero": [
+  {
+   "f": "recursos/rincon-asiento-forma.webp",
+   "alfa": 1
+  },
+  "recursos/rincon-asiento-sombra.webp"
+ ],
+ "hero_alt": "Asiento de la hamaca de tabla de Rincón del Juego",
+ "plasticos": [
+  [
+   "#E8200F",
+   "#FFFFFF"
+  ],
+  [
+   "#FFC400",
+   "#14264F"
+  ],
+  [
+   "#0F8A3E",
+   "#FFFFFF"
+  ],
+  [
+   "#1B57B5",
+   "#FFFFFF"
+  ]
+ ],
+ "lugar": "Fabricantes en Ciudadela",
+ "lugar_ico": "fabrica",
+ "titular": "Juegos de plaza en tu patio",
+ "bajada": "Hacemos toboganes, hamacas y calesitas. Vendemos por mayor y por menor, con envíos a todo el país.",
+ "boton": "Consultar precios",
+ "boton2": "Ver los juegos",
+ "modo": "consulta",
+ "unidad": [
+  "juego",
+  "juegos"
+ ],
+ "datos": [
+  [
+   "fabrica",
+   "Somos fabricantes",
+   "Toboganes, hamacas y calesitas"
+  ],
+  [
+   "camion",
+   "Envíos a todo el país",
+   "Se pagan al recibir, en efectivo"
+  ],
+  [
+   "pin",
+   "Retiro en Ciudadela",
+   "Avisando antes de venir"
+  ],
+  [
+   "etiqueta",
+   "Por mayor y menor",
+   "También para jugueterías"
+  ]
+ ],
+ "cats_titulo": "¿Qué buscás?",
+ "cats": [
+  [
+   "Aire libre",
+   {
+    "f": "7e2327_494dde64e21b4a789292b8944fd6fd42~mv2.jpg",
+    "pos": "center 60%"
+   }
+  ],
+  [
+   "Bicicletas",
+   {
+    "f": "7e2327_443aabdfd9204881a5120c372845d30d~mv2.jpg",
+    "pos": "center"
+   }
+  ],
+  [
+   "Andarines",
+   {
+    "f": "7e2327_0fc39189f2c5474bbcada7d38359a296~mv2.jpg",
+    "pos": "center"
+   }
+  ],
+  [
+   "A batería",
+   {
+    "f": "7e2327_0b34157312fb48dabfea00c4a27fe070~mv2.jpg",
+    "pos": "center"
+   }
+  ]
+ ],
+ "productos_titulo": "Los juegos",
+ "productos_texto": "Sumá a tu consulta los que te gustan y te pasamos precio, colores y costo de envío.",
+ "cols": 4,
+ "ar": "1/1",
+ "bandas": [
+  {
+   "f": {
+    "f": "7e2327_494dde64e21b4a789292b8944fd6fd42~mv2.jpg",
+    "pos": "center 55%"
+   },
+   "alt": "Tobogán verde con agua al lado de una pileta",
+   "titulo": "El tobogán que se conecta a la manguera",
+   "texto": "Arriba tiene un aspersor: conectás la manguera y el agua corre por toda la bajada.",
+   "lista": [
+    "4 escalones de plástico súper reforzado",
+    "127 cm de alto y 180 de apertura",
+    "Bajada de plástico rotomoldeado"
+   ],
+   "boton": "Consultar por el tobogán",
+   "wa_texto": "Hola! Vi la página de Rincón del Juego y quiero consultar por el tobogán acuático."
+  },
+  {
+   "f": {
+    "f": "7e2327_9794db3acf7546438eebbdc980e00986~mv2.jpeg",
+    "r": [
+     4,
+     0,
+     96,
+     100
+    ],
+    "pos": "center"
+   },
+   "alt": "Calesita de caño rojo con asientos de colores",
+   "der": 1,
+   "clara": 1,
+   "titulo": "Para jugueterías y revendedores",
+   "texto": "Somos mayoristas y distribuidores de juegos infantiles, pelelas y rodados. Pedinos la lista y te decimos qué hay en stock.",
+   "lista": [
+    "Juegos de aire libre de fabricación propia",
+    "Andarines, bicicletas y autos a batería",
+    "Envíos a todo el país"
+   ],
+   "boton": "Pedir la lista mayorista",
+   "wa_texto": "Hola! Vi la página de Rincón del Juego y quiero la lista de precios por mayor."
+  }
+ ],
+ "pasos_titulo": "Cómo comprar",
+ "pasos": [
+  [
+   "Elegí los juegos",
+   "Sumalos a tu consulta. Si hay varios colores, marcá el que querés."
+  ],
+  [
+   "Mandanos el mensaje",
+   "Te contestamos por WhatsApp con el precio y el costo del envío."
+  ],
+  [
+   "Recibilo o retiralo",
+   "Pactamos la fecha. Según la hora, puede llegar en el mismo día. También podés retirarlo en Ciudadela."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Hacen envíos?",
+   "Sí, a todo el país. El envío se paga aparte, en efectivo y cuando lo recibís. Pactamos la fecha y, según la hora, puede llegar en el mismo día."
+  ],
+  [
+   "¿Puedo retirarlo?",
+   "Sí, en Ciudadela. Avisanos antes por WhatsApp para coordinar."
+  ],
+  [
+   "¿Venden por mayor?",
+   "Sí. Somos mayoristas y distribuidores, y fabricamos toboganes, hamacas y calesitas. También vendemos por menor en el showroom."
+  ],
+  [
+   "¿Se pueden dejar afuera?",
+   "El pórtico y la calesita resisten la intemperie. La hamaca de tabla es apta para exterior y no cambia de color con el sol."
+  ],
+  [
+   "¿Qué más tienen?",
+   "También trabajamos cochecitos, cunas, sillas de comer, butacas para el auto, triciclos y kartings. Preguntanos qué hay en stock."
+  ]
+ ],
+ "donde": {
+  "titulo": "Hablemos",
+  "dir": "Estamos en Ciudadela, provincia de Buenos Aires. Avisanos antes de venir.",
+  "f": {
+   "f": "7e2327_c8a024d8bedb472398fbee3b634fb4f2~mv2.jpg",
+   "pos": "center 40%"
+  },
+  "alt": "Agua saliendo del aspersor de un tobogán",
+  "info": [
+   [
+    "wa",
+    "11 2755-9710",
+    "WhatsApp"
+   ],
+   [
+    "mail",
+    "rincon_deljuego@hotmail.com",
+    "Por mail"
+   ],
+   [
+    "pin",
+    "Ciudadela",
+    "Retiro y showroom con aviso previo"
+   ]
+  ]
+ },
+ "redes": {
+  "ig": "rincondeljuego",
+  "fb": "Rincondeljuegoo"
+ },
+ "cierre": {
+  "titulo": "¿Armamos la plaza?",
+  "texto": "Contanos qué espacio tenés y te pasamos precios.",
+  "boton": "Escribir por WhatsApp"
+ },
+ "pie": "Fabricantes de juegos infantiles · Ciudadela, Buenos Aires",
+ "orden": [
+  "datos",
+  "cats",
+  "productos",
+  "banda0",
+  "pasos",
+  "banda1",
+  "preguntas",
+  "donde"
+ ],
+ "menu": [
+  "productos",
+  "pasos",
+  "preguntas",
+  "donde"
+ ],
+ "wa_texto": "Hola! Vi la página de Rincón del Juego y quiero consultar por los juegos.",
+ "productos": [
+  {
+   "n": "Pórtico con dos hamacas y caballito",
+   "c": "Aire libre",
+   "d": "Para jugar de 1 a 4 chicos",
+   "x": "Pórtico reforzado con dos hamacas y un caballito para dos chicos. Resiste la intemperie.",
+   "f": [
+    "recursos/rincon-portico.webp",
+    "7e2327_143f1773899c43f29d50bd5fe5dfa5d5~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Tobogán acuático de 4 escalones",
+   "c": "Aire libre",
+   "d": "Se conecta a la manguera",
+   "x": "Trae un aspersor para conectar la manguera, así el agua corre por la bajada. Los escalones son de plástico de alta densidad súper reforzado y la bajada es de plástico rotomoldeado. Mide 127 cm de alto, 180 de apertura y 44 de ancho.",
+   "f": [
+    "7e2327_494dde64e21b4a789292b8944fd6fd42~mv2.jpg",
+    "7e2327_b091646ee11b4f128390e1f25d21ae6f~mv2.jpg",
+    "7e2327_c8a024d8bedb472398fbee3b634fb4f2~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Hamaca de tabla",
+   "c": "Aire libre",
+   "d": "Con sogas y ganchos para colgar",
+   "x": "Tabla de plástico súper reforzada, que no cambia de color con el sol. Es apta para exterior e incluye los ganchos para colgarla. Para mayores de 3 años, hasta 40 kg. Viene en colores surtidos, según lo que haya en el momento.",
+   "f": [
+    {
+     "f": "7e2327_fc653fa3293442d7a99c1321ebb9bd93~mv2.png",
+     "lienzo": "1/1"
+    },
+    {
+     "f": "7e2327_922f9f9a92204ab0bf50ab84d6f14b33~mv2.png",
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Tobogán de 5 escalones",
+   "c": "Aire libre",
+   "d": "157 cm de alto",
+   "x": "El más alto. Los escalones son de plástico de alta densidad súper reforzado y la bajada es de plástico rotomoldeado. Mide 157 cm de alto, 220 de apertura y 44 de ancho.",
+   "f": [
+    "7e2327_12decafffe04424cb891b7932cf3ddcc~mv2.png"
+   ]
+  },
+  {
+   "n": "Tobogán de 4 escalones",
+   "c": "Aire libre",
+   "d": "127 cm de alto",
+   "x": "Los escalones son de plástico de alta densidad súper reforzado y la bajada es de plástico rotomoldeado. Mide 127 cm de alto, 180 de apertura y 44 de ancho.",
+   "f": [
+    "recursos/rincon-tobogan.webp"
+   ]
+  },
+  {
+   "n": "Tobogán de 3 escalones",
+   "c": "Aire libre",
+   "d": "70 cm de alto, para los más chicos",
+   "x": "Los escalones son de plástico de alta densidad súper reforzado y la bajada es de plástico rotomoldeado. Mide 70 cm de alto y 44 de ancho.",
+   "f": [
+    {
+     "f": "7e2327_8e57fed8d1c2480ba9f56e1398c24be3~mv2.png",
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Calesita",
+   "c": "Aire libre",
+   "d": "Asientos de listones de plástico",
+   "x": "Calesita entera y reforzada, con asientos de listones de plástico. La pintura poliéster resiste la intemperie.",
+   "f": [
+    "recursos/rincon-calesita.webp"
+   ]
+  },
+  {
+   "n": "Hamaca gemela doble",
+   "c": "Aire libre",
+   "d": "De 3 a 12 años, hasta 80 kg en total",
+   "x": "Estructura de caño reforzado con pintura epoxi. Los escalones y los asientos son de PVC. Fabricación nacional.",
+   "f": [
+    "7e2327_8f8c8db465bb4432891c2672e70d863d~mv2.png"
+   ]
+  },
+  {
+   "n": "Sube y baja giratorio 2 en 1",
+   "c": "Aire libre",
+   "d": "Calesita y sube y baja",
+   "x": "Caño reforzado con pintura epoxi y base giratoria. Para chicos de hasta 7 años. Mide 63 x 170 x 30 cm y pesa 7 kg. Fabricación nacional.",
+   "f": [
+    "7e2327_629b8e0a38a84242830ca4bc36d8d03a~mv2.png"
+   ]
+  },
+  {
+   "n": "Andarín con manija",
+   "c": "Andarines",
+   "d": "Con barrales de seguridad",
+   "x": "Tiene barrales a los costados y una manija para llevarlo. Se desarma y queda solo como pata pata.",
+   "f": [
+    "7e2327_0c1fbbf69ebd492391b09ba2ab65fed8~mv2.jpg",
+    "7e2327_efb95f97e35f4d26a71e81b93ca000a7~mv2.jpg",
+    "7e2327_d5eee275b21a46bf80db63dcf30b6893~mv2.jpg"
+   ],
+   "col": [
+    "Rojo",
+    "Azul",
+    "Blanco"
+   ]
+  },
+  {
+   "n": "Andarín con manija rosa",
+   "c": "Andarines",
+   "d": "Se usa también como pata pata",
+   "x": "Tiene barrales a los costados y una manija para llevarlo. Se desarma y queda solo como pata pata.",
+   "f": [
+    "7e2327_6c00c5551fe54a8daf5ec585d362aaed~mv2.jpg",
+    "7e2327_3a5b051420e840d7ae907f0c27c1a49d~mv2.jpg",
+    "7e2327_0fc39189f2c5474bbcada7d38359a296~mv2.jpg",
+    "7e2327_448fa24d70974734967ef41a443c2465~mv2.jpg",
+    "7e2327_697e7027dba54d0093ba4302f952dd3c~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Auto pata pata y caminador",
+   "c": "Andarines",
+   "d": "Desde los 12 meses",
+   "x": "Sirve como caminador para los primeros pasos y después como pata pata. Tiene una baulera para guardar juguetes y una barra para que no se vuelque.",
+   "f": [
+    "recursos/rincon-auto.webp"
+   ]
+  },
+  {
+   "n": "Bicicleta de balanceo",
+   "c": "Bicicletas",
+   "d": "Rodado 12, con pedales y rueditas",
+   "x": "Empieza como bicicleta de balanceo y después se le ponen los pedales y los estabilizadores, que se sacan fácil. Rodado 12, con asiento regulable en altura.",
+   "f": [
+    "7e2327_443aabdfd9204881a5120c372845d30d~mv2.jpg",
+    "7e2327_daa5b72485964265bda842078bf0a9ff~mv2.jpg",
+    "7e2327_5a06f6a0f7fb49229f59fdeec02b5780~mv2.jpg",
+    "7e2327_6f7034fb0ab34ff69032ec0e4cc96ad8~mv2.jpg"
+   ],
+   "col": [
+    "Celeste",
+    "Rojo"
+   ]
+  },
+  {
+   "n": "Bicicleta de balanceo rosa",
+   "c": "Bicicletas",
+   "d": "Rodado 12, con pedales y rueditas",
+   "x": "Empieza como bicicleta de balanceo y después se le ponen los pedales y los estabilizadores, que se sacan fácil. Rodado 12, con asiento regulable en altura.",
+   "f": [
+    {
+     "f": "7e2327_3f6030e195914037a49d34c4e1ef6729~mv2.jpg",
+     "lienzo": "1/1"
+    },
+    {
+     "f": "7e2327_a1022e677e134d50a7a8a189c7731c3f~mv2.jpg",
+     "lienzo": "1/1"
+    }
+   ]
+  },
+  {
+   "n": "Auto a batería con control remoto",
+   "c": "A batería",
+   "d": "12 V, con luces y música",
+   "x": "Se maneja desde adentro o con el control remoto. Tiene luces led, sonido, entrada para música y función balanceo. Aguanta hasta 30 kg. Mide 93 x 58 x 46 cm.",
+   "f": [
+    "7e2327_32202dcae76241edbfb86c3d2112f59b~mv2.jpg",
+    "7e2327_0b34157312fb48dabfea00c4a27fe070~mv2.jpg",
+    "7e2327_103c29ab965e4d478596334c8fb7252c~mv2.jpg",
+    "7e2327_c4afcaf6281d48d0ab57112a16de13e6~mv2.jpg",
+    "7e2327_2ca6f03bc893416083c4c6ada90560b5~mv2.jpg"
+   ],
+   "col": [
+    "Rojo",
+    "Negro"
+   ]
+  },
+  {
+   "n": "Moto a batería",
+   "c": "A batería",
+   "d": "6 V, de 3 a 8 años",
+   "x": "Marcha adelante y atrás, botones con sonido y luz delantera. Aguanta hasta 25 kg. Mide 88 x 42 x 53 cm.",
+   "f": [
+    "7e2327_a91dce22a6ef415e9ab3fa955b768295~mv2.png",
+    "7e2327_5378eb236ea145208cd61af4b2f41406~mv2.png",
+    "7e2327_6119b9692e074ee0bea7b1410f9d7338~mv2.png"
+   ],
+   "col": [
+    "Azul",
+    "Rojo",
+    "Negro"
+   ]
+  }
+ ]
+}

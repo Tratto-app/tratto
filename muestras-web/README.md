@@ -105,6 +105,10 @@ un proyecto de Vercel con raíz `muestras-web/<proyecto>` y se publica en
 | textil-yacuiba | Textil Yacuiba (Flores, telas por rollo) | https://textil-yacuiba.vercel.app |
 | mixtura-hierro-y-madera | Mixtura Hierro y Madera (San Fernando, fábrica de muebles) | https://mixtura-hierro-y-madera.vercel.app |
 | creaciones-bay | Creaciones Bay (Tigre, camas de hierro) | https://creaciones-bay.vercel.app |
+| apex-ambos | Ápex Ambos (ambos médicos a medida, pedidos por WhatsApp) | https://apex-ambos.vercel.app |
+| il-nero-accesorios | il Nero Accesorios (bijouterie por mayor) | https://il-nero-accesorios.vercel.app |
+| rincon-del-juego | Rincón del Juego (Ciudadela, fábrica de juegos infantiles) | https://rincon-del-juego.vercel.app |
+| muebleds | Muebleds (Glew, muebles de melamina) | https://muebleds.vercel.app |
 
 Son páginas compiladas (HTML, CSS y JS adentro, fotos en `img/`). Llevan la cinta
 "Página de muestra" con vencimiento el 16/12/2026 y `noindex` para que Google no

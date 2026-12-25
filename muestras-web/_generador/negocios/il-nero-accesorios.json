@@ -1,0 +1,1548 @@
+{
+ "slug": "il-nero-accesorios",
+ "nombre": "il Nero Accesorios",
+ "marca": "il Nero",
+ "marca_igual": 1,
+ "rubro": "Bijouterie por mayor y accesorios para novias",
+ "zona": "Buenos Aires, con envíos al interior",
+ "wa": "5491126657762",
+ "fuente": "https://ilneroaccesorios.wixsite.com/accesorios",
+ "leido": "2026-12-24",
+ "tema": "gala",
+ "titulo": "il Nero Accesorios · Bijouterie de diseño por mayor",
+ "descripcion": "Fabricantes de bijouterie: aros, gargantillas, pecheras y bodychains de diseño propio, por mayor. Accesorios a medida para novias. Envíos al interior.",
+ "logo": {
+  "f": "8f284e_774bec0f603e46d0ab0ee36766875b83~mv2.png",
+  "tinte": "#F6F2EC",
+  "alto": 54
+ },
+ "heroe": "looks",
+ "hero": [
+  {
+   "f": "8f284e_d0823c46a1a94bd482a7a474bffeaf8e~mv2_d_5094_3401_s_4_2.jpg",
+   "r": [
+    2,
+    0,
+    62.6,
+    100
+   ]
+  },
+  {
+   "f": "8f284e_7760cb40a04f4fe88a7f2ea573048206~mv2_d_3087_3532_s_4_2.jpg",
+   "r": [
+    0,
+    0,
+    100,
+    96.2
+   ]
+  },
+  {
+   "f": "8f284e_41955b05447c4d1b8827317fc990d95c~mv2.jpg",
+   "r": [
+    0,
+    0,
+    100,
+    75.6
+   ]
+  },
+  {
+   "f": "8f284e_27dfbf3c37b744228526ff7be7c4c944~mv2_d_6016_4016_s_4_2.jpg",
+   "r": [
+    0,
+    2,
+    58,
+    97.6
+   ]
+  },
+  {
+   "f": "8f284e_0e4163754d4e48d3b10a7cbdb1acdd25~mv2_d_2245_3367_s_2.jpg",
+   "r": [
+    0,
+    8,
+    100,
+    81.3
+   ]
+  },
+  {
+   "f": "8f284e_5cfa728d61d14505a03db60f43a08359~mv2_d_5447_3636_s_4_2.jpg",
+   "r": [
+    3,
+    0,
+    63.6,
+    100
+   ]
+  }
+ ],
+ "hero_alt": "Modelo con accesorios de il Nero",
+ "variantes": [
+  {
+   "n": "Aros de strass con cadenas",
+   "brillos": [
+    [
+     31.5,
+     52,
+     60
+    ],
+    [
+     35.5,
+     50.5,
+     40
+    ],
+    [
+     40.5,
+     52,
+     48
+    ],
+    [
+     36.5,
+     56.5,
+     36
+    ],
+    [
+     36,
+     70,
+     30
+    ],
+    [
+     38,
+     83,
+     26
+    ]
+   ],
+   "mini": {
+    "f": "8f284e_d0823c46a1a94bd482a7a474bffeaf8e~mv2_d_5094_3401_s_4_2.jpg",
+    "r": [
+     15.3,
+     44,
+     32,
+     69
+    ]
+   }
+  },
+  {
+   "n": "Aros de cristal",
+   "brillos": [
+    [
+     66,
+     59.5,
+     48
+    ],
+    [
+     66,
+     64.5,
+     34
+    ],
+    [
+     61,
+     66,
+     40
+    ],
+    [
+     72.5,
+     66,
+     44
+    ],
+    [
+     65,
+     71,
+     56
+    ],
+    [
+     37,
+     64,
+     30
+    ]
+   ],
+   "mini": {
+    "f": "8f284e_7760cb40a04f4fe88a7f2ea573048206~mv2_d_3087_3532_s_4_2.jpg",
+    "r": [
+     55,
+     50,
+     78,
+     70.2
+    ]
+   }
+  },
+  {
+   "n": "Maxi gargantilla con cristales",
+   "brillos": [
+    [
+     51,
+     33.5,
+     40
+    ],
+    [
+     49,
+     42,
+     46
+    ],
+    [
+     55,
+     46,
+     56
+    ],
+    [
+     58,
+     48.5,
+     38
+    ],
+    [
+     63,
+     44,
+     48
+    ],
+    [
+     66.5,
+     38,
+     36
+    ],
+    [
+     60,
+     41.5,
+     30
+    ]
+   ],
+   "mini": {
+    "f": "8f284e_41955b05447c4d1b8827317fc990d95c~mv2.jpg",
+    "r": [
+     46,
+     22.3,
+     70.3,
+     39
+    ]
+   }
+  },
+  {
+   "n": "Aros de strass con hoja",
+   "brillos": [
+    [
+     41.5,
+     42.5,
+     54
+    ],
+    [
+     47.5,
+     44.5,
+     38
+    ],
+    [
+     43.5,
+     47.5,
+     44
+    ],
+    [
+     50.5,
+     51.5,
+     30
+    ],
+    [
+     45,
+     53.5,
+     34
+    ]
+   ],
+   "mini": {
+    "f": "8f284e_27dfbf3c37b744228526ff7be7c4c944~mv2_d_6016_4016_s_4_2.jpg",
+    "r": [
+     18.9,
+     37.4,
+     33.4,
+     59.1
+    ]
+   }
+  },
+  {
+   "n": "Bodychain con monedas",
+   "brillos": [
+    [
+     30,
+     77.5,
+     44
+    ],
+    [
+     42,
+     87.5,
+     52
+    ],
+    [
+     53,
+     89.5,
+     36
+    ],
+    [
+     35,
+     63,
+     40
+    ],
+    [
+     60.5,
+     84,
+     32
+    ]
+   ],
+   "mini": {
+    "f": "8f284e_0e4163754d4e48d3b10a7cbdb1acdd25~mv2_d_2245_3367_s_2.jpg",
+    "r": [
+     26.5,
+     60.8,
+     57.5,
+     81.3
+    ]
+   }
+  },
+  {
+   "n": "Aros de strass",
+   "brillos": [
+    [
+     38,
+     51,
+     50
+    ],
+    [
+     43.5,
+     50.5,
+     34
+    ],
+    [
+     41,
+     55.5,
+     40
+    ],
+    [
+     45,
+     58,
+     30
+    ],
+    [
+     37,
+     58.5,
+     28
+    ],
+    [
+     33,
+     70,
+     38
+    ],
+    [
+     47,
+     72,
+     42
+    ]
+   ],
+   "mini": {
+    "f": "8f284e_5cfa728d61d14505a03db60f43a08359~mv2_d_5447_3636_s_4_2.jpg",
+    "r": [
+     16.6,
+     48,
+     38.5,
+     81
+    ]
+   }
+  }
+ ],
+ "variante_titulo": "Elegí un accesorio",
+ "variante_wa": "Hola! Vi la página de il Nero y quiero consultar por este accesorio: {}.",
+ "lugar": "Fabricantes de bijouterie",
+ "lugar_ico": "fabrica",
+ "titular": "Bijouterie de diseño, por mayor",
+ "bajada": "Aros, gargantillas, pecheras y bodychains de diseño propio, para tu local o para tu marca.",
+ "boton": "Pedir la lista de precios",
+ "boton2": "Ver los modelos",
+ "modo": "consulta",
+ "unidad": [
+  "modelo",
+  "modelos"
+ ],
+ "datos": [
+  [
+   "fabrica",
+   "Somos fabricantes",
+   "Todos los diseños son propios"
+  ],
+  [
+   "camion",
+   "Envíos al interior",
+   "Por encomienda o correo privado"
+  ],
+  [
+   "tarjeta",
+   "Pagás como prefieras",
+   "Efectivo, transferencia o tarjeta"
+  ],
+  [
+   "escudo",
+   "Marca registrada",
+   "Desde 2009"
+  ]
+ ],
+ "cats_titulo": "La colección",
+ "cats": [
+  [
+   "Aros",
+   {
+    "f": "8f284e_7760cb40a04f4fe88a7f2ea573048206~mv2_d_3087_3532_s_4_2.jpg",
+    "pos": "center 60%"
+   }
+  ],
+  [
+   "Gargantillas y pecheras",
+   {
+    "f": "8f284e_41955b05447c4d1b8827317fc990d95c~mv2.jpg",
+    "pos": "center 22%"
+   }
+  ],
+  [
+   "Novias",
+   {
+    "f": "8f284e_255d844583414417b2730fe34714b78f~mv2.jpg",
+    "pos": "center"
+   }
+  ],
+  [
+   "Bodychains y charreteras",
+   {
+    "f": "8f284e_31cee89b24634cbf84434f833d1114e9~mv2.jpg",
+    "pos": "center 55%"
+   }
+  ],
+  [
+   "Collares y pulseras",
+   {
+    "f": "8f284e_4080bd7f2ed54504a359271f2ca04f96~mv2_d_5440_4080_s_4_2.jpg",
+    "pos": "center 60%"
+   }
+  ]
+ ],
+ "productos_titulo": "Los modelos",
+ "productos_texto": "Sumá a tu consulta los que te gustan y te pasamos precio, colores y plazo de entrega.",
+ "cols": 4,
+ "ar": "1/1",
+ "bandas": [
+  {
+   "f": {
+    "f": "8f284e_e289bee4356a4e5fa5eef8b8eba356ed~mv2.jpg",
+    "pos": "center 60%"
+   },
+   "alt": "Novia de espaldas con un detalle de perlas en la espalda del vestido",
+   "titulo": "Para novias, a medida",
+   "texto": "Hacemos tocados, aros, gargantillas, rosarios y detalles para la espalda del vestido. Es un trabajo artesanal, por eso nunca hay dos iguales.",
+   "lista": [
+    "Al tono de la tela de tu vestido",
+    "También para madrinas y cortejo",
+    "Piezas desmontables, para volver a usarlas"
+   ],
+   "boton": "Consultar por novias",
+   "wa_texto": "Hola! Vi la página de il Nero y quiero consultar por accesorios para novia."
+  },
+  {
+   "f": {
+    "f": "8f284e_b8e500f5c5d44a35849a0c70389e8076~mv2_d_1376_1376_s_2.jpg",
+    "pos": "center"
+   },
+   "alt": "Charreteras negras bordadas con strass y perlas",
+   "der": 1,
+   "clara": 1,
+   "titulo": "Hacemos la línea de tu marca",
+   "texto": "Desarrollamos accesorios para otras marcas y te asesoramos en modelos y precios según a quién le vendés.",
+   "lista": [
+    "Diseño y confección de colecciones",
+    "Piezas para desfiles y producciones de fotos",
+    "Cursos de bijouterie, tocados y bordado"
+   ],
+   "boton": "Contanos tu idea",
+   "wa_texto": "Hola! Vi la página de il Nero y quiero consultar por el desarrollo de una línea para mi marca."
+  }
+ ],
+ "nosotros": {
+  "f": {
+   "f": "8f284e_885f491df4f7422488ff973fb536969c~mv2_d_3450_2848_s_4_2.jpg",
+   "pos": "center 40%"
+  },
+  "alt": "Modelo con una maxi gargantilla de cristal de il Nero",
+  "titulo": "Accesorios que no pasan de moda",
+  "texto": [
+   "il Nero nació para diferenciarse de los productos masivos. Tenemos más de 10 años de experiencia en moda y diseñamos cada accesorio para que se pueda usar en cualquier época del año.",
+   "Cuidamos la calidad de los materiales y el detalle de las terminaciones. Muchas piezas se tejen o se bordan a mano."
+  ],
+  "cifras": [
+   [
+    "+10",
+    "años en el rubro"
+   ],
+   [
+    "52",
+    "modelos en esta página"
+   ],
+   [
+    "2009",
+    "el año de la marca"
+   ]
+  ]
+ },
+ "pasos_titulo": "Cómo comprar por mayor",
+ "pasos": [
+  [
+   "Elegí los modelos",
+   "Sumá a la consulta los que querés para tu local."
+  ],
+  [
+   "Mandanos la lista",
+   "Te respondemos por WhatsApp con precios, colores y compra mínima."
+  ],
+  [
+   "Coordinamos la entrega",
+   "El plazo depende del stock y de la cantidad. Al interior va por encomienda o correo privado."
+  ]
+ ],
+ "preguntas": [
+  [
+   "¿Venden por mayor?",
+   "Sí, somos fabricantes. Escribinos y te pasamos la lista de precios y la compra mínima."
+  ],
+  [
+   "¿Hacen envíos al interior?",
+   "Sí, por encomienda o correo privado, el que prefieras."
+  ],
+  [
+   "¿Cómo se paga?",
+   "En efectivo, por transferencia o depósito, o con tarjeta de crédito."
+  ],
+  [
+   "¿Cuánto tarda un pedido?",
+   "Depende del stock y del volumen. Te lo confirmamos cuando recibimos tu lista."
+  ],
+  [
+   "¿Puedo pedir otro color?",
+   "Sí. Como fabricamos, hacemos muchos modelos en otros colores y formas."
+  ],
+  [
+   "¿Hacen accesorios a medida para novias?",
+   "Sí. Hay modelos en stock y también diseños personalizados que combinan con tu vestido."
+  ]
+ ],
+ "donde": {
+  "titulo": "Hablemos",
+  "dir": "Contanos si tenés un local, una marca o si te casás, y te asesoramos.",
+  "f": {
+   "f": "8f284e_4080bd7f2ed54504a359271f2ca04f96~mv2_d_5440_4080_s_4_2.jpg",
+   "pos": "center"
+  },
+  "alt": "Pulseras de cadenas con puntas de color",
+  "info": [
+   [
+    "wa",
+    "11 2665-7762",
+    "WhatsApp"
+   ],
+   [
+    "mail",
+    "ilnero.accesorios@gmail.com",
+    "Por mail"
+   ],
+   [
+    "pin",
+    "Buenos Aires",
+    "Con envíos al interior"
+   ]
+  ]
+ },
+ "redes": {
+  "ig": "ilneroaccesorios",
+  "fb": "ilneroaccesorios"
+ },
+ "cierre": {
+  "f": {
+   "f": "8f284e_0e4163754d4e48d3b10a7cbdb1acdd25~mv2_d_2245_3367_s_2.jpg",
+   "pos": "center 60%"
+  },
+  "titulo": "Sumá il Nero a tu local",
+  "texto": "Pedinos la lista de precios por WhatsApp.",
+  "boton": "Pedir la lista"
+ },
+ "pie": "Bijouterie de diseño por mayor · Accesorios para novias",
+ "orden": [
+  "datos",
+  "cats",
+  "productos",
+  "banda0",
+  "pasos",
+  "banda1",
+  "nosotros",
+  "preguntas",
+  "donde"
+ ],
+ "wa_texto": "Hola! Vi la página de il Nero y quiero la lista de precios por mayor.",
+ "productos": [
+  {
+   "n": "Aros de strass con cadenas",
+   "c": "Aros",
+   "d": "Con cadenas que cuelgan",
+   "x": "Aros de strass con cadenas largas, para usar de día o de noche. Como somos fabricantes, los hacemos en el color y la forma que busques.",
+   "f": [
+    {
+     "f": "8f284e_d0823c46a1a94bd482a7a474bffeaf8e~mv2_d_5094_3401_s_4_2.jpg",
+     "r": [
+      2,
+      10,
+      60,
+      96.9
+     ]
+    },
+    "8f284e_d0823c46a1a94bd482a7a474bffeaf8e~mv2_d_5094_3401_s_4_2.jpg"
+   ]
+  },
+  {
+   "n": "Aros de cristal",
+   "c": "Aros",
+   "d": "Hechos a mano",
+   "x": "Aros hechos a mano con cristales, para usar de noche.",
+   "f": [
+    {
+     "f": "8f284e_7760cb40a04f4fe88a7f2ea573048206~mv2_d_3087_3532_s_4_2.jpg",
+     "r": [
+      18,
+      30,
+      92,
+      94.7
+     ]
+    },
+    "8f284e_7760cb40a04f4fe88a7f2ea573048206~mv2_d_3087_3532_s_4_2.jpg"
+   ]
+  },
+  {
+   "n": "Aros de strass con hoja",
+   "c": "Aros",
+   "d": "Livianos, con una hoja negra",
+   "x": "Aros de strass con una hoja de color negro. Son muy livianos y van con cualquier look.",
+   "f": [
+    {
+     "f": "8f284e_27dfbf3c37b744228526ff7be7c4c944~mv2_d_6016_4016_s_4_2.jpg",
+     "r": [
+      2,
+      8,
+      60,
+      94.9
+     ]
+    },
+    "8f284e_27dfbf3c37b744228526ff7be7c4c944~mv2_d_6016_4016_s_4_2.jpg"
+   ]
+  },
+  {
+   "n": "Aros de strass",
+   "c": "Aros",
+   "d": "Para el día o para una fiesta",
+   "x": "Aros de strass para usar en cualquier ocasión.",
+   "f": [
+    {
+     "f": "8f284e_5cfa728d61d14505a03db60f43a08359~mv2_d_5447_3636_s_4_2.jpg",
+     "r": [
+      2,
+      10,
+      60,
+      96.9
+     ]
+    },
+    "8f284e_5cfa728d61d14505a03db60f43a08359~mv2_d_5447_3636_s_4_2.jpg"
+   ]
+  },
+  {
+   "n": "Aros gota de cristal",
+   "c": "Aros",
+   "d": "Cristal genuino, varios colores",
+   "x": "Gotas de cristal genuino. Hay varios colores disponibles.",
+   "f": [
+    {
+     "f": "8f284e_aea7fcf2ed084d55883c05559845e038~mv2_d_3259_4654_s_4_2.jpg",
+     "r": [
+      28,
+      27,
+      100,
+      77.4
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Aros de cristal y cadenas",
+   "c": "Aros",
+   "d": "Cristales combinados con cadenas",
+   "x": "Los cristales dan brillo y las cadenas, un toque más canchero.",
+   "f": [
+    {
+     "f": "8f284e_a27735e8ce3c423e8b2dda2fda7ca5b7~mv2_d_2524_3443_s_4_2.jpg",
+     "r": [
+      30,
+      8,
+      100,
+      59.3
+     ]
+    },
+    "8f284e_a27735e8ce3c423e8b2dda2fda7ca5b7~mv2_d_2524_3443_s_4_2.jpg"
+   ]
+  },
+  {
+   "n": "Maxi aros",
+   "c": "Aros",
+   "d": "Cristales, perlas y mostacillas",
+   "x": "Aros grandes con cristales, perlas y mostacillas. Vienen en muchos colores.",
+   "f": [
+    {
+     "f": "8f284e_607d43a028aa4fb0bf4925ff7cf8bb7d~mv2_d_2848_3928_s_4_2.jpg",
+     "r": [
+      0,
+      27,
+      100,
+      99.5
+     ]
+    },
+    "8f284e_607d43a028aa4fb0bf4925ff7cf8bb7d~mv2_d_2848_3928_s_4_2.jpg"
+   ]
+  },
+  {
+   "n": "Maxi aros de cristal",
+   "c": "Aros",
+   "d": "Con cristales y mostacillas",
+   "x": "Aros grandes, con cristales y mostacillas, para darle luz a la cara.",
+   "f": [
+    {
+     "f": "8f284e_ae173a35031d4ee3b14a93dc195134f5~mv2_d_2848_3840_s_4_2.jpg",
+     "r": [
+      16,
+      30,
+      96,
+      89.3
+     ]
+    },
+    "8f284e_ae173a35031d4ee3b14a93dc195134f5~mv2_d_2848_3840_s_4_2.jpg"
+   ]
+  },
+  {
+   "n": "Maxi aros negros y dorados",
+   "c": "Aros",
+   "d": "Cristal negro con dorado",
+   "x": "Aros grandes de cristal negro con detalles dorados.",
+   "f": [
+    {
+     "f": "8f284e_9cad33a82fb146ceb1d8688bd95eb89d~mv2_d_2848_3920_s_4_2.jpg",
+     "r": [
+      8,
+      6,
+      78,
+      56.8
+     ]
+    },
+    "8f284e_9cad33a82fb146ceb1d8688bd95eb89d~mv2_d_2848_3920_s_4_2.jpg"
+   ]
+  },
+  {
+   "n": "Aros racimo de perlas",
+   "c": "Aros",
+   "d": "Perlas y cadenas",
+   "x": "Aros de perlas y cadenas, para quien busca algo más delicado. Los hacemos en todos los colores.",
+   "f": [
+    {
+     "f": "8f284e_387b7350ddbc4fbc946d4fb1391249b9~mv2.jpg",
+     "r": [
+      4,
+      10,
+      84,
+      64.8
+     ]
+    },
+    "8f284e_387b7350ddbc4fbc946d4fb1391249b9~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Maxi gargantilla con cristales",
+   "c": "Gargantillas y pecheras",
+   "d": "Muchos cristales, para la noche",
+   "x": "Una maxi gargantilla cubierta de cristales, para una noche especial.",
+   "f": [
+    {
+     "f": "8f284e_41955b05447c4d1b8827317fc990d95c~mv2.jpg",
+     "r": [
+      22,
+      8,
+      92,
+      56.1
+     ]
+    },
+    "8f284e_41955b05447c4d1b8827317fc990d95c~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Maxi gargantilla trenzada",
+   "c": "Gargantillas y pecheras",
+   "d": "Con dijes de edición limitada",
+   "x": "Trenzada, con mezcla de materiales y dijes. No hay dos iguales, porque los dijes son de edición limitada. Hay muchos colores.",
+   "f": [
+    {
+     "f": "8f284e_38b93335763e4d6d9d4f433b54feaf06~mv2_d_3840_5760_s_4_2.jpg",
+     "r": [
+      5,
+      34,
+      100,
+      97.3
+     ]
+    },
+    "8f284e_38b93335763e4d6d9d4f433b54feaf06~mv2_d_3840_5760_s_4_2.jpg"
+   ]
+  },
+  {
+   "n": "Maxi gargantilla de cristal",
+   "c": "Gargantillas y pecheras",
+   "d": "Malla metálica y mezcla de materiales",
+   "x": "Malla metálica con cristales, perlas, acrílicos y mostacillas.",
+   "f": [
+    {
+     "f": "8f284e_885f491df4f7422488ff973fb536969c~mv2_d_3450_2848_s_4_2.jpg",
+     "r": [
+      20,
+      20,
+      84,
+      97.6
+     ]
+    },
+    "8f284e_885f491df4f7422488ff973fb536969c~mv2_d_3450_2848_s_4_2.jpg"
+   ]
+  },
+  {
+   "n": "Maxi gargantilla de perlas",
+   "c": "Gargantillas y pecheras",
+   "d": "Una de las más pedidas",
+   "x": "Combina muchos tipos de perlas. La usan para salir, para una fiesta o en la oficina, y también la eligen las novias. Viene en varios colores.",
+   "f": [
+    {
+     "f": "8f284e_1f571c63e88c47acb80052af69d9c6c6~mv2.jpg",
+     "r": [
+      6,
+      8,
+      64,
+      95.3
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Gargantilla con turmalina",
+   "c": "Gargantillas y pecheras",
+   "d": "Tejida a mano",
+   "x": "Gargantilla metálica tejida a mano, con una piedra turmalina.",
+   "f": [
+    {
+     "f": "8f284e_5cd0a27ac84b442c8d7b93ab883d5974~mv2.jpg",
+     "r": [
+      2,
+      20,
+      98,
+      86.0
+     ]
+    },
+    "8f284e_5cd0a27ac84b442c8d7b93ab883d5974~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Gargantilla con piedras Rainbow",
+   "c": "Gargantillas y pecheras",
+   "d": "Piedras, dijes, perlas y medallones",
+   "x": "Mezcla de piedras, dijes metálicos, perlas y medallones hechos a mano. También es de las más pedidas.",
+   "f": [
+    {
+     "f": "8f284e_73e40ea4b3c8416fa1882db2d7ccd5ba~mv2.jpg",
+     "r": [
+      10,
+      30,
+      90,
+      83.3
+     ]
+    },
+    "8f284e_73e40ea4b3c8416fa1882db2d7ccd5ba~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Gargantilla Snake",
+   "c": "Gargantillas y pecheras",
+   "d": "Con lluvia de cadenas plateadas",
+   "x": "Gargantilla metálica con una lluvia de cadenas. El plateado aporta mucha luz.",
+   "f": [
+    {
+     "f": "8f284e_0965d9477fc64c068b6b2b297dec6def~mv2_d_3240_5760_s_4_2.jpg",
+     "r": [
+      10,
+      45,
+      100,
+      95.6
+     ]
+    },
+    "8f284e_0965d9477fc64c068b6b2b297dec6def~mv2_d_3240_5760_s_4_2.jpg"
+   ]
+  },
+  {
+   "n": "Gargantilla clásica",
+   "c": "Gargantillas y pecheras",
+   "d": "También en versión metálica",
+   "x": "Un básico que va con cualquier estilo. Viene en varios colores y también en versión metálica.",
+   "f": [
+    {
+     "f": "8f284e_730fbba8d77e4f3bac9101aefc182dfe~mv2_d_3632_5664_s_4_2.jpg",
+     "r": [
+      16,
+      24,
+      86,
+      68.9
+     ]
+    },
+    {
+     "f": "8f284e_887757e7e8644753bc91db4d4fad4905~mv2.jpg",
+     "r": [
+      44,
+      20,
+      100,
+      62.9
+     ]
+    },
+    "8f284e_730fbba8d77e4f3bac9101aefc182dfe~mv2_d_3632_5664_s_4_2.jpg"
+   ]
+  },
+  {
+   "n": "Pechera metálica",
+   "c": "Gargantillas y pecheras",
+   "d": "Piedras, cadenas e hilos de seda",
+   "x": "Pechera hecha por completo a mano, con piedras, cadenas e hilos de seda.",
+   "f": [
+    {
+     "f": "8f284e_55f8457dfb8c4518ab2442ca7d83f6f7~mv2.jpg",
+     "r": [
+      12,
+      28,
+      92,
+      80.4
+     ]
+    },
+    "8f284e_55f8457dfb8c4518ab2442ca7d83f6f7~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Pechera de tejido medieval",
+   "c": "Gargantillas y pecheras",
+   "d": "Tejida a mano, argolla por argolla",
+   "x": "Las argollas se entrelazan a mano, una por una. Va con ropa de todos los días y también de noche.",
+   "f": [
+    {
+     "f": "8f284e_8fab1bd08b5744a8b170c71eb82e5785~mv2.jpg",
+     "r": [
+      18,
+      22,
+      86,
+      66.7
+     ]
+    },
+    {
+     "f": "8f284e_f362b18013d1422a9234dbca03766c23~mv2.jpeg",
+     "r": [
+      18,
+      14,
+      88,
+      60.7
+     ]
+    },
+    "8f284e_8fab1bd08b5744a8b170c71eb82e5785~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Maxi pechera de tejido medieval",
+   "c": "Gargantillas y pecheras",
+   "d": "La versión grande, hecha a mano",
+   "x": "Hecha por completo a mano con la técnica del tejido medieval: argolla por argolla.",
+   "f": [
+    {
+     "f": "8f284e_6351779303d64e7b97db30fca8350532~mv2.jpg",
+     "r": [
+      10,
+      34,
+      86,
+      95.8
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Pechera con monedas",
+   "c": "Gargantillas y pecheras",
+   "d": "Metálica",
+   "x": "Pechera metálica con monedas.",
+   "f": [
+    {
+     "f": "8f284e_fe9874bf678d4efb8072e6595c787ccb~mv2.jpg",
+     "r": [
+      8,
+      28,
+      92,
+      84.0
+     ]
+    },
+    "8f284e_fe9874bf678d4efb8072e6595c787ccb~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Pechera con cadenas",
+   "c": "Gargantillas y pecheras",
+   "d": "Tejida a mano",
+   "x": "Pechera metálica tejida a mano, con una gran lluvia de cadenas.",
+   "f": [
+    {
+     "f": "8f284e_feda1a5f5d314eebbc7e10e1fdfba675~mv2.jpg",
+     "r": [
+      14,
+      16,
+      84,
+      62.7
+     ]
+    },
+    "8f284e_feda1a5f5d314eebbc7e10e1fdfba675~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Collar largo de cadenas y perlas",
+   "c": "Collares y pulseras",
+   "d": "Perlas o cristales, todos los colores",
+   "x": "Cadenas metálicas entrelazadas con perlas o cristales. Lo hacemos en todos los colores.",
+   "f": [
+    {
+     "f": "8f284e_96f3f957358843a1bfc7cb93e0a4eec7~mv2_d_2696_3952_s_4_2.jpg",
+     "r": [
+      28,
+      14,
+      100,
+      63.1
+     ]
+    },
+    "8f284e_96f3f957358843a1bfc7cb93e0a4eec7~mv2_d_2696_3952_s_4_2.jpg"
+   ]
+  },
+  {
+   "n": "Collar largo con piedras",
+   "c": "Collares y pulseras",
+   "d": "Cadenas y piedras",
+   "x": "Collar largo que combina cadenas y piedras.",
+   "f": [
+    {
+     "f": "8f284e_db8acc3dde6d485cbed7400cac267fef~mv2.jpg",
+     "r": [
+      32,
+      27,
+      98,
+      69.9
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Pulseras de cadenas",
+   "c": "Collares y pulseras",
+   "d": "Varios modelos",
+   "x": "Pulseras con distintos modelos de cadena y puntas de resina que imitan piedras.",
+   "f": [
+    {
+     "f": "8f284e_4080bd7f2ed54504a359271f2ca04f96~mv2_d_5440_4080_s_4_2.jpg",
+     "r": [
+      0,
+      0,
+      75,
+      100
+     ]
+    },
+    "8f284e_4080bd7f2ed54504a359271f2ca04f96~mv2_d_5440_4080_s_4_2.jpg"
+   ]
+  },
+  {
+   "n": "Bodychain con monedas",
+   "c": "Bodychains y charreteras",
+   "d": "Se usa como charretera",
+   "x": "Con una remera básica y este bodychain ya cambia todo el look. También se usa como charretera.",
+   "f": [
+    {
+     "f": "8f284e_0e4163754d4e48d3b10a7cbdb1acdd25~mv2_d_2245_3367_s_2.jpg",
+     "r": [
+      14,
+      30,
+      96,
+      84.7
+     ]
+    },
+    "8f284e_0e4163754d4e48d3b10a7cbdb1acdd25~mv2_d_2245_3367_s_2.jpg"
+   ]
+  },
+  {
+   "n": "Bodychain Dragón",
+   "c": "Bodychains y charreteras",
+   "d": "Sobre ropa básica",
+   "x": "Se lleva sobre ropa básica, para que el accesorio sea el protagonista.",
+   "f": [
+    {
+     "f": "8f284e_0ea8e646314a4d0fa950bb4f9bb91473~mv2.jpg",
+     "r": [
+      10,
+      18,
+      90,
+      71.3
+     ]
+    },
+    "8f284e_0ea8e646314a4d0fa950bb4f9bb91473~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Bodychain Spider",
+   "c": "Bodychains y charreteras",
+   "d": "En varios colores y materiales",
+   "x": "Se usa sobre un conjunto básico. Hay modelos en distintos colores y materiales.",
+   "f": [
+    {
+     "f": "8f284e_31cee89b24634cbf84434f833d1114e9~mv2.jpg",
+     "r": [
+      8,
+      22,
+      98,
+      82.0
+     ]
+    },
+    "8f284e_31cee89b24634cbf84434f833d1114e9~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Bodychain de cadenas y piedras",
+   "c": "Bodychains y charreteras",
+   "d": "Cadenas con piedras",
+   "x": "Cadenas y piedras que bajan por el frente. Se combina con ropa básica.",
+   "f": [
+    {
+     "f": "8f284e_d3180453921344f1be698974d4e7edfa~mv2.jpeg",
+     "r": [
+      6,
+      14,
+      96,
+      74.0
+     ]
+    },
+    "8f284e_d3180453921344f1be698974d4e7edfa~mv2.jpeg"
+   ]
+  },
+  {
+   "n": "Bodychain Rainbow",
+   "c": "Bodychains y charreteras",
+   "d": "Cadenas metálicas",
+   "x": "Un modelo más sencillo, de cadenas metálicas que enmarcan la ropa.",
+   "f": [
+    {
+     "f": "8f284e_c96e2b61d4804b86a9a0e5248aedb998~mv2.jpg",
+     "r": [
+      8,
+      20,
+      92,
+      80.8
+     ]
+    },
+    "8f284e_c96e2b61d4804b86a9a0e5248aedb998~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Bodychain básico",
+   "c": "Bodychains y charreteras",
+   "d": "Va por debajo de la ropa",
+   "x": "Parece una gargantilla que se mete debajo de la ropa.",
+   "f": [
+    {
+     "f": "8f284e_6aa5e3b1a1bb4e0b92c44ba657ca1d47~mv2.jpg",
+     "r": [
+      6,
+      46,
+      100,
+      98.9
+     ]
+    },
+    "8f284e_6aa5e3b1a1bb4e0b92c44ba657ca1d47~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Bodychain chaleco",
+   "c": "Bodychains y charreteras",
+   "d": "Se usa de frente o de espalda",
+   "x": "Un chaleco de cadenas que podés usar de frente o de espalda, sobre ropa básica.",
+   "f": [
+    {
+     "f": "8f284e_3b902ec1fe6a459ca15f94431f1bbe45~mv2.jpg",
+     "r": [
+      46,
+      0,
+      100,
+      72.0
+     ]
+    },
+    "8f284e_3b902ec1fe6a459ca15f94431f1bbe45~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Charreteras bordadas",
+   "c": "Bodychains y charreteras",
+   "d": "Vienen por par y son desmontables",
+   "x": "Bordadas con strass, perlas y piedras. Vienen por par y son desmontables: las ponés en una camisa o en una remera básica.",
+   "f": [
+    "8f284e_b8e500f5c5d44a35849a0c70389e8076~mv2_d_1376_1376_s_2.jpg"
+   ]
+  },
+  {
+   "n": "Tocado Rama",
+   "c": "Novias",
+   "d": "Perlas, cristales y mostacillas",
+   "x": "Tocado modelo Rama, con perlas, mostacillas, cristales y piedras. Se hace a mano, así que no hay dos iguales.",
+   "f": [
+    {
+     "f": "8f284e_14b9d390992f48f2ab46a9b8978bfb06~mv2_d_5440_4080_s_4_2.jpg",
+     "r": [
+      10,
+      0,
+      85,
+      100
+     ]
+    },
+    "8f284e_14b9d390992f48f2ab46a9b8978bfb06~mv2_d_5440_4080_s_4_2.jpg",
+    "8f284e_c45104e617544b6c8060781223af159c~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Tocado de flores de nácar",
+   "c": "Novias",
+   "d": "Tres pinches para combinar",
+   "x": "Tres pinches individuales con flores de nácar y detalles de cristal. Los ubicás como más te guste.",
+   "f": [
+    {
+     "f": "8f284e_c9ff8c8627214c7e93a475337642ed0e~mv2.jpg",
+     "r": [
+      9,
+      0,
+      84,
+      100
+     ]
+    },
+    "8f284e_8c6b1927136c49a885aea3b24475fc90~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Peineta con nácar y flores",
+   "c": "Novias",
+   "d": "Fácil de poner y de sacar",
+   "x": "Peineta con nácar, flores de tela, perlas y cristales. No necesita tantos invisibles.",
+   "f": [
+    {
+     "f": "8f284e_255d844583414417b2730fe34714b78f~mv2.jpg",
+     "r": [
+      12,
+      0,
+      87,
+      100
+     ]
+    },
+    "8f284e_255d844583414417b2730fe34714b78f~mv2.jpg",
+    "8f284e_9e77e8122969482fad9cfbe3412903db~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Peineta con flores de tela",
+   "c": "Novias",
+   "d": "Con cristales y perlas",
+   "x": "Peineta con flores de tela, cristales y perlas. Es cómoda para ponértela y para sacártela al final de la noche.",
+   "f": [
+    {
+     "f": "8f284e_146321bb3a884a49b3f3f6669892c40f~mv2.jpg",
+     "r": [
+      6,
+      0,
+      81,
+      100
+     ]
+    },
+    "8f284e_146321bb3a884a49b3f3f6669892c40f~mv2.jpg",
+    "8f284e_7381885a2a434fe0b964aa7a8eb6c7f9~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Tocado de perlas y cristal",
+   "c": "Novias",
+   "d": "En el tamaño y el color que necesites",
+   "x": "Perlas y cristales, en el tamaño y el color que necesites para que combine con el vestido.",
+   "f": [
+    {
+     "f": "8f284e_5ab25d2ec5854e3fba9d9176a3e8fdbb~mv2.jpg",
+     "r": [
+      4,
+      0,
+      79,
+      100
+     ]
+    },
+    "8f284e_5ab25d2ec5854e3fba9d9176a3e8fdbb~mv2.jpg",
+    "8f284e_f80e042cefb04d4c82dbe4e1e43b4ab1~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Apliques de nácar para el pelo",
+   "c": "Novias",
+   "d": "Ponés los que quieras",
+   "x": "Nácar y cristales. Usás uno para algo delicado, o varios para armar un tocado más grande.",
+   "f": [
+    {
+     "f": "8f284e_dd94c8fcff9e42358c4c5b249b2d69f3~mv2_d_1944_2592_s_2.jpg",
+     "r": [
+      0,
+      10,
+      100,
+      85.0
+     ]
+    },
+    "8f284e_dd94c8fcff9e42358c4c5b249b2d69f3~mv2_d_1944_2592_s_2.jpg"
+   ]
+  },
+  {
+   "n": "Conjunto de tocado y aros",
+   "c": "Novias",
+   "d": "Flores y perlas",
+   "x": "Tocado con flores y perlas, y aros gota con detalles labrados que hacen juego.",
+   "f": [
+    {
+     "f": "8f284e_b001ca2e0dc34a058a81c6701d937e23~mv2_d_1944_2592_s_2.jpg",
+     "r": [
+      0,
+      0,
+      100,
+      75.0
+     ]
+    },
+    "8f284e_b001ca2e0dc34a058a81c6701d937e23~mv2_d_1944_2592_s_2.jpg"
+   ]
+  },
+  {
+   "n": "Aros de perla con strass",
+   "c": "Novias",
+   "d": "Delicados, para la ceremonia",
+   "x": "Aros de perla con un aplique de strass.",
+   "f": [
+    {
+     "f": "8f284e_893a54e6e3294eb390fa0f1ca5026ca4~mv2_d_5440_4080_s_4_2.jpg",
+     "r": [
+      6,
+      0,
+      81,
+      100
+     ]
+    },
+    "8f284e_893a54e6e3294eb390fa0f1ca5026ca4~mv2_d_5440_4080_s_4_2.jpg"
+   ]
+  },
+  {
+   "n": "Aros gota con racimo de cristal",
+   "c": "Novias",
+   "d": "Para una fiesta",
+   "x": "Gota de cristal con un racimo de cristales chiquitos.",
+   "f": [
+    {
+     "f": "8f284e_960a097a5425418cbdd2e29efa9b34b2~mv2.jpg",
+     "r": [
+      0,
+      17.9,
+      100,
+      100
+     ]
+    },
+    "8f284e_960a097a5425418cbdd2e29efa9b34b2~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Maxi gargantilla para novia",
+   "c": "Novias",
+   "d": "De perlas",
+   "x": "Realza mucho el escote. La hacemos en blanco y plata, o en tonos manteca y ocre.",
+   "f": [
+    {
+     "f": "8f284e_8614d6968e404e35b47b1e26c4579b5c~mv2_d_5440_4080_s_4_2.jpg",
+     "r": [
+      4,
+      0,
+      79,
+      100
+     ]
+    },
+    {
+     "f": "8f284e_bcdc0744f2514255b9658d621c01bb53~mv2.jpg",
+     "r": [
+      8,
+      34,
+      98,
+      94.7
+     ]
+    },
+    "8f284e_fb6593a7dbbd4e26839fc2914ca566dd~mv2.jpg"
+   ],
+   "col": [
+    "Blanco y plata",
+    "Manteca y ocre"
+   ]
+  },
+  {
+   "n": "Gargantilla delicada",
+   "c": "Novias",
+   "d": "De perlas y strass",
+   "x": "Una gargantilla simple, para novias que buscan algo delicado.",
+   "f": [
+    {
+     "f": "8f284e_b597788356c6454cb36870b268cf1c90~mv2.jpg",
+     "r": [
+      0,
+      25,
+      100,
+      100
+     ]
+    },
+    "8f284e_b597788356c6454cb36870b268cf1c90~mv2.jpg"
+   ],
+   "col": [
+    "Blanco y strass",
+    "Manteca y strass"
+   ]
+  },
+  {
+   "n": "Espalda de perlas para el vestido",
+   "c": "Novias",
+   "d": "Desmontable",
+   "x": "Detalle de perlas blancas y ocre para la espalda del vestido. Se cose, o se usa desmontable para volver a ponértelo en otra ocasión.",
+   "f": [
+    {
+     "f": "8f284e_c421b9c1976e4fe4b88bf4c9fea2c9fe~mv2.jpg",
+     "r": [
+      8,
+      14,
+      98,
+      74.0
+     ]
+    },
+    "8f284e_c421b9c1976e4fe4b88bf4c9fea2c9fe~mv2.jpg",
+    "8f284e_e289bee4356a4e5fa5eef8b8eba356ed~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Collar largo de cristales",
+   "c": "Novias",
+   "d": "Hecho solo con cristales",
+   "x": "Collar largo de cristales transparentes.",
+   "f": [
+    {
+     "f": "8f284e_a6e9aee7fab84e56961ab7732c54de56~mv2.jpg",
+     "r": [
+      0,
+      2,
+      100,
+      77.0
+     ]
+    },
+    {
+     "f": "8f284e_6486b9cab2f8408c8eba09d5d066b740~mv2.jpg",
+     "r": [
+      0,
+      0,
+      75,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Rosario de piedra lunar",
+   "c": "Novias",
+   "d": "Con cruz de alpaca",
+   "x": "Rosario de piedra lunar, con una cruz de alpaca que lleva la misma piedra. Se lleva en la mano o enroscado en el ramo.",
+   "f": [
+    {
+     "f": "8f284e_023a699da51d45d59b77969327ef1a6c~mv2_d_5440_4080_s_4_2.jpg",
+     "r": [
+      0,
+      0,
+      75,
+      100
+     ]
+    },
+    "8f284e_023a699da51d45d59b77969327ef1a6c~mv2_d_5440_4080_s_4_2.jpg"
+   ]
+  },
+  {
+   "n": "Conjunto de tocado, pulsera y rosario",
+   "c": "Novias",
+   "d": "Perlas y strass",
+   "x": "Tres piezas de perlas y strass que hacen juego.",
+   "f": [
+    "8f284e_287ece002e60476b9c8392321615af12~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Broches de strass para el vestido",
+   "c": "Novias",
+   "d": "Para la faja o la cola",
+   "x": "Se ponen en la faja del vestido o en la cola, para levantarla cuando empieza la fiesta. Hay muchos modelos en strass y en perlas.",
+   "f": [
+    {
+     "f": "8f284e_c0f0bdbda95148c3b20444aff07d6731~mv2.jpg",
+     "r": [
+      10,
+      0,
+      85,
+      100
+     ]
+    },
+    {
+     "f": "8f284e_b28aa2947c9a41cb9293d61804833d43~mv2.jpg",
+     "r": [
+      8,
+      0,
+      83,
+      99.9
+     ]
+    },
+    "8f284e_2bd5fea6c5d6431ab5c5b8b367518eb3~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Aplique para el pelo o la faja",
+   "c": "Novias",
+   "d": "Flores de raso, perlas y cristales",
+   "x": "Sobre una base metálica se tejen flores de raso, perlas y cristales. Va en el pelo o en la faja del vestido.",
+   "f": [
+    {
+     "f": "8f284e_97c827f60e734dbb8da78b18676964ca~mv2_d_4080_4303_s_4_2.jpg",
+     "r": [
+      1,
+      4,
+      98,
+      95.9
+     ]
+    },
+    "8f284e_2aaec1427a0742d5be7688920be7f562~mv2.jpg"
+   ]
+  },
+  {
+   "n": "Antifaz de encaje",
+   "c": "Novias",
+   "d": "Con pluma y strass",
+   "x": "Encaje blanco, pluma blanca y un aplique de strass al costado, para el carnaval carioca.",
+   "f": [
+    {
+     "f": "8f284e_a59553499a924a868bc1543dc6f190ba~mv2_d_1633_2300_s_2.jpg",
+     "r": [
+      0,
+      4,
+      100,
+      75.0
+     ]
+    },
+    "8f284e_a59553499a924a868bc1543dc6f190ba~mv2_d_1633_2300_s_2.jpg"
+   ]
+  }
+ ]
+}

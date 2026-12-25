@@ -1,0 +1,1430 @@
+[
+ {
+  "id": "aros-de-strass-con-cadenas",
+  "nombre": "Aros de strass con cadenas",
+  "detalle": "Con cadenas que cuelgan",
+  "descripcion": "Aros de strass con cadenas largas, para usar de día o de noche. Como somos fabricantes, los hacemos en el color y la forma que busques.",
+  "categoria": "Aros",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f0668b1ea2.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/309e77684a.webp",
+    "w": 700,
+    "h": 467,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aros-de-cristal",
+  "nombre": "Aros de cristal",
+  "detalle": "Hechos a mano",
+  "descripcion": "Aros hechos a mano con cristales, para usar de noche.",
+  "categoria": "Aros",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/6fdf020388.webp",
+    "w": 700,
+    "h": 701,
+    "cubre": 1
+   },
+   {
+    "src": "img/df461d589e.webp",
+    "w": 700,
+    "h": 801,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aros-de-strass-con-hoja",
+  "nombre": "Aros de strass con hoja",
+  "detalle": "Livianos, con una hoja negra",
+  "descripcion": "Aros de strass con una hoja de color negro. Son muy livianos y van con cualquier look.",
+  "categoria": "Aros",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/3f9b267229.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/3abb66e07a.webp",
+    "w": 700,
+    "h": 467,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aros-de-strass",
+  "nombre": "Aros de strass",
+  "detalle": "Para el día o para una fiesta",
+  "descripcion": "Aros de strass para usar en cualquier ocasión.",
+  "categoria": "Aros",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/82e9ef8326.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/c3933db6e3.webp",
+    "w": 700,
+    "h": 467,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aros-gota-de-cristal",
+  "nombre": "Aros gota de cristal",
+  "detalle": "Cristal genuino, varios colores",
+  "descripcion": "Gotas de cristal genuino. Hay varios colores disponibles.",
+  "categoria": "Aros",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f865609045.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aros-de-cristal-y-cadenas",
+  "nombre": "Aros de cristal y cadenas",
+  "detalle": "Cristales combinados con cadenas",
+  "descripcion": "Los cristales dan brillo y las cadenas, un toque más canchero.",
+  "categoria": "Aros",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/7a07e3a920.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/a16cf9e222.webp",
+    "w": 700,
+    "h": 955,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "maxi-aros",
+  "nombre": "Maxi aros",
+  "detalle": "Cristales, perlas y mostacillas",
+  "descripcion": "Aros grandes con cristales, perlas y mostacillas. Vienen en muchos colores.",
+  "categoria": "Aros",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/db73182ef4.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/a32ff117cf.webp",
+    "w": 700,
+    "h": 966,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "maxi-aros-de-cristal",
+  "nombre": "Maxi aros de cristal",
+  "detalle": "Con cristales y mostacillas",
+  "descripcion": "Aros grandes, con cristales y mostacillas, para darle luz a la cara.",
+  "categoria": "Aros",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/11b578ff2c.webp",
+    "w": 700,
+    "h": 699,
+    "cubre": 1
+   },
+   {
+    "src": "img/53cdb50b0f.webp",
+    "w": 700,
+    "h": 944,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "maxi-aros-negros-y-dorados",
+  "nombre": "Maxi aros negros y dorados",
+  "detalle": "Cristal negro con dorado",
+  "descripcion": "Aros grandes de cristal negro con detalles dorados.",
+  "categoria": "Aros",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/e0f5f62203.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/3077fa2a75.webp",
+    "w": 700,
+    "h": 964,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aros-racimo-de-perlas",
+  "nombre": "Aros racimo de perlas",
+  "detalle": "Perlas y cadenas",
+  "descripcion": "Aros de perlas y cadenas, para quien busca algo más delicado. Los hacemos en todos los colores.",
+  "categoria": "Aros",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/e0b0b13f51.webp",
+    "w": 510,
+    "h": 511,
+    "cubre": 1
+   },
+   {
+    "src": "img/e9c55d3576.webp",
+    "w": 638,
+    "h": 932,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "maxi-gargantilla-con-cristales",
+  "nombre": "Maxi gargantilla con cristales",
+  "detalle": "Muchos cristales, para la noche",
+  "descripcion": "Una maxi gargantilla cubierta de cristales, para una noche especial.",
+  "categoria": "Gargantillas y pecheras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/cba0e963ae.webp",
+    "w": 447,
+    "h": 447,
+    "cubre": 1
+   },
+   {
+    "src": "img/7e0c9b5a5e.webp",
+    "w": 638,
+    "h": 928,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "maxi-gargantilla-trenzada",
+  "nombre": "Maxi gargantilla trenzada",
+  "detalle": "Con dijes de edición limitada",
+  "descripcion": "Trenzada, con mezcla de materiales y dijes. No hay dos iguales, porque los dijes son de edición limitada. Hay muchos colores.",
+  "categoria": "Gargantillas y pecheras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/caadc46ccc.webp",
+    "w": 700,
+    "h": 699,
+    "cubre": 1
+   },
+   {
+    "src": "img/cbc6f3853c.webp",
+    "w": 653,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "maxi-gargantilla-de-cristal",
+  "nombre": "Maxi gargantilla de cristal",
+  "detalle": "Malla metálica y mezcla de materiales",
+  "descripcion": "Malla metálica con cristales, perlas, acrílicos y mostacillas.",
+  "categoria": "Gargantillas y pecheras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/8312db8610.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/74f2e25c22.webp",
+    "w": 700,
+    "h": 578,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "maxi-gargantilla-de-perlas",
+  "nombre": "Maxi gargantilla de perlas",
+  "detalle": "Una de las más pedidas",
+  "descripcion": "Combina muchos tipos de perlas. La usan para salir, para una fiesta o en la oficina, y también la eligen las novias. Viene en varios colores.",
+  "categoria": "Gargantillas y pecheras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d06a942637.webp",
+    "w": 556,
+    "h": 557,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "gargantilla-con-turmalina",
+  "nombre": "Gargantilla con turmalina",
+  "detalle": "Tejida a mano",
+  "descripcion": "Gargantilla metálica tejida a mano, con una piedra turmalina.",
+  "categoria": "Gargantillas y pecheras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/74e8ab290c.webp",
+    "w": 612,
+    "h": 612,
+    "cubre": 1
+   },
+   {
+    "src": "img/59fdf8caf6.webp",
+    "w": 638,
+    "h": 928,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "gargantilla-con-piedras-rainbow",
+  "nombre": "Gargantilla con piedras Rainbow",
+  "detalle": "Piedras, dijes, perlas y medallones",
+  "descripcion": "Mezcla de piedras, dijes metálicos, perlas y medallones hechos a mano. También es de las más pedidas.",
+  "categoria": "Gargantillas y pecheras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/42857bab8d.webp",
+    "w": 512,
+    "h": 512,
+    "cubre": 1
+   },
+   {
+    "src": "img/ce78a3711a.webp",
+    "w": 640,
+    "h": 960,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "gargantilla-snake",
+  "nombre": "Gargantilla Snake",
+  "detalle": "Con lluvia de cadenas plateadas",
+  "descripcion": "Gargantilla metálica con una lluvia de cadenas. El plateado aporta mucha luz.",
+  "categoria": "Gargantillas y pecheras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4528f969fb.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/71e1eec68a.webp",
+    "w": 551,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "gargantilla-clasica",
+  "nombre": "Gargantilla clásica",
+  "detalle": "También en versión metálica",
+  "descripcion": "Un básico que va con cualquier estilo. Viene en varios colores y también en versión metálica.",
+  "categoria": "Gargantillas y pecheras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/2959c45dcc.webp",
+    "w": 700,
+    "h": 701,
+    "cubre": 1
+   },
+   {
+    "src": "img/76ffa30c35.webp",
+    "w": 504,
+    "h": 505,
+    "cubre": 1
+   },
+   {
+    "src": "img/95b662b18e.webp",
+    "w": 628,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "pechera-metalica",
+  "nombre": "Pechera metálica",
+  "detalle": "Piedras, cadenas e hilos de seda",
+  "descripcion": "Pechera hecha por completo a mano, con piedras, cadenas e hilos de seda.",
+  "categoria": "Gargantillas y pecheras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d80fe548c5.webp",
+    "w": 480,
+    "h": 480,
+    "cubre": 1
+   },
+   {
+    "src": "img/3723a4cefe.webp",
+    "w": 600,
+    "h": 916,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "pechera-de-tejido-medieval",
+  "nombre": "Pechera de tejido medieval",
+  "detalle": "Tejida a mano, argolla por argolla",
+  "descripcion": "Las argollas se entrelazan a mano, una por una. Va con ropa de todos los días y también de noche.",
+  "categoria": "Gargantillas y pecheras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d6a7602f49.webp",
+    "w": 408,
+    "h": 408,
+    "cubre": 1
+   },
+   {
+    "src": "img/3ed98d0cce.webp",
+    "w": 448,
+    "h": 449,
+    "cubre": 1
+   },
+   {
+    "src": "img/c87aef7d45.webp",
+    "w": 600,
+    "h": 913,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "maxi-pechera-de-tejido-medieval",
+  "nombre": "Maxi pechera de tejido medieval",
+  "detalle": "La versión grande, hecha a mano",
+  "descripcion": "Hecha por completo a mano con la técnica del tejido medieval: argolla por argolla.",
+  "categoria": "Gargantillas y pecheras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ee0d4631bc.webp",
+    "w": 321,
+    "h": 321,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "pechera-con-monedas",
+  "nombre": "Pechera con monedas",
+  "detalle": "Metálica",
+  "descripcion": "Pechera metálica con monedas.",
+  "categoria": "Gargantillas y pecheras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/a9a47603d1.webp",
+    "w": 538,
+    "h": 537,
+    "cubre": 1
+   },
+   {
+    "src": "img/67f9ebd867.webp",
+    "w": 640,
+    "h": 960,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "pechera-con-cadenas",
+  "nombre": "Pechera con cadenas",
+  "detalle": "Tejida a mano",
+  "descripcion": "Pechera metálica tejida a mano, con una gran lluvia de cadenas.",
+  "categoria": "Gargantillas y pecheras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/b644f594a7.webp",
+    "w": 420,
+    "h": 420,
+    "cubre": 1
+   },
+   {
+    "src": "img/162c06c9bb.webp",
+    "w": 600,
+    "h": 900,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "collar-largo-de-cadenas-y-perlas",
+  "nombre": "Collar largo de cadenas y perlas",
+  "detalle": "Perlas o cristales, todos los colores",
+  "descripcion": "Cadenas metálicas entrelazadas con perlas o cristales. Lo hacemos en todos los colores.",
+  "categoria": "Collares y pulseras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4a810b3e9e.webp",
+    "w": 700,
+    "h": 701,
+    "cubre": 1
+   },
+   {
+    "src": "img/eff7f33cd4.webp",
+    "w": 668,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "collar-largo-con-piedras",
+  "nombre": "Collar largo con piedras",
+  "detalle": "Cadenas y piedras",
+  "descripcion": "Collar largo que combina cadenas y piedras.",
+  "categoria": "Collares y pulseras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4df8e2a2a4.webp",
+    "w": 594,
+    "h": 593,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "pulseras-de-cadenas",
+  "nombre": "Pulseras de cadenas",
+  "detalle": "Varios modelos",
+  "descripcion": "Pulseras con distintos modelos de cadena y puntas de resina que imitan piedras.",
+  "categoria": "Collares y pulseras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/a78b2ed97c.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/f4b29eae25.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bodychain-con-monedas",
+  "nombre": "Bodychain con monedas",
+  "detalle": "Se usa como charretera",
+  "descripcion": "Con una remera básica y este bodychain ya cambia todo el look. También se usa como charretera.",
+  "categoria": "Bodychains y charreteras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/61ed8aa90c.webp",
+    "w": 700,
+    "h": 701,
+    "cubre": 1
+   },
+   {
+    "src": "img/c27ca23486.webp",
+    "w": 653,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bodychain-dragon",
+  "nombre": "Bodychain Dragón",
+  "detalle": "Sobre ropa básica",
+  "descripcion": "Se lleva sobre ropa básica, para que el accesorio sea el protagonista.",
+  "categoria": "Bodychains y charreteras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/dc354f3990.webp",
+    "w": 480,
+    "h": 480,
+    "cubre": 1
+   },
+   {
+    "src": "img/8353dad135.webp",
+    "w": 600,
+    "h": 900,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bodychain-spider",
+  "nombre": "Bodychain Spider",
+  "detalle": "En varios colores y materiales",
+  "descripcion": "Se usa sobre un conjunto básico. Hay modelos en distintos colores y materiales.",
+  "categoria": "Bodychains y charreteras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/0f3aaeb7b0.webp",
+    "w": 540,
+    "h": 540,
+    "cubre": 1
+   },
+   {
+    "src": "img/cd6b749bbe.webp",
+    "w": 600,
+    "h": 900,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bodychain-de-cadenas-y-piedras",
+  "nombre": "Bodychain de cadenas y piedras",
+  "detalle": "Cadenas con piedras",
+  "descripcion": "Cadenas y piedras que bajan por el frente. Se combina con ropa básica.",
+  "categoria": "Bodychains y charreteras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/0c50742154.webp",
+    "w": 576,
+    "h": 576,
+    "cubre": 1
+   },
+   {
+    "src": "img/e1f0bc950f.webp",
+    "w": 640,
+    "h": 960,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bodychain-rainbow",
+  "nombre": "Bodychain Rainbow",
+  "detalle": "Cadenas metálicas",
+  "descripcion": "Un modelo más sencillo, de cadenas metálicas que enmarcan la ropa.",
+  "categoria": "Bodychains y charreteras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d8d6d5bcca.webp",
+    "w": 504,
+    "h": 504,
+    "cubre": 1
+   },
+   {
+    "src": "img/9462aa7b30.webp",
+    "w": 600,
+    "h": 829,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bodychain-basico",
+  "nombre": "Bodychain básico",
+  "detalle": "Va por debajo de la ropa",
+  "descripcion": "Parece una gargantilla que se mete debajo de la ropa.",
+  "categoria": "Bodychains y charreteras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/473516911f.webp",
+    "w": 564,
+    "h": 564,
+    "cubre": 1
+   },
+   {
+    "src": "img/0a7a1e1b2b.webp",
+    "w": 551,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "bodychain-chaleco",
+  "nombre": "Bodychain chaleco",
+  "detalle": "Se usa de frente o de espalda",
+  "descripcion": "Un chaleco de cadenas que podés usar de frente o de espalda, sobre ropa básica.",
+  "categoria": "Bodychains y charreteras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/4e7a1b3db7.webp",
+    "w": 432,
+    "h": 432,
+    "cubre": 1
+   },
+   {
+    "src": "img/5f8f201d85.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "charreteras-bordadas",
+  "nombre": "Charreteras bordadas",
+  "detalle": "Vienen por par y son desmontables",
+  "descripcion": "Bordadas con strass, perlas y piedras. Vienen por par y son desmontables: las ponés en una camisa o en una remera básica.",
+  "categoria": "Bodychains y charreteras",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/1c698310d7.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "tocado-rama",
+  "nombre": "Tocado Rama",
+  "detalle": "Perlas, cristales y mostacillas",
+  "descripcion": "Tocado modelo Rama, con perlas, mostacillas, cristales y piedras. Se hace a mano, así que no hay dos iguales.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/8cfda9e8e9.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/ce01226c34.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/8e76e622ed.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "tocado-de-flores-de-nacar",
+  "nombre": "Tocado de flores de nácar",
+  "detalle": "Tres pinches para combinar",
+  "descripcion": "Tres pinches individuales con flores de nácar y detalles de cristal. Los ubicás como más te guste.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/71866717d2.webp",
+    "w": 600,
+    "h": 600,
+    "cubre": 1
+   },
+   {
+    "src": "img/e00f912328.webp",
+    "w": 341,
+    "h": 509,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "peineta-con-nacar-y-flores",
+  "nombre": "Peineta con nácar y flores",
+  "detalle": "Fácil de poner y de sacar",
+  "descripcion": "Peineta con nácar, flores de tela, perlas y cristales. No necesita tantos invisibles.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ebad364e1b.webp",
+    "w": 600,
+    "h": 600,
+    "cubre": 1
+   },
+   {
+    "src": "img/83ae1355ec.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/88cefaa043.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "peineta-con-flores-de-tela",
+  "nombre": "Peineta con flores de tela",
+  "detalle": "Con cristales y perlas",
+  "descripcion": "Peineta con flores de tela, cristales y perlas. Es cómoda para ponértela y para sacártela al final de la noche.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/1f356e3b67.webp",
+    "w": 600,
+    "h": 600,
+    "cubre": 1
+   },
+   {
+    "src": "img/1f9a2bc9fe.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/730a606197.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "tocado-de-perlas-y-cristal",
+  "nombre": "Tocado de perlas y cristal",
+  "detalle": "En el tamaño y el color que necesites",
+  "descripcion": "Perlas y cristales, en el tamaño y el color que necesites para que combine con el vestido.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/cc70f9f659.webp",
+    "w": 600,
+    "h": 600,
+    "cubre": 1
+   },
+   {
+    "src": "img/eae2b6adbe.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   },
+   {
+    "src": "img/1940f0dc65.webp",
+    "w": 373,
+    "h": 280,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "apliques-de-nacar-para-el-pelo",
+  "nombre": "Apliques de nácar para el pelo",
+  "detalle": "Ponés los que quieras",
+  "descripcion": "Nácar y cristales. Usás uno para algo delicado, o varios para armar un tocado más grande.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/c9e2267b11.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/48a34a8011.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "conjunto-de-tocado-y-aros",
+  "nombre": "Conjunto de tocado y aros",
+  "detalle": "Flores y perlas",
+  "descripcion": "Tocado con flores y perlas, y aros gota con detalles labrados que hacen juego.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d9d3365f1e.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/624aa13705.webp",
+    "w": 700,
+    "h": 933,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aros-de-perla-con-strass",
+  "nombre": "Aros de perla con strass",
+  "detalle": "Delicados, para la ceremonia",
+  "descripcion": "Aros de perla con un aplique de strass.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/a2945f3347.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/95a88cb5e9.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aros-gota-con-racimo-de-cristal",
+  "nombre": "Aros gota con racimo de cristal",
+  "detalle": "Para una fiesta",
+  "descripcion": "Gota de cristal con un racimo de cristales chiquitos.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/1ea2f6304c.webp",
+    "w": 600,
+    "h": 600,
+    "cubre": 1
+   },
+   {
+    "src": "img/8c43387f8a.webp",
+    "w": 600,
+    "h": 731,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "maxi-gargantilla-para-novia",
+  "nombre": "Maxi gargantilla para novia",
+  "detalle": "De perlas",
+  "descripcion": "Realza mucho el escote. La hacemos en blanco y plata, o en tonos manteca y ocre.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco y plata",
+   "Manteca y ocre"
+  ],
+  "fotos": [
+   {
+    "src": "img/9c066df9c9.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/afe8330e6e.webp",
+    "w": 331,
+    "h": 330,
+    "cubre": 1
+   },
+   {
+    "src": "img/ff9bac9f77.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "gargantilla-delicada",
+  "nombre": "Gargantilla delicada",
+  "detalle": "De perlas y strass",
+  "descripcion": "Una gargantilla simple, para novias que buscan algo delicado.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [
+   "Blanco y strass",
+   "Manteca y strass"
+  ],
+  "fotos": [
+   {
+    "src": "img/027bac97b1.webp",
+    "w": 600,
+    "h": 600,
+    "cubre": 1
+   },
+   {
+    "src": "img/990ee90b0e.webp",
+    "w": 600,
+    "h": 800,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "espalda-de-perlas-para-el-vestido",
+  "nombre": "Espalda de perlas para el vestido",
+  "detalle": "Desmontable",
+  "descripcion": "Detalle de perlas blancas y ocre para la espalda del vestido. Se cose, o se usa desmontable para volver a ponértelo en otra ocasión.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/cf83f3f29c.webp",
+    "w": 576,
+    "h": 576,
+    "cubre": 1
+   },
+   {
+    "src": "img/bee5164a22.webp",
+    "w": 640,
+    "h": 960,
+    "cubre": 1
+   },
+   {
+    "src": "img/28ce9ee18d.webp",
+    "w": 700,
+    "h": 612,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "collar-largo-de-cristales",
+  "nombre": "Collar largo de cristales",
+  "detalle": "Hecho solo con cristales",
+  "descripcion": "Collar largo de cristales transparentes.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f8ed622959.webp",
+    "w": 600,
+    "h": 600,
+    "cubre": 1
+   },
+   {
+    "src": "img/e501cf50a8.webp",
+    "w": 600,
+    "h": 600,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "rosario-de-piedra-lunar",
+  "nombre": "Rosario de piedra lunar",
+  "detalle": "Con cruz de alpaca",
+  "descripcion": "Rosario de piedra lunar, con una cruz de alpaca que lleva la misma piedra. Se lleva en la mano o enroscado en el ramo.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/d1446c88fe.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/720357dc07.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "conjunto-de-tocado-pulsera-y-rosario",
+  "nombre": "Conjunto de tocado, pulsera y rosario",
+  "detalle": "Perlas y strass",
+  "descripcion": "Tres piezas de perlas y strass que hacen juego.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/fc0805fb9f.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "broches-de-strass-para-el-vestido",
+  "nombre": "Broches de strass para el vestido",
+  "detalle": "Para la faja o la cola",
+  "descripcion": "Se ponen en la faja del vestido o en la cola, para levantarla cuando empieza la fiesta. Hay muchos modelos en strass y en perlas.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ae3244a488.webp",
+    "w": 600,
+    "h": 600,
+    "cubre": 1
+   },
+   {
+    "src": "img/f20d073452.webp",
+    "w": 280,
+    "h": 280,
+    "cubre": 1
+   },
+   {
+    "src": "img/d5bd1b556c.webp",
+    "w": 700,
+    "h": 525,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "aplique-para-el-pelo-o-la-faja",
+  "nombre": "Aplique para el pelo o la faja",
+  "detalle": "Flores de raso, perlas y cristales",
+  "descripcion": "Sobre una base metálica se tejen flores de raso, perlas y cristales. Va en el pelo o en la faja del vestido.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/ceac1f444d.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/d464cca5ec.webp",
+    "w": 700,
+    "h": 673,
+    "cubre": 1
+   }
+  ]
+ },
+ {
+  "id": "antifaz-de-encaje",
+  "nombre": "Antifaz de encaje",
+  "detalle": "Con pluma y strass",
+  "descripcion": "Encaje blanco, pluma blanca y un aplique de strass al costado, para el carnaval carioca.",
+  "categoria": "Novias",
+  "precio": null,
+  "precioMayor": null,
+  "oferta": null,
+  "talles": [],
+  "stock": null,
+  "colores": [],
+  "fotos": [
+   {
+    "src": "img/f78fc5320e.webp",
+    "w": 700,
+    "h": 700,
+    "cubre": 1
+   },
+   {
+    "src": "img/4bd6c23d58.webp",
+    "w": 696,
+    "h": 980,
+    "cubre": 1
+   }
+  ]
+ }
+]

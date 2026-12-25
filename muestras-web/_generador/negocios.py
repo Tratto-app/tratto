@@ -22,7 +22,10 @@ Formas de la portada: portada (foto entera), trio (3 fotos), mosaico (4 fotos), 
 corredizo (un placard abierto, sus dos puertas y un mueble al lado), vidriera (cartel, toldo y 4 fotos; el tema
 lleva «toldo»), cuelga (3 fotos paradas que bajan del techo) y tres con «variantes» para tocar: pliegues (un muestrario de telas
 dobladas; una foto por color), elegir (el mismo mueble en varias telas, sobre fondo blanco) y respaldo (una pieza de hierro
-recortada que se pinta de cada color). Las fotos de pliegues y respaldo se preparan con recortar.py. Con «luz» en partido, la página arranca de noche y se
+recortada que se pinta de cada color). Otras cuatro: armar (una prenda que se pinta, tela y vivos por separado; «variantes» son
+los colores y «abre», los dos del comienzo), looks (una foto de campaña por accesorio, con «mini» y «brillos» [x, y, tamaño]),
+hamaca (el título sentado en una hamaca que se empuja; «plasticos» son sus colores) y paredes (franjas de color que se abren y
+muestran el mueble; cada variante lleva «pared» y «sobre»). Las fotos de pliegues, respaldo, armar y hamaca se preparan con recortar.py. Con «luz» en partido, la página arranca de noche y se
 prende con una cadenita: {"x", "y"} es dónde está la lámpara en la foto y «dia» son los colores con la luz prendida.
 """
 import base64
@@ -40,7 +43,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader
-from PIL import Image, ImageOps
+from PIL import Image, ImageDraw, ImageOps
 
 from generar import ICONO_IG, ICONO_WA, IGNORAR, RAIZ, TEMAS, icono_svg, vercel_json, wa
 
@@ -157,10 +160,11 @@ class Fotos:
             im = base
         return s, im
 
-    def poner(self, im, nombre, calidad):
+    def poner(self, im, nombre, calidad, origen=''):
         destino = self.img / f'{nombre}.webp'
         self.usadas.add(destino.name)
-        if not destino.exists():
+        cambio = origen.startswith('recursos/') and destino.exists() and (AQUI / origen).stat().st_mtime > destino.stat().st_mtime  # el recurso se rehizo
+        if cambio or not destino.exists():
             self.pendientes.append(self.tareas.submit(im.save, destino, 'WEBP', quality=calidad, method=5))
         return f'img/{destino.name}'
 
@@ -182,15 +186,15 @@ class Fotos:
         nombre = hashlib.sha1(clave.encode()).hexdigest()[:10]
         grande = im.copy()
         grande.thumbnail((maximo, round(maximo * 1.4)), Image.LANCZOS)
-        salida = {'src': self.poner(grande, nombre, calidad), 'w': grande.width, 'h': grande.height, 'pos': s.get('pos')}
+        salida = {'src': self.poner(grande, nombre, calidad, s['f']), 'w': grande.width, 'h': grande.height, 'pos': s.get('pos')}
         if chica and grande.width > chica * 1.25:
             menor = im.copy()
             menor.thumbnail((chica, chica * 3), Image.LANCZOS)
-            salida.update(chica=self.poner(menor, nombre + '-m', calidad), wc=menor.width)
+            salida.update(chica=self.poner(menor, nombre + '-m', calidad, s['f']), wc=menor.width)
         return salida
 
     def logo(self, d):
-        """El logo del negocio. Con «alfa» (color de la tinta) y «fondo» se le saca el fondo de color; «tinte» lo pinta de otro color."""
+        """El logo del negocio. Con «alfa» (color de la tinta) y «fondo» se le saca el fondo de color; «tinte» lo pinta de otro color y «redondo» lo recorta en círculo."""
         _, im = self.abrir(d)
         if d.get('alfa'):
             im = im.convert('RGB')
@@ -203,8 +207,17 @@ class Fotos:
             tinte = d.get('tinte', d['alfa']).lstrip('#')
             im = Image.new('RGBA', im.size, (*(int(tinte[i:i + 2], 16) for i in (0, 2, 4)), 0))
             im.putalpha(mapa)
+        elif d.get('tinte'):  # logo que ya viene sin fondo: se pinta de otro color y se le borra la sombra
+            mapa = im.convert('RGBA').getchannel('A').point(lambda a: max(0, min(255, (a - 150) * 255 // 95)))
+            t = d['tinte'].lstrip('#')
+            im = Image.new('RGBA', im.size, (*(int(t[i:i + 2], 16) for i in (0, 2, 4)), 0))
+            im.putalpha(mapa)
         else:
             im = im.convert('RGBA')
+        if d.get('redondo'):
+            mapa = Image.new('L', (im.width * 4, im.height * 4), 0)
+            ImageDraw.Draw(mapa).ellipse((0, 0, mapa.width - 1, mapa.height - 1), fill=255)
+            im.putalpha(mapa.resize(im.size, Image.LANCZOS))
         caja = im.getchannel('A').getbbox()
         im = im.crop(caja) if caja else im
         alto = d.get('alto', 40)
@@ -222,7 +235,7 @@ def tema_de(n):
 
 def css_vars(t):
     claves = ['bg', 'bg2', 'ink', 'muted', 'line', 'card', 'acc', 'acc_ink', 'acc_text', 'acc_soft', 'dark', 'dark_ink',
-              'fd', 'ft', 'fdw', 'fds', 'fdc', 'fdt', 'rfoto', 'rbtn'] + [k for k in ('toldo', 'madera', 'fm') if k in t]
+              'fd', 'ft', 'fdw', 'fds', 'fdc', 'fdt', 'rfoto', 'rbtn'] + [k for k in ('toldo', 'madera', 'fm', 'cielo', 'cielo2', 'pasto') if k in t]
     extra = {'fdl': t.get('fdl', '1.02'), 'fde': t.get('fde', 'normal'), 'fvs': t.get('fvs', 'normal'), 'esc': t.get('esc', '1'),
              'acc-osc': t.get('acc_osc', t['acc']), 'acc-osc-ink': t.get('acc_osc_ink', t['acc_ink'])}  # el botón sobre fondo oscuro
     return ';'.join([*(f"--{k.replace('_', '-')}:{t[k]}" for k in claves), *(f'--{k}:{v}' for k, v in extra.items())])
@@ -377,7 +390,11 @@ def generar(slug, raiz, env):
                          'accion': 'Elegir y pedir' if p['precio'] else 'Pedir precio' if n.get('modo') == 'consulta' else 'Consultar precio', 'wa': wa(n['wa'], texto)})
 
     ancha = n['heroe'] == 'portada'
-    hero = [fotos.guardar(f, 1800 if ancha else 1200, 860 if ancha else 700, 74) for f in n['hero']]
+    capas = n['heroe'] in ('armar', 'hamaca')  # van una encima de otra: todas del mismo tamaño
+    hero = [fotos.guardar(f, 1800 if ancha else 1200, 860 if ancha else None if capas else 700, 74) for f in n['hero']]
+    for v in n.get('variantes', []):
+        if v.get('mini'):
+            v['mini'] = fotos.guardar(v['mini'], 260, calidad=80)
     uno, varios = n.get('unidad', ['producto', 'productos'])
     cats = []
     for (c, f), ancho in zip(n.get('cats', []), anchos(len(n.get('cats', [])))):
