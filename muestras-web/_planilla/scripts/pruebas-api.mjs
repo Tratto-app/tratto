@@ -180,6 +180,14 @@ await prueba('no se rompe con pedidos raros', async () => {
   assert.equal((await gestion({ accion: 'borrar-todo' })).s, 400);
   assert.equal((await api(`${slug}/gestion`, { metodo: 'DELETE', k: clave })).s, 404);
 });
+await prueba('los archivos no se guardan en Vercel y se revalidan sin bajarlos de nuevo', async () => {
+  const uno = await fetch(`${base}/t/tienda.js`); const js = await uno.text(); const con = /comun\.js\?v=[0-9a-f]{10}/.exec(js)[0];
+  for (const f of ['tienda.js', con, 'planilla.js']) {
+    const h = (await fetch(`${base}/t/${f}`)).headers; assert.equal(h.get('vercel-cdn-cache-control'), 'no-store', f); assert.doesNotMatch(h.get('cache-control'), /s-maxage|stale/, f);
+  }
+  assert.match((await fetch(`${base}/t/${con}`)).headers.get('cache-control'), /max-age=31536000, immutable/);
+  assert.equal((await fetch(`${base}/t/tienda.js`, { headers: { 'If-None-Match': `W/${uno.headers.get('etag').replace(/^W\//, '')}` } })).status, 304);
+});
 await prueba('tope de 400 productos', async () => {
   const muchos = Array.from({ length: 400 }, (_, i) => ({ id: 'x' + i, nombre: 'Producto ' + i, fotos: [] }));
   assert.equal((await alta({ reiniciar: true, productos: muchos })).s, 200);

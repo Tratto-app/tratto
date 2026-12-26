@@ -15,6 +15,8 @@ está en `/mis-paginas` del servicio y se abre solo con la clave maestra.
   negocio por separado. Topes gratis: 100.000 visitas por día y 5 GB en total.
 - El `vercel.json` de cada página manda `/gestion`, `/t/…` y `/api/…` a ese servicio. Por eso una mejora en la planilla o
   en la tienda se publica **una vez** y llega a todas las páginas.
+- El servicio le pide a Vercel que no guarde los archivos de `/t/` (`Vercel-CDN-Cache-Control: no-store`). Si los guarda, le da a
+  todos la primera copia comprimida que pasó, y un celular que no entiende ese formato se queda sin la tienda (pasó el 25/12/2026).
 
 | Archivo | Qué es |
 | --- | --- |

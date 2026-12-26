@@ -9,7 +9,7 @@ const TIPOS = { js: 'text/javascript', css: 'text/css', html: 'text/html', svg: 
 const nombres = [...readdirSync(aca + 'public/t').map(n => 't/' + n), ...readdirSync(aca + 'public').filter(n => n.includes('.'))]
   .filter(n => TIPOS[n.split('.').pop()]);
 const texto = Object.fromEntries(nombres.map(n => [n, readFileSync(aca + 'public/' + n, 'utf8')]));
-const huella = t => createHash('sha256').update(t).digest('hex').slice(0, 10);
+const huella = t => createHash('sha256').update('2' + t).digest('hex').slice(0, 10); // el 2 estrena direcciones: las copias viejas que guardó Vercel no se piden más
 
 const listo = {};
 function armar(n, camino = []) {

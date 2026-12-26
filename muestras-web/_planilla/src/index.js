@@ -356,17 +356,19 @@ function archivo(request, url) {
   if (!a) return new Response('No encontrado', { status: 404, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
   if (request.method !== 'GET' && request.method !== 'HEAD') return new Response(null, { status: 405, headers: { Allow: 'GET, HEAD' } });
   const headers = new Headers({ 'Content-Type': a.tipo, ETag: `"${a.v}"`, 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-referrer' });
+  // Vercel guardaba la primera copia comprimida que pasaba (por ejemplo zstd) y se la daba a todos, también al celular que no la lee. Que no guarde: cada uno recibe la suya.
+  headers.set('Vercel-CDN-Cache-Control', 'no-store');
   const img = PRIVADAS[url.pathname];
   if (img) {
     headers.set('Cache-Control', 'no-cache');
     headers.set('X-Robots-Tag', 'noindex, nofollow');
     headers.set('Content-Security-Policy', `default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; ${img}; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'`);
   } else if (url.searchParams.get('v') === a.v) {
-    headers.set('Cache-Control', 'public, max-age=31536000, s-maxage=31536000, immutable');
+    headers.set('Cache-Control', 'public, max-age=31536000, immutable');
   } else {
-    headers.set('Cache-Control', 'public, max-age=60, s-maxage=60, stale-while-revalidate=600');
+    headers.set('Cache-Control', 'public, max-age=60');
   }
-  if (request.headers.get('If-None-Match') === `"${a.v}"`) return new Response(null, { status: 304, headers });
+  if ((request.headers.get('If-None-Match') || '').replace(/^W\//, '') === `"${a.v}"`) return new Response(null, { status: 304, headers });
   return new Response(request.method === 'HEAD' ? null : a.texto, { headers });
 }
 
